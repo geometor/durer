@@ -13,3 +13,4 @@ docs/
 docsrc/modules/api/
 *.log
 .DS_Store
+docsrc/_static/social/*.png.sha
