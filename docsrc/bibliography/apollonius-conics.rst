@@ -4,7 +4,7 @@
 :year_label: ca. 200 BCE
 :card_ref: apollonius:conics/index
 :citation_key: apollonius_conics
-:description: - Apollonius of Perga (c. 200 BCE). Conics (Konika, Books I–VIII). Alexandria / Pergamon.
+:description: Apollonius of Perga (c. 200 BCE). Conics (Konika, Books I–VIII). Alexandria / Pergamon.
 
 .. _cite-apollonius-conics:
 
