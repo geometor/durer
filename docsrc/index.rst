@@ -17,26 +17,9 @@ Albrecht Dürer
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/book4_dodecahedron_net.svg
-         :alt: Albrecht Dürer Book IV Dodecahedron Planar Fold-Out Net
-         :target: underweysung/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Nuremberg Edition · 1525 / Paris, 1532 · 4 Books · 4 Synchronized Tracks
-
-      **Instruction in Measurement** (*Underweysung der Messung, mit dem Zirckel und Richtscheyt*) — All four books transcribed in Early New High German and English alongside **11 calibrated interactive vector plates** spanning conics, regular polygons, Roman capitals, polyhedral nets, and perspective apparatus.
-
-      .. container:: home-actions
-
-         * :doc:`Open Underweysung der Messung → <underweysung/index>`
-         * :doc:`Book I (Spirals & Conics) → <underweysung/buch_01/index>`
-         * :doc:`Book IV (Polyhedral Nets) → <underweysung/buch_04/index>`
-         * :doc:`Symbolic Demos → <demos/index>`
+.. card:: underweysung/index
+   :layout: hero
+   :highlights: Book I (Spirals & Conics) <underweysung/buch_01/index>, Book IV (Polyhedral Nets) <underweysung/buch_04/index>, Symbolic Demos <demos/index>
 
 Key Features
 ------------

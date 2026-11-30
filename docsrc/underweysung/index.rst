@@ -11,6 +11,9 @@
 :year: 1525
 :tracks: English: index | German: title-de
 :excerpt: Albrecht Dürer's foundational treatise on compass and straightedge construction, spirals, conics, planar polyhedral nets, and perspective.
+:kicker: Nuremberg Edition · 1525 / Paris, 1532 · 4 Books · 4 Synchronized Tracks
+:description: Instruction in Measurement (Underweysung der Messung, mit dem Zirckel und Richtscheyt) — All four books transcribed in Early New High German.
+:card_image: _static/figures/book4_dodecahedron_net.svg
 
 .. _underweysung-der-messung:
 .. _durer-index:
