@@ -28,6 +28,315 @@
         "about-durer"
       ]
     },
+    "bibliography/abulwafa-craftsmen": {
+      "id": "bibliography/abulwafa-craftsmen",
+      "docname": "bibliography/abulwafa-craftsmen",
+      "type": "reference",
+      "title": "Kitāb fīmā yaḥtāju ilayhi al-ṣāniʿ min aʿmāl al-handasa",
+      "url": "https://geometor.github.io/durer/bibliography/abulwafa-craftsmen.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Abū al-Wafāʾ al-Būzjānī (c. 990). Kitāb fīmā yaḥtāju ilayhi al-ṣāniʿ min aʿmāl al-handasa (On Those Parts of Geometry Needed by Craftsmen). Baghdad.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Kitāb fīmā yaḥtāju ilayhi al-ṣāniʿ min aʿmāl al-handasa",
+      "facets": {
+        "author": "Abū al-Wafāʾ al-Būzjānī"
+      },
+      "bib": {
+        "citation_key": "abulwafa_craftsmen"
+      },
+      "labels": [
+        "cite-abulwafa-craftsmen"
+      ]
+    },
+    "bibliography/alberti-1435": {
+      "id": "bibliography/alberti-1435",
+      "docname": "bibliography/alberti-1435",
+      "type": "reference",
+      "title": "De pictura / Della pittura",
+      "url": "https://geometor.github.io/durer/bibliography/alberti-1435.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Alberti, Leon Battista (1435–1436). De pictura / Della pittura. Florence.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "De pictura / Della pittura",
+      "facets": {
+        "author": "Alberti, Leon Battista",
+        "year": "1435",
+        "year_sort": 1435,
+        "year_display": "1435",
+        "edition_year": "1436"
+      },
+      "bib": {
+        "citation_key": "alberti_1435"
+      },
+      "labels": [
+        "cite-alberti-1435"
+      ]
+    },
+    "bibliography/apollonius-conics": {
+      "id": "bibliography/apollonius-conics",
+      "docname": "bibliography/apollonius-conics",
+      "type": "reference",
+      "title": "Conics (Konika, Books I–VIII)",
+      "url": "https://geometor.github.io/durer/bibliography/apollonius-conics.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Apollonius of Perga (c. 200 BCE). Conics (Konika, Books I–VIII). Alexandria / Pergamon.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Conics (Konika, Books I–VIII)",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE"
+      },
+      "bib": {
+        "citation_key": "apollonius_conics"
+      },
+      "labels": [
+        "cite-apollonius-conics"
+      ]
+    },
+    "bibliography/archimedes-spirals": {
+      "id": "bibliography/archimedes-spirals",
+      "docname": "bibliography/archimedes-spirals",
+      "type": "reference",
+      "title": "On Spirals (Peri helikon)",
+      "url": "https://geometor.github.io/durer/bibliography/archimedes-spirals.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Archimedes of Syracuse (c. 225 BCE). On Spirals (Peri helikon) and Measurement of a Circle (Kyklou metresis). Syracuse.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "On Spirals (Peri helikon)",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-225",
+        "year_sort": -225,
+        "year_label": "ca. 225 BCE",
+        "year_display": "ca. 225 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_spirals"
+      },
+      "labels": [
+        "cite-archimedes-spirals"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Elements (Stoicheia, Books I–XIII)",
+      "url": "https://geometor.github.io/durer/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Euclid of Alexandria (1505 / 1908). Elements (Stoicheia, Books I–XIII). Latin edition by Bartolomeo Zamberti (Venice: Joannes Tacuinus, 1505 — owned by Dürer in 1507); English scholarly edition by T. L. Heath…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Elements (Stoicheia, Books I–XIII)",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/durer/bibliography/",
+      "kicker": "GEOMETOR • durer",
+      "description": "Works cited and referenced inside the original treatises (through 1528).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography"
+      ]
+    },
+    "bibliography/pacioli-1509": {
+      "id": "bibliography/pacioli-1509",
+      "docname": "bibliography/pacioli-1509",
+      "type": "reference",
+      "title": "Pacioli, Luca",
+      "url": "https://geometor.github.io/durer/bibliography/pacioli-1509.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Pacioli, Luca, illus. Leonardo da Vinci (1509). Divina Proportione: Opera a tutti gl’ingegni perspicaci e curiosi necessaria. Venice: Paganino de’ Paganini (GEOMETOR pacioli).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Pacioli, Luca",
+      "facets": {
+        "year": "1509",
+        "year_sort": 1509,
+        "year_display": "1509"
+      },
+      "bib": {
+        "citation_key": "pacioli_1509"
+      },
+      "labels": [
+        "cite-pacioli-1509"
+      ]
+    },
+    "bibliography/panofsky-1943": {
+      "id": "bibliography/panofsky-1943",
+      "docname": "bibliography/panofsky-1943",
+      "type": "reference",
+      "title": "The Life and Art of Albrecht Dürer",
+      "url": "https://geometor.github.io/durer/bibliography/panofsky-1943.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Panofsky, Erwin (1943 / 1955). The Life and Art of Albrecht Dürer. Princeton University Press.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "The Life and Art of Albrecht Dürer",
+      "facets": {
+        "author": "Panofsky, Erwin",
+        "year": "1525",
+        "year_sort": 1525,
+        "year_display": "1525",
+        "edition_year": "1955"
+      },
+      "bib": {
+        "citation_key": "panofsky_1943"
+      },
+      "labels": [
+        "cite-panofsky-1943"
+      ]
+    },
+    "bibliography/pappus-synagoge": {
+      "id": "bibliography/pappus-synagoge",
+      "docname": "bibliography/pappus-synagoge",
+      "type": "reference",
+      "title": "Mathematical Collection (Synagoge, Books III, V & VII)",
+      "url": "https://geometor.github.io/durer/bibliography/pappus-synagoge.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Pappus of Alexandria (c. 340 CE). Mathematical Collection (Synagoge, Books III, V & VII). Alexandria (GEOMETOR pappus).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Mathematical Collection (Synagoge, Books III, V & VII)",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge"
+      },
+      "labels": [
+        "cite-pappus-synagoge"
+      ]
+    },
+    "bibliography/plato-timaeus": {
+      "id": "bibliography/plato-timaeus",
+      "docname": "bibliography/plato-timaeus",
+      "type": "reference",
+      "title": "Timaeus",
+      "url": "https://geometor.github.io/durer/bibliography/plato-timaeus.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Plato (c. 360 BCE). Timaeus (53c–56c). Athens (GEOMETOR plato).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Timaeus",
+      "facets": {
+        "author": "Plato",
+        "year": "-360",
+        "year_sort": -360,
+        "year_label": "ca. 360 BCE",
+        "year_display": "ca. 360 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_timaeus"
+      },
+      "labels": [
+        "cite-plato-timaeus"
+      ]
+    },
+    "bibliography/roritzer-1487": {
+      "id": "bibliography/roritzer-1487",
+      "docname": "bibliography/roritzer-1487",
+      "type": "reference",
+      "title": "Geometria Deutsch",
+      "url": "https://geometor.github.io/durer/bibliography/roritzer-1487.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Roriczer, Matthäus (c. 1487). Geometria Deutsch. Regensburg.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Geometria Deutsch",
+      "facets": {
+        "author": "Roriczer, Matthäus",
+        "year": "1487",
+        "year_sort": 1487,
+        "year_display": "1487"
+      },
+      "bib": {
+        "citation_key": "roritzer_1487"
+      },
+      "labels": [
+        "cite-roritzer-1487"
+      ]
+    },
+    "bibliography/staigmuller-1891": {
+      "id": "bibliography/staigmuller-1891",
+      "docname": "bibliography/staigmuller-1891",
+      "type": "reference",
+      "title": "Dürer als Mathematiker",
+      "url": "https://geometor.github.io/durer/bibliography/staigmuller-1891.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Staigmüller, Hermann (1891). Dürer als Mathematiker. Stuttgart: Königliches Realgymnasium.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Dürer als Mathematiker",
+      "facets": {
+        "author": "Staigmüller, Hermann",
+        "year": "1525",
+        "year_sort": 1525,
+        "year_display": "1525",
+        "edition_year": "1891"
+      },
+      "bib": {
+        "citation_key": "staigmuller_1891"
+      },
+      "labels": [
+        "cite-staigmuller-1891"
+      ]
+    },
+    "bibliography/vitruvius-architectura": {
+      "id": "bibliography/vitruvius-architectura",
+      "docname": "bibliography/vitruvius-architectura",
+      "type": "reference",
+      "title": "De Architectura Libri Decem",
+      "url": "https://geometor.github.io/durer/bibliography/vitruvius-architectura.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Vitruvius Pollio, Marcus (c. 25 BCE). De Architectura Libri Decem (Books III, IX & X). Rome.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "De Architectura Libri Decem",
+      "facets": {
+        "author": "Vitruvius Pollio, Marcus",
+        "year": "-25",
+        "year_sort": -25,
+        "year_label": "ca. 25 BCE",
+        "year_display": "ca. 25 BCE"
+      },
+      "bib": {
+        "citation_key": "vitruvius_architectura"
+      },
+      "labels": [
+        "cite-vitruvius-architectura"
+      ]
+    },
     "changelog": {
       "id": "changelog",
       "docname": "changelog",
@@ -39,6 +348,29 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
       "image_alt": "Changelog"
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/durer/concordance.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following durer.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "durer-concordance",
+        "cite-kepler-1604",
+        "cite-kepler-1619",
+        "cite-gauss-1801",
+        "cite-klein-1895",
+        "cite-lemoine-1902",
+        "cite-monge-1799",
+        "cite-thompson-1942",
+        "cite-wantzel-1837"
+      ]
     },
     "demos/index": {
       "id": "demos/index",
@@ -211,42 +543,113 @@
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
       "image_alt": "Modules"
     },
-    "underweysung/bibliography": {
-      "id": "underweysung/bibliography",
-      "docname": "underweysung/bibliography",
-      "type": "article",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/durer/underweysung/bibliography.html",
+    "sources/durer-1525": {
+      "id": "sources/durer-1525",
+      "docname": "sources/durer-1525",
+      "type": "source_record",
+      "title": "Dürer, Albrecht",
+      "url": "https://geometor.github.io/durer/sources/durer-1525.html",
       "kicker": "GEOMETOR • durer",
-      "description": "Dürer, Albrecht (1525). Underweysung der Messung, mit dem Zirckel un[d] Richtscheyt, in Linien Ebnen unnd gantzen Corporen, durch Albrecht Dürer zu sammen getzoge[n], und zu nutz alle[n] kunstliebhabenden mit zu gehörigen figuren, in…",
-      "description_source": "fallback",
+      "description": "Dürer, Albrecht (1525). Underweysung der Messung, mit dem Zirckel un[d] Richtscheyt, in Linien Ebnen unnd gantzen Corporen, durch Albrecht Dürer zu sammen getzoge[n], und zu nutz alle[n] kunstliebhabenden mit…",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image_alt": "Bibliography",
+      "image_alt": "Dürer, Albrecht",
+      "facets": {
+        "year": "1525",
+        "year_sort": 1525,
+        "year_display": "1525"
+      },
+      "bib": {
+        "citation_key": "durer_1525"
+      },
       "labels": [
-        "cite-durer-1525",
-        "cite-durer-1528",
-        "cite-durer-1532-camerarius",
-        "cite-durer-1538",
-        "cite-abulwafa-craftsmen",
-        "cite-alberti-1435",
-        "cite-apollonius-conics",
-        "cite-archimedes-spirals",
-        "cite-euclid-elements",
-        "cite-kepler-1604",
-        "cite-kepler-1619",
-        "cite-pacioli-1509",
-        "cite-pappus-synagoge",
-        "cite-plato-timaeus",
-        "cite-roritzer-1487",
-        "cite-vitruvius-architectura",
-        "cite-gauss-1801",
-        "cite-klein-1895",
-        "cite-lemoine-1902",
-        "cite-monge-1799",
-        "cite-panofsky-1943",
-        "cite-staigmuller-1891",
-        "cite-thompson-1942",
-        "cite-wantzel-1837"
+        "cite-durer-1525"
+      ]
+    },
+    "sources/durer-1528": {
+      "id": "sources/durer-1528",
+      "docname": "sources/durer-1528",
+      "type": "source_record",
+      "title": "Hierinn sind begriffen vier Bücher von menschlicher Proportion",
+      "url": "https://geometor.github.io/durer/sources/durer-1528.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Dürer, Albrecht (1528). Hierinn sind begriffen vier Bücher von menschlicher Proportion. Nuremberg: Hieronymus Formschneider.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Hierinn sind begriffen vier Bücher von menschlicher Proportion",
+      "facets": {
+        "author": "Dürer, Albrecht",
+        "year": "1528",
+        "year_sort": 1528,
+        "year_display": "1528"
+      },
+      "bib": {
+        "citation_key": "durer_1528"
+      },
+      "labels": [
+        "cite-durer-1528"
+      ]
+    },
+    "sources/durer-1532-camerarius": {
+      "id": "sources/durer-1532-camerarius",
+      "docname": "sources/durer-1532-camerarius",
+      "type": "source_record",
+      "title": "Dürer, Albrecht",
+      "url": "https://geometor.github.io/durer/sources/durer-1532-camerarius.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Dürer, Albrecht, trans. Joachim Camerarius (1532). Alberti Dureri Clarissimi Pictoris et Geometrae Institutionum Geometricarum Libri Quatuor. Paris: Christian Wechel (reprinted 1535; Arnhem, 1606).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Dürer, Albrecht",
+      "facets": {
+        "year": "1532",
+        "year_sort": 1532,
+        "year_display": "1532",
+        "edition_year": "1606"
+      },
+      "bib": {
+        "citation_key": "durer_1532_camerarius"
+      },
+      "labels": [
+        "cite-durer-1532-camerarius"
+      ]
+    },
+    "sources/durer-1538": {
+      "id": "sources/durer-1538",
+      "docname": "sources/durer-1538",
+      "type": "source_record",
+      "title": "Dürer, Albrecht",
+      "url": "https://geometor.github.io/durer/sources/durer-1538.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Dürer, Albrecht (1538). Underweysung der Messung, mit dem Zirckel und Richtscheyt, in Linien Ebnen unnd gantzen Corporen (2nd enlarged posthumous edition). Nuremberg: Hieronymus Formschneider.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Dürer, Albrecht",
+      "facets": {
+        "year": "1538",
+        "year_sort": 1538,
+        "year_display": "1538"
+      },
+      "bib": {
+        "citation_key": "durer_1538"
+      },
+      "labels": [
+        "cite-durer-1538"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/durer/sources/",
+      "kicker": "GEOMETOR • durer",
+      "description": "Primary archival witnesses, manuscripts, and critical editions used to prepare this Digital Scriptorium edition.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
       ]
     },
     "underweysung/buch_01/index": {
@@ -2370,30 +2773,33 @@
     "about": "about/index",
     "about-index": "about/index",
     "about-durer": "about/index",
-    "cite-durer-1525": "underweysung/bibliography",
-    "cite-durer-1528": "underweysung/bibliography",
-    "cite-durer-1532-camerarius": "underweysung/bibliography",
-    "cite-durer-1538": "underweysung/bibliography",
-    "cite-abulwafa-craftsmen": "underweysung/bibliography",
-    "cite-alberti-1435": "underweysung/bibliography",
-    "cite-apollonius-conics": "underweysung/bibliography",
-    "cite-archimedes-spirals": "underweysung/bibliography",
-    "cite-euclid-elements": "underweysung/bibliography",
-    "cite-kepler-1604": "underweysung/bibliography",
-    "cite-kepler-1619": "underweysung/bibliography",
-    "cite-pacioli-1509": "underweysung/bibliography",
-    "cite-pappus-synagoge": "underweysung/bibliography",
-    "cite-plato-timaeus": "underweysung/bibliography",
-    "cite-roritzer-1487": "underweysung/bibliography",
-    "cite-vitruvius-architectura": "underweysung/bibliography",
-    "cite-gauss-1801": "underweysung/bibliography",
-    "cite-klein-1895": "underweysung/bibliography",
-    "cite-lemoine-1902": "underweysung/bibliography",
-    "cite-monge-1799": "underweysung/bibliography",
-    "cite-panofsky-1943": "underweysung/bibliography",
-    "cite-staigmuller-1891": "underweysung/bibliography",
-    "cite-thompson-1942": "underweysung/bibliography",
-    "cite-wantzel-1837": "underweysung/bibliography",
+    "cite-abulwafa-craftsmen": "bibliography/abulwafa-craftsmen",
+    "cite-alberti-1435": "bibliography/alberti-1435",
+    "cite-apollonius-conics": "bibliography/apollonius-conics",
+    "cite-archimedes-spirals": "bibliography/archimedes-spirals",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "bibliography": "bibliography/index",
+    "cite-pacioli-1509": "bibliography/pacioli-1509",
+    "cite-panofsky-1943": "bibliography/panofsky-1943",
+    "cite-pappus-synagoge": "bibliography/pappus-synagoge",
+    "cite-plato-timaeus": "bibliography/plato-timaeus",
+    "cite-roritzer-1487": "bibliography/roritzer-1487",
+    "cite-staigmuller-1891": "bibliography/staigmuller-1891",
+    "cite-vitruvius-architectura": "bibliography/vitruvius-architectura",
+    "durer-concordance": "concordance",
+    "cite-kepler-1604": "concordance",
+    "cite-kepler-1619": "concordance",
+    "cite-gauss-1801": "concordance",
+    "cite-klein-1895": "concordance",
+    "cite-lemoine-1902": "concordance",
+    "cite-monge-1799": "concordance",
+    "cite-thompson-1942": "concordance",
+    "cite-wantzel-1837": "concordance",
+    "cite-durer-1525": "sources/durer-1525",
+    "cite-durer-1528": "sources/durer-1528",
+    "cite-durer-1532-camerarius": "sources/durer-1532-camerarius",
+    "cite-durer-1538": "sources/durer-1538",
+    "sources": "sources/index",
     "buch-01": "underweysung/buch_01/index",
     "buch_01": "underweysung/buch_01/index",
     "unit-1-lines-spirals-conics": "underweysung/buch_01/index",

@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <underweysung/people/index>` — Profiles of Albrecht Dürer, Willibald Pirckheimer, Joachim Camerarius, Luca Pacioli, and Piero della Francesca
-      * :doc:`Bibliography <underweysung/bibliography>` — 1525/1538 Nuremberg and 1532 Paris editions and scholarly apparatus
+      * :doc:`Bibliography </bibliography/index>` — 1525/1538 Nuremberg and 1532 Paris editions and scholarly apparatus
       * :doc:`Concordance <underweysung/concordance>` & :doc:`Glossary <underweysung/glossary>` — Cross-corpus links to Euclid, Apollonius, and Pacioli
 
    .. container:: home-col
@@ -71,9 +71,11 @@ Reference & Project
 
    underweysung/index
    underweysung/people/index
-   underweysung/bibliography
+   bibliography/index
    about/index
    usage/index
    demos/index
    log/index
    modules/index
+   sources/index
+   concordance

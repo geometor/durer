@@ -49,7 +49,7 @@ Scholarly Apparatus
 -------------------
 
 * :doc:`Concordance <concordance>`
-* :doc:`Bibliography <bibliography>`
+* :doc:`Bibliography </bibliography/index>`
 * :doc:`People <people/index>`
 * :doc:`Glossary <glossary>`
 
@@ -57,7 +57,6 @@ Scholarly Apparatus
    :hidden:
 
    concordance
-   bibliography
    people/index
    glossary
 
