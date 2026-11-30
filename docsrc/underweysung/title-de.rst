@@ -66,6 +66,6 @@ Wissenschaftlicher Apparat
 --------------------------
 
 * :doc:`Konkordanz <concordance>`
-* :doc:`Bibliographie <bibliography>`
+* :doc:`Bibliographie </bibliography/index>`
 * :doc:`Personenregister <people/index>`
 * :doc:`Glossar <glossary>`
