@@ -349,26 +349,226 @@
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
       "image_alt": "Changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/gauss-1801": {
+      "id": "concordance/gauss-1801",
+      "docname": "concordance/gauss-1801",
+      "type": "reference",
+      "title": "Gauss 1801",
+      "url": "https://geometor.github.io/durer/concordance/gauss-1801.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Gauss, Carl Friedrich (1801) — Disquisitiones Arithmeticae - Gauss, Carl Friedrich (1801). Disquisitiones Arithmeticae, Section VII (De aequationibus circuli sectiones definientibus). Leipzig: Gerhard Fleischer.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Gauss 1801",
+      "facets": {
+        "year": "1801",
+        "year_sort": 1801,
+        "year_display": "1801",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "gauss_1801"
+      },
+      "labels": [
+        "cite-gauss-1801"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/durer/concordance.html",
+      "url": "https://geometor.github.io/durer/concordance/",
       "kicker": "GEOMETOR • durer",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following durer.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "durer-concordance",
-        "cite-kepler-1604",
-        "cite-kepler-1619",
-        "cite-gauss-1801",
-        "cite-klein-1895",
-        "cite-lemoine-1902",
-        "cite-monge-1799",
-        "cite-thompson-1942",
+        "durer-concordance"
+      ]
+    },
+    "concordance/kepler-1604": {
+      "id": "concordance/kepler-1604",
+      "docname": "concordance/kepler-1604",
+      "type": "reference",
+      "title": "Kepler 1604",
+      "url": "https://geometor.github.io/durer/concordance/kepler-1604.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Kepler, Johannes (1604) - Kepler, Johannes (1604). Ad Vitellionem Paralipomena, Quibus Astronomiae Pars Optica Traditur, Cap. IV (De Coni sectionibus). Frankfurt: Claudius Marnius.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Kepler 1604",
+      "facets": {
+        "year": "1604",
+        "year_sort": 1604,
+        "year_display": "1604",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "kepler_1604"
+      },
+      "labels": [
+        "cite-kepler-1604"
+      ]
+    },
+    "concordance/kepler-1619": {
+      "id": "concordance/kepler-1619",
+      "docname": "concordance/kepler-1619",
+      "type": "reference",
+      "title": "Kepler 1619",
+      "url": "https://geometor.github.io/durer/concordance/kepler-1619.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Kepler, Johannes (1619) — Harmonices Mundi Libri V - Kepler, Johannes (1619). Harmonices Mundi Libri V, Liber II (De Congruentia Figurarum Harmonicarum). Linz: Johann Planck.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Kepler 1619",
+      "facets": {
+        "year": "1619",
+        "year_sort": 1619,
+        "year_display": "1619",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "kepler_1619"
+      },
+      "labels": [
+        "cite-kepler-1619"
+      ]
+    },
+    "concordance/klein-1895": {
+      "id": "concordance/klein-1895",
+      "docname": "concordance/klein-1895",
+      "type": "reference",
+      "title": "Klein 1895",
+      "url": "https://geometor.github.io/durer/concordance/klein-1895.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Klein, Felix (1895) — Vorträge über ausgewählte Fragen der Elementargeometrie - Klein, Felix (1895). Vorträge über ausgewählte Fragen der Elementargeometrie (Famous Problems of Elementary Geometry). Leipzig…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Klein 1895",
+      "facets": {
+        "year": "1895",
+        "year_sort": 1895,
+        "year_display": "1895",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "klein_1895"
+      },
+      "labels": [
+        "cite-klein-1895"
+      ]
+    },
+    "concordance/lemoine-1902": {
+      "id": "concordance/lemoine-1902",
+      "docname": "concordance/lemoine-1902",
+      "type": "reference",
+      "title": "Lemoine 1902",
+      "url": "https://geometor.github.io/durer/concordance/lemoine-1902.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Lemoine, Émile (1902) — Géométrographie ou Art des constructions géométriques - Lemoine, Émile (1902). Géométrographie ou Art des constructions géométriques. Paris: C. Naud (GEOMETOR lemoine).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Lemoine 1902",
+      "facets": {
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "lemoine_1902"
+      },
+      "labels": [
+        "cite-lemoine-1902"
+      ]
+    },
+    "concordance/monge-1799": {
+      "id": "concordance/monge-1799",
+      "docname": "concordance/monge-1799",
+      "type": "reference",
+      "title": "Monge 1799",
+      "url": "https://geometor.github.io/durer/concordance/monge-1799.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Monge, Gaspard (1799) — Géométrie descriptive - Monge, Gaspard (1799). Géométrie descriptive. Paris: Baudouin.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Monge 1799",
+      "facets": {
+        "year": "1799",
+        "year_sort": 1799,
+        "year_display": "1799",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "monge_1799"
+      },
+      "labels": [
+        "cite-monge-1799"
+      ]
+    },
+    "concordance/thompson-1942": {
+      "id": "concordance/thompson-1942",
+      "docname": "concordance/thompson-1942",
+      "type": "reference",
+      "title": "Thompson 1942",
+      "url": "https://geometor.github.io/durer/concordance/thompson-1942.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Thompson, D’Arcy Wentworth (1942) — On Growth and Form - Thompson, D’Arcy Wentworth (1942). On Growth and Form (2nd rev. ed., Ch. XVII: On the Theory of Transformations). Cambridge University Press (GEOMETOR…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Thompson 1942",
+      "facets": {
+        "year": "1942",
+        "year_sort": 1942,
+        "year_display": "1942",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "thompson_1942"
+      },
+      "labels": [
+        "cite-thompson-1942"
+      ]
+    },
+    "concordance/wantzel-1837": {
+      "id": "concordance/wantzel-1837",
+      "docname": "concordance/wantzel-1837",
+      "type": "reference",
+      "title": "Wantzel 1837",
+      "url": "https://geometor.github.io/durer/concordance/wantzel-1837.html",
+      "kicker": "GEOMETOR • durer",
+      "description": "Wantzel, Pierre Laurent (1837) - Wantzel, Pierre Laurent (1837). Recherches sur les moyens de reconnaître si un Problème de Géométrie peut se résoudre avec la règle et le compas. Journal de Mathématiques Pures…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Wantzel 1837",
+      "facets": {
+        "year": "1837",
+        "year_sort": 1837,
+        "year_display": "1837",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "wantzel_1837"
+      },
+      "labels": [
         "cite-wantzel-1837"
       ]
     },
@@ -2786,15 +2986,15 @@
     "cite-roritzer-1487": "bibliography/roritzer-1487",
     "cite-staigmuller-1891": "bibliography/staigmuller-1891",
     "cite-vitruvius-architectura": "bibliography/vitruvius-architectura",
-    "durer-concordance": "concordance",
-    "cite-kepler-1604": "concordance",
-    "cite-kepler-1619": "concordance",
-    "cite-gauss-1801": "concordance",
-    "cite-klein-1895": "concordance",
-    "cite-lemoine-1902": "concordance",
-    "cite-monge-1799": "concordance",
-    "cite-thompson-1942": "concordance",
-    "cite-wantzel-1837": "concordance",
+    "cite-gauss-1801": "concordance/gauss-1801",
+    "durer-concordance": "concordance/index",
+    "cite-kepler-1604": "concordance/kepler-1604",
+    "cite-kepler-1619": "concordance/kepler-1619",
+    "cite-klein-1895": "concordance/klein-1895",
+    "cite-lemoine-1902": "concordance/lemoine-1902",
+    "cite-monge-1799": "concordance/monge-1799",
+    "cite-thompson-1942": "concordance/thompson-1942",
+    "cite-wantzel-1837": "concordance/wantzel-1837",
     "cite-durer-1525": "sources/durer-1525",
     "cite-durer-1528": "sources/durer-1528",
     "cite-durer-1532-camerarius": "sources/durer-1532-camerarius",

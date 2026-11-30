@@ -48,7 +48,7 @@ The Four Books
 Scholarly Apparatus
 -------------------
 
-* :doc:`Concordance <concordance>`
+* :doc:`Concordance </concordance/index>`
 * :doc:`Bibliography </bibliography/index>`
 * :doc:`People <people/index>`
 * :doc:`Glossary <glossary>`

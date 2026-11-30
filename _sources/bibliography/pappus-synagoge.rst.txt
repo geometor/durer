@@ -4,7 +4,7 @@
 :year_label: ca. 340 CE
 :card_ref: pappus:synagoge/index
 :citation_key: pappus_synagoge
-:description: - Pappus of Alexandria (c. 340 CE). Mathematical Collection (Synagoge, Books III, V & VII). Alexandria (GEOMETOR pappus).
+:description: Pappus of Alexandria (c. 340 CE). Mathematical Collection (Synagoge, Books III, V & VII). Alexandria (GEOMETOR pappus).
 
 .. _cite-pappus-synagoge:
 

@@ -65,7 +65,7 @@ Viertes Büchlein
 Wissenschaftlicher Apparat
 --------------------------
 
-* :doc:`Konkordanz <concordance>`
+* :doc:`Konkordanz </concordance/index>`
 * :doc:`Bibliographie </bibliography/index>`
 * :doc:`Personenregister <people/index>`
 * :doc:`Glossar <glossary>`

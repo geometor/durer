@@ -5,7 +5,7 @@
 :edition_year: 1908
 :card_ref: euclid:heath/index
 :citation_key: euclid_elements
-:description: - Euclid of Alexandria (1505 / 1908). Elements (Stoicheia, Books I–XIII). Latin edition by Bartolomeo Zamberti (Venice: Joannes Tacuinus, 1505 — owned by Dürer in 1507); English scholarly edition by T. L. Heath…
+:description: Euclid of Alexandria (1505 / 1908). Elements (Stoicheia, Books I–XIII). Latin edition by Bartolomeo Zamberti (Venice: Joannes Tacuinus, 1505 — owned by Dürer in 1507); English scholarly edition by T. L. Heath…
 
 .. _cite-euclid-elements:
 
