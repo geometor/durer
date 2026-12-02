@@ -844,8 +844,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/durer/sources/",
       "kicker": "GEOMETOR • durer",
-      "description": "Primary archival witnesses, manuscripts, and critical editions used to prepare this Digital Scriptorium edition.",
-      "description_source": "meta",
+      "description": "Instruction in Measurement is transcribed directly from Public Domain archival scans indexed in resources/underweysung/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
