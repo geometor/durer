@@ -1,0 +1,13 @@
+:folio: 0147
+:signature: [N v v]
+:book: buch_04
+:language: de
+
+der einen seyten auf den puncten .d. vnd laß das stets daran haften / es schieb sich auf oder nider / vnd so du das ander teyl des richtscheyt bewegst / so peleybt mit dem mittel puncten das richtscheyt albeg auf der lini .a.b.c. vnd beweg das richtscheyt so lang piß das du ein mittel findest zwischen der lini .e.f. vnd des cirkelryß / vnd wo das beweglich richtscheyt durch schneydet die lini .e.f. da setz ein .g. vnd wo es durch schneydet die lini .a.b.c. da setz ein .h. vnd wo das egedacht richtscheyt aussen den cirkelryß rüret da setz ein .i. also werden .g.h. vnd .h.i. zwo geleyche lenge / so ist dann .h.c. die erst gefunden lini / darauß zůfinden ist die seyten des zwifachen cubi. Darnach setz die lini .h.c. vñ die seyten von dem einfachen cubo .a.b. zwerchs an einander / darauß wirt .a.h.c. vnnd setz ein cirkel mit dem einen fues in die mitt .a.c. vnnd reyß oben herumb ein halben cirkel .a.c. Darnach zeuch auß dem .h. vbersich ein aufrechte lini piß an den cirkelryß / da setz ein .k. dise lini .k.h. gibt dir ein seyten zů dem zwifachen cubo / wie jch das hernach hab aufgerissen.
+
+.. picture:: 0147.g1.png
+   :alt: Fig. 44 — Four-part construction for doubling the cube via Sporus's graduated-ruler neusis: two unit cubes a.b.c, semicircle d.a.e with chord e.f and sliding secant d.g.h.i (g.h = h.i), mean-proportional semicircle a.k.c yielding k.h, and face comparison of unit square 1 (a.b) and doubled-cube face 2 (k.h)
+
+WIll du nůn den cubum dryfalten / vierfachen / oder so vil du wild ergrösseren / dʒ mach durch den for beschribnen weg / doch wie hernach folget.
+
+Erstlich nim die leng dreyer cubus .a.b.c.d. vnd stos die an einander / vñ stell dise lini .a.d. aufrecht zů gleychen wincklen auf ein zwerch lini .f.e. vñ reyß auß dem Centrum .d. ein cirkelryß f.a.e. Darnach zeuch ein gerade lini vber ort auß dem .e. durch die lini .a.d. vnd schneid mit ab das vnderst dritteyl / das ist des eynfachen cubus leng / da hin setz ein .b. Aber wo die lini auß dem .e. gezogen den cirkelryß anrürt da hin setz ein .g. Darnach leg das gradirt richtscheyt mit dem einen ort auf den

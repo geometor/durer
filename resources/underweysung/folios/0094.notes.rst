@@ -1,0 +1,14 @@
+:folio: 0094
+:signature: [I v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0094 (Sig. [I v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00094`` (verso of gathering ``I`` leaf 1, 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), Peasants' War Monument (*Bauernkriegsdenkmal*, Fig. 16 upper elevation, continuing the base woodcut from ``0093``).
+- **Figure Inventory**:
+  - ``0094.g1.png`` (**Fig. 16**, ``plate``, ``invert_png: true``, ``publish_png: true``): Iconic pictorial Renaissance woodcut numbered ``16`` at upper left, showing the stacked rural-trophy column rising from a ``7``-foot stone plinth through the iron-bound oat chest (inscribed ``ANNO DOMINI / 1525``), upturned cauldron, cheese bowl and platter, butter churn, milk jug, bound wheat sheaf hung with hoe, shovel, pitchfork, and flail, chicken coop, lard pot, and seated mourning peasant stabbed through the back with a sword, with vertical height callouts along the left (``1``, ``4``, ``1``, ``1½``, ``1½``, ``3``, ``2½``, ``5``, ``½``, ``1``, ``3½``).
+- **Archival & Copy-Specific Details**:
+  - Full-page woodcut plate with generous margins; clean impression with clear ``ANNO DOMINI / 1525`` date cartouche.

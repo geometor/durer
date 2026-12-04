@@ -1,0 +1,14 @@
+:folio: 0098
+:signature: [I iij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0098 (Sig. [I iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00098`` (verso of ``I iij``, 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), Optical Tower Height Measurement (*wie hoch ein thuren were*), contrasting traditional surveying instruments (*Astrolabium*, *quadramen* [quadrant], *baculus Jacob*) with a simple hinged try-square (*winckelmas*/*winckelmes*) and pivoted sighting rule (*richtscheytlein*) rotated into the horizontal plane (*orizon*).
+- **Figure Inventory**: None (prose-only verso introducing Fig. 19 on folio ``0099``).
+- **Archival & Copy-Specific Details**:
+  - Calligraphic woodcut initial ``N`` opens the paragraph (``NV begibt sich ...``).
+  - Line 2 prints ``quadramen`` (1525 variant/compositor form for *quadranten*); alternating forms ``winckelmas`` / ``winckelmes`` and ``richtscheytlein`` / ``richtscheit`` preserved verbatim.

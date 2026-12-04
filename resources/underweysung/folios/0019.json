@@ -1,0 +1,33 @@
+{
+  "folio": "0019",
+  "book": "buch_01",
+  "signature": "B ij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0019.g1",
+      "file": "0019.g1.png",
+      "svg_file": "",
+      "bbox": [
+        220,
+        305,
+        1165,
+        2055
+      ],
+      "bbox_xyxy": [
+        220,
+        305,
+        1385,
+        2360
+      ],
+      "type": "diagram",
+      "label": "Fig. 16",
+      "caption": "Fig. 16 — Bare rising conical helix (Schnecken bloß, points b, 1–23, a) paired with graduation triangle a.b.c and 24-division arc b–e projecting non-uniform height intervals onto axis b–a.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

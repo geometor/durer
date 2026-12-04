@@ -1,0 +1,7 @@
+:folio: 0099
+:signature: I iiij
+:book: buch_03
+:language: de
+
+.. picture:: 0099.g1.png
+   :alt: Fig. 19 — Optical tower height measurement using a hinged carpenter's square and sighting rule at observer eye a, laying vertical right triangle a–b–c horizontally onto ground triangle a–c–d

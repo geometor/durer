@@ -1,0 +1,11 @@
+:folio: 0032
+:signature: [C ij v]
+:book: buch_01
+:language: de
+
+ten lini .a / b / mit jren 19 punckten damit sie getheylt ist in 20 gleyche felt / vnnd setz sie aufrecht / auf die zwerch lini b / c / vnd mach die zwerch lini / b / c / ein sechs teyl lenger dann die aufrecht / a / b / also das .a.b.5. vnd b.c. sechs hab / Darnach zeüch den ortstrich / a / c / vnd nym die fürgenomen kurtz lini .a.b vnnd leg sie vnden / mit jrem end .b. auf des dryangels winckel / b / vnd neig sie oben mit dem end / a / gegen dem / c / byß das sie oben mit dem end / a / die ort lini / a / c / anrůrt / Darnach reiß auß allen punckten / der langenn lini .a.b gerad ryß gegen dem winckel / c / wo dann dise streim liniem / die kurtz lini / a / b / durchschneiden / dahyn setz all punckten vnnd zyfer der langen lini / a / b / Also ist dise kurtz lini / a / b / vergleichlich geteilt / doch werden die felt vnden herab / zwischen den punckten ye lenger ye weyter / vnnd oben hinauf enger man soll auch mercken / ye meer man die teyl in / a.b / vnden grösser vnd oben enger will machen ye lenger soll man die zwů lini / b / c / vnd / a / c / machen / so kan man die kürtzer lini / a / b / oben dest weyter hynder sich leinen / Doch wo es not thut mag man die lini / a / b / die man in der theyllung endern will / kürtzer oder lenger machen / damit sie den ortstrich / a / c / erreich / Disen obgemelten dryangel / mit der verenderten lini .a.b. hab ich vnden aufgeryssen.
+
+.. picture:: 0032.g1.png
+   :alt: Fig. 31 — Projective 5:6 right-triangle graduation diagram a.b.c projecting 19 uniform subdivisions on vertical leg a–b toward vertex c onto the inclined shorter segment b–a reaching hypotenuse a–c, with numeral 31
+
+SO nun dise kurtze lini .a.b. gemacht ist / so stell sie aufrecht an der ersten beschrybnen lini stat / a.b. darauß du die erst krum lini gezogen hast / vnd gebrauch dich aller vorbeschrybnen messung / durch die zal leng höch vnd weyten / wie das in der figur angezeigt ist / vnnd puncktirt darauß die new krume lini kumbt / Dise lini laufft dir bogens weis weyt vber die aufrecht lini .a.b / dise lini ist zubrauchen jn den blettern / vnder ein horn neifen vnder ein captel / sie ist auch zů brauchen zů eim

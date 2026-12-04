@@ -1,0 +1,16 @@
+:folio: 0071
+:signature: F iiij
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0071 (Sig. F iiij)
+========================================================
+
+- **BSB scan**: ``bsb00084858_00071`` (recto, quire signature ``F iiij`` printed bottom right; 1800×2835 px).
+- **Book & Section**: Book II (``buch_02``), **Major Section Transition** from planar tilings (*Ebne Pflasterung*) to **Area Transformations & Quadrature** (*Figuren gegen einander gleych an der inhaltung machen*): (1) exact quadrature of an equilateral/isosceles triangle into a rectangle and equal-area square via Euclid II.14 / VI.13 mean proportional semicircle, (2) workshop approximation relating a square and equilateral triangle (side ratio 4:3, subdivided ``1, 2, 3``), and (3) homothetic scaling of similar rectangles via the diagonal (*ortstrich* / *Diameter*), illustrated on folio ``0072`` as Fig. 29.
+- **Figure Inventory**:
+  - ``0071.g1.png`` (**Fig. 28**, ``diagram``, ``invert_png: false``): Three-part geometric woodcut under centered printed numeral ``28``: left, triangle ``a b c`` bisected along ``b d`` and folded into rectangle ``a b c d``; center, semicircle on diameter ``e f g`` with center ``h`` and mean proportional perpendicular ``f i`` (labeled ``I``) defining the side of the equal-area square; right, equilateral triangle attached to the square side extended by one-third (divisions labeled ``1``, ``2``, ``3``).
+- **Typography & 1525 Orthography**:
+  - Two woodcut ``I`` initials (``ITem`` at top of page and ``ITem`` below Fig. 28).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``auß dem .c. rund herumb in das .g.`` (compositor typo ``.c.`` for ``.e.``), ``oben ein mas`` (compositor typo for ``eben ein mas``), ``selzans``, ``vberlēgte``, ``vberlēgt``, ``punctē``, ``dañ``, ``deñ``, ``quadratz``, ``weyder``, ``habē``.
+  - Note that the text says ``wie jch das vnden hab aufgerissen`` for the similar-rectangle diagram, which actually appears at the top of the verso (folio ``0072``, Fig. 29).

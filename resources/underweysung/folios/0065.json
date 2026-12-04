@@ -1,0 +1,57 @@
+{
+  "folio": "0065",
+  "book": "buch_02",
+  "signature": "F",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0065.g1",
+      "file": "0065.g1.png",
+      "svg_file": "",
+      "bbox": [
+        135,
+        340,
+        1142,
+        952
+      ],
+      "bbox_xyxy": [
+        135,
+        340,
+        1277,
+        1292
+      ],
+      "type": "diagram",
+      "label": "Fig. 22",
+      "caption": "Fig. 22 — Three equilateral-triangle planar tilings around numeral 22: regular grid (top left), twelve-pointed star ring around a (right), and staggered tiling (bottom left).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0065.g2",
+      "file": "0065.g2.png",
+      "svg_file": "",
+      "bbox": [
+        98,
+        1524,
+        1281,
+        428
+      ],
+      "bbox_xyxy": [
+        98,
+        1524,
+        1379,
+        1952
+      ],
+      "type": "diagram",
+      "label": "Fig. 23",
+      "caption": "Fig. 23 — Three square planar tilings with numeral 23: orthogonal 3×3 grid (left), 45-degree diagonal lozenge grid (center), and running-bond ashlar grid (right).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

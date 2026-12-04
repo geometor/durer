@@ -1,0 +1,16 @@
+:folio: 0110
+:signature: K iij
+:book: buch_03
+:language: de
+
+.. picture:: 0110.g1.png
+   :alt: Roman Antiqua capital B — two finished solid specimen letters
+
+DArnach mach das .c. also in sein fierung / zeuch ein zwerch lini .e. f. mitten durch die fierung / vnd setz ein puntten .i. mitten auf die lini .e. f. darauß reyß ein cirkelriß der die vier seyten der fierung .a. b. c. d. an rür. darnach setz den vnferuckten cirkel auf der lini .e. f. so weyt hinder das .i. so breyt des bustaben grosser strich ist in einem puncten .k. vnd reyß auch einen cirkelriß mit herumb der streich t vber die lini .b. d. vnd gibt foren dem bustaben in der rundung sein rechte dickē. Darnach reyß ein aufrechte lini .g. h. ein zehenteyl von .b. d. herfür diser strich schneydet ab oben vñ vnden disen bustaben .c. wie das die alten gebraucht habē. aber hie will ich das vnder im mittel zwischen .g. h. vnnd .b. d. abschneyden. Darnach zeuch innerhalb des bustaben von der hand oben vnd vnden da die zwen cirkel durch einander lauffen die runden des dünneren strichs am bustaben folkomen / vñ zeuch auch an den selben orten die rundung ob vnd vnderhalb des bustaben an die seyten der fierung .a. b. vnnd .c. d. aber vnden da d’ bustab .g. h. furdrit / da zeuch die gestalt des bustabē vnder der cirkellini ein wenig ein gebogner / vnd das er doch pey der spitʒ mit seinem end die cirkellini weyter rür / des gleychen nym das ober teyl inwendig auch ein wenig holer auß dann das der cirkelriß gibt / also geben die zwo cirkellini schier alle gestalt des bustaben.
+
+Zům anderen mal mach das .c. also reyß in der fierung ein Diameter .c. b. vnd setz ein cirkel mit dem ein fues in den puncten .i. vnd reyß mit dem anderen fues den eusseren cirkel ryß wie vor / vñ laß jn oben enden an dem Diameter .c. b. vnd vnden laß die cirkellini ein wenig weyter streychen dann vor. Darnach setz den vnueruckten cirkel mit dem ein fues ob dem .i. so breyt des bustaben zug ist auf den Diameter / vnd reyß mit dem anderen fues den inneren cirkel / so gibt sich der zug nach der federen vnden breyter dann oben. Darnach zeuch das ander mit der hand / vnd die abschnit der end am bustaben leine oben fürsich / vnd vnden vndersich. Wie ich deñ hernach hab auf gerissen.
+
+.. picture:: 0110.g2.png
+   :alt: Roman Antiqua capital C — two geometric circle-in-square constructions
+
+K iij

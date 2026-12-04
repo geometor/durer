@@ -1,0 +1,33 @@
+{
+  "folio": "0140",
+  "book": "buch_04",
+  "signature": "N ij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0140.g1",
+      "file": "0140.g1.png",
+      "svg_file": "",
+      "bbox": [
+        330,
+        366,
+        856,
+        1009
+      ],
+      "bbox_xyxy": [
+        330,
+        366,
+        1186,
+        1375
+      ],
+      "type": "diagram",
+      "label": "Fig. 37",
+      "caption": "Fig. 37 — Fold-out planar net of the Archimedean cuboctahedron ([3.4.3.4], 6 squares and 8 equilateral triangles in a 4-armed pinwheel), printed numeral 37 at top.",
+      "white_point": 250,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+:folio: 0123
+:signature: [L iij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0123 (Sig. [L iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00123`` (verso of leaf ``L iij``, unsigned; 1800×2868 px).
+- **Book & Section**: Book III (``buch_03``), woodcuts for Roman Antiqua capital **Y** (continuing folio ``0122``), complete text and woodcuts for capital **Z** (concluding the 1:10 Roman Antiqua alphabet), followed by Dürer's transitional note introducing the 1:9 (*neun preyten hoch*) Roman alphabet on the subsequent folios and noting a 1:5 (*fünf höhe*) ratio for small handwritten capitals.
+- **Figure Inventory**:
+  - ``0123.g1.png`` (**Roman Antiqua Y**, ``plate``, ``invert_png: true``): Construction diagram of ``Y`` in square ``a, b, c, d`` with midline ``e, f`` and six serif circles, paired with finished solid black specimen ``Y``.
+  - ``0123.g2.png`` (**Roman Antiqua Z**, ``plate``, ``invert_png: true``): Two construction diagrams of ``Z`` inside squares ``a, b, c, d`` (left: full square with diagonal corner cuts ``e–f`` and ``g–h``; right: vertically trimmed width cut by ``e–f``) directly above two finished solid black ``Z`` specimens.
+- **Typography & 1525 Orthography**:
+  - Two woodcut decorative initials: calligraphic ``M`` (``MAch``) and ornate ``J``/``I`` (``JTem``).
+  - Authentic 1525 forms preserved verbatim: ``gleych messig``, ``forgemacht`` / ``forgemachten``, ``eyn geteylt``, ``dest baß zůuersten`` (*desto besser zu verstehen*), ``hab jch``, ``her`` / ``nach`` (broken across lines 12–13 without hyphen), ``solichen``, ``fünf höhe``, ``schreybet``.
+  - Period transparent archival tab/clip appears at far left edge (outside cropped graphics).

@@ -1,0 +1,33 @@
+{
+  "folio": "0090",
+  "book": "buch_03",
+  "signature": "[H ij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0090.g1",
+      "file": "0090.g1.png",
+      "svg_file": "",
+      "bbox": [
+        410,
+        115,
+        1285,
+        2475
+      ],
+      "bbox_xyxy": [
+        410,
+        115,
+        1695,
+        2590
+      ],
+      "type": "diagram",
+      "label": "Fig. 9",
+      "caption": "Fig. 9 — Graduated 60-tier vertical column shaft a–b projected from angular sighting quadrant f–g–h (10–60, horizontal base 1–2) alongside a 60-division spiral plan (1–60).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

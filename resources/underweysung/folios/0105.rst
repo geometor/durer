@@ -1,0 +1,19 @@
+:folio: 0105
+:signature: K
+:book: buch_03
+:language: de
+
+DAs nachfolget horalogium mach gegen dem equinoctial vnder der erden gegen mitternacht / des still leng nym auß dem mitlen centro biß an die lini achte vnd viere auf der mitleren lini.
+
+.. picture:: 0105.g1.png
+   :alt: Fig. 26 (pasted-in cancel slip) — Equinoctial sundial under the earth facing north
+
+.a.b. ist die leng des stils.
+a. ist der punct dorin der stil aufgericht sten soll.
+
+ITem an ein yetliche mauren horalogia zů machen sie sey wie sie wölle / die selben ausschleg zů finden auf alle seyten / oder dz hangen sey im zenit hindersich oder fürsich / das such durch zwen grad verruckt riß .aa. bb. den ersten zů der zwerchen den anderen zů der aufrechten lini / daran sich die radij lenger kürtzer die felder darzwischē weyter vñ enger machē / wie dz hernach ist aufgerissen
+
+.. picture:: 0105.g2.png
+   :alt: Fig. 27 — Sundial construction for declining and inclining walls
+
+Vnd wiewol noch gar manigerley horalogia sind in den man alle stund sehen kan was das aufsteygend zeychen sey / wie der tag ab vñ zů nymbt / in welichem zeychen die suñ sey / die stund der Planeten vnd der gleychen hab ich doch allein die gemeyn stund wöllen anzeygen / vnd das auf das kurtzest die weyß diß anzeygen der stund nit das foderst fürnemen / sunder allein ein zůfal ist.

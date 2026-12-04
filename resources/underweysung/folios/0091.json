@@ -1,0 +1,33 @@
+{
+  "folio": "0091",
+  "book": "buch_03",
+  "signature": "[H v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0091.g1",
+      "file": "0091.g1.png",
+      "svg_file": "",
+      "bbox": [
+        75,
+        706,
+        1475,
+        1184
+      ],
+      "bbox_xyxy": [
+        75,
+        706,
+        1550,
+        1890
+      ],
+      "type": "diagram",
+      "label": "Fig. 13",
+      "caption": "Fig. 13 — Stepped square column pedestal (possament) elevation with four-step base, molded cornice, recessed tablet panel, diagonal alignment line, and proportional scales (4, 2, 1, 8, 4, 1/2/4).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

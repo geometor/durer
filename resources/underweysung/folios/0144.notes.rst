@@ -1,0 +1,14 @@
+:folio: 0144
+:signature: N iiij
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0144 (Sig. N iiij)
+========================================================
+
+- **BSB scan**: ``bsb00084858_00144`` (recto of ``N iiij``, printed signature ``N iiij`` at lower right; corresponds to SLUB N1525 p. 155; 1800×2837 px). Several dark ink splatters appear in the lower-left quadrant of this exemplar, along with reverse bleed-through from folio ``0145`` at top and center.
+- **Book & Section**: Book IV (``buch_04``), Archimedean Polyhedral Nets: full-page woodcut plate for Fig. 41 (**Truncated Cuboctahedron** / Great Rhombicuboctahedron, ``[4.6.8]``, 6 octagons + 8 hexagons + 12 squares, :math:`V=48, E=72, F=26`), described at the foot of folio ``0143``. No body text is printed on this recto.
+- **Figure Inventory**:
+  - ``0144.g1.png`` (**Fig. 41**, ``diagram``, ``invert_png: false``): Full-page planar fold-out net of the truncated cuboctahedron radiating around a central regular octagon, with printed numeral ``41`` at upper left of the top square. Re-cropped cleanly to ``(105, 355, 1591, 2210)`` to give 24 px padding on all sides (trimming top verso text bleed-through and preserving full right square margin while clearing signature ``N iiij`` at ``y=2229``).
+- **Typography & 1525 Orthography**:
+  - Diagram-only recto bearing only the printed woodcut numeral ``41`` and the gathering signature ``N iiij``.

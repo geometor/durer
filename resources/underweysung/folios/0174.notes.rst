@@ -1,0 +1,8 @@
+:folio: 0174
+
+Folio 0174 — Archival Back Matter (blank)
+===========================================
+
+- **Witness**: BSB München ``bsb00084858``, scan ``0174``.
+- **Role**: ``blank`` (excluded from compiled edition body).
+- **Observation**: Blank back pastedown with small modern binder's mark 'Werz.' at lower right (BSB bsb00084858 scan 0174).

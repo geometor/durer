@@ -1,0 +1,16 @@
+:folio: 0048
+:signature: [D iiij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0048 (Sig. [D iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00048`` (verso of unprinted ``[D iiij]``; 1800×2772 px).
+- **Book & Section**: Book I (``buch_01``), Proportional Straight Lines: Fig. 46 illustrating the concave-arc construction from folio ``0047``, followed by equal-arc division of a quadrant (Fig. 47) and a general summary of the three modes of cutting parallel ordinates (concave circular arc, convex circular arc, and straight diagonal line), continued on folio ``0049``.
+- **Figure Inventory**:
+  - ``0048.g1.png`` (**Fig. 46**, ``diagram``, ``invert_png: false``): Concave quarter-circle inside rectangle ``a.b.c.d`` cutting ordinates ``e, f, g, h`` in upright (left) and rotated (right) orientations with extracted vertical segment sets below; printed numeral ``46`` at top center.
+  - ``0048.g2.png`` (**Fig. 47**, ``diagram``, ``invert_png: false``): Quarter-circle ``b.c`` centered at ``a`` divided along the arc into 5 equal parts (``1, 2, 3, 4``) dropping verticals to baseline ``c``–right, with printed numeral ``47`` and extracted segments ``1, 2, 3, 4`` to the right (wrapped beside the lower prose block).
+- **Typography & 1525 Orthography**:
+  - Two 3-line ornamental woodcut initials: ``E`` followed by capital ``I`` (``EIn``) and ``A`` followed by capital ``B`` (``ABer``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``erlengē``, ``vorigē``, ``finst``, ``dasnachfolget`` (run-together spacing), ``werdē``, ``holē``, ``außgebogē``, ``ytzt``, ``klerer``, ``bezeichet`` (missing *n* for *bezeichent*), ``einn``, ``werdenn``, ``abgeschnyden`` / ``abgeschniden``, ``wildt``, ``thůe``, ``weytter``, ``dañ``.

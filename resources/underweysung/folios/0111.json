@@ -1,0 +1,57 @@
+{
+  "folio": "0111",
+  "book": "buch_03",
+  "signature": "[K iij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0111.g1",
+      "file": "0111.g1.png",
+      "svg_file": "",
+      "bbox": [
+        535,
+        290,
+        950,
+        392
+      ],
+      "bbox_xyxy": [
+        535,
+        290,
+        1485,
+        682
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua C (specimens)",
+      "caption": "Roman Antiqua capital C — two finished solid black specimen letters.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0111.g2",
+      "file": "0111.g2.png",
+      "svg_file": "",
+      "bbox": [
+        505,
+        1436,
+        1015,
+        844
+      ],
+      "bbox_xyxy": [
+        505,
+        1436,
+        1520,
+        2280
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua D",
+      "caption": "Roman Antiqua capital D — two geometric constructions (compass-symmetric and diagonal pen-ductus) above two finished solid black specimens.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

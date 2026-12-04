@@ -1,0 +1,11 @@
+:folio: 0050
+:signature: [D v v]
+:book: buch_01
+:language: de
+
+DJe geraden linien / die gegen einander abgeschnytten werden / die sind dreyerley art / die zweyerley geschlecht macht man durch zal / die ersten durch ein gerade zal der wurtzel ist / 2 / die ander durch ein vngerade zal der wurtzel ist / 3 / Darnach halten sich die linien einer sölchen maß gegen einander die man durch die zal nit mag auß sprechen / dise drey ding verstee also / Zum ersten setz vier linien neben einander / vnd brauch dich in der abteilung der geraden zal / die erst lini halt .2. die ander .4. die drit / 8 / die viert / 16 / Aber die vngeraden andern vier linien / die erst helt .3. die ander / 9 / die dryt 27 / die viert / 81 / Also mag man die gerad vnd vngerad zal in bederley geschlecht der linien meern oder myndern vnnd nit alweg doppel gegen einander brauchen / wie das ein ytlicher der ein wenig rechnen kan leichtlich versteen wirdt / Man mag auch mit einer einfachen zal durch die linien steigenn / Aber wie man die linien die man durch die zal nit teylen kan / teylen soll / ist in der negsten fordern figur angezeigt / vnd die zweey geschlecht der geraden vnd vngeraden zall in linien zů brauchen / hab ich vnden anfgeryssen / der můgen sich auch die Steinmetzen gebrauchen in den außzůgen / Auch mag man dise linien lenger vndersich hynab zyehen auf ein zwerch lini so halten sie sich aber anderst dann vor / gegen einander.
+
+.. picture:: 0050.g1.png
+   :alt: Fig. 49 — Geometric progressions of vertical straight line segments in powers of 2 (2, 4, 8, 16) on the left and powers of 3 (3, 9, 27, 81) on the right, illustrating even and odd numerical proportion families
+
+JTem wenn du zwů lini hast ein lange vnd ein kurtze / vnd wilt ein drytte vnd kürtzeste darzů finden die jn vergleichlich sey / Also wie sich die zwů fürgegeben linien / die kürtzer gegen der lengerē helt / das sich auch die new erfunden vnd mynst gegen der mitlern auch also halt / dem thů also / Stoß die zwů linien die lang vnd kurtz / nach der leng vber zwerch an eynander / vnd heb bey der langē an vnd bezeichen jr beder leng / a / b / c / Darnach nym die leng der kürtzern lini / b / c / vnd setz sie mit dem punckten / b / in den punckten / a / vnd neig sie mit dem punckten / c / woll nyder gegē der zwerch lini / a / b / c

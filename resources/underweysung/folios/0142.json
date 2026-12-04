@@ -1,0 +1,33 @@
+{
+  "folio": "0142",
+  "book": "buch_04",
+  "signature": "N iij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0142.g1",
+      "file": "0142.g1.png",
+      "svg_file": "",
+      "bbox": [
+        178,
+        292,
+        1118,
+        1846
+      ],
+      "bbox_xyxy": [
+        178,
+        292,
+        1296,
+        2138
+      ],
+      "type": "diagram",
+      "label": "Fig. 39",
+      "caption": "Fig. 39 — Full-page fold-out planar net of the Archimedean rhombicuboctahedron ([3.4.4.4], 18 squares and 8 equilateral triangles), printed numeral 39 at top.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

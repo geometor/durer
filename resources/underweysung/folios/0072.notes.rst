@@ -1,0 +1,15 @@
+:folio: 0072
+:signature: [F iiij v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0072 (Sig. [F iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00072`` (verso of ``F iiij``, unnumbered; 1800×2849 px).
+- **Book & Section**: Book II (``buch_02``), Area Transformations: Fig. 29 (homothetic scaling of similar rectangles from folio ``0071``) followed by the exact geometric doubling and tripling of a rectangle while preserving its aspect ratio (*gleiche proportzen*) via mean proportionals (semicircles on 3× and 4× concatenated lengths) and the common diagonal (*ortstrich*), illustrated on folio ``0073`` as Fig. 30.
+- **Figure Inventory**:
+  - ``0072.g1.png`` (**Fig. 29**, ``diagram``, ``invert_png: false``): Nested similar rectangles sharing diagonal ``c b`` extended, with vertices labeled ``a``, ``g``, ``c``, ``e``, ``d``, ``f``, ``b``, and printed numeral ``29`` above.
+- **Typography & 1525 Orthography**:
+  - Woodcut initial ``S`` followed by capital ``O`` (``SO du``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``sölen``, ``inhaltenn``, ``seytē``, ``vnderē``, ``punctē``, ``dryfaltē``, ``forigē``, ``fierungē``, ``dʒ`` (*das* abbreviation), ``obē``, ``aufrechtē``, ``vorgemeltē``, ``drit`` (*tritt*), ``schneydeun`` (compositor typo for *schneyden*), ``zůfiinden`` (compositor double-``i`` for *zůfinden*), ``nachfolget``.

@@ -1,0 +1,16 @@
+:folio: 0044
+:signature: [D ij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0044 (Sig. [D ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00044`` (verso of ``D ij``, unnumbered; 1800×2776 px).
+- **Book & Section**: Book I (``buch_01``), Mechanical Curves & Proportional Linkages: concluding 11 lines of the serpentine-curve instrument specification from folio ``0043`` set beside the upper nested-square disk diagram (``0044.g1.png``), above the radiating proportional bar-scaling diagram Fig. 41 (``0044.g2.png``).
+- **Figure Inventory**:
+  - ``0044.g1.png`` (**Fig. 41a**, ``diagram``, ``invert_png: false``): Nested halving squares ``b.c.d.e``, ``a.c.f.d``, ``h.c.g.a``, ``h.k.c.i`` with inscribed circles centered at ``a``, ``g``, ``i``, ``l`` establishing the 2:1 area sequence of the four graduated disks (*scheiben*).
+  - ``0044.g2.png`` (**Fig. 41**, ``diagram``, ``invert_png: false``): Printed numeral ``41``, four vertical proportional bar-length lines labeled ``a``, ``b``, ``c``, ``d``, and radiating 1:√2 scaled bars (*stangen*, width 1/17 length) pivoting from nested 45-degree squares.
+- **Typography & 1525 Orthography**:
+  - 11-line prose block set right of ``0044.g1`` and completely above ``0044.g2``.
+  - Authentic 1525 forms preserved verbatim: ``gezogē``, ``kürtzer``, ``lēger``, ``dañ``, ``treflichen dingē``, ``zůbrauchen``, ``hand werckē``, ``jnstrument`` / ``jnstruments``, ``ichs``, ``nachfolget``, ``aufgeryssen``, ``brauchung``, ``zůnemen``, ``wolgefallen``.

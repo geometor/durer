@@ -1,0 +1,33 @@
+{
+  "folio": "0018",
+  "book": "buch_01",
+  "signature": "[B v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0018.g1",
+      "file": "0018.g1.png",
+      "svg_file": "",
+      "bbox": [
+        595,
+        410,
+        810,
+        1955
+      ],
+      "bbox_xyxy": [
+        595,
+        410,
+        1405,
+        2365
+      ],
+      "type": "diagram",
+      "label": "Fig. 15",
+      "caption": "Fig. 15 — Full orthographic plan-and-elevation projection of the rising conical helix from planar spiral ground plan across ground line c–d up to apex a.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

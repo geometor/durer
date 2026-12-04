@@ -1,0 +1,13 @@
+:folio: 0014
+:signature: [A v v]
+:book: buch_01
+:language: de
+
+WYe du aber finden sollt nach ordnung / die leng einer yetlichen geraden Linien / die da auff den Schnecken gesetzt würdt dem thů also / Nym eyn zirckel / setz jn mit dem ein fuß in den Punckten .12. Vnd den Andern in den Punckten .1. vnd reyß vondañ rund vbersich / Darnach setz des zirckels fus in den Punckten .1. vnd den andern in den Punckten .12. von dañ reiß auch rundt vbersich / wo sich dann die zwen runden ryß durch eynander schneyden / da setz eynn Punckten .c. Also thů zwischen allen Punckten der zyffern in der Schnecken Lini / als zwischen .1 / 2. vnnd .2 / 3 ꝛc. vnnd bezeichen oben die schlüß der runden Ryß nach eynander / Als .d.e.f.g.ꝛc. durchs gantz abc / so weyt es reycht / So du dañ mit geraden Lini zůsamen zeüchst .c.d. vnd .d.e. vnd .f.g.ꝛc / also durch den gantzen vmblauff aller bůchstabenn / so schneyden sie dir ab die gestragten Linien die da gezogen sind aus den Punckten .1 / 2 / 3 / 4 / ꝛc / also durch die andern zall all / So du aber die bletter / die durch die runden Ryß worden sind / füglich mit eym mittel Ryß teylen willt / so reiß erstlich aus dem Punckten .c. darnach aus den Punckten .d.e.f.g.ꝛc / geradt Linien gegen dem Centro .a. byß auff die Schneckenlini / Also komen diese ding ordenlich / das sichestu hieunden auffgeryssen.
+
+Wie lang nach ordnung die geraden Linien auff der Schnecken Lini seyn sollen.
+
+.. picture:: 0014.g1.png
+   :alt: Fig. 11 — Modified spiral with pointed-arch leaves (bletter) erected on each interval of points 12–1 through 22–23, apices c through z joined by straight chords that truncate the radial rays, midribs to center a, and numeral 11
+
+FOrthyn will ich die Schneckenlini eynfach machen / vnd vom Cirkelryß in Centrū a. füren / auch wider bletter darauff setzen / Aber die geraden Linien / die durch die bletter gezogen werden / stendt anderst / dañ die vorgestelten Linien / Erstlich reiß aus dem zentrum .a. ein zirckelriß / vnd puncktir jn mit ziffern wie vor / Aber die auffrecht Lini / a.b. damit du vmher ferst / die zerteyl mit .11. punckten in .12. gleiche felt / Vnd far dañ wider mit herūm / wie du vor bericht bist / vnd puncktir die Schneckenlini / byß in Centro .a. Also ist disse Lini gemacht vnd zů vill dingen breuchlich / sonderlich ist sie auch zů eynem Bischoffstab zů brauchen / zů dem mus man jm also thun / Zeüch von dem zirckelriß / auß dem punckten .6. eyn gerade Lini vndersich / vñ brauch den halben zirckelryß / mit der grössern zall / zů sambt der Schneckenlini / Aber den andern halben zirckel / mit der mindern zal / laß aussen / darnach nym ein zirckel / vñ setz jn mit dem

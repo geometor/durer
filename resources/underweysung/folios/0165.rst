@@ -1,0 +1,17 @@
+:folio: 0165
+:signature: [Q v]
+:book: buch_04
+:language: de
+
+.. picture:: 0165.g1.png
+   :alt: Fig. 62 — Finished shaded perspective view of the cube resting on its square ground slab illuminated by a radiant sun at upper right and casting a hatched shadow across the plane
+
+ZV gleycher weyß wie jch den cubus in ein abgestolen gemel gebracht hab / also mag man alle corpora die man in grund legen vnd aufziehen kan / durch söliche weg in ein gemel pringen.
+
+Hernach will jch vnderweyssen / wie man ein yetlich ding das man sihet / vnd nit fast weyt stet durch drey feden messen / vnd dardurch in ein gemel pringen mag.
+
+Ein anders will jch leren was man sicht wie man das mag durchzeychnen
+
+WIlt du durch zeychnen was du for dir sihest / so růst for einen geschickten zeug darzů / nemlich also.
+
+Faß ein reyn flach glas in ein gefierte ram / darnach mach ein pret so preyt als die ram ist / aber lenger / vnd beschlag die glas ram mit zweyen panden / vnnd nagel pede pant auf der anderen seyten der gelenck innen an das pret / also das die ram vnd das pret daran auf vnnd zů můg than werden wie ein pret spil / auf das man das glas auf das pret so man will nider můg legen zů behaltē. Darnach schlag auf beden seytē mitten in dʒ pret zwey klöblein mitt eysnen stenglen die sich gelencken lassen / vñ mach die so lang dʒ sie die ram des glases erreychen / so du die von dem pret zů gleychen winckelen auf hebest / vnd mach fornen die stenglen flach vnd ein loch dardurch / vñ schlag ein hecklein darhinder das vmb gee / darnach schlag in die glas ram zů peden seyten da die flech der stenglein hin reychen zwey klöblein / so du dañ die stenglein daran legst vnd die hecklein für thůst so stet die ram fest / darnach mach ein gefiert vberlengt holtz lenger dann das pret preyt ist / das nym auf einer seyten auß so preyt das pret ist / vnd das dʒ gefiert holtz zů peden seyten mit seiner gentze für das pret gee / vnd zwing diß holtz also in dem außgenumen zwerchs auf das pret / auf das man es hin vnd wider gegen dem glas vñ darfan schiebē můg / diß vier ecket holtz so auf dē pret ligt nim in der mitt oben nach lengs vierecket holl auß / aber nit gar biß an die örter / aber durch die zwey örter por zwey runde löcher / dardurch stos ein lange schraufen / aber dise schraufen soll in den rundē löcheren nit geschrauft sein / allein darzwischen / nůn mach ein ander holtz der halben ram hoch / das zepf vnden gerecht in die gefierten nuet des zwerch holtz / vñ das der vberschus zů beden seytē an dem aufrechten holtz auf dem zwerchē plat auflige / auf das / dʒ aufrecht holtz winckelrecht hin vnd her zwerchs geschoben můg werden / vnd

@@ -1,0 +1,57 @@
+{
+  "folio": "0123",
+  "book": "buch_03",
+  "signature": "[L iij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0123.g1",
+      "file": "0123.g1.png",
+      "svg_file": "",
+      "bbox": [
+        545,
+        330,
+        1045,
+        474
+      ],
+      "bbox_xyxy": [
+        545,
+        330,
+        1590,
+        804
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua Y",
+      "caption": "Roman Antiqua capital Y — geometric construction in square a–b–c–d with midline e–f and six serif circles alongside finished solid specimen.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0123.g2",
+      "file": "0123.g2.png",
+      "svg_file": "",
+      "bbox": [
+        565,
+        1180,
+        1020,
+        880
+      ],
+      "bbox_xyxy": [
+        565,
+        1180,
+        1585,
+        2060
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua Z",
+      "caption": "Roman Antiqua capital Z — two geometric constructions (full square with corner cuts e–f, g–h and vertically trimmed square cut by e–f) above two finished solid black specimens.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

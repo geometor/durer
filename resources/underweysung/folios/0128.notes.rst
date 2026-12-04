@@ -1,0 +1,15 @@
+:folio: 0128
+:signature: [L vj]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0128 (Sig. [L vj])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00128`` (recto of unsigned leaf ``[L vj]``; 1800×2837 px).
+- **Book & Section**: Book III (``buch_03``), fifth and final plate of the consolidated Roman Antiqua specimen gallery (**X–Z**), closing the Roman Antiqua section before the Gothic Textura minuscules begin on folio ``0129`` (``[L vj v]``). No letterpress prose appears on this recto.
+- **Figure Inventory**:
+  - ``0128.g1.png`` (**Roman Antiqua Specimen Plate X–Z**, ``plate``, ``invert_png: true``): Three-row woodcut specimen plate occupying the upper two-thirds of the leaf. Row 1: **X** (construction ``e, g, b`` / ``c, f, h, d`` + two solids). Row 2: **Y** (construction ``a, b, e, f, c, d`` + solid), **Z** (construction ``a, f, b, e, h, c, g, d``). Row 3: **Z** (two solids, wrapped from row 2).
+- **Archival Scan Notes**:
+  - Clear plastic page-holder clip at right outer edge (``x > 1630``) cleanly excluded from ``0128.g1.png``.
+  - Faint mirror show-through of folio ``0129``'s Gothic Textura treatise prose is visible in the lower blank margin.

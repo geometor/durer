@@ -1,0 +1,14 @@
+:folio: 0142
+:signature: N iij
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0142 (Sig. N iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00142`` (recto of ``N iij``, printed signature ``N iij`` below the lower right corner of the net; corresponds to SLUB N1525 p. 153; 1800×2837 px). Strong reverse bleed-through from the text and Fig. 40 on verso ``0143`` is visible through the paper.
+- **Book & Section**: Book IV (``buch_04``), Archimedean Polyhedral Nets: full-page woodcut plate for Fig. 39 (**Rhombicuboctahedron**, ``[3.4.4.4]``, 18 squares + 8 equilateral triangles, :math:`V=24, E=48, F=26`), whose descriptive text appears at the foot of folio ``0141``. No body text is printed on this recto.
+- **Figure Inventory**:
+  - ``0142.g1.png`` (**Fig. 39**, ``diagram``, ``invert_png: false``): Full-page planar fold-out net of the rhombicuboctahedron (vertical column of squares flanked by horizontal square wings and four opposing pairs of equilateral triangles), with printed numeral ``39`` above the topmost square. Re-cropped right boundary cleanly to ``x1=1296`` (24 px padding beyond the rightmost square edge, trimming verso bleed-through; bottom ``y1=2138`` clears signature ``N iij`` at ``y=2139``).
+- **Typography & 1525 Orthography**:
+  - Diagram-only recto bearing only the printed woodcut numeral ``39`` and the gathering signature ``N iij``.

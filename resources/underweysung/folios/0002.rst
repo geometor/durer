@@ -1,0 +1,7 @@
+:folio: 0002
+:language: de
+:role: cover
+
+.. note:: Archival binding/flyleaf (BSB bsb00084858 scan 0002).
+
+   Inside front pastedown bearing manuscript library shelfmarks (cancelled ``Math. P. 12 z 2°``, active ``Rar. 610``) and top-center inscription ``Dürer``.

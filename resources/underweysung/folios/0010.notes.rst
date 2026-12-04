@@ -1,0 +1,18 @@
+:folio: 0010
+:signature: [A iij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0010 (Sig. [A iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00010`` (verso of ``A iij``, unnumbered; 1800×2829 px).
+- **Book & Section**: Book I (``buch_01``), First Spiral Construction — Compass-constructed semicircle spiral (*Schnecken lini mit dem zirckel zogen*, Fig. 6, useful for an Ionic capital volute / *hornaffen an ein capitel*) — and beginning of the Second Spiral Construction (Archimedean spiral via rotating graduated straightedge *richtscheyt*, continuing onto folio ``0011``).
+- **Figure Inventory**:
+  - ``0010.g1.png`` (**Fig. 6**, ``diagram``, ``invert_png: false``): Compass-built semicircle spiral on vertical diameter ``a``–``b`` divided into four equal parts at ``c, d, e`` and bisected between ``d, e`` at ``f``; two horizontal lines extend leftward from ``a`` and ``c`` to a four-part vertical scale marked ``1, 2, 3, 4``, with numeral ``6`` at lower left. Re-cropped cleanly to ``[650, 1265, 1416, 1766]`` (766×501 px) to preserve the complete left horizontal tangents and bottom letter ``b``.
+- **Mathematical & Terminological Notes**:
+  - Woodblock lateral reversal: the prose specifies ``auff die recht seytten der lini ein .g. auff die linck ein .h.``, whereas the printed woodblock impression shows ``g`` on the left and ``h`` on the right.
+  - Introduces the architectural term *hornaffen* (Ionic volute) and begins the exact pointwise construction of a two-turn Archimedean spiral (12 angular divisions × 24 radial divisions).
+- **Typography & 1525 Orthography**:
+  - Two large calligraphic woodcut initials: ``W`` (``WO nun angezeagt``) and ``N`` (``NVn will ich``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``angezeagt`` (compositor typo for *angezeygt*), ``ereicht``, ``nahent``, ``dinstlich``, ``villerley``, ``stettigs``, ``einē``, ``puncktē``, ``vertig``, ``zůuil``, ``hornaffen``, ``destbaß zůuersteen``, ``zwů``, ``liniē``, ``alweg``, ``zirckelris``, ``ꝛc.``, ``zellen``, ``richtscheyt``, ``itzt``, ``myndern``, ``punckteu`` (turned ``n`` for *punckten*).

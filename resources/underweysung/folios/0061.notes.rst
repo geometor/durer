@@ -1,0 +1,17 @@
+:folio: 0061
+:signature: [E v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0061 (Sig. [E v])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00061`` (unsigned recto of leaf 5 in gathering ``E``; 1800×2835 px).
+- **Book & Section**: Book II (``buch_02``), Regular Polygons, Arc Trisection & Circle Packings: completion of the mechanical 11-gon and 13-gon rules (Fig. 19), Dürer's workshop trisection of an arbitrary circular arc ``a.b`` (Fig. 20, explicitly acknowledging *wer es will geneuer haben / der such es demonstratiue*), and introduction to planar circle packings (*estrichē / oder in ein want*) in square (*recht winckliche quadraten*) and rhombic (*rauten fierung*) lattices (developed on folios ``0062``–``0064``).
+- **Figure Inventory**:
+  - ``0061.g1.png`` (**Fig. 19**, ``diagram``, ``invert_png: false``): Two inscribed polygons with numeral ``19`` centered above: (left) regular 11-gon (``1``–``11``, radius ``a.b`` with 8 subdivisions ``1``–``8`` and points ``c``, ``d``); (right) regular 13-gon (``1``–``13``, center ``a``, top ``.b.1.``, points ``c``, ``d``).
+  - ``0061.g2.png`` (**Fig. 20**, ``diagram``, ``invert_png: false``): Circular arc ``a.b`` with chord ``a.b`` subdivided by ``c 1 2 i`` and ``k 1 2 d``, verticals ``c.g`` and ``d.h``, and compass arcs locating trisection points ``l`` and ``m`` between ``e, g`` and ``h, f``, numeral ``20`` at upper left.
+- **Typography & 1525 Orthography**:
+  - Woodcut initials ``E`` + ``I`` (``EIn``) and ``S`` + ``O`` (``SO``).
+  - Latin terms ``mechanice`` and ``demonstratiue`` set in Roman (Antiqua) type inside the Fraktur body.
+  - Authentic 1525 forms and quirks preserved verbatim: ``für kumbt``, ``theyl``, ``gleiche felt``, ``durchschnyttenn``, ``puckten.d.`` (compositor omission of ``n``), ``dʒ``, ``geneuer``, ``estrichē``, ``want``, ``sy``, ``recht winckliche quadraten``.

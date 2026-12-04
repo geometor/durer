@@ -1,0 +1,36 @@
+:folio: 0102
+:signature: [I v v]
+:book: buch_03
+:language: de
+
+setz den einen fues in den puncten .n. vnd den anderen auf die lini .l.k. in die selb stat setz ein .v. in disem
+centrum laß den cirkel mit dem einen fues stil sten / vnd mit dem anderen reyß auß den puncten .n. ein
+cirkellini / darnach zeuch auß disem centrū .v. gerad lini in die puncten der lini .p.q. Darnach nym mit
+einem cirkel auß den vorgemelten dryangel die leng .a.e. vnd setz in mit dem ein fues in den puncten .o.
+vnd den anderen auf die lini .k.l. in den selben puncten setz ein .x. darauß zeuch gerad linien biß in die
+puncten .r. s. Darnach setz den cirkel mit dem einen fues in den puncten .x. vnd reyß mit dem anderen
+ein cirkellini durch den puncten .o. also ist der öber cirkel auß der vorgemelten leng .d.e. gemacht / vnd gehört
+an die aufrecht mauer zůstellen / aber der vnder cirkel der auß der leng .a.e. gemacht ist / gehört auf
+den orizon oder ebne zůstellen. Wie das hernach ist aufgerissen / darauß auch die seyten horalogia sind
+zů nemen.
+
+.. picture:: 0102.g1.png
+   :alt: Fig. 23 — Unified vertical wall (v), horizontal plane (x), and equinoctial (m) sundial hour-line construction with east/west and morning/afternoon labels
+
+ZV disen horalogien mag man manicherley ecketter stöck machen darauf allerley horalogia
+zůmachen sind / aber hie will jch ein gemeynen brauch durch ein cubum anzeygen den man
+an etlichen orten beschneiden sol / vnd darnach auf die selben felder die die sonn bescheynen
+mag horalogia stellen / thů dem also / bezeychen den cubum auf einer seyten an seinen vier ecken mit .k.
+l.m.n. vnd setz ein puncten .c. mitten darein / daraus reyß ein cirkellini die die vier seyten der fierung anrür /
+vnd teyl die cirkellini mit zweyen geraden linien in vier gleyche teyl zů rechten wincklen / also das
+die zwerchlini .a.c.b. den orizon bedeut / vnnd die aufrecht lini oben sey das zenit auf dem haubt / vnnd
+vnden das .e. sey der fues oder basis. Darnach teyl ein yetlichs vierteyl des cirkels in neuntzig teyl wie
+oben gelert ist / vnd zel von dem .b. vbersich gegen dem .d. so vil grad der polus hoch stet wo du bist / aber
+hie zů Nůremberg wie gemelt ist die eleuation neun vnd vierzig grad wie vor gemelt / vnd wo sich diser
+grad endet do setz einen puncten .f. Darnach reyß ein gerade lini .f.c. vñ gar an die zirkellini do hin
+setz ein .g. dise lini deuttet axem mundi daran die welt vmb get / nach diser lini sollen die stangē die den
+schatten an den maurē geben gericht werden / aber auf den verwentē seytē / vñ auf der ebne mag man
+die stangē nach dem equinoctial oder zenit richten / die stile der vier horalogia im cirkel des equinoctials
+sollen yetlicher in seinem felt zů gleychen winckelen aufrecht sten. Darnach reyß durch das centrum
+.c. ein gerade kreutz lini von einem ende des cirkels zům anderen / also das die lini der axt vnd dise vier
+gleyche winckel machen vnd setzen an jre ende .h. i. dise lini zeyget an den equinoctial zů beden seyten

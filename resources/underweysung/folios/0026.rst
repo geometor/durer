@@ -1,0 +1,12 @@
+:folio: 0026
+:signature: [B v v]
+:book: buch_01
+:language: de
+
+.. picture:: 0026.g1.png
+   :alt: Fig. 22 — Construction of the egg curve (eyer lini) on 10-part horizontal diameter a–b with centers 5, a, b, f, g, i and tangent intersections c, d, 10, h, e (top) above the clean finished egg outline (bottom), with numeral 22
+
+ES wirdet von notten seyn / das man wyß einem zirckeltrum seyn Centrū oder mittel punckt zůfinden / Das macht man gleich durch den weg wie vor angezeigt das man ein auffrechte lini / auff ein zirckeltrum setzt / thů jm also / das fürgegebē zirckeltrum sey .a.b. nun nim ein zirckel / vnd setz jn mit dem eyn fuß in den punckten .a. vnd den andern setz ein wenig ins zirckeltrum hynein / vnd reyß ein runden ryß vbersich vnd vndersich / so weit du des bedarfst / Darnach nym den zirckel vnnd setz jn mit dem ein fuß in den punckten / den dein krumer ryß im zirckeltrum gemacht hat / vnnd reyß mit dem andern fuß auß dem puncktenn .a . rundt vbersich vnnd vndersich / wo sich dann die zwen runden ryß oben vnd vnden schliessen / da zeüch eyn gerade lini durch / vnnd follent vndersich so fer / du der bedarffst. Also thů jm auch auff der seyten .b. so werden sich die zwů geraden liniē vnden da sich bas Centrum findt durch eynander schliessen / da hyn setz eyn .c. Also ist der Centrum zů disem zirckeltrum fůnden / wie ich das vnden hab auffgeriessen.
+
+.. picture:: 0026.g2.png
+   :alt: Fig. 23 — Finding the center c of a circular arc a–b by intersecting the perpendicular bisectors (vesica constructions) of two chords near a and b, with numeral 23

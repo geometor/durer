@@ -1,0 +1,16 @@
+:folio: 0016
+:signature: [A vj v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0016 (Sig. [A vj v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00016`` (verso of unsigned leaf ``[A vj]``, unnumbered; 1800×2831 px).
+- **Book & Section**: Book I (``buch_01``), Visual Plate Folio — Finished Gothic Bishop's Crozier outline (*Dise blosse lini des Bischoffstabs*, Fig. 13) and Spiral Foliage Crocket (*Dise lini dienet zů eim lawbossen*, Fig. 14), completing the construction described on folios ``0014``–``0015``.
+- **Figure Inventory**:
+  - ``0016.g1.png`` (**Fig. 13**, ``diagram``, ``invert_png: false``): Clean finished bishop's crozier spiral with outer Gothic pointed leaves and short vertical staff, numeral ``13`` at lower left, and typeset title ``Dise blosse lini des Bischoffstabs /`` in upper-left space.
+  - ``0016.g2.png`` (**Fig. 14**, ``diagram``, ``invert_png: false``): Foliage crocket (*lawbossen*) woodcut sprouting upward from an arched baseline rib, with spiral divisions labeled ``b``, ``1``–``11``, center ``a``, compass-struck pointed leaves around the outer coil, and numeral ``14`` below left.
+- **Typography & 1525 Orthography**:
+  - Marginal pencil inscription at lower right (``sequt. f.`` or similar reader annotation) excluded from primary transcription.
+  - Authentic 1525 forms preserved verbatim: ``blosse``, ``Bischoffstabs``, ``zů eim lawbossen``.

@@ -1,0 +1,16 @@
+:folio: 0090
+:signature: [H ij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0090 (Sig. [H ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00090`` (verso of ``H ij``, 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), Fig. 9 — 60-tier graduated column elevation and 60-step spiral plan.
+- **Figure Inventory**:
+  - ``0090.g1.png`` (**Fig. 9**, ``diagram``, ``invert_png: false``): Full-page geometric construction numbered ``9`` at upper left, showing a tall vertical column shaft ``a``–``b`` divided into ``60`` progressively widening horizontal tiers projected from sighting center ``f`` through a 60-part circular arc ``g``–``h`` (graduated ``10``–``60`` with base ``f``–``h`` marked ``1``, ``2``), accompanied at lower right by a 60-division multi-turn spiral plan numbered ``1``–``60``.
+- **Collation Gap (BSB Exemplar)**:
+  - Later pencil annotation in lower-right margin reads ``2 / foll. sequ. desunt`` (*2 following leaves missing*): leaves ``H iij`` and ``H iiij`` (containing Figs. 10–12 and the opening of the pedestal treatise) are absent from the BSB copy before folio ``0091`` (``[H v]``, Fig. 13).
+- **Archival & Copy-Specific Details**:
+  - Dark ink smudge/offset stain in the blank upper-left field between the sight line ``f``–``b`` and the left margin.

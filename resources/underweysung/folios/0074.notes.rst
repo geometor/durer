@@ -1,0 +1,15 @@
+:folio: 0074
+:signature: [F v v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0074 (Sig. [F v v])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00074`` (verso of ``[F v]``, unnumbered; 1800×2849 px).
+- **Book & Section**: Book II (``buch_02``), Area Transformations: Conclusion of first scalene-triangle quadrature (continued from folio ``0073``), alternative bounding-rectangle bisection method (Fig. 32), and start of regular hexagon quadrature (continued on folio ``0075``).
+- **Figure Inventory**:
+  - ``0074.g1.png`` (**Fig. 32**, ``diagram``, ``invert_png: false``): Composite four-part woodcut numbered ``32`` at top: (1) scalene triangle ``a.b.c`` converted via midpoints ``f.e.g`` and altitude ``b.d`` into equal-area rectangle ``i.h.c.a``; (2) two equal-area squares below (marked with calligraphic cross-reference symbols matching the two rectangles); (3) obtuse triangle ``a.b.c`` inscribed in bounding rectangle ``a.b.d.e`` bisected by vertical ``f.g``.
+- **Typography & 1525 Orthography**:
+  - Decorative woodcut initial ``M`` followed by capital ``E`` (``MErck``).
+  - Authentic 1525 forms preserved verbatim: ``anrůren``, ``die dryangel`` (for *der dryangel*), ``fierūg``, ``dʒ``, ``seytē``, ``anrůr``, ``machenn``, ``disse``, ``schliesen``, ``fůnf``, hyphenated line-break across folio turn ``dryan=`` → ``gel`` on ``0075``.

@@ -1,0 +1,14 @@
+:folio: 0162
+:signature: P iij
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0162 (Sig. P iij)
+========================================================
+
+- **BSB scan**: ``bsb00084858_00162`` (printed signature ``P iij`` at lower right; recto of third leaf of quire ``P``; 1800×2715 px).
+- **Book & Section**: Book IV (``buch_04``), Perspective Ray Construction: right page of the two-page spread **Fig. 56** (continuing across the inner gutter from folio ``0161``, sig. ``[P ij v]``), where all elevation visual rays and all plan visual rays converge respectively into the upper eye symbol and lower eye symbol set on the vertical viewpoint line (*aufrechte lini*).
+- **Figure Inventory**:
+  - ``0162.g1.png`` (**Fig. 56 (right half)**, ``diagram``, ``invert_png: false``): Full-page perspective ray convergence diagram continuing seamlessly from folio ``0161`` across the left edge into two drawn eye emblems on the tall vertical axis.
+- **Crop Verification**:
+  - Existing crop ``0162.g1.png`` verified at ``bbox: [68, 130, 1183, 2295]`` (``bbox_xyxy: [68, 130, 1251, 2425]``, exact 0.00 pixel diff); preserves the full vertical axis, both eye emblems, and all incoming rays from the gutter while cleanly excluding printed signature ``P iij`` at ``x=1270..1337, y=2350..2405``.

@@ -1,0 +1,33 @@
+{
+  "folio": "0158",
+  "book": "buch_04",
+  "signature": "P",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0158.g1",
+      "file": "0158.g1.png",
+      "svg_file": "",
+      "bbox": [
+        1212,
+        335,
+        187,
+        1958
+      ],
+      "bbox_xyxy": [
+        1212,
+        335,
+        1399,
+        2293
+      ],
+      "type": "diagram",
+      "label": "Fig. 53",
+      "caption": "Fig. 53 — Marginal visual-ray diagram demonstrating viewing distance from eye a across segments b.c (too near), d.e (optimal distance), and f.g (too far).",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

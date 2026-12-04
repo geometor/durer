@@ -1,0 +1,18 @@
+:folio: 0005
+:signature: [A i r]
+:book: frontmatter
+:language: de
+
+Philological & Archival Audit — Folio 0005 (Sig. [A i r])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00005`` (recto of first leaf, unnumbered title page; 1800×2780 px).
+- **Book & Section**: Frontmatter (``frontmatter``), Title Page of the *editio princeps* (*Underweysung der messung*, Nuremberg: Hieronymus Andreae, 1525, VD16 D 2856).
+- **Figure Inventory**:
+  - ``0005.g1.png`` (**Title Page**, ``plate``, ``invert_png: true``): Full calligraphic title block featuring the large ornamental woodcut initial ``V`` with flourish tendrils, seven centered Fraktur lines in inverted-pyramid arrangement ending ``M. D. X X v.``, and the three-line Imperial privilege (*Mit begnadung Kayserlicher im end eyngeleibter Freyheyt...*) below.
+- **Provenance & Copy-Specific Marks (not transcribed in 1525 text)**:
+  - Upper right ink shelfmark: ``Math P. 122 . 1.``
+  - Left margin pencil ``R``; center faded oval stamp (*Bibliotheca Regia Monacensis*); lower margin pencil catalog annotations (``Math. P. 13. Dieselbe Ausg., ...``, ``302 H``, ``428``).
+- **Typography & 1525 Orthography**:
+  - First printing in the Neudörffer–Andreae Fraktur typeface.
+  - Authentic 1525 forms preserved verbatim: ``VNderweysung``, ``zirckel``, ``vñ``, ``richtscheyt`` (broken across lines without hyphen), ``ebnen``, ``corporen``, ``Důrer``, ``gezogē``, ``allē``, ``zů``, ``truck``, ``M. D. X X v.``, ``eyngeleibter``, ``Frey=heyt``, ``yglicher``, ``hůten wyß ꝛc.``.

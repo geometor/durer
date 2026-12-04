@@ -1,0 +1,33 @@
+{
+  "folio": "0015",
+  "book": "buch_01",
+  "signature": "[A vj]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0015.g1",
+      "file": "0015.g1.png",
+      "svg_file": "",
+      "bbox": [
+        225,
+        1068,
+        1075,
+        1102
+      ],
+      "bbox_xyxy": [
+        225,
+        1068,
+        1300,
+        2170
+      ],
+      "type": "diagram",
+      "label": "Fig. 12",
+      "caption": "Fig. 12 — Construction diagram of a bishop's crozier (Bischofstab) with 12-division circle, single-turn spiral around center a, vertical staff from point 6, and pointed foliage crockets c through l.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

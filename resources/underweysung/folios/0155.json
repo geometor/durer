@@ -1,0 +1,33 @@
+{
+  "folio": "0155",
+  "book": "buch_04",
+  "signature": "[O iij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0155.g1",
+      "file": "0155.g1.png",
+      "svg_file": "",
+      "bbox": [
+        832,
+        384,
+        465,
+        1474
+      ],
+      "bbox_xyxy": [
+        832,
+        384,
+        1297,
+        1858
+      ],
+      "type": "diagram",
+      "label": "Fig. 51b",
+      "caption": "Fig. 51b (unnumbered) — Cannonball weight-scaling diagram: four squares with inscribed circles labeled 1, 2, 3, and 4 representing 1-, 2-, 3-, and 4-pound cast balls inside scaled cubes.",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

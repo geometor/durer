@@ -1,0 +1,15 @@
+:folio: 0039
+:signature: [C vj]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0039 (Sig. [C vj])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00039`` (recto, unprinted 6th leaf of quire C; 1800×2809 px).
+- **Book & Section**: Book I (``buch_01``), Conic Sections & Mechanical Curves: completion of the Hyperbola (*gabellini Hiperbole*) construction from folio ``0038`` illustrated by Fig. 37, followed by the opening of Dürer's shell curve (*Muschellini* / conchoid) construction (continued on folio ``0040``).
+- **Figure Inventory**:
+  - ``0039.g1.png`` (**Fig. 37**, ``diagram``, ``invert_png: false``): Three-part orthographic projection of the hyperbola — front elevation of cone ``a.b.c.d.e`` (inscribed *kegell*) with vertical cutting plane ``f``–``g.h`` (*Der schnit hiperbole*, divisions ``1``–``11``), circular base plan (*Der grund zum kegell*, center ``a``, perimeter ``b.c.d.e``, chord ``g.f.h``), and constructed hyperbolic branch (*Die lini hiperbole*, apex ``f``, base ``g.h``, ordinates ``1``–``11``); printed numeral ``37`` at upper left.
+- **Typography & 1525 Orthography**:
+  - Ornamental woodcut initial ``A`` (3-line drop cap) followed by capital ``B`` (``ABer``).
+  - Authentic 1525 forms preserved verbatim: ``abgeschnyden``, ``drag``, ``puncktir``, ``byß``, ``zeüch``, ``vonn``, ``aufgeryssen``, ``eygentlich``, ``schryft``, ``käntlich``, ``zyehen``, ``brauchenn``, ``vberzwerch``, ``zelen``, ``vñ``.

@@ -1,0 +1,9 @@
+:folio: 0169
+
+Folio 0169 — Author's Errata & Imperial Privilege Notice
+========================================================
+
+- **Witness**: BSB München ``bsb00084858``, scan ``0169`` (unnumbered leaf following sig. ``Q iij``, i.e. ``[Q iiij r]``).
+- **Content**: Albrecht Dürer's printed errata list (*Corrigenda*) correcting 13 typographical and woodcut errors across signatures ``B``, ``E``, ``F``, ``I``, ``K``, ``N``, and ``P``, followed by his notice that the Imperial printing privilege (*Keyserliche freyheit*) will be printed in his forthcoming treatise on human proportion (*Vier Bücher von menschlicher Proportion*, 1528).
+- **Archival Provenance**: Lower right carries the faded rectangular ownership stamp ``BIBLIOTHECA REGIA MONACENSIS``.
+- **Graphics**: None (ornamental calligraphic initial ``W`` only).

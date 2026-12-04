@@ -1,0 +1,18 @@
+:folio: 0053
+:signature: E
+:book: buch_02
+:language: de
+
+Hernach folget das ander büchlein von den ebnen felderen.
+
+NAch dem ich hie forē angezeigt hab / wie man etlich linien ziehen soll / will ich nun wie ich im anfang gemelt / an die planos oder ebnen komen / vnd etlich auß den selben figuren der vil sind leren machen / Damit man aber verstee / was ein planus oder ebne figur sey / ist das ein ding das durch die linien geendert vnd abgesöndert wirdt / vnnd noch kein Corpus schleüst / solch figuren zeücht man eins teyls mit gestrackten eins teyls mit krumen / vnd etlich mit geradē vnd krumen zůsamen gesetzen linien / vnd zů gleicher weiß / wie die linien ein ebne schlyssen / also schlissen die ebnen die Corpora / Nun ist wißlich durch den Euclidem / das zwo gerad linien kein ebne schlissen / darumb machen sie kein figur / dann sie machen kein gentze / zeücht man sie paralel / so ist ein ofne zů beden seyten / zeücht man sie dann das sie an einem teyl zůsamen laufen / so bleiben sie hynden ofen / wie ich das hie vnden hab aufgeryssen / durch zwo barlini .a.b. vnd .c.d. Des gleichen zwo ander .e.f. vñ g.h. die ein spitz machen.
+
+.. picture:: 0053.g1.png
+   :alt: Fig. 1 — Two parallel straight lines a.b and c.d and two converging straight lines e.f and g.h illustrating that two straight lines cannot enclose a plane figure
+
+ABer so zwů krum linien / die ein sey .a. die ander .b. mit jren hölenn / im ziehenn gegenn ein ander gekert werden / so schlyssen sie ein figur / Auch schlyssen sie ein figur / wenn das außgebogen gegenn dem eynbogen geryssen wirdet / dise figur gewint die gestalt des newen Monscheins. Des gleichen so ein krume .d. vber ein gerade lini .c. gezogen wirdet. schlyssen sie auch ein figur Auch gewint ein krume lini die ein feldt schleüst kein eck / vñ ob der zug gleich ablang wer hynwiderum kein ebne die mit geraden linien vmbzogen wirdet / kan an eck oder winckel gemacht werden / also ist es auch gestalt in den gantzen Corporibus / wie ich das vnden hab aufgerissen.
+
+.. picture:: 0053.g2.png
+   :alt: Fig. 2 — Four curvilinear plane figures: vesica piscis (a, b), circular segment (d, c), new-moon lune, and closed oval loop
+
+E

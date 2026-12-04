@@ -1,0 +1,33 @@
+{
+  "folio": "0162",
+  "book": "buch_04",
+  "signature": "P iij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0162.g1",
+      "file": "0162.g1.png",
+      "svg_file": "",
+      "bbox": [
+        68,
+        130,
+        1183,
+        2295
+      ],
+      "bbox_xyxy": [
+        68,
+        130,
+        1251,
+        2425
+      ],
+      "type": "diagram",
+      "label": "Fig. 56 (right)",
+      "caption": "Fig. 56 (right half of two-page spread) — Perspective rays from folio 0161 converging to the upper elevation eye and lower plan eye on the vertical viewpoint axis.",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

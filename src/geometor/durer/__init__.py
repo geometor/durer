@@ -19,6 +19,11 @@ unnd gantzen Corporen* (Nuremberg, 1525; 2nd ed. 1538; Camerarius Latin ed. 1532
 
 from __future__ import annotations
 
+from geometor.durer.assemble import (
+    EDITION_SLUG,
+    assemble_edition,
+    audit_underweysung_structure,
+)
 from geometor.durer.concordance import (
     ConcordanceEntry,
     UnderweysungApparatus,
@@ -66,10 +71,11 @@ from geometor.durer.typography import (
     construct_durer_textura_minuscules,
 )
 
-__version__ = "0.1.5"
+__version__ = "0.2.0"
 
 __all__ = [
     "DURER_BOOK4_SOLIDS_CATALOG",
+    "EDITION_SLUG",
     "EMBEDDED_SVG_STYLE",
     "PHI",
     "Book4SolidCatalogEntry",
@@ -88,6 +94,8 @@ __all__ = [
     "UnderweysungApparatus",
     "WorkshopPolygonEntry",
     "__version__",
+    "assemble_edition",
+    "audit_underweysung_structure",
     "construct_durer_conic_sections",
     "construct_durer_heptagon_workshop",
     "construct_durer_perspective_apparatus",

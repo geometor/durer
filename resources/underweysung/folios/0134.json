@@ -1,0 +1,33 @@
+{
+  "folio": "0134",
+  "book": "buch_04",
+  "signature": "M iiij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0134.g1",
+      "file": "0134.g1.png",
+      "svg_file": "",
+      "bbox": [
+        83,
+        477,
+        1489,
+        1176
+      ],
+      "bbox_xyxy": [
+        83,
+        477,
+        1572,
+        1653
+      ],
+      "type": "diagram",
+      "label": "Fig. 30",
+      "caption": "Fig. 30 — Regular Octahedron (diamant punct): unfolded 8-triangle polyhedral net (left), printed numeral 30 (center), orthographic elevation in circumcircle a.e.b.d.c.f (upper right), and orthographic ground plan in circumcircle d.e.a.f.c.b (lower right).",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

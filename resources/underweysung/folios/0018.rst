@@ -1,0 +1,9 @@
+:folio: 0018
+:signature: [B v]
+:book: buch_01
+:language: de
+
+Diß ist der schnech auß dem grund auf gezogen / mit allen nottürfftigen linien darauß er gemacht wirdet.
+
+.. picture:: 0018.g1.png
+   :alt: Fig. 15 — Full orthographic plan-and-elevation projection of the rising conical helix: planar spiral ground plan below (points 1–23 around center a) projected vertically across horizontal ground line c–d to intersect horizontal height lines from vertical axis b–a (1–23), with numeral 15 at left

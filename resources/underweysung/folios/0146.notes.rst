@@ -1,0 +1,18 @@
+:folio: 0146
+:signature: [N v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0146 (Sig. [N v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00146`` (recto of fifth unsigned leaf of gathering ``N``, unnumbered; corresponds to SLUB N1525 p. 157; 1800×2837 px).
+- **Book & Section**: Book IV (``buch_04``), Non-Platonic Polyhedral Nets & Delian Cube Duplication (*Duplicatio Cubi*):
+  - Top: Ninth non-Platonic solid — **Elongated Hexagonal Bipyramid** (6 squares + 12 tall isosceles triangles of altitude equal to the square side, Fig. 43).
+  - Middle: Brief statement of iterated vertex truncation (*mit glatten schnittē jre eck weg nimbt*) and sculptural/architectural combinations (*aufhauen der seulen*).
+  - Bottom: Dürer's celebrated German narrative of the **Delian Problem** (Athenian plague, Apollo's oracle, Plato's reduction to finding two mean proportionals, practical applications to casting cannons *puxen* and bells *kloken*, casks, chests, measures, wheels, rooms, and statues) and the opening of the **first** mechanical cube-doubling construction (Sporus / Pappus neusis with a graduated ruler, continued on folio ``0147`` with Fig. 44).
+- **Figure Inventory**:
+  - ``0146.g1.png`` (**Fig. 43**, ``diagram``, ``invert_png: false``): Planar fold-out net of 6 contiguous squares flanked above and below by 6 tall isosceles triangles each. The 1525 printer erroneously set the woodcut numeral as ``34`` (transposed digits for ``43``); an early hand struck through ``34`` and wrote ``43`` beside it (plus ``9`` in the outer right margin). Re-cropped cleanly to ``(99, 496, 1406, 1175)`` to clear the descenders of ``hernach offen aufgerissen.`` at ``y=495``.
+- **Typography & 1525 Orthography**:
+  - Two distinct ornamental woodcut initials ``S`` each followed by capital ``O`` (``SO du``, ``SO man``).
+  - Notable 1525 compositor quirks, abbreviations, and spelling variants preserved verbatim: ``Driangel``, ``schnittē``, ``nimbt`` vs. ``nymbt``, ``beleybenden``, ``aufhauen`` (*hewing/carving*), ``abkomē``, ``anwurdet`` (missing ``t``) vs. ``antwurt``, ``weñ``, ``machē``, ``d’`` (*der* contraction with superscript *er*-curl), ``geheyß``, ``gemach //`` (missing final ``t`` and double virgule), ``findē``, ``dañ``, ``dʒ``, ``vñ``, ``vorgrössen`` vs. ``vergrössen`` vs. ``vergrossen``, ``nůn``, ``puxen`` (*Büchsen*), ``kloken``, ``mes``, ``zimer``, ``sparch`` (famous metathesis for *sprach*), ``zwen``, ``dnrch`` (inverted ``u`` for ``durch``), ``must``.

@@ -1,0 +1,12 @@
+:folio: 0044
+:signature: [D ij v]
+:book: buch_01
+:language: de
+
+.. picture:: 0044.g1.png
+   :alt: Fig. 41a — Sequence of four halving squares (b.c.d.e, a.c.f.d, h.c.g.a, h.k.c.i) and their inscribed circles (centers a, g, i, l) giving the 2:1 area progression of the four graduated disks (scheiben)
+
+stangen werden sie auß vñ ein gezogē damit sie kürtzer vñ lēger gemacht werden solche ding strecken sich gar weyt / dañ sie sind in treflichen dingē zůbrauchen / im geben vnd nemen / vñ allerley hand werckē / vñ wie diß jnstrument gemacht soll werden / also hab ichs nachfolget aufgeryssen / Nun ist die brauchung diß jnstruments mancherley zůnemen / nach eins ytlichen wolgefallen / vnd er sein bedarf.
+
+.. picture:: 0044.g2.png
+   :alt: Fig. 41 — Proportional scaling of the four articulated bars (stangen) radiating in 45-degree rotated half-square progression (a, b, c, d) alongside four vertical bar-length gauge lines (a, b, c, d)

@@ -1,0 +1,20 @@
+:folio: 0159
+:signature: [P v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0159 (Sig. [P v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00159`` (verso of ``P``, unnumbered; 1800×2787 px).
+- **Book & Section**: Book IV (``buch_04``), Optics and Perspective Construction: conclusion of the picture-plane distance proof with **Fig. 54**, visual-angle equivalence theorem with **Fig. 55**, and opening of the step-by-step perspective ray construction (*NVn wil jch zům werck greyffen*) splitting the viewer's eye into upper elevation eye and lower plan eye on a shared vertical axis (continued onto folio ``0160``).
+- **Figure Inventory**:
+  - ``0159.g1.png`` (**Fig. 54**, ``diagram``, ``invert_png: false``): Horizontal visual cone from eye ``a`` to ``b`` and ``c`` containing two nested perspective picture-plane squares: farther larger square ``d e`` and nearer smaller square ``f g``, printed numeral ``54`` above.
+  - ``0159.g2.png`` (**Fig. 55**, ``diagram``, ``invert_png: false``): Horizontal visual cone from eye ``a`` to ``b`` and ``c`` containing vertical, oblique, and curved line segments spanning both rays (all subtending equal visual angle at ``a``), printed numeral ``55`` above.
+- **Crop Verification**:
+  - ``0159.g1.png`` verified at ``bbox: [564, 454, 954, 431]`` (``bbox_xyxy: [564, 454, 1518, 885]``, exact 0.00 pixel diff); all labels ``c d 54 f a g e b`` cleanly enclosed.
+  - ``0159.g2.png`` cleanly re-cropped from ``0159.png`` to ``bbox: [472, 1108, 933, 418]`` (``bbox_xyxy: [472, 1108, 1405, 1526]``) to eliminate the upper-left flourish of woodcut initial ``N`` (``y=1530+``) that had leaked into the prior crop while keeping complete padding around labels ``c``, ``55``, ``a``, and ``b``.
+- **Typography & 1525 Orthography**:
+  - Two woodcut initials: ``W`` + capital ``A`` (``WAs im gesicht``) and ``N`` + capital ``V`` (``NVn wil jch``).
+  - Authentic 1525 forms preserved verbatim: ``fierungen`` / ``firung``, ``sichst``, ``neher``, ``sambt``, ``dareyn``, ``gabel linien``, ``an růret``, ``ferr`` (r-rotunda), ``dʒ``, ``imaufreyssen`` (fused word in print), ``zůuersteen``, ``zůrteylt``, ``augē``, ``punctē``, ``zweyē``, ``egedachtē``, ``aufrechtē``, ``seytē``, ``gedrucktē``, ``od’`` (*oder* abbreviation), ``preyte``, ``pedē``, ``dañ``, ``streim`` (vs ``streym``), ``sehē``, ``pustabē`` (*Buchstaben*), ``zifferē``, ``aufgezognē grūd``, ``vndē``, ``liniē``, ``forē``, ``zůsamē``.
+  - Note: in the final line Dürer's text prints ``forē fallen zwey eck. 2. 3. vnd hinden zwey eck. a. d. zůsamē.`` (substituting base letters ``a. d.`` where Fig. 52's upper rear vertices are ``1. 4.``); preserved verbatim.

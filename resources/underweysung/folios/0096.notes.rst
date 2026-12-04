@@ -1,0 +1,14 @@
+:folio: 0096
+:signature: [I ij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0096 (Sig. [I ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00096`` (verso of ``I ij``, 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), Round Market Tower (*fester runder thuren*) specifications: 18-step circular stair, 200-foot tapered masonry shaft with internal spiral riding ramp (referencing Book I, Fig. 17), 8-foot gallery, 50-foot vaulted spire roof (referencing Book I, Fig. 30), 10-foot belfry lantern, 10-foot cupola, 10-foot finial, and watchman's (*thurner*) quarters.
+- **Figure Inventory**: None (prose-only verso introducing Fig. 18 on folio ``0097``).
+- **Archival & Copy-Specific Details**:
+  - Line 4 prints ``sechs hundert vnd eyn vnd vierzig schuch`` (a notable 1525 compositor error for *vier vnd sechzig* = 64 feet, from a 100-foot outer diameter minus 2×18 one-foot treads).
+  - Line 8 prints ``gerad / inauf`` (stray virgule replacing ``h`` in *hinauf*); line 15 prints ``herhab``; line 21 prints ``vñ die / dachung`` (stray virgule). All preserved verbatim.

@@ -1,0 +1,33 @@
+{
+  "folio": "0038",
+  "book": "buch_01",
+  "signature": "[C v v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0038.g1",
+      "file": "0038.g1.png",
+      "svg_file": "",
+      "bbox": [
+        212,
+        480,
+        1513,
+        1258
+      ],
+      "bbox_xyxy": [
+        212,
+        480,
+        1725,
+        1738
+      ],
+      "type": "diagram",
+      "label": "Fig. 36",
+      "caption": "Fig. 36 — Optical reflection diagram (light c, mirror a.e.b, observer d, virtual image f), equilateral-cone parabolic section, and parabolic burning mirror (parabola / Brenspiegel).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

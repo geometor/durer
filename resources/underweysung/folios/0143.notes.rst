@@ -1,0 +1,15 @@
+:folio: 0143
+:signature: [N iij v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0143 (Sig. [N iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00143`` (verso of ``N iij``, unnumbered; corresponds to SLUB N1525 p. 154; 1800×2869 px). Reverse bleed-through from Fig. 39 on recto ``0142`` is visible behind Fig. 40.
+- **Book & Section**: Book IV (``buch_04``), Archimedean Polyhedral Nets: sixth semi-regular solid — **Snub Cube** (``[3.3.3.3.4]``, 6 squares + 32 equilateral triangles, :math:`V=24, E=60, F=38`, Fig. 40), followed by the descriptive text introducing the seventh semi-regular solid — **Truncated Cuboctahedron** / Great Rhombicuboctahedron (``[4.6.8]``, 6 octagons + 8 hexagons + 12 squares, :math:`V=48, E=72, F=26`, illustrated full-page on folio ``0144`` as Fig. 41).
+- **Figure Inventory**:
+  - ``0143.g1.png`` (**Fig. 40**, ``diagram``, ``invert_png: false``): Planar fold-out net of the snub cube (central square surrounded by eight alternating triangle/square radial arms with the sixth square hinged at the bottom-left tip), with printed numeral ``40`` at top left. Re-cropped bottom boundary cleanly to ``y1=1918`` so the crop terminates above the ornamental woodcut initial ``D`` of the lower paragraph (``y=1924``).
+- **Typography & 1525 Orthography**:
+  - Two distinct decorative woodcut initials ``D`` each followed by ``As`` (``DAs Sechst``, ``DAs Sibent``).
+  - Authentic 1525 forms and compositor details preserved verbatim: ``aufthan``, ``gefierte``, ``dreysig``, ``Dryangliche`` (capital ``D``), period in ``zůsamen leget. gewint``, ``vier vnnd zweyntzig``, ``vnnd sechtzig``, ``nach folget``, ``leyt`` (*liegt*), ``acht ecketter``, ``vñ``, ``sechs ecketter``, ``vier ecketter``, ``zwo vnd sibentzig``.

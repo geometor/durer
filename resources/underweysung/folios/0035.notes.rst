@@ -1,0 +1,15 @@
+:folio: 0035
+:signature: C iiij
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0035 (Sig. C iiij)
+========================================================
+
+- **BSB scan**: ``bsb00084858_00035`` (recto, printed signature ``C iiij``; 1800×2806 px).
+- **Book & Section**: Book I (``buch_01``), Conic Sections: conclusion of the Ellipse (*eyer lini Elipsis*) construction from folio ``0034`` illustrated by Fig. 34, followed by the opening of the Parabola (*Parabola*) construction (continued on folio ``0036``).
+- **Figure Inventory**:
+  - ``0035.g1.png`` (**Fig. 34**, ``diagram``, ``invert_png: false``): Three-part orthographic projection of the ellipse — front elevation of cone ``a.b.c.d.e`` (inscribed *kegell*) with oblique cutting plane ``f.g`` (*der schnit der elipsis*, numbered ``1``–``11``), circular base plan (*der grund zum kegell*) with concentric circles and vertical transfer lines, and plotted closed curve (*Die lini elipsis*) showing Dürer's slight egg-shaped woodcut asymmetry; printed numeral ``34`` at upper left.
+- **Typography & 1525 Orthography**:
+  - Large ornamental woodcut initial ``D`` (4-line drop cap) beginning *Die Parabola*.
+  - Authentic 1525 forms preserved verbatim: ``seytten``, ``thů``, ``alß dañ``, ``zeüch``, ``sölchs``, ``aufgeryssen``, ``machē``, ``Jch``, ``vñ``, ``dariñ``, ``vndē``, ``12 / gleiche felt``, ``seytē``, ``aufrechtē``, ``dē``, ``Centrū``, ``zifer`` / ``ziffern``, ``fallē``, ``rundē``, ``gleicher weis``.

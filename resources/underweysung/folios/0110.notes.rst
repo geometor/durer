@@ -1,0 +1,10 @@
+:folio: 0110
+
+Folio 0110 — Book III: Roman Antiqua Specimens B & Construction of C
+====================================================================
+
+- **Witness**: BSB München ``bsb00084858``, scan ``0110``, printed signature ``K iij`` (recto).
+- **Content**: Opens with the two finished solid black specimen woodcuts of Roman capital **B** (corresponding to the dual constructions on ``0109``), followed by Albrecht Dürer's two geometric compass-and-straightedge constructions of Roman capital **C** inside square ``a.b.c.d.`` (first with centers ``i`` and ``k`` shifted horizontally along midline ``e.f.`` and terminals cut near vertical ``g.h.``; second with the inner circle center shifted obliquely along diagonal ``c.b.`` so the bowl swells asymmetrically like a broad-nibbed pen).
+- **Graphics** (2 plates, both inverted for dark archival presentation):
+  - ``0110.g1.png`` (`plate`, `invert_png: true`): Two finished Roman Antiqua capital **B** specimen letters.
+  - ``0110.g2.png`` (`plate`, `invert_png: true`): Two geometric square-and-circle constructions of Roman Antiqua capital **C**.

@@ -1,0 +1,15 @@
+:folio: 0042
+:signature: [D v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0042 (Sig. [D v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00042`` (verso of ``D``, unnumbered; 1800×2776 px).
+- **Book & Section**: Book I (``buch_01``), Mechanical Curves: Dürer's Spider Line (*spiñen lini*, an epicycloid/limaçon traced by compound epicyclic circular motion) illustrated by Fig. 40, followed by the opening description of a multi-jointed linkage instrument (*Jnstrument*) for drawing serpentine curves (*schlangen lini*, continued and illustrated on folio ``0043``).
+- **Figure Inventory**:
+  - ``0042.g1.png`` (**Fig. 40**, ``diagram``, ``invert_png: false``): Epicyclic spider-line diagram with center ``a``, graduated 12-division primary circle and secondary epicycle around ``b``, 12 bent-arm positions ``a``–``b``–``c`` tracing outer curve and inner loop labeled ``c`` / ``12``, ``c 1``, ``c 2``, ``c 3``, ``4 c``, ``5 c``, ``6 c``, ``c 7``, ``c 8``, ``9 c``, ``10 c``, ``11 c``; printed numeral ``40`` at upper left.
+- **Typography & 1525 Orthography**:
+  - Two 3-line ornamental woodcut initials: ``A`` followed by capital ``B`` (``ABer``) and ``N`` followed by capital ``A`` (``NAchfolget``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``spiñen lini``, ``dʒ``, ``scheir`` (compositor transposition for *schier*), ``enlich``, ``zwifache``, ``stet`` / ``stett``, ``förder``, ``vmgefürt``, ``anstosset``, ``gewyß``, ``dē puncktē``, ``Des gleichē``, ``offt`` / ``oft``, ``nachfolgett``, ``Jnstrument`` / ``jnstrument``, ``zůn seytten``, ``deüten``, ``vmbgeryben``, ``glidern``, ``bůg`` (*Bug*, pivot/joint).

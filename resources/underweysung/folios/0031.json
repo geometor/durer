@@ -1,0 +1,57 @@
+{
+  "folio": "0031",
+  "book": "buch_01",
+  "signature": "C ij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0031.g1",
+      "file": "0031.g1.png",
+      "svg_file": "",
+      "bbox": [
+        545,
+        500,
+        820,
+        330
+      ],
+      "bbox_xyxy": [
+        545,
+        500,
+        1365,
+        830
+      ],
+      "type": "diagram",
+      "label": "Fig. 29",
+      "caption": "Fig. 29 — Obtuse graduation triangle a.b.c projecting 17 equal circular-arc divisions onto slanted side a–b (1–16) and transferring them to ruler e–f.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0031.g2",
+      "file": "0031.g2.png",
+      "svg_file": "",
+      "bbox": [
+        760,
+        895,
+        635,
+        1341
+      ],
+      "bbox_xyxy": [
+        760,
+        895,
+        1395,
+        2236
+      ],
+      "type": "diagram",
+      "label": "Fig. 30",
+      "caption": "Fig. 30 — Modified curve formed by shortening the non-uniformly graduated ruler e–f by one interval at each of 17 upward steps along the curve of Fig. 28.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

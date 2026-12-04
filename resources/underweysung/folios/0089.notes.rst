@@ -1,0 +1,15 @@
+:folio: 0089
+:signature: H ij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0089 (Sig. H ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00089`` (recto of ``H ij``, 1800×2869 px).
+- **Book & Section**: Book III (``buch_03``), Twisted / Bent Column (*gewunden seulen*) construction by spherical cross-sections along a curved axis (*axt*).
+- **Collation Gap (BSB Exemplar)**: Gathering ``H`` leaf 1 (``H`` / ``[H v]``, containing the opening of the twisted-column discussion and Fig. 8) is missing from the BSB copy (flagged by the manuscript note ``fol. sequ. deest`` on folio ``0088``); text on ``H ij`` begins mid-sentence (``du ein kugel hin setzt ...``).
+- **Figure Inventory**: None (prose-only recto; introduces the diagram on verso ``0090``).
+- **Archival & Copy-Specific Details**:
+  - Faint horizontal pencil reference ticks in the right margin beside lines 3–6.
+  - Faint bleed-through from the tall graduated column and spiral plan on verso ``0090``.

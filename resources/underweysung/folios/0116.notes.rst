@@ -1,0 +1,17 @@
+:folio: 0116
+:signature: [K vj]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0116 (Sig. [K vj])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00116`` (recto of unsigned leaf ``[K vj]``; 1800×2837 px).
+- **Book & Section**: Book III (``buch_03``), second and third construction methods plus woodcuts for Roman Antiqua capital **M** (continuing folio ``0115``), followed by complete construction text for capital **N** (whose woodcuts follow at the top of folio ``0117``).
+- **Figure Inventory**:
+  - ``0116.g1.png`` (**Roman Antiqua M**, ``plate``, ``invert_png: true``): Two geometric construction diagrams of ``M`` (left: vertical outer stems in square ``a, b, c, d`` with midpoint ``e``; right: 6-part top division ``a, 1, f, 2, 3, 4, 5, g, 6, b`` with splayed stems meeting ``c, e, d`` and six foot serif circles) directly above three finished solid black ``M`` specimens (vertical flat-top, splayed flat-top, splayed pointed-apex).
+- **Typography & 1525 Orthography**:
+  - Woodcut decorative initial ``J``/``I`` (``JTem``).
+  - Compositor quirks preserved verbatim: ``die eck .c. d. reychen`` (line 13, for ``.c. b.``, since the upper serif of the right stem reaches ``b``), ``kleneren`` (line 18, missing ``i`` for *kleineren*).
+  - Authentic 1525 forms preserved verbatim: ``ler feld beleib``, ``leynt`` / ``leinen`` (*lehnt/lehnen*), ``vberdrit`` (*übertritt*), ``pey`` / ``peyde``, ``am basten``, ``welichs``, ``fünfteyl`` / ``funfzehē teyl``, ``cirkeles``, ``centrum``, ``pustaben``, ``öbre fordre``, ``jnnerhalb``.
+  - Period transparent archival tab/clip appears at right edge near middle (outside cropped graphic).

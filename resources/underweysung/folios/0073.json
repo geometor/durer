@@ -1,0 +1,57 @@
+{
+  "folio": "0073",
+  "book": "buch_02",
+  "signature": "[F v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0073.g1",
+      "file": "0073.g1.png",
+      "svg_file": "",
+      "bbox": [
+        224,
+        320,
+        1136,
+        809
+      ],
+      "bbox_xyxy": [
+        224,
+        320,
+        1360,
+        1129
+      ],
+      "type": "diagram",
+      "label": "Fig. 30",
+      "caption": "Fig. 30 — Geometric doubling and tripling of rectangle a.b.c.d into similar rectangles l.k.i.d and q.p.o.d via mean-proportional semicircles on concatenated lengths e.f and e.m and common diagonal d.b.k.p.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0073.g2",
+      "file": "0073.g2.png",
+      "svg_file": "",
+      "bbox": [
+        294,
+        1533,
+        892,
+        507
+      ],
+      "bbox_xyxy": [
+        294,
+        1533,
+        1186,
+        2040
+      ],
+      "type": "diagram",
+      "label": "Fig. 31",
+      "caption": "Fig. 31 — Construction of a square seven times the area of unit square a.b.c.d via a mean-proportional semicircle on an 8-part baseline d.e (numbered 1–8) with midpoint f and ordinate c.b.g.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "folio": "0136",
+  "book": "buch_04",
+  "signature": "[M vj]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0136.g1",
+      "file": "0136.g1.png",
+      "svg_file": "",
+      "bbox": [
+        28,
+        560,
+        1630,
+        931
+      ],
+      "bbox_xyxy": [
+        28,
+        560,
+        1658,
+        1491
+      ],
+      "type": "diagram",
+      "label": "Fig. 34",
+      "caption": "Fig. 34 — Unfolded Sphere (Kugel) net of 16 meridian gores subdivided by latitude parallels, with polar labels a and c, equatorial quadrant markers b/4, 1, d/2, and 3, and printed numeral 34.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+:folio: 0079
+:signature: G ij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0079 (Sig. G ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00079`` (recto of second leaf of gathering ``G``; 1800×2837 px).
+- **Book & Section**: Book III (``buch_03``), Cones, Pyramids & Tower Spires: Fig. 2 (six cones/pyramids over polygonal ground plans, illustrating text on folio ``0078``), remark on placing spires atop shafts to form a tower body (*corpus eines thurns*), and threefold classification of right, edge-vertical, and oblique overhanging cones (Fig. 3).
+- **Figure Inventory**:
+  - ``0079.g1.png`` (**Fig. 2**, ``diagram``, ``invert_png: false``): Six tall cones and polygonal pyramids (apexes labeled ``a``, ``d``, ``e``, ``f``, ``g``, ``h``) aligned vertically over their circular, triangular, square, pentagonal, hexagonal, and 12-point ground plans; printed numeral ``2`` between pyramids ``e`` and ``f``.
+  - ``0079.g2.png`` (**Fig. 3**, ``diagram``, ``invert_png: false``): Three tall triangular elevations placed alongside the lower text column illustrating centered, right-angled-edge, and oblique overhanging apexes; printed numeral ``3`` at upper center.
+- **Typography & 1525 Orthography**:
+  - Woodcut initial ``S`` + capital ``O`` (``SO``); printed signature ``G ij`` at bottom of text column.
+  - Authentic 1525 forms preserved verbatim: ``thurns``, ``zirdt``, ``fues`` / ``fueß``, ``dʒ``, ``ste``, ``gewint``, ``winkel``, ``dryt``.

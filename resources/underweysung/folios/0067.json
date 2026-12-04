@@ -1,0 +1,57 @@
+{
+  "folio": "0067",
+  "book": "buch_02",
+  "signature": "F ij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0067.g1",
+      "file": "0067.g1.png",
+      "svg_file": "",
+      "bbox": [
+        259,
+        362,
+        919,
+        978
+      ],
+      "bbox_xyxy": [
+        259,
+        362,
+        1178,
+        1340
+      ],
+      "type": "diagram",
+      "label": "Fig. 24b",
+      "caption": "Fig. 24b — Dürer's five-fold pentagonal rosette tiling with narrow 36-degree rhombic interstices (proto-Penrose packing).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0067.g2",
+      "file": "0067.g2.png",
+      "svg_file": "",
+      "bbox": [
+        221,
+        1332,
+        1061,
+        821
+      ],
+      "bbox_xyxy": [
+        221,
+        1332,
+        1282,
+        2153
+      ],
+      "type": "diagram",
+      "label": "Fig. 24c",
+      "caption": "Fig. 24c — Cluster of five six-pentagon rosettes (fünf rosen van den fünfecken) linked vertex-to-vertex.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

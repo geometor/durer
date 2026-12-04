@@ -1,0 +1,14 @@
+:folio: 0117
+:signature: [K vj v]
+:book: buch_03
+:language: de
+
+.. picture:: 0117.g1.png
+   :alt: Roman Antiqua capital N — geometric construction alongside three finished solid black variants
+
+DAs .o. mach in sein fierung also / reyß in seiner fierung ein Diameter .c. b. vnd teyl den mit einem puncten .e. in der mitt von einander / vnd setz des pustabeu preiten zugs grössen mit zweyen puncten .f. g. mitten auf den Diameter zů beden seyten neben das .i. die laß zwen centrum sein / vnd reyß auß yetlichem ein cirkellini die zwo seyten der fierung anrüren / vñ wo dann die zwo cirkellini durcheinander lauffen / da hin zeuch von der hand die dünner preyten des pustaben zug in rechter form. Wie das hernach ist aufgerissen.
+
+.. picture:: 0117.g2.png
+   :alt: Roman Antiqua capital O — geometric construction along diagonal c–b alongside finished solid specimen
+
+DAs .p. mach in seyn fierung / also / teyl die fierung .a. b. c. d. mit einer zwerchlini .e. f. in der mitt von einander. Darnach teyl .a. b. vnd .e. f. mit einer zwerchlini .g. h. auch in der mitt von einander. Darnach zeuch den ersten aufrechten preyten zug / des .p. gleych mesig wie foren dz .k.

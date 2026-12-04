@@ -1,0 +1,81 @@
+{
+  "folio": "0063",
+  "book": "buch_02",
+  "signature": "[E vj]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0063.g1",
+      "file": "0063.g1.png",
+      "svg_file": "",
+      "bbox": [
+        6,
+        739,
+        661,
+        660
+      ],
+      "bbox_xyxy": [
+        6,
+        739,
+        667,
+        1399
+      ],
+      "type": "diagram",
+      "label": "Fig. 21a",
+      "caption": "Fig. 21a — 3×3 square-lattice circle packing (nine tangent circles inscribed in nine equal squares).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0063.g2",
+      "file": "0063.g2.png",
+      "svg_file": "",
+      "bbox": [
+        740,
+        684,
+        621,
+        749
+      ],
+      "bbox_xyxy": [
+        740,
+        684,
+        1361,
+        1433
+      ],
+      "type": "diagram",
+      "label": "Fig. 21b",
+      "caption": "Fig. 21b — Hexagonal/rhombic circle packing inside rectangle 1.2.3.4 divided into 24 equilateral triangles with centers a through r.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g3",
+      "graphic_id": "0063.g3",
+      "file": "0063.g3.png",
+      "svg_file": "",
+      "bbox": [
+        327,
+        1440,
+        826,
+        773
+      ],
+      "bbox_xyxy": [
+        327,
+        1440,
+        1153,
+        2213
+      ],
+      "type": "diagram",
+      "label": "Fig. 21",
+      "caption": "Fig. 21 — Twelve overlapping circles passing through center a (1–12) with four concentric inner circles a, b, c, d, e.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

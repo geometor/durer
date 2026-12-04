@@ -1,0 +1,15 @@
+:folio: 0078
+:signature: [G v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0078 (Sig. [G v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00078`` (verso of ``G``, unnumbered; 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), Prismatic & Twisted Columns (Fig. 1, illustrating text on folio ``0077``), followed by new section *Ein ander meynung spitzig Cörper zůmachen.* introducing cones and pyramids (*Piramides*, illustrated as Fig. 2 on folio ``0079``).
+- **Figure Inventory**:
+  - ``0078.g1.png`` (**Fig. 1**, ``diagram``, ``invert_png: false``): Six tall vertical elevations projected orthogonally from six circular/polygonal ground plans beneath — circular cylinder (``a``), triangular prism (``d``), square prism (``e``), pentagonal prism (``f``), hexagonal prism (``g``), and helically twisted 12-vertex/hexagonal column (``h`` with numbered helical divisions ``1``–``6``); Book III figure numbering restarts with printed ``1`` at top center.
+- **Typography & 1525 Orthography**:
+  - Centered section heading followed by woodcut initial ``I`` + capital ``C`` (``ICh``).
+  - Authentic 1525 forms preserved verbatim: ``spitzig Cörper zůmachen``, ``forgemelten``, ``fůnf``, ``angezeyt`` (compositor omission of ``g`` for *angezeygt*), ``Piramides``.

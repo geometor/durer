@@ -1,0 +1,17 @@
+:folio: 0149
+:signature: [N vj v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0149 (Sig. [N vj v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00149`` (final verso of gathering ``N``, unnumbered, immediately preceding ``O`` on folio ``0150``; corresponds to SLUB N1525 p. 160; 1800×2868 px).
+- **Book & Section**: Book IV (``buch_04``), Delian Cube Duplication (*Duplicatio Cubi*):
+  - Top: Conclusion of the graduated-ruler neusis construction for **quadrupling the cube** (:math:`\sqrt[3]{4}`), illustrated by Fig. 46.
+  - Bottom: **Proportional scaling chart** (*winckelhacken* with diagonal *ortstrich* ``e.h`` and scaling ray ``e.a.g``) enabling any arbitrary given cube edge to be scaled 1×, 2×, 3×, or 4× in volume directly from the precomputed unit-to-quadruple reference squares, continued on folio ``0150`` with Fig. 47.
+- **Figure Inventory**:
+  - ``0149.g1.png`` (**Fig. 46**, ``diagram``, ``invert_png: false``): Four-part woodcut diagram with printed numeral ``46`` at upper left: (1) four contiguous unit cubes ``a``, ``b``, ``c``, ``d``, ``e``; (2) semicircle ``g.a.f`` centered at ``e`` with vertical radius ``e.d.a`` (labeled ``a``, ``l``, ``d``, ``e``), chord ``f.d.I``, and neusis secant ``g.k.l.m``; (3) mean-proportional semicircle ``a.n.e`` on ``a.b + l.e`` with altitude ``l.n``; (4) face square of the quadrupled cube labeled ``l``, ``n``.
+- **Typography & 1525 Orthography**:
+  - Large decorative woodcut initial ``V`` followed by ``Nd`` (``VNd so``); centered subheading ``Thů jm also.``.
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``winckelen``, ``nůn``, ``angezeygtē``, ``gleycher weyst`` (*weise* with excrescent ``t``), ``vilfeltigen``, ``jn halten``, ``winckelhacken``, ``vñ``, ``imß`` (*im* / *in dem*), ``einß yetlichs``, ``.e1.e2.e3.e4.`` (using Fraktur ``j``-shaped ``1``), ``Diameter oder ortstrich``, ``lini .i.`` (compositor setting ``i`` for numeral ``1`` of the unit cube's vertical side; cf. ``lini .2.3.4.``), ``schlemme lini`` (oblique ray), trailing period ``ende sey.`` before continuation ``g.`` on folio ``0150``.

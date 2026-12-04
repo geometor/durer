@@ -1,0 +1,57 @@
+{
+  "folio": "0066",
+  "book": "buch_02",
+  "signature": "[F v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0066.g1",
+      "file": "0066.g1.png",
+      "svg_file": "",
+      "bbox": [
+        494,
+        336,
+        1227,
+        409
+      ],
+      "bbox_xyxy": [
+        494,
+        336,
+        1721,
+        745
+      ],
+      "type": "diagram",
+      "label": "Fig. 23b",
+      "caption": "Fig. 23b — Three rhombus tilings: eight-pointed rhombus star (left), isometric tumbling-block cube illusion (center), and St. Andrew's cross lattice (right).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0066.g2",
+      "file": "0066.g2.png",
+      "svg_file": "",
+      "bbox": [
+        586,
+        1520,
+        1044,
+        604
+      ],
+      "bbox_xyxy": [
+        586,
+        1520,
+        1630,
+        2124
+      ],
+      "type": "diagram",
+      "label": "Fig. 24",
+      "caption": "Fig. 24 — Two regular-pentagon planar tilings with rhombic interstices: tightest packing with oblong rhombi (left) and staggered packing with narrow and wide rhombi (right).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

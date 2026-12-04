@@ -1,0 +1,57 @@
+{
+  "folio": "0119",
+  "book": "buch_03",
+  "signature": "[L v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0119.g1",
+      "file": "0119.g1.png",
+      "svg_file": "",
+      "bbox": [
+        415,
+        360,
+        1240,
+        1068
+      ],
+      "bbox_xyxy": [
+        415,
+        360,
+        1655,
+        1428
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua Q",
+      "caption": "Roman Antiqua capital Q — double-tail geometric construction in square a–b–c–d above two finished solid black variants (long sweeping tail and shorter curved tail).",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0119.g2",
+      "file": "0119.g2.png",
+      "svg_file": "",
+      "bbox": [
+        365,
+        1872,
+        1315,
+        488
+      ],
+      "bbox_xyxy": [
+        365,
+        1872,
+        1680,
+        2360
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua R",
+      "caption": "Roman Antiqua capital R — geometric construction derived from P with curved leg from s to d alongside two finished solid black variants.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

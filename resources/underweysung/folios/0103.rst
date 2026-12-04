@@ -1,0 +1,24 @@
+:folio: 0103
+:signature: [I vj]
+:book: buch_03
+:language: de
+
+durch die puncten .h. i. so nůn dise lini des equinoctials kreutzweyß zů gleychē wincklen vber die lini der
+axt mundi recht stet / so fil dann die axt mit jrem ende .f. hinauf steygt / also vil steigt die kreutzlini deß
+equinoctials mit jem puncten .h. hinab / vnd der gegenteyl des polus durch das .g. gemerckt / des gleychen
+der gegenn teyl des equinoctials bey dem .i. verstanden gend gleych mit / dann was am polus zů
+get das get am equinoctial ab / so wirdt in allen vierteylen neun vnnd vierzig grad beleyben / das ist die
+höhe des polus zů Nůremberg / vnnd die eyn vnnd vierzig vbrigen grad biß zů dem zenit ist die weyten
+von dem equinoctial biß zů vnserem orizon / dardurch wirdt der cubus auf der gefierten seyten
+.k.l.m.n. in acht eck geteylt / die parallel linien kanstu recht formirenn so du die linienn .f. g.
+axis mundi / vnnd .h. i. equinoctialis gar hinauß zeuchst zů beden seyten durch den cubum / vnd suchst
+durch die ersten regel oben die krůtz lini auf allen vier seyten .h. f. i. g. wie sie da verzeychnet sind / in disen
+linienn stich dem cubus die vier scharpfen seyten ab darauß werdenn acht gefierte felder / mitten
+durch sie alle soll die mitag lini gezogen werden / vnd die zwo neben seyten gewinen acht eck / aber vngleych
+diß geörtert corpus / setz mit dem aufgerisnen ort gegen dem aufgang der sonnen / vnd sein vnderteyl
+gegen dem vndergang / vnd das .a. stel gegen mittag / aber das .b. gegen mitnacht. Darnach
+richt die horalogia auf alle gefierte felder da die sunn hin reycht / auch an die zwo nebē seitē gegen dem
+auf vnd nidergang / wie das alles hernach ist aufgerissen.
+
+.. picture:: 0103.g1.png
+   :alt: Fig. 24 — Square-in-circle chamfering template for the octagonal polyhedral sundial cube (k–l–m–n, Axis mundi f–g, Equinotial h–i, Zenit d, Basis, mitdag a, mitnacht b)

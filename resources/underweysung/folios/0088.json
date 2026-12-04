@@ -1,0 +1,33 @@
+{
+  "folio": "0088",
+  "book": "buch_03",
+  "signature": "[G vj v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0088.g1",
+      "file": "0088.g1.png",
+      "svg_file": "",
+      "bbox": [
+        300,
+        245,
+        1445,
+        2250
+      ],
+      "bbox_xyxy": [
+        300,
+        245,
+        1745,
+        2495
+      ],
+      "type": "diagram",
+      "label": "Fig. 7",
+      "caption": "Fig. 7 — Entasis column shaft subdivision (left), progressive double-helically fluted entasis column (center), proportional arc-and-triangle stretch diagram a.b.c (1–15), and two 32-division fluted column cross-section plans.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

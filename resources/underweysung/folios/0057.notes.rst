@@ -1,0 +1,18 @@
+:folio: 0057
+:signature: E iij
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0057 (Sig. E iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00057`` (recto of ``E iij``, printed signature ``E iij`` at bottom right; 1800×2806 px).
+- **Book & Section**: Book II (``buch_02``), Regular Polygons in Circles: regular hexagon (Fig. 9), equilateral triangle (Fig. 10), workshop approximation of the regular heptagon using half the equilateral triangle side ``1.b`` (Fig. 11), regular 14-gon by bisecting arc ``1.2`` (Fig. 12, noting further doubling to 28-gon), and opening of the inscribed square construction (continuing on folio ``0058`` as Fig. 13).
+- **Figure Inventory**:
+  - ``0057.g1.png`` (**Fig. 9**, ``diagram``, ``invert_png: false``): Regular hexagon inscribed in circle centered at ``a``, vertices ``1``–``6``, radius and side labeled ``6``, numeral ``9`` at upper left.
+  - ``0057.g2.png`` (**Fig. 10**, ``diagram``, ``invert_png: false``): Equilateral triangle ``1.3.5`` inscribed in circle ``a`` with radius ``a.2`` intersecting ``1.3`` at midpoint ``b``, segment ``1.b`` labeled ``7`` (approximate heptagon side), numeral ``10`` at upper left.
+  - ``0057.g3.png`` (**Fig. 11**, ``diagram``, ``invert_png: false``): Regular heptagon inscribed in circle with vertices ``1``–``7``, numeral ``11`` at upper left.
+  - ``0057.g4.png`` (**Fig. 12**, ``diagram``, ``invert_png: false``): Regular 14-gon inscribed in circle ``a`` with vertices ``1``–``14`` and upper-right arc-bisection construction lines extending upward between Fig. 11 and Fig. 12, numeral ``12`` at upper left.
+- **Typography & 1525 Orthography**:
+  - Five woodcut initials ``N`` followed by capital ``V`` (``NVn``; third paragraph set tight as ``NVnwill``).
+  - Authentic 1525 abbreviations, forms, and compositor quirks preserved verbatim: ``od'`` (*oder*), ``ꝛc.`` (*etc.*), ``Centrū.a.``, ``fus``/``fuß``, ``bezeychē``, ``wurt``, ``eim`` (compositor typo for *ein*), ``anch`` (turned ``u`` for *auch*), ``fignr`` (turned ``u`` for *figur*), ``gleiche felt`` (for *teyl*/*Feld*), ``aufgeryssenn``, ``dupelen``, ``durchschneid``.

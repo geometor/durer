@@ -1,0 +1,11 @@
+:folio: 0035
+:signature: C iiij
+:book: buch_01
+:language: de
+
+seytten / Also thů ich jm durch die gantzen zal / so dann dise punckten zů rings herum gemacht sind / alß dañ zeüch ich die eyer lini Elipsis von punckt zů punckt / wie ich sölchs hie bey hab aufgeryssen.
+
+.. picture:: 0035.g1.png
+   :alt: Fig. 34 — Conic section construction of the ellipse (eyer lini Elipsis) via orthographic projection of cone a.b.c.d.e (kegell), oblique section f.g (der schnit der elipsis) divided into 12 parts, circular base plan (der grund zum kegell), and plotted ellipse curve (Die lini elipsis)
+
+Die Parabola ist gleicher weiß zů machē / als die Elipsis / Jch reiß erstlich den kegel .a.b.c.d.e. vñ dariñ die aufrecht lini .a. vnd schneid das parabel / von oben herab biß durch des kegels fuß / also das diser schnyt / ein barlini sey gegen des kegels seyten .a.b. vnd diser schnyt sey oben f. vndē g.h. Darnach teil ich .f.g.h. mit eylf punckten in 12 / gleiche felt / vnd reiß zwerch linien durch all punckten in .f.g.h. vnd die so auf der seyten sten gegen .a.d. die selben zwerch linien zeüch ich von der aufrechten .a an des kegels lini oder seytē .a.d. Aber die an der andern seiten sten die zeüch ich von der aufrechtē a. an die seyten lini des kegels .a.b. darnach mach ich dē grund des kegels vnder dem kegel / des Centrū a. vnd zirckellini .b.c.d.e. ist. Darnach laß ich auß allen punckten der zifer vnd .f.g.h. gerad linien / auß dem kegel herab fallē / durch den rundē grund / vñ bezeichen sie dariñ mit jren ziffern / zů gleicher weis

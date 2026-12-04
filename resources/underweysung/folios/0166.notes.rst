@@ -1,0 +1,15 @@
+:folio: 0166
+:signature: Q ij
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0166 (Sig. Q ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00166`` (printed signature ``Q ij`` at foot; recto of second leaf of quire ``Q``; 1800×2752 px).
+- **Book & Section**: Book IV (``buch_04``), Mechanical Perspective Apparatus (Glass-Frame Portrait Machine): completion of the mechanical instructions begun on folio ``0165`` for the threaded wooden lead-screw nut (*schraufen mütterlein*), notched vertical sight-rod (*gedreten stab* with *zenlein* and *kerblein* ratchet), perforated peephole plate (*pretlein*), tracing onto glass with brush and *glaser lot*, portrait-sitting instructions (*ab Conterfeten*, leaning the sitter's head steady for *notstrich*), and collapsible portable table legs, introducing the monumental woodcut plate on verso folio ``0167``.
+- **Figure Inventory**:
+  - None (full prose page; lower half blank).
+- **Typography & 1525 Orthography**:
+  - Printed signature ``Q ij`` below line 23.
+  - Authentic 1525 forms preserved verbatim: ``por`` / ``geport`` / ``porest`` (*bohr-*), ``ein zepft``, ``schraufen mütterlein``, ``piß``, ``zihen``, ``offnen schnittes`` vs ``ofnen schnit``, ``gedreten`` / ``gedretē``, ``zenlein`` (*Zähnlein*), ``aufrechtē``, ``ge`` (*gehe*), ``scheub`` (*schiebe*), ``pretlein``, ``můgest``, ``pensel``, ``glaser lot``, ``Sölichs``, ``gůt``, ``dennen``, ``ab Conterfeten`` (capital ``C``), ``wild``, ``haubt``, ``vnuerrückt`` (``r`` + r-rotunda ``ꝛ``), ``notstrich tuest``, ``Item``, ``leysten``, ``eysnen steft``, ``verfüget``, ``zůhandelen``.

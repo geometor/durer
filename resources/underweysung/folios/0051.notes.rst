@@ -1,0 +1,16 @@
+:folio: 0051
+:signature: [D vj]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0051 (Sig. [D vj])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00051`` (recto, unprinted 6th leaf of quire D; 1800×2807 px).
+- **Book & Section**: Book I (``buch_01``), Proportional Straight Lines & Arc Division: completion of the Third Proportional construction from folio ``0050`` illustrated by Fig. 50, followed by the final construction of Book I — dividing a curved circular arc (*krum lini*) via concentric circular arcs centered at endpoint ``b`` through equal divisions of straight chord ``a.b`` (unnumbered Fig. 51).
+- **Figure Inventory**:
+  - ``0051.g1.png`` (**Fig. 50**, ``diagram``, ``invert_png: false``): Triangle construction of third proportional ``c.d`` (*die minst*) to given lengths ``a.b`` (*die lengst*) and ``b.c`` (*die kürtzē*) via parallel line ``c.d`` ∥ ``b.c``; printed numeral ``50`` above left.
+  - ``0051.g2.png`` (**Fig. 51**, ``diagram``, ``invert_png: false``): Unnumbered final Book I diagram showing curved arc ``a.b``, vertical chord ``a.b`` trisected at ``1`` and ``2``, and three concentric arcs centered at ``b`` passing through ``a``, ``1``, and ``2``.
+- **Typography & 1525 Orthography**:
+  - Ornamental woodcut initial ``N`` (3-line drop cap) followed by capital ``O`` (``NOch``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``eynn``, ``follent`` (*vollends*), ``dürfen`` (*bedürfen*), ``gemesse barlini``, ``puncktē``, ``fürstreichēt leinent``, ``fürgebnen``, ``mynst``, ``Dañ``, ``zwů``, ``dyß``, ``zůuil``, ``breuchlich``, ``liniē``, ``still steen``, ``pnnckten`` (compositor turned *u* for *punckten*), ``habaufgeryssen`` (run-together spacing), ``teyllung``.

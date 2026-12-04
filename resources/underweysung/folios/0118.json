@@ -1,0 +1,33 @@
+{
+  "folio": "0118",
+  "book": "buch_03",
+  "signature": "L",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0118.g1",
+      "file": "0118.g1.png",
+      "svg_file": "",
+      "bbox": [
+        265,
+        1115,
+        900,
+        483
+      ],
+      "bbox_xyxy": [
+        265,
+        1115,
+        1165,
+        1598
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua P",
+      "caption": "Roman Antiqua capital P — geometric construction in square a–b–c–d with both rounded and pointed lower bowl tips alongside finished solid specimen.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

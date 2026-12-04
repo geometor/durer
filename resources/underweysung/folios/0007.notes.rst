@@ -1,0 +1,22 @@
+:folio: 0007
+:signature: A ij
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0007 (Sig. A ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00007`` (recto of ``A ij``, pencil pagination ``2`` at upper right; 1800×2815 px).
+- **Book & Section**: Book I (``buch_01``), Opening of the treatise: epigraph honoring Euclid (*Der aller scharff sinnigst Euclides*), dimensional ontology (1D length, 2D surface, 3D solid), mental vs. drawn point (*punckt*), definition of line (*Lini*, Fig. 1), and the threefold taxonomy of lines (straight line *gerade Lini*, circular line *zirckel Lini*, and serpentine curve *Schlangen Lini*, Fig. 2).
+- **Figure Inventory**:
+  - ``0007.g1.png`` (**Fig. 1**, ``diagram``, ``invert_png: false``): Inline woodcut horizontal straight line segment with terminal endpoint ticks, printed label ``Lini`` centered above and numeral ``1`` centered below (re-cropped tightly to ``[365, 1276, 383, 78]`` to exclude the adjacent prose line above and fully include ``1``).
+  - ``0007.g2.png`` (**Fig. 2**, ``diagram``, ``invert_png: false``): Three fundamental line types side-by-side — vertical straight line with endpoint dots, circular line with two interior ink dots, and S-shaped serpentine line with endpoint dots, with tilted numeral ``2`` at lower left. Printed labels ``Eyn gerade Lini /``, ``Eyn zirckel Lini /``, ``Eyn schlangen Lini /`` are set immediately above the woodblock.
+- **Mathematical & Terminological Notes**:
+  - Introduces the key pedagogical distinction between the invisible mental object (*vnsichtig Lini*, *jnnerlich verstand*) and its visible drawn sign (*gemel mit eym tupff*, *geraden ryß*, *eussern werck*).
+  - Inline typographic dot after ``punckt / .`` directly exemplifies the drawn point in the prose line itself.
+  - Note the three dimensions defined strictly via *lenge*, *breyten*, and *dicken* (following Euclid *Elements* Book I Defs. 1–2 and Book XI Def. 1).
+- **Typography & 1525 Orthography**:
+  - Large calligraphic woodcut initial ``I`` followed by display line ``M anfang thut not / so man die iungen / messen will le=``.
+  - Signature ``A ij`` printed at lower right.
+  - Inline wrap around Fig. 1 splits ``im gemůt verstan`` | ``[1]`` | ``den werd``.
+  - Authentic 1525 forms preserved verbatim: ``zůsamē``, ``iungen``, ``geschrieben`` / ``geschryben``, ``myst`` (*misst*), ``newerdachts``, ``forgemachts``, ``dritē``, ``breytē``, ``vñ``, ``puncktē``, ``Größ Leng Breyt oder Dicken``, ``můgen``, ``dañ``, ``vnzerteylich``, ``vnnsern``, ``tyffen``, ``eym tupff``, ``geradenstrich``, ``bůchlin``, ``darthon``, ``vill``, ``Cirkellini``, ``krume``, ``angeferdt``, ``Schlangen Lini``, ``auffgeryssen``.

@@ -1,0 +1,15 @@
+:folio: 0069
+:signature: F iij
+:book: buch_02
+:language: de
+
+.. picture:: 0069.g1.png
+   :alt: Fig. 26 — Four pentagonal and decagonal planar tilings and polygon rings
+
+FVrter will ich ein acht eck dreyerley weyß an einander setzen. Erstlich / das sie mit jren ecken vñ zweyen seyten an einander an rüren / so bleyben dryangel darzwischen.
+
+Zům anderen / setz ichs an einander / das sie mit vier seyten aneinander anrüren / vnnd gleych an einer creütz lini neben vnd auf einander stend / so kumen fierung darzwischen / die stend vber ort.
+
+Zům drytten / setz ichs also an einander / das sie mit vier seyten an einander vber ort anrürē / so bleiben gerad aufrecht creützweyß fierung darzwischē. Soliche mein meynung hab ich hernach aufgerissen.
+
+Soliche ding mag man braucht zů stuben tillen vñ estrichen / man mag auch van den egemeltē figuren allerley sort zůsamē oder geschicklich durch einand’ setzen / vñ was felder darzwischen vber bleyben

@@ -1,0 +1,19 @@
+:folio: 0013
+:signature: [A v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0013 (Sig. [A v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00013`` (recto of unsigned leaf ``[A v]``, pencil pagination ``5`` at upper right; 1800×2870 px).
+- **Book & Section**: Book I (``buch_01``), Variable-Pitch Spiral (*Die geendert schnecken lini* / *ledig*, Fig. 9) and Method of Setting Outward Radial Lines onto a Spiral (*Wie man die Linien gebürlich anff die Schneckenlini stellen soll*, Fig. 10).
+- **Figure Inventory**:
+  - ``0013.g1.png`` (**Fig. 9**, ``diagram``, ``invert_png: false``): Paired woodcuts of the tangent-graduated variable-pitch spiral from folio ``0012`` — construction circle with clockwise divisions ``1``–``12``, center ``a``, graduated radius ``a``–``b`` (``1``–``23``) at left; clean spiral (*ledig*) with two leftward horizontal tangents at right; numeral ``9`` centered between them.
+  - ``0013.g2.png`` (**Fig. 10**, ``diagram``, ``invert_png: false``): Variable-pitch spiral around center ``a`` with outward radial segments drawn along rays from ``a`` through every numbered point ``1``–``23`` (``b``/``12`` at top), two leftward horizontal tangents, and numeral ``10`` at lower left.
+- **Mathematical & Terminological Notes**:
+  - Completes the two-page visual comparison between the uniform Archimedean spiral (folio ``0011``) and the progressively expanding tangent-graduated spiral (Fig. 9).
+  - Fig. 10 provides a decorative/architectural radial armature (useful for foliation, moldings, or radiating ornaments along a volute).
+- **Typography & 1525 Orthography**:
+  - Unprinted signature (leaf 5 of gathering A). Calligraphic woodcut initial ``I`` (``ITem so du``).
+  - Authentic 1525 forms and compositor quirk preserved verbatim: ``stellē``, ``an růren``, ``richtscheydt``, ``stettigs``, ``still sten``, ``zů rings herumb``, ``zue``, ``ꝛc``, ``kumst``, ``sichstu``, ``gebürlich``, ``anff`` (turned ``u`` for *auff* in display heading).

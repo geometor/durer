@@ -1,0 +1,33 @@
+{
+  "folio": "0068",
+  "book": "buch_02",
+  "signature": "[F ij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0068.g1",
+      "file": "0068.g1.png",
+      "svg_file": "",
+      "bbox": [
+        515,
+        560,
+        1207,
+        1175
+      ],
+      "bbox_xyxy": [
+        515,
+        560,
+        1722,
+        1735
+      ],
+      "type": "diagram",
+      "label": "Fig. 25",
+      "caption": "Fig. 25 — Three regular-hexagon planar tilings: edge-to-edge honeycomb (top left), vertex-to-vertex trihexagonal tiling (top right), and staggered two-edge/two-vertex tiling (bottom center).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

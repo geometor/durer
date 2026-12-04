@@ -1,0 +1,17 @@
+:folio: 0153
+:signature: [O ij v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0153 (Sig. [O ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00153`` (verso of ``O ij``, unnumbered; corresponds to SLUB N1525 p. 164; 1800×2869 px).
+- **Book & Section**: Book IV (``buch_04``), Delian Cube Duplication (*Duplicatio Cubi*):
+  - Top: Completion of **Plato's Mechanical Square (*Instrumentum Platonis*)**, illustrated by Fig. 50.
+  - Bottom: Third classical cube-duplication method — **Hero of Alexandria's Neusis Method** (transmitted via Eutocius's commentary on Archimedes), rotating a straightedge through corner ``b`` of rectangle ``a.b.g.d`` until ``e.h = e.z`` from center ``e``, accompanied by the complete Euclidean proof citing **Elements VI.2** (*die ander propositiō des sechsten buchs Euclidis*), **Elements VI.15** (*die fünfzehetten proposition des sechsten buchs Euclidis*), and Dürer's own Book II Fig. 31 (*fornen im büchle in der planen in der .31. figur*), continued on folio ``0154`` with Fig. 51.
+- **Figure Inventory**:
+  - ``0153.g1.png`` (**Fig. 50**, ``diagram``, ``invert_png: false``): Two-part woodcut diagram with printed numeral ``50`` at upper right: (left) orthogonal mean-proportional figure ``e.b.c`` / ``d.b.g`` with chained right triangles ``g.c.d`` and ``c.d.e``; (right) mechanical slotted square ``q.p.r`` with sliding parallel crossbar ``s.t`` and locking slot/pin on the vertical arm.
+- **Typography & 1525 Orthography**:
+  - Large decorative woodcut initial ``N`` followed by ``Och`` (``NOch magst``).
+  - Authentic 1525 forms, abbreviations, and compositor quirks preserved verbatim: ``biß``, ``kunt``, ``folgetten``, ``sihest``, ``egedacht``, ``anderst``, ``instrumentz``, ``vñ``, ``zůsamē``, ``werdē``, ``follent``, ``ortstrich``, ``můg``, ``dʒ``, ``ligent``, ``vergwiset``, ``propositiō``, ``recht anglich``, ``od’`` (*oder* contraction with superscript *er*-curl), ``qnadrangel`` (inverted ``u`` for ``quadrangel``), ``.t.z.`` (printed three times where ``.d.z.`` is mathematically intended, alongside correct ``.d.z.`` in line 12 and ``.d.z.g.`` in line 22), ``zůfersten`` (*zu verstehen*), ``zůbeweren``, ``büchle``, ``fünfzehetten``.

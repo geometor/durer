@@ -1,0 +1,16 @@
+:folio: 0122
+:signature: L iij
+:book: buch_03
+:language: de
+
+.. picture:: 0122.g1.png
+   :alt: Roman Antiqua capital V — geometric construction in square a–b–c–d alongside finished solid specimen
+
+DAs .x. mach also / reyß zwo aufrecht lini .e. f. vnd .g. h. eyn zehenteyl von der leng .a. b. hinder vnd for den seyten .a. c. vnd .b. d. Darnach zeuch des pustaben zwen kreutz züg / den preyten dz er oben foren rür das .e. vnd vnden hinden das .h. aber den dünnen zug mach das er oben hinden rür das .g. vnd vnden foren das .f. Darnach schweyf die züg oben vnnd vnden auß / das sie rüren die vier eck .a. b. c. d. vnd mach den halben Diameter des grösseren cirkels breyt eyn fünfteyl von der leng .a. b. damit schweyf die vier weyteren winckel auß / aber des kleineren Diameters cirkel mach preyt zwey dritteyl von des grösseren zugs preyten.
+
+Oder ender das .x. also / alle ding laß beleyben wie for / allein den dünnen strich richt oben vm̄ eyn halb teyl von des pustaben preyten zug mer auf / so wirt das ober teyl kleiner vnd enger dañ das vnder / vnd sicht anderst dann for. Wie das hernach ist aufgerissen.
+
+.. picture:: 0122.g2.png
+   :alt: Roman Antiqua capital X — geometric construction alongside two finished solid black variants
+
+DAs .y. mach mitten in sein fierung in dem vnderem halbteyl wie foren das .i. beschriben ist. aber das ober halbteyl spalt von einander / also das dz forder halbteyl zwey dritteyl / vñ das hinder eyn dritteyl haben von des pustaben preyten zug / vñ leine jre bede teyl auf pede seyten auß / also das jre außschweyffung die zwey eck .a. b. reychen / vnd zů dem grossen cirkel / damit du aussen die weyten winckel außschweyfst / des Diameter mach preyt der fierung felt neben dem pustaben / aber die Diameter der cirkel in die kleineren winckel mach ein yetlichen preyter dann der zug auf der selben seyten ist. Wie das hernach ist aufgerissen.

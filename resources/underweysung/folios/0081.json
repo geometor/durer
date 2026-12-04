@@ -1,0 +1,33 @@
+{
+  "folio": "0081",
+  "book": "buch_03",
+  "signature": "G iij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0081.g1",
+      "file": "0081.g1.png",
+      "svg_file": "",
+      "bbox": [
+        91,
+        325,
+        1327,
+        1795
+      ],
+      "bbox_xyxy": [
+        91,
+        325,
+        1418,
+        2120
+      ],
+      "type": "diagram",
+      "label": "Pier Plans & Cornice Profiles",
+      "caption": "Five stepped Gothic cornice/plinth elevation profiles (vberschiessete gesims) alongside six compass-constructed polygonal, cusped, ribbed, and quatrefoil Gothic pier cross-section ground plans.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

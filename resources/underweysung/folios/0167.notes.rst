@@ -1,0 +1,17 @@
+:folio: 0167
+:signature: [Q ij v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0167 (Sig. [Q ij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00167`` (verso of ``Q ij``, unnumbered; 1800×2774 px).
+- **Book & Section**: Book IV (``buch_04``), Mechanical Perspective Machines: monumental Renaissance woodcut plate depicting the *Draftsman Drawing a Seated Portrait* through the hinged glass-frame tracing device specified on folios ``0165``–``0166``, followed by the centered heading *Ein andre meynung.* introducing Dürer's three-thread perspective projection machine (*DVrch drey feden* — the Lute Machine, concluded and illustrated on folio ``0168``).
+- **Figure Inventory**:
+  - ``0167.g1.png`` (**Plate — Draftsman Drawing a Seated Portrait**, ``plate``, ``invert_png: true``, ``publish_png: true``): Monumental unnumbered pictorial Renaissance woodcut showing a bearded draftsman standing at right sighting through the adjustable vertical peephole rod and tracing onto the upright framed glass pane with a brush while a seated gentleman poses in a curtained bedchamber at left.
+- **Crop Verification**:
+  - Cleanly re-cropped from ``0167.png`` to ``bbox: [437, 332, 1279, 1149]`` (``bbox_xyxy: [437, 332, 1716, 1481]``, exact 0.00 pixel diff); trimming 4 px off the bottom of the prior crop (``y2=1485``) removes the leaked upper serifs of the heading ``Ein andre meynung.`` (``y=1482..1485``) while preserving the entire sloping bottom border of the woodcut frame through ``y=1481``.
+- **Typography & 1525 Orthography**:
+  - Centered heading ``Ein andre meynung.`` (with terminal period); woodcut initial ``D`` + capital ``V`` (``DVrch drey feden``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``dafel`` (*Tafel*), ``zůuerzeychnen``, ``Pist`` (*Bist*), ``sal``, ``ör`` (*Öhr*), ``pley gewicht``, ``darinn``, ``alß``, ``türlein`` / ``thürlein`` (alternating spellings on the same line), ``můg``, ``eysnen``, ``steft``, ``dareyn feden``, ``ferr`` (r-rotunda), ``vnuerruckt`` (``r`` + r-rotunda ``ꝛ``), ``peleyb``, ``nöttigisten punctē``, ``lauten`` / ``lautten``, ``an der der ram`` (compositor dittography *der der* preserved verbatim), ``kreutzweyß gestrackts``, ``schlag die türlein zů``.

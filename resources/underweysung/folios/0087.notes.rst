@@ -1,0 +1,14 @@
+:folio: 0087
+:signature: [G vj]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0087 (Sig. [G vj])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00087`` (recto of unsigned sixth leaf of gathering ``G``; 1800×2869 px).
+- **Book & Section**: Book III (``buch_03``), Column Entasis & 32-Flute Progressive Helical Decoration:
+  - Continuation from folio ``0086`` completing the stepped-ordinate entasis construction, prescribing 32-division alternating hollow flutes (*holkelen*) and raised fillets with half-width astragal rods (*steblein*), and applying progressive helical stretching via triangle ``a.b.c`` from circular arc ``e`` (illustrated on folio ``0088`` as Fig. 7).
+- **Figure Inventory**: None (short 9-line prose block at top; lower three-quarters of folio blank).
+- **Typography & 1525 Orthography**:
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``weytestēn`` (Wait: verify ``weytesten`` on scan — clean ``weytesten``!), ``Mill du`` (compositor capital ``M`` for ``W`` in *Will du*), ``zirē``, ``thon``, ``nider gedrucktem``, ``laßein`` (unspaced *laß ein*), ``windenn``, ``gwind``, ``verkurtz``, ``cirkelryß .e.``, ``nachfolget``.

@@ -1,0 +1,33 @@
+{
+  "folio": "0103",
+  "book": "buch_03",
+  "signature": "[I vj]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0103.g1",
+      "file": "0103.g1.png",
+      "svg_file": "",
+      "bbox": [
+        210,
+        990,
+        1040,
+        840
+      ],
+      "bbox_xyxy": [
+        210,
+        990,
+        1250,
+        1830
+      ],
+      "type": "diagram",
+      "label": "Fig. 24",
+      "caption": "Fig. 24 — Square-in-circle chamfering template for the octagonal polyhedral sundial cube (corners k, l, m, n; center c; four 90-degree graduated quadrants 10–90; Zenit d [1], Axis mundi f [2] – g [6], b mitnacht [3], Equinotial i [4] – h [8], Basis [5], mitdag a [7], orizon).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

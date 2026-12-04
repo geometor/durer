@@ -1,0 +1,15 @@
+:folio: 0041
+:signature: D
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0041 (Sig. D)
+====================================================
+
+- **BSB scan**: ``bsb00084858_00041`` (recto, printed signature ``D`` opening quire D; 1800×2806 px).
+- **Book & Section**: Book I (``buch_01``), Mechanical Curves: closing two lines describing the conchoid drafting instrument (*werckzeüg*) from folio ``0040``, followed by full-page woodcut Fig. 39.
+- **Figure Inventory**:
+  - ``0041.g1.png`` (**Fig. 39**, ``diagram``, ``invert_png: false``): Mechanical drafting instrument for drawing Dürer's *Muschellini* (conchoid) — grooved horizontal base bar ``a``–``b`` divided ``1``–``31``, twin vertical guide post erected at ``16`` and divided ``1``–``32``, and ornate spear-tipped sliding rod (*lentzlein*) riding on a small spoked wheel (*redlein*) in the base slot at ``10``; printed numeral ``39`` to the left of the upright.
+- **Typography & 1525 Orthography**:
+  - Printed quire signature ``D`` at bottom right (excluded from graphic crop).
+  - Authentic 1525 forms preserved verbatim: ``lentzlein``, ``spitz``, ``furen``, ``werdenn``, ``nachfolget``, ``aufgeryssen``.

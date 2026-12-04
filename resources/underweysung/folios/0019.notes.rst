@@ -1,0 +1,17 @@
+:folio: 0019
+:signature: B ij
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0019 (Sig. B ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00019`` (recto of ``B ij``, pencil pagination ``8`` at upper right; 1800×2858 px).
+- **Book & Section**: Book I (``buch_01``), Bare Rising Conical Helix (*Hie sichstu den Schnecken bloß*) and Auxiliary Elevation-Graduation Triangle ``a.b.c`` (Fig. 16), completing the presentation introduced on folio ``0017``.
+- **Figure Inventory**:
+  - ``0019.g1.png`` (**Fig. 16**, ``diagram``, ``invert_png: false``): Combined full-page woodcut pairing the clean rising conical helix (numbered ``b``, ``1``–``23``, ``a``) above with the right-angled graduation triangle ``a.b.c`` below (circular arc centered at ``c`` from ``b`` to ``e`` on hypotenuse ``a.c``, divided into 24 equal arcs ``1``–``23`` and projected radially from ``c`` onto vertical leg ``b.a``), with numeral ``16`` centered inside the triangle and both right-margin captions preserved intact.
+- **Mathematical & Terminological Notes**:
+  - Reverses the orientation of Fig. 8 (folio ``0012``) so that intervals expand upward toward apex ``a`` rather than downward, corresponding to the steeper step risers near the top of a spire spiral staircase (*důrn dach*) described on folio ``0017``.
+- **Typography & 1525 Orthography**:
+  - Signature ``B ij`` printed at lower right.
+  - Authentic 1525 forms preserved verbatim: ``sichstu``, ``bloß``, ``dryangel``, ``schneckē``.

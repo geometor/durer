@@ -1,0 +1,7 @@
+:folio: 0004
+:language: de
+:role: blank
+
+.. note:: Archival binding/flyleaf (BSB bsb00084858 scan 0004).
+
+   Blank front flyleaf verso.

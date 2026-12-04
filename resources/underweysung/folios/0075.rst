@@ -1,0 +1,16 @@
+:folio: 0075
+:signature: [F vj]
+:book: buch_02
+:language: de
+
+gel in einander. Darnach setz auf ytliche seyten ein halben dryangel / auß disen sechs dryangelen wirdt ein ablange fierung von gleychē winckelen / die eben so vil inhelt / als das sechs eck. Darnach mach die ablang fierung zů einer rcheten / wie du for bericht bist / dtse wirdt eben so vil inhalten als das sechs eck / wie du das in der folgetenn figur sihest. Also magstu jm auch thůn mit allerley geregulirten figuren / sie haben so vil eck als sie wöllen.
+
+.. picture:: 0075.g1.png
+   :alt: Fig. 33 — Quadrature of regular hexagon a.b.c.d.e.f into a rectangle of six equilateral triangles and an equal-area square
+
+VOn nöten wer zůwisen quadratura circuli / das ist / die vergleychnus eines cirkels / vnnd eines quadrates / also das eins als vil inhielt als dʒ ander / aber soliches ist noch nit von den gelerten demonstrit Mechanice / aber das ist beyleyfig / also das es im werck nit / oder gar ein kleyns felt / mag dise vergleychnůß also gemacht werden. Reyß ein fierung vñ teyl den ortstrich in zehen teyl / vnd vnd reyß darnach ein cirkelriß des Diameter sol achtteyl haben / wie die quadratur zechne hat / wie jch das vnden hab aufgerissen.
+
+.. picture:: 0075.g2.png
+   :alt: Fig. 34 — Approximate quadrature of the circle (Quadratura circuli): 10-part square diagonal vs. 8-part circle diameter
+
+SO man ein dryangel van vngleychen seyten macht / vñ der doch ein rechten winckel hat / was man dann für ein figur auß den selben seytē in sich selbs zeücht / so helt alweg die lengst seyten oder die selb figur die man darauß macht so vil innen als die anderen zwo / des sind zweyerley figur hernach aufgerissen. Erstlich der dryangel .a.b.c. in sich selbs in dryangel zogen / die ander .d.e.f. in sich selbs zů quadraten zogen.

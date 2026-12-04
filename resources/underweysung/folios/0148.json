@@ -1,0 +1,33 @@
+{
+  "folio": "0148",
+  "book": "buch_04",
+  "signature": "[N vj]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0148.g1",
+      "file": "0148.g1.png",
+      "svg_file": "",
+      "bbox": [
+        345,
+        744,
+        852,
+        1057
+      ],
+      "bbox_xyxy": [
+        345,
+        744,
+        1197,
+        1801
+      ],
+      "type": "diagram",
+      "label": "Fig. 45",
+      "caption": "Fig. 45 — Four-part construction for tripling the cube via Sporus's graduated-ruler neusis (three unit cubes a.b.c.d, neusis semicircle f.a.e with f.h.I.k, mean-proportional semicircle a.l.d yielding b.l, and tripled-cube face square l.b), printed numeral 45 at top.",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

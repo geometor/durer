@@ -1,0 +1,17 @@
+:folio: 0054
+:signature: [E v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0054 (Sig. [E v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00054`` (verso of Sig. ``E``, unnumbered; 1800×2772 px).
+- **Book & Section**: Book II (``buch_02``), Classification of Angles (*von den wincklen*): distinction between exterior corner (*eck*) and interior angle (*winckel*), Thales-semicircle construction of a right angle (*rechter winckelhacken*), supplementary acute/obtuse angles (*enger* / *weyter*), vertical angles of intersecting lines (*gleich wincklich* vs. oblique *eng*/*weit*), and opening discussion of curvilinear and horn-like angles (*wie die eber zeen*, continued on folio ``0055``).
+- **Figure Inventory**:
+  - ``0054.g1.png`` (**Fig. 3**, ``diagram``, ``invert_png: false``): Inset right-angle corner at left of paragraph 2, labeled ``3``, interior ``b winckell``, and exterior ``a eck``.
+  - ``0054.g2.png`` (**Fig. 4**, ``diagram``, ``invert_png: false``): Left, Thales-semicircle around intersection ``a`` cutting two oblique crossing lines at ``b``, ``c``, ``d`` to yield right angle ``b.c.d``; right, line ``e.c.d`` with inclined ray ``c.b`` forming supplementary acute and obtuse angles, labeled ``4``.
+  - ``0054.g3.png`` (**Fig. 5**, ``diagram``, ``invert_png: false``): Left, orthogonal cross labeled ``gleich wincklich``; right, oblique cross with opposite vertical angles labeled ``eng`` (top/bottom) and ``weit`` (left/right), headed ``5``.
+- **Typography, Terminology & 1525 Orthography**:
+  - Four woodcut initials: ``A`` (``ABer``), ``M`` (``MAn``), ``M`` (``MAn``), ``D`` (``DIse``).
+  - Compositor spelling quirks preserved verbatim: ``glech`` (missing ``i`` for *gleich*), ``puncktenn``, ``abschneidenn``, ``liniē``, ``gegē``, ``weytter``, ``genūmen`` (macron over ``u``), ``wen`` (single ``n``), ``kegel`` (for *Kugeln*/circles touching externally), ``anrůren``, ``machē``, ``gewinen``, ``eber zeen`` (boar's tusks — mixed/horn angles), page-end hyphenation ``zirckelli-`` (continuing as ``nien`` on ``0055``).

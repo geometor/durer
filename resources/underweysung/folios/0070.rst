@@ -1,0 +1,20 @@
+:folio: 0070
+:signature: [F iij v]
+:book: buch_02
+:language: de
+
+das man etwas geschicktes dareyn teyl vnd mach.
+
+Man mag auch ander vngeregulirte figuren zůsamen setzen / die da vngleych seyten haben / doch mit gůter ordnung darauß begibt sich vil schöns dings.
+
+Es schickt sich zů zeyten / das man die forgemachtenn figuren / als den dryangel / den quadraten ꝛc. in einander verruckt / vnd durch einander lest stechen / wie ich das in den folgeten sechs fiiguren an zů zeygen aufgeryssen hab.
+
+Man mag auch ein figur vmb oder in die ander setzen / das geschicht am geschicktestē / so ein gerades zů einem geraden / vnd ein vngerads zů einem vngeraden kumpt
+
+Item der figuren die am wenigisten eck haben / der kan man am meisten in eim cirkelryß durch einander stechen lassen / dann die vilecketen yrren an einander.
+
+.. picture:: 0070.g1.png
+   :alt: Fig. 27 — Three regular octagonal planar tessellations (with triangles, rotated squares, and upright squares)
+
+.. picture:: 0070.g2.png
+   :alt: Six pairs of interpenetrating rotated regular polygons numbered 3 through 8

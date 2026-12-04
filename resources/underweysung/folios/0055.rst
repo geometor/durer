@@ -1,0 +1,16 @@
+:folio: 0055
+:signature: E ij
+:book: buch_02
+:language: de
+
+nien oder vngleichen gezogen werden / Darnach sind winckel zů machen / auß geraden vnd krumen linien / ein vnd außgebogen sölcher winckel hab ich eins teyls hie vnden aufgeryssen.
+
+.. picture:: 0055.g1.png
+   :alt: Fig. 6 — Ten angles formed from straight and curved (concave and convex) lines
+
+WEyter ist wissenlich das kein ebne mynder dann mit dreyen geraden linien mag vmbzogen werden / Dañ aufs wenigst schlyssen drey ein dreyecket figur / die dryangel aber von geradē linien sind dreyerley art / der erst ist von dreyen gleichen seyten / der hat drey gleicher eck oder winckel / der ander ist vonn zweyenn gleichenn / vnnd vonn einer vngleichenn seitenn / hat zween gleich vnd ein vngleichen winckel / Der dryt dryangel / hat drey vngleich seyten / vñ drey vngleich winckel / Sölch dreyerley dryangel / mügen auch mit krumen linien gezogen werden / außwartz oder einwartz gebogen / oder durch schlangen linien / Es mügen auch figur gemacht werdē / da kein scharpf eck an ist / sonder alle ding gend můglet dariñ / solch figur mügen auch mit zirckellinien oder schlangen weiß gezogen werden / wie ich das vnden hab aufgeryssen.
+
+.. picture:: 0055.g2.png
+   :alt: Fig. 7 — Twelve triangles in four rows: straight-sided, concave-curved, convex-curved, and serpentine-sided equilateral, isosceles, and scalene triangles
+
+WEyter ist zů mercken so vier linien / die alle ein leng haben / zů rechtenn wincklen / an einander gesetzt werdē / so machen sie ein rechte fierung die sey.a. Darnach sind ander gefiert figuren / aber nit gleich seytig / nemlich ist eine die hat vier recht winckel / vnd die zwů seyten gegen einander vber / sind lenger dañ die andern zwů / dise fierung sey.b. Die dryt fierung hat

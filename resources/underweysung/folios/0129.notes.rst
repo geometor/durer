@@ -1,0 +1,17 @@
+:folio: 0129
+:signature: [L vj v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0129 (Sig. [L vj v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00129`` (verso of unsigned leaf ``[L vj]``; 1800×2867 px).
+- **Book & Section**: Book III (``buch_03``), opening of the **Gothic Textura Minuscules** (*Die alten textur*) section. Dürer deliberately begins with the modular unit square stem ``.i.`` (three stacked upright squares with rotated lozenge terminals) rather than ``.a.``, deriving ``.i., .n., .m., .r.`` (two forms), ``.u., .v., .w., .b., .q., .x., .c.``, and the beginning of ``.e.`` (continuing onto folio ``0130``).
+- **Figure Inventory**:
+  - None (full text page, 49 lines of Fraktur prose opening with a 4-line ornate woodcut decorative initial ``D``).
+- **Typography & 1525 Orthography**:
+  - Ornate calligraphic woodcut initial ``D`` followed by capital ``I`` (``DIe alten textur``).
+  - Authentic 1525 forms preserved verbatim: ``alpfabet``, ``pustaben``, ``fierung`` / ``firung``, ``peden`` / ``pede`` / ``ped``, ``preyt`` / ``breyt``, ``follent`` (*vollends*), ``schlemer`` (*schmäler*), ``mönlein`` (*Möndlein*, crescent tittle over ``i``), ``herdan``, ``hindenrū`` (*hintenrum*), ``forē``, ``fierūg``, ``gezogē``, ``halbē``, ``vnderē``, ``fornē``, ``vñ``, ``dz``, ``deß``, ``vnnd``.
+  - Compositor spacing/hyphenation preserved: ``vn den`` (para 8, spaced inside *vnden*); line 38 breaks ``an= / der`` before ``forderen ort fierung`` (joined as ``an der``).
+  - Note on ``.x.`` (para 12): Gothic Fraktur lowercase ``x`` resembles ``r`` with a descending left foot; confirmed as ``.x.`` both visually and by the construction of a broad crossbar (*preyten zwerchstrich durch den aufrechten zug*).

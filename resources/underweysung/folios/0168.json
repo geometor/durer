@@ -1,0 +1,33 @@
+{
+  "folio": "0168",
+  "book": "buch_04",
+  "signature": "Q iij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0168.g1",
+      "file": "0168.g1.png",
+      "svg_file": "",
+      "bbox": [
+        78,
+        479,
+        1567,
+        1159
+      ],
+      "bbox_xyxy": [
+        78,
+        479,
+        1645,
+        1638
+      ],
+      "type": "plate",
+      "label": "Plate — Two Draftsmen Drawing a Lute (1525 AD)",
+      "caption": "Monumental woodcut signed 1525 AD — Two Draftsmen Drawing a Lute using Dürer's three-thread perspective machine with weighted wall-pulley eye-point and hinged plotting door.",
+      "white_point": 255,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

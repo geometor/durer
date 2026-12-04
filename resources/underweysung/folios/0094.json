@@ -1,0 +1,33 @@
+{
+  "folio": "0094",
+  "book": "buch_03",
+  "signature": "[I v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0094.g1",
+      "file": "0094.g1.png",
+      "svg_file": "",
+      "bbox": [
+        645,
+        240,
+        770,
+        1980
+      ],
+      "bbox_xyxy": [
+        645,
+        240,
+        1415,
+        2220
+      ],
+      "type": "plate",
+      "label": "Fig. 16",
+      "caption": "Fig. 16 — Peasants' War Monument (Bauernkriegsdenkmal) upper column woodcut: 7-foot square base, locked oat chest dated ANNO DOMINI 1525, upturned cauldron, cheese bowl and platter, butter churn, milk jug, bound wheat sheaf with peasant tools, chicken coop, upturned lard pot, and mourning peasant pierced in the back by a sword, with vertical foot-height scales along the left margin.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

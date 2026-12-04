@@ -1,0 +1,33 @@
+{
+  "folio": "0010",
+  "book": "buch_01",
+  "signature": "[A iij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0010.g1",
+      "file": "0010.g1.png",
+      "svg_file": "",
+      "bbox": [
+        650,
+        1265,
+        766,
+        501
+      ],
+      "bbox_xyxy": [
+        650,
+        1265,
+        1416,
+        1766
+      ],
+      "type": "diagram",
+      "label": "Fig. 6",
+      "caption": "Fig. 6 — Compass-constructed semicircle spiral (Schnecken lini) on vertical axis a–b with centers d, f, midpoint of d–f, lateral markers g and h, horizontal tangents, and vertical scale 1–4.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

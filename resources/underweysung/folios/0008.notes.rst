@@ -1,0 +1,19 @@
+:folio: 0008
+:signature: [A ij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0008 (Sig. [A ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00008`` (verso of ``A ij``, unnumbered; 1800×2756 px).
+- **Book & Section**: Book I (``buch_01``), Properties of Lines, Parallels (*Barlini*), Plumb Lines (*wagrecht Linien*, Fig. 3), and Introduction to Planes/Surfaces (*Planū* / *ebne*).
+- **Figure Inventory**:
+  - ``0008.g1.png`` (**Fig. 3**, ``diagram``, ``invert_png: false``): Four woodcut diagrams set side-by-side — a pair of vertical straight parallel lines, a pair of concentric C-shaped circular arcs with center dot, a pair of parallel S-shaped serpentine curves (with numeral ``3`` below left), and a circle representing the Earth with center dot labeled ``a`` and two vertical plumb lines converging to ``a``. Printed headers ``Gerad bar Linien /``, ``Zirkelkrum bar Linien /``, ``Schlangenkrum bar Linien /``, ``wagrecht Linien`` appear immediately above.
+- **Mathematical & Terminological Notes**:
+  - Introduces the German vernacular term *parr Lini* / *Barlini* for Latin *Paralell lini* (parallel lines), generalizing parallelism to concentric circular arcs and equidistant serpentine curves.
+  - Notes the physical-geometrical distinction that two plumb lines (*Perpendicular* / *zwů bleyschnür*) are not strictly parallel because they converge at the center of the Earth (*mittel punckten des erdrichs*), though the convergence angle is imperceptible (*vnmerckenlich*) at human scale.
+  - Opens the section on surfaces (*Planū* / *ebne*), transitioning onto folio ``0009``.
+- **Typography & 1525 Orthography**:
+  - Two large calligraphic woodcut initials: ``E`` (``ES ist zů merckenn``) and ``W`` (``WO man nun``).
+  - Authentic 1525 forms preserved verbatim: ``merckenn``, ``můgen``, ``möcht``, ``hynauß``, ``alß``, ``zirkellini``, ``vñ``, ``kombt``, ``vmlauff``, ``genūmen``, ``vnentlich``, ``zůuerendern``, ``Tyff``, ``wißlich``, ``andrer``, ``künnen``, ``Paralell``, ``parr Lini``, ``zych``, ``zwů``, ``bleyschnür``, ``Dañ``, ``thůnt``, ``Eintweder``, ``stettig weytter``, ``vnmerckenlich``, ``selbē``, ``Planū``, ``darinn``, ``wöll wir``, ``handlen``, ``eynteyls``.

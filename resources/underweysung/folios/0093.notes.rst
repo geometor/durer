@@ -1,0 +1,16 @@
+:folio: 0093
+:signature: I
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0093 (Sig. I)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00093`` (recto of gathering ``I`` leaf 1, printed signature ``I`` at lower right; 1800×2818 px).
+- **Book & Section**: Book III (``buch_03``), Peasants' War Monument (*Säule über die aufrührischen Bauern*, calligraphic woodcut initial ``W``) and Drunkard's Tomb Monument (*Trunkenboldsgrab*, second paragraph), followed by the woodcut base of the Peasants' War Monument (Fig. 16, base).
+- **Collation Gap Confirmed**: Leaf ``[H vj]`` (final leaf of gathering ``H``, containing the continuation of the Battlefield Victory Monument and Fig. 15; flagged by pencil ``fol. sequ. deest`` on ``0092``) is absent from the BSB exemplar; folio ``0093`` opens gathering ``I`` directly.
+- **Figure Inventory**:
+  - ``0093.g1.png`` (**Fig. 16 (base)**, ``plate``, ``invert_png: true``, ``publish_png: true``): Pictorial Renaissance woodcut numbered ``.16.`` at upper left (with faint later pencil ``15`` above the center) depicting the monumental two-tiered plinth (``20`` and ``10`` feet) surrounded by bound oxen/cows, sheep, and pigs, and crowned with corner baskets of produce.
+- **Archival & Copy-Specific Details**:
+  - Signature ``I`` is printed immediately beneath the lower-right edge of the plinth woodcut.
+  - Text uses authentic 1525 Nuremberg dialect and abbreviations (``d’ deck``, ``einand’``, ``daruṁ``/``darum̄``, ``dʒ``).

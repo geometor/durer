@@ -1,0 +1,14 @@
+:folio: 0077
+:signature: G
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0077 (Sig. G)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00077`` (recto of first leaf of gathering ``G``; 1800×2835 px).
+- **Book & Section**: **Opening of Book III** (``buch_03``) — *Das dryt bůchlein / von den Corperlichen dingen.* Introduction to solid bodies extruded vertically from planar polygonal and circular ground plans (*seülen* — cylinders, prisms, and helically twisted columns, illustrated as Fig. 1 on folio ``0078``).
+- **Figure Inventory**: None (text-only book-opening folio; printed signature ``G`` beneath text block).
+- **Typography & 1525 Orthography**:
+  - Large display Fraktur title in two centered lines, followed by a large calligraphic woodcut initial ``S`` + display capital ``O`` and one display-size opening line (``O nůn hie foren ein wenig von den ebnen figuren an=``).
+  - Authentic 1525 forms preserved verbatim: ``dryt bůchlein``, ``Corperlichen dingē``, ``fürbas``, ``gemellt``, ``werdenn``, ``funf`` (without umlaut alongside ``fünf`` one line above), ``ecketten``, ``vñ``, ``dañ``, ``hůbsch``, ``grůnd``, ``machenn``.

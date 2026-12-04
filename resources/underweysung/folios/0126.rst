@@ -1,0 +1,7 @@
+:folio: 0126
+:signature: [L v]
+:book: buch_03
+:language: de
+
+.. picture:: 0126.g1.png
+   :alt: Roman Antiqua Specimen Plate M–P — full-page woodcut gallery of capitals M, N, O, and P with geometric square constructions and finished solid letter variants

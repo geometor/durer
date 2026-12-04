@@ -1,0 +1,11 @@
+:folio: 0001
+:language: de
+
+Philological Audit — Folio 0001 (Front Cover)
+=============================================
+
+- **BSB Scan**: ``0001`` (``bsb00084858_00001``), dimensions ``1800 x 2530 px``.
+- **Signature**: None (external binding).
+- **Book / Section**: Front binding cover (``role: cover``, ``skip: true``).
+- **Figures**: None.
+- **Physical details**: Later marbled-paper half-cloth binding board of Bayerische Staatsbibliothek München exemplar ``Rar. 610``; partial white paper shelfmark label visible on upper spine (showing trailing ``0``).

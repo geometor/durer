@@ -1,0 +1,7 @@
+:folio: 0144
+:signature: N iiij
+:book: buch_04
+:language: de
+
+.. picture:: 0144.g1.png
+   :alt: Fig. 41 — Full-page fold-out planar net of the Archimedean truncated cuboctahedron (great rhombicuboctahedron) [4.6.8] composed of six regular octagons, eight regular hexagons, and twelve squares

@@ -1,0 +1,7 @@
+:folio: 0088
+:signature: [G vj v]
+:book: buch_03
+:language: de
+
+.. picture:: 0088.g1.png
+   :alt: Fig. 7 — Entasis column shaft subdivision, progressively fluted double-helical entasis column, proportional arc-and-triangle a.b.c (1–15), and two 32-part fluted cross-sections

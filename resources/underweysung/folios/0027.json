@@ -1,0 +1,33 @@
+{
+  "folio": "0027",
+  "book": "buch_01",
+  "signature": "[B vj]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0027.g1",
+      "file": "0027.g1.png",
+      "svg_file": "",
+      "bbox": [
+        450,
+        730,
+        555,
+        700
+      ],
+      "bbox_xyxy": [
+        450,
+        730,
+        1005,
+        1430
+      ],
+      "type": "diagram",
+      "label": "Fig. 24",
+      "caption": "Fig. 24 — Circumcircle passing through three points a, b, c constructed by intersecting the perpendicular bisectors of a–b and b–c at center d.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

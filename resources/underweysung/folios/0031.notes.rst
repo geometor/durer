@@ -1,0 +1,18 @@
+:folio: 0031
+:signature: C ij
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0031 (Sig. C ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00031`` (recto of ``C ij``, pencil pagination ``14`` at upper right; 1800×2858 px).
+- **Book & Section**: Book I (``buch_01``), Obtuse Ruler-Graduation Triangle (Fig. 29), Stepped Progressively Shortened Curve (Fig. 30), and Introduction of the Third Variation (shortening vertical axis ``a.b`` by one quarter and re-graduating it via Fig. 8, continuing onto folio ``0032``).
+- **Figure Inventory**:
+  - ``0031.g1.png`` (**Fig. 29**, ``diagram``, ``invert_png: false``): Obtuse graduation triangle ``a.b.c`` leaning ``a–b`` away from ``c``, projecting 17 equal circular-arc divisions from ``c`` onto ``a–b`` (``1``–``16``) and transferring them onto parallel straightedge ``e–f`` below ``a–b``; numeral ``29`` above.
+  - ``0031.g2.png`` (**Fig. 30**, ``diagram``, ``invert_png: false``): Rising curve diagram at right showing the new steeper inner curve created by trimming one graduated division off ruler ``e–f`` at each successive step from ``1`` to ``17``, with baseline ``c, 1..4, b, 6..9, d``, horizontal graduated ruler ``e–f`` (``17..1``) underneath, and numeral ``30`` at upper left.
+- **Mathematical & Terminological Notes**:
+  - Demonstrates systematic parametric deformation (*mancherley weiß zůuerkern*) of a stepped curve by applying non-uniform projective graduation first to the moving ruler ``e.f`` (Figs. 29–30) and then to the vertical spine ``a.b`` itself (Paragraph 3, continuing onto folio ``0032``).
+- **Typography & 1525 Orthography**:
+  - Signature ``C ij`` at lower right. Two calligraphic woodcut initials: ``W`` (``WEr dise andre``) and ``Z`` (``ZVvor soltu``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``vñ``, ``anfecht``, ``kumbt das .a. aufs b.`` (1525 slip for ``aufs e.``), ``negst folgetten``, ``aufgeryssen``, ``dañ``, ``gestigen``, ``wordne``, ``sichstn`` (turned ``u`` for *sichstu*), ``gewindt``, ``ZVvor soltu``, ``zůuerkern``, ``zwischē``, ``vndē``, ``myndern``, ``teyllung`` (double ``l`` across line break ``teyl`` / ``lung``), ``forgedachten``, ``achtē``, ``fürgenomenn``, ``vorigē``.

@@ -1,0 +1,7 @@
+:folio: 0001
+:language: de
+:role: cover
+
+.. note:: Archival binding/flyleaf (BSB bsb00084858 scan 0001).
+
+   Front marbled-paper board cover with cloth spine and edge of shelfmark label at top left.

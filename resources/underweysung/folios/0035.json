@@ -1,0 +1,33 @@
+{
+  "folio": "0035",
+  "book": "buch_01",
+  "signature": "C iiij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0035.g1",
+      "file": "0035.g1.png",
+      "svg_file": "",
+      "bbox": [
+        305,
+        462,
+        1070,
+        1406
+      ],
+      "bbox_xyxy": [
+        305,
+        462,
+        1375,
+        1868
+      ],
+      "type": "diagram",
+      "label": "Fig. 34",
+      "caption": "Fig. 34 — Conic section construction of the ellipse (Die lini elipsis) from cone a.b.c.d.e (kegell), oblique section f.g (der schnit der elipsis) divided into 12 parts, and circular plan (der grund zum kegell).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

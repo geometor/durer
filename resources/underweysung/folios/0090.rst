@@ -1,0 +1,7 @@
+:folio: 0090
+:signature: [H ij v]
+:book: buch_03
+:language: de
+
+.. picture:: 0090.g1.png
+   :alt: Fig. 9 — Graduated 60-tier column elevation a–b with angular sighting quadrant f–g–h (10–60) and 60-division spiral plan

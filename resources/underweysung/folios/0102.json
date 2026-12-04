@@ -1,0 +1,33 @@
+{
+  "folio": "0102",
+  "book": "buch_03",
+  "signature": "[I v v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0102.g1",
+      "file": "0102.g1.png",
+      "svg_file": "",
+      "bbox": [
+        385,
+        700,
+        1295,
+        865
+      ],
+      "bbox_xyxy": [
+        385,
+        700,
+        1680,
+        1565
+      ],
+      "type": "diagram",
+      "label": "Fig. 23",
+      "caption": "Fig. 23 — Unified gnomonic projection uniting the vertical wall dial (center v, Das gehört an die aufrecht mauer), central equinoctial strip (m, p–q, g–h, r–s, Gegen dem vntergāg / Gegen dem aufgang), and horizontal dial (center x, Das gehört auf den orizon oder ebne) along axis l–k.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

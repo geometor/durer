@@ -1,0 +1,57 @@
+{
+  "folio": "0085",
+  "book": "buch_03",
+  "signature": "[G v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0085.g1",
+      "file": "0085.g1.png",
+      "svg_file": "",
+      "bbox": [
+        75,
+        275,
+        353,
+        2255
+      ],
+      "bbox_xyxy": [
+        75,
+        275,
+        428,
+        2530
+      ],
+      "type": "diagram",
+      "label": "Fig. 5",
+      "caption": "Fig. 5 — Elevation of tapered column shaft with 14-tier double-helical grid projection above its 16-division circular ground plan (numbered 1–9 across front, 1–16 around circumference).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0085.g2",
+      "file": "0085.g2.png",
+      "svg_file": "",
+      "bbox": [
+        426,
+        1236,
+        569,
+        689
+      ],
+      "bbox_xyxy": [
+        426,
+        1236,
+        995,
+        1925
+      ],
+      "type": "diagram",
+      "label": "Fig. 6 (Molding Primitives)",
+      "caption": "Proportional scaling triangle a.b.d.e.c for fascia widths alongside the six fundamental joinery/turning molding primitives: Ein fasen, Holkeln, Wellen, Eck, Winkell, and Schlangenlini.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+:folio: 0124
+:signature: L iiij
+:book: buch_03
+:language: de
+
+In diser schrift macht man die versal in gleycher maß vnd gestalt / aber eyns dritteyls grosser dañ die gemeyn zeyl der schryft.
+
+.. picture:: 0124.g1.png
+   :alt: Roman Antiqua Specimen Plate A–D — full-page woodcut gallery of capitals A, B, C, and D, each showing one square geometric construction followed by three finished solid letter variants
+
+L iiij

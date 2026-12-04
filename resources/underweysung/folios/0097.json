@@ -1,0 +1,33 @@
+{
+  "folio": "0097",
+  "book": "buch_03",
+  "signature": "I iij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0097.g1",
+      "file": "0097.g1.png",
+      "svg_file": "",
+      "bbox": [
+        310,
+        260,
+        800,
+        1985
+      ],
+      "bbox_xyxy": [
+        310,
+        260,
+        1110,
+        2245
+      ],
+      "type": "plate",
+      "label": "Fig. 18",
+      "caption": "Fig. 18 — Round Market Tower (fester runder thuren) architectural woodcut elevation: 18-step circular base (10 ft) with small halberdier figure for human scale, tapered cylindrical masonry shaft (200 ft), projecting parapet gallery (8 ft), vaulted masonry roof spire (50 ft), open columned belfry (10 ft), pointed cupola (10 ft), and finial weathervane (10 ft), with full vertical foot-scale bar at right.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

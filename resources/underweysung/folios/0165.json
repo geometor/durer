@@ -1,0 +1,33 @@
+{
+  "folio": "0165",
+  "book": "buch_04",
+  "signature": "[Q v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0165.g1",
+      "file": "0165.g1.png",
+      "svg_file": "",
+      "bbox": [
+        420,
+        277,
+        1250,
+        835
+      ],
+      "bbox_xyxy": [
+        420,
+        277,
+        1670,
+        1112
+      ],
+      "type": "diagram",
+      "label": "Fig. 62",
+      "caption": "Fig. 62 — Finished shaded perspective view of the illuminated cube resting on its square slab beneath a radiant sun at upper right.",
+      "white_point": 255,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

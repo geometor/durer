@@ -1,0 +1,18 @@
+:folio: 0064
+:signature: [E vj v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0064 (Sig. [E vj v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00064`` (verso of unsigned leaf ``[E vj]``, final page of gathering ``E``; 1800×2849 px).
+- **Book & Section**: Book II (``buch_02``), Compass Rosettes & Start of Planar Polygon Tilings: four unnumbered star/rosette diagrams completing the constructions described on folios ``0062``–``0063``, followed by the opening of Dürer's celebrated section on planar polygon tilings (*etlich ecket figuren zůsamen versetzenn / wie man sie in eim estrich ein bringen mag*), beginning with regular and shifted/staggered equilateral-triangle tilings (illustrated on folio ``0065``).
+- **Figure Inventory**:
+  - ``0064.g1.png`` (**Fig. 21c**, ``diagram``, ``invert_png: false``): Fixed-compass 6-pointed star rosette inside circle ``a`` with perimeter points ``b``, ``c``, ``d``, ``e``, ``f``, ``g`` (implementing ``0062`` paragraph 4).
+  - ``0064.g2.png`` (**Fig. 21d**, ``diagram``, ``invert_png: false``): Eight-fold Gothic rosette with double-ribbed pointed petals around ``a``, labeled ``b``–``z``, ``a1``, ``a2`` around perimeter (implementing ``0062`` paragraph 5 + ``0063`` lines 1–3).
+  - ``0064.g3.png`` (**Fig. 21e**, ``diagram``, ``invert_png: false``): Five-pointed circular-arc star inside regular pentagon ``1``–``5`` (implementing ``0063`` lines 3–7).
+  - ``0064.g4.png`` (**Fig. 21f**, ``diagram``, ``invert_png: false``): Seven-pointed circular-arc star inside regular heptagon ``1``–``7`` (implementing ``0063`` lines 3–7).
+- **Typography & 1525 Orthography**:
+  - Woodcut initial ``N`` followed by capital ``V`` (``NVn``).
+  - Authentic 1525 forms and quirks preserved verbatim: ``versetzenn``, ``eim estrich``, ``forn``, ``aufreyssen``, ``andre``, ``Centrū.a.``, ``wider in solichē dryangel`` (``in`` for *ein*), ``zůsamenn``, ``stelen``, ``ferzuckt werdē``, ``kum``, ``Weñ``, ``würt``, ``daran hencken``.

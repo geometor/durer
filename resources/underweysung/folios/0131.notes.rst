@@ -1,0 +1,17 @@
+:folio: 0131
+:signature: [M v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0131 (Sig. [M v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00131`` (verso of leaf ``M``, unsigned; 1800×2867 px).
+- **Book & Section**: Book III (``buch_03``), conclusion of the **Gothic Textura Minuscules** prose treatise: completes ``.g.`` (continued from folio ``0130``), constructs ``.y.`` and short/round ``.s.`` (*Das kurtz .s.*), and closes with Dürer's transition from the older rigid Textura (*die alte meynung*) to the newer, freer Textura style (*aber yetz macht man die textur freyer*) with 3½ stacked squares (*vierthalbe*), split/flourished terminals (*züglein*, *spaldet sie*), and small initial capitals (*verschal*) one-third taller than the short minuscules.
+- **Figure Inventory**:
+  - None (24 lines of Fraktur prose occupying the upper half of the leaf; lower half blank).
+- **Important Archival Collation Note (Missing Leaf ``M ij`` in BSB Exemplar)**:
+  - In a complete 1525 copy, leaf ``M ij`` (recto and verso) immediately follows ``[M v]`` and carries the two woodcut plates of the old-style Gothic Textura minuscules (outline with construction lines *weyß mit den linien* and solid black *schwartz in rechter ordnung*). In ``bsb00084858``, leaf ``M ij`` is **wanting**: the next scan (folio ``0132``) jumps directly to signed leaf ``M iij``, bearing the newer/freer Textura alphabet & Versalien plate and Book III colophon.
+- **Typography & 1525 Orthography**:
+  - Authentic 1525 forms preserved verbatim: ``biß zu ent``, ``oben den hinderen`` (for *ober/über den hinderen*), ``dafon``, ``follent`` / ``folent``, ``hinfür``, ``hinderē``, ``vndē``, ``gezogē``, ``Diameterē``, ``gegē``, ``fierūg``, ``peleyben``, ``pede`` / ``bede`` / ``peyd``, ``preyt`` / ``preit``, ``nůn``, ``yetz``, ``verruckt`` (vs. ``verzuckt`` on folios ``0129``–``0130``), ``gepugt``, ``züglein``, ``spaldet``, ``vierthalbe``, ``verschal`` (*Versalien*), ``zeylen``, ``wörter``, ``darzů``.
+  - Line 11 sets ``den preyten`` with almost no intervening word space (``denpreyten``).

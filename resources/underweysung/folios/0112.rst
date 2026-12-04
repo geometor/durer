@@ -1,0 +1,14 @@
+:folio: 0112
+:signature: K iiij
+:book: buch_03
+:language: de
+
+DAs .e. schreyb also in sein fierung / reyß ein zwerch lini .e. f. mitten durch .a. b. c. d. Darnach zeuch des bustaben ersten breyten aufrechten strich / foren zů gleycher weyß wie im .d. beschriben. Darnach zeuch des bustaben obersten dünnen zwerch strich vnder der lini .a. b. das sein ent sechs zehenteyl minder eins dryteyls / von einē zehē teyl erreich / vñ die außschweyffung dises strichs mach vndersich am ende eyn zehen teyl von .a. b. breyt / vnd des cirkelriß Diameter damit die auß nemung geschicht / mach eyn zehen teyl breyt von .a. b. Darnach mach den mitleren dünnen zwerch zug mittē auf der lini .e. f. dz er ein zehenteyl von der leng .a. b. kürtzer sey dañ der ober zug / vñ mach in am ende zwey mal so breyt als den oberen / vñ schweyf in oben vñ vnden auß mit einem cirkelriß des Diameter hab eyn sechs teyl von .e. f. aber den vndersten dünnen zwerch strich ob der lini .c. d. mach das er fürdret mit seinem vndersten eck den obersten zwerchzug eyn zehenteyl von der leng .c. d. vnd den spitz schweyf noch weyter hinauß zwen dritteyl von eynem zehēteyl / vñ zeuch in vbersich eyn sechsteyl von der leng .c. d. vnd schweyf in mit einem cirkel auß / des halben Diameter eyn sechsteyl von .c. d. hab. Jtem den vndersten winckel im bustaben höle auß mit einem cirkelryß von der gros / damit der mitler zwerch strich auß geschweyfft ist / die anderen winckel laß scharpf beleyben. Wie das hernach ist aufgerissen.
+
+.. picture:: 0112.g1.png
+   :alt: Roman Antiqua capital E — geometric construction in square a–b–c–d alongside finished solid specimen
+
+JTem das .f. mach zů gleycher weyß wie das .e. allein den vndersten zwerch strich laß aussen vnd schweyf den bustaben vnden auf einer seyten auß / wie vor auf der anderen. Wie ich das hernach hab aufgerissen.
+
+.. picture:: 0112.g2.png
+   :alt: Roman Antiqua capital F — geometric construction derived from E alongside finished solid specimen

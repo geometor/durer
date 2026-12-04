@@ -1,0 +1,17 @@
+:folio: 0158
+:signature: P
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0158 (Sig. P)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00158`` (printed signature ``P`` at foot; recto of first leaf of quire ``P``; 1800×2837 px).
+- **Book & Section**: Book IV (``buch_04``), Optics and Theory of Perspective: opening of the perspective treatise (*ein abgestolen gemel*), enumerating the three conditions of vision (eye point, object, light), rectilinear rays, optimal viewing distance (illustrated in right margin by **Fig. 53**), and the transparent picture-plane intersection (*durchsichtige abschneydung* / Alberti's *velum* or *intersegazione*) whose distance from eye ``a`` determines the scale of the projected image (continued onto folio ``0159`` with **Fig. 54**).
+- **Figure Inventory**:
+  - ``0158.g1.png`` (**Fig. 53**, ``diagram``, ``invert_png: false``): Tall marginal vertical diagram showing visual rays from eye ``a`` (at bottom) through close segment ``b c``, intermediate segment ``d e``, and distant segment ``f g`` (at top, under printed numeral ``53``).
+- **Crop Verification**:
+  - Existing crop ``0158.g1.png`` verified at ``bbox: [1212, 335, 187, 1958]`` (``bbox_xyxy: [1212, 335, 1399, 2293]``, exact 0.00 pixel diff against parent scan); cleanly separates the marginal diagram and labels ``f 53 g``, ``d e``, ``b c a`` from the left text column without clipping or prose leakage.
+- **Typography & 1525 Orthography**:
+  - Woodcut initial ``S`` (3 lines high) followed by capital ``O`` (``SO du nůn``); printed signature ``P`` below line 42.
+  - Authentic 1525 forms preserved verbatim: ``gefiertē``, ``abgestolen gemel`` (*perspective painting*), ``dʒ``, ``werdē``, ``seitē``, ``dryt``, ``sehenn``, ``můsen``, ``gsichtz`` / ``gsicht`` (syncopated *gesicht*), ``verlorē``, ``dañ wañ``, ``schlahen``, ``sehē``, ``genn``, ``finst``, ``zimlichenn``, ``ferr`` / ``merr`` (with r-rotunda), ``zůsamē``, ``erkennē``, ``Darum̄``, ``lantschafften``, ``gesehē``, ``darfon``, ``abschneydent``, ``solichē``, ``ortten``, ``zweyenn gabletten``, ``abgeschniten``.

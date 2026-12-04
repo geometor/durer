@@ -1,0 +1,57 @@
+{
+  "folio": "0104",
+  "book": "buch_03",
+  "signature": "[I vj v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0104.g1",
+      "file": "0104.g1.png",
+      "svg_file": "",
+      "bbox": [
+        500,
+        275,
+        1055,
+        965
+      ],
+      "bbox_xyxy": [
+        500,
+        275,
+        1555,
+        1240
+      ],
+      "type": "diagram",
+      "label": "Fig. 25 (orthographic elevation)",
+      "caption": "Fig. 25 (upper) — Orthographic side elevation of the chamfered octagonal-prism sundial block showing Zenit, Mitdag lini, Mitdag, Mitnacht, Axt der welt, Dag vnd nacht teiler, and basis.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0104.g2",
+      "file": "0104.g2.png",
+      "svg_file": "",
+      "bbox": [
+        365,
+        1275,
+        1340,
+        1015
+      ],
+      "bbox_xyxy": [
+        365,
+        1275,
+        1705,
+        2290
+      ],
+      "type": "diagram",
+      "label": "Fig. 25",
+      "caption": "Fig. 25 — Three-dimensional perspective view of the polyhedral octagonal sundial block resting on a shaded ground plane with gnomons mounted on every face (Auf dem plano / zenit, Gegen dem polo artico, gegen Mitnacht aufrecht, Gegen dem equinocial vnter der erden, Occidental auf der andern seiten, Gegen dem polo antartico vnter der erden, Oriental, Mitdag aufgericht, Gegen dem Equinocial, Axis mundi, equinocial, basis).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

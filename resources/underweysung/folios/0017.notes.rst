@@ -1,0 +1,18 @@
+:folio: 0017
+:signature: B
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0017 (Sig. B)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00017`` (recto of signature ``B``, pencil pagination ``7`` at upper right; 1800×2870 px).
+- **Book & Section**: Book I (``buch_01``), Multi-Turn Spiral Indexing and Orthographic Plan-and-Elevation Projection (*grundt* → *auffgezogen*) of the Rising Conical Helix (*schnecken styeg in ein důrn dach*), introducing the diagrams printed on folios ``0018``–``0019``.
+- **Figure Inventory**:
+  - None (text-only folio; ``graphics: []``).
+- **Mathematical & Terminological Notes**:
+  - First explains periodic re-numbering (1..12 repeated per coil) to prevent indexing errors on multi-turn spirals.
+  - Then introduces a landmark method of Renaissance descriptive geometry: projecting a planar ground plan (*nyder getrügter grundt*) upward along vertical projectors (*auffrechte linien*) to intersect horizontal elevation projectors (*zwerg linien*) from a non-uniformly graduated vertical axis ``a.b`` (using triangle ``a.b.c`` and arc ``a.e``), producing a rising 3D conical helix suitable for a spire spiral staircase (*schnecken styeg in ein důrn dach*) whose steps shorten in width and increase in riser height toward the apex, as well as a polygonal/faceted version (*ecket*) connecting every second point (``b → 2 → 4 → 6 → ... → a``).
+- **Typography & 1525 Orthography**:
+  - Opening of gathering ``B`` (signature ``B`` printed at lower center). Large calligraphic woodcut initial ``E`` (``ES ist zů mercken``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``welchē``, ``werdē``, ``dañ yhe``, ``genewer``, ``mustu``, ``zwyfach tryfach``, ``zaln``, ``vngleychē``, ``darī`` (*darin*), ``stymmen``, ``gezogē``, ``nachuolget``, ``gebäw``, ``schneckē``, ``drist`` (*trittst*), ``fon``, ``bustaben`` (compositor slip for *buchstaben*), ``zwerg lini``, ``anfecht`` (*anfängt*), ``nyder getrügten`` (*niedergedrückten*), ``puncktenn``, ``schnecken styeg``, ``důrn dach``, ``rösch``, ``dingē``, ``dryangel``, ``auffgeryssenn``, ``obgemeltenn``, ``ecket``, ``zwisschen``.

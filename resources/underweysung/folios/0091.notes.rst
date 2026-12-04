@@ -1,0 +1,17 @@
+:folio: 0091
+:signature: [H v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0091 (Sig. [H v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00091`` (recto of unsigned leaf ``[H v]``, 1800×2869 px).
+- **Book & Section**: Book III (``buch_03``), Column Pedestal (*possament*) ornamentation (concluding stepped pedestal text, Fig. 13, and beginning of molded-base pedestal alternative with calligraphic woodcut initial ``S``).
+- **Collation Note**: Follows directly after the two-leaf gap (`H iij`, `H iiij` missing in the BSB copy; flagged on ``0090``); faint later pencil ``H 5`` (or ``H v``) in lower-right margin.
+- **Figure Inventory**:
+  - ``0091.g1.png`` (**Fig. 13**, ``diagram``, ``invert_png: false``): Architectural elevation of a stepped square pedestal numbered ``13`` at left, resting on a wide rectangular plinth (height scale ``4``), four graduated steps (scale ``4``), die with recessed panel frame (scale ``2`` + ``1``), and molded cornice (top detail ratios ``8``, ``1``, ``2``, ``1``, ``2``, ``4``).
+- **Archival & Copy-Specific Details**:
+  - Dark ink blotch in the blank upper-right margin beside the cornice of Fig. 13.
+  - Line 2 of lower paragraph shows a minor printing pull/void on the ``i`` of ``aufger[i]ssen``.
+  - Calligraphic woodcut initial ``S`` opens the lower paragraph (``SO du aber wild ...``).

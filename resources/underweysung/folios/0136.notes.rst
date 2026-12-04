@@ -1,0 +1,17 @@
+:folio: 0136
+:signature: [M vj]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0136 (Sig. [M vj])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00136`` (recto of unsigned leaf ``[M vj]``, sixth and final leaf of gathering ``M``; 1800×2837 px).
+- **Book & Section**: Book IV (``buch_04``), full-width woodcut diagram **Fig. 34** presenting the unfolded **16-gore Sphere** (*Kugel* / globe gores net) following the five Platonic solids (*corpora regularia*). No letterpress prose appears on this recto.
+- **Archival Collation Note**:
+  - Follows folio ``0135`` (``[M iiij v]``) directly in ``bsb00084858`` because leaf ``[M v]`` (bearing **Fig. 32** Cube and **Fig. 33** Dodecahedron, conjugate with missing leaf ``M ij``) is wanting from this exemplar.
+  - Faint mirror show-through of folio ``0137`` (``[M vj v]``, opening with *DIse corpora rüren in einer holen kugel...*) appears in the lower blank half of the page.
+- **Figure Inventory**:
+  - ``0136.g1.png`` (**Fig. 34**, ``diagram``, ``invert_png: false``): Sixteen joined spherical lune gores (meridian strips) subdivided by horizontal latitude parallels into 10 zones from pole to pole, with printed numeral ``34`` centered above the eighth gore, polar labels ``a`` (top) and ``c`` (bottom), and equatorial quadrant markers ``b`` / ``4``, ``1``, ``d`` / ``2``, and ``3``.
+- **Archival Scan Notes**:
+  - Clear plastic page-holder clip at right outer edge (``x >= 1660``) cleanly excluded from ``0136.g1.png``.

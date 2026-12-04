@@ -1,0 +1,14 @@
+:folio: 0088
+:signature: [G vj v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0088 (Sig. [G vj v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00088`` (verso of ``[G vj]``, final leaf of gathering ``G``; 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), Entasis & Progressively Fluted Column Diagram (Fig. 7, illustrating folios ``0086``–``0087``).
+- **Figure Inventory**:
+  - ``0088.g1.png`` (**Fig. 7**, ``diagram``, ``invert_png: false``): Full-page geometric architectural construction numbered ``7`` at top: left column shaft showing three-part entasis subdivision (``1``, ``2``, ``3``) with stepped horizontal lines (``1``, ``2``, ``3`` above and below) and 8-part base graduation (``1``–``8``); central entasis column with progressive double-helical fluting; right-hand proportional triangle ``a.b.c`` with 15-part circular arc (``1``–``15``) projecting progressively increasing tier heights onto the shaft; and two 32-division cross-section plans (fluted-with-beads and star-crested) at upper right.
+- **Archival & Copy-Specific Details**:
+  - Faint later manuscript annotation in pencil/ink in the lower-right margin reading ``fol. sequ. deest`` (*following leaf missing*) and a German note below — flagging a collation gap in the BSB exemplar between gathering ``G`` and gathering ``H`` (verify on folio ``0089``).

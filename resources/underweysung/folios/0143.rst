@@ -1,0 +1,11 @@
+:folio: 0143
+:signature: [N iij v]
+:book: buch_04
+:language: de
+
+DAs Sechst corpus / so das aufthan wirt / hat es sechs gefierte / vnd zwey vnd dreysig Dryangliche felder / so man das zůsamen leget. gewint es vier vnnd zweyntzig eck / vnnd sechtzig scharpfer seyten.
+
+.. picture:: 0143.g1.png
+   :alt: Fig. 40 — Fold-out planar net of the Archimedean snub cube [3.3.3.3.4] arranged as an eight-armed pinwheel of six squares and thirty-two equilateral triangles
+
+DAs Sibent vnd nach folget corpus / so es offen leyt / hat es sechs acht ecketter / vñ acht sechs ecketter / vnd zwelf vier ecketter felder / vñ so man das zůsamen leget / so gewint es acht vnd viertzig eck / vnd zwo vnd sibentzig scharpfer seyten.

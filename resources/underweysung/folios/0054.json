@@ -1,0 +1,81 @@
+{
+  "folio": "0054",
+  "book": "buch_02",
+  "signature": "[E v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0054.g1",
+      "file": "0054.g1.png",
+      "svg_file": "",
+      "bbox": [
+        432,
+        614,
+        282,
+        306
+      ],
+      "bbox_xyxy": [
+        432,
+        614,
+        714,
+        920
+      ],
+      "type": "diagram",
+      "label": "Fig. 3",
+      "caption": "Fig. 3 — Right angle illustrating the workshop distinction between the exterior vertex (a eck) and the interior angle (b winckell).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0054.g2",
+      "file": "0054.g2.png",
+      "svg_file": "",
+      "bbox": [
+        690,
+        1080,
+        770,
+        393
+      ],
+      "bbox_xyxy": [
+        690,
+        1080,
+        1460,
+        1473
+      ],
+      "type": "diagram",
+      "label": "Fig. 4",
+      "caption": "Fig. 4 — Thales-semicircle construction of right angle b.c.d from crossing lines centered at a, paired with supplementary acute (b.c.d) and obtuse (b.c.e) angles on straight line e.c.d.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g3",
+      "graphic_id": "0054.g3",
+      "file": "0054.g3.png",
+      "svg_file": "",
+      "bbox": [
+        715,
+        1656,
+        605,
+        325
+      ],
+      "bbox_xyxy": [
+        715,
+        1656,
+        1320,
+        1981
+      ],
+      "type": "diagram",
+      "label": "Fig. 5",
+      "caption": "Fig. 5 — Intersecting straight lines forming four equal right angles (gleich wincklich) and oblique vertical angles equal in opposite pairs (eng and weit).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

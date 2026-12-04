@@ -1,0 +1,24 @@
+:folio: 0137
+:signature: [M vj v]
+:book: buch_04
+:language: de
+
+.. picture:: 0137.g1.png
+   :alt: Fig. 34 (elevation) — Orthographic side elevation of a sphere divided into 12 meridians and 6 latitude bands, labeled a (top), b (right), c (bottom), d (left)
+
+.. picture:: 0137.g2.png
+   :alt: Fig. 34 (polar plan) — Orthographic polar plan of the sphere divided into 12 radial lunes and concentric parallels, labeled d (left), b (right), and 3 (bottom)
+
+DIse corpora rüren in einer holen kugel mit all iren ecken an / wie jch hie for die selben kugel auch aufgerissē hab / vnd dise corpora magst du von einer groß zwifach durch einander reyssen / also das alweg das ein eck durch des anderen planum sticht / Das sicht im werck gar ertig.
+
+Du magst auch auf dise cörper auf einen yeden plano einen spitzen punct setzen / nider oder hoch erhaben so von vill ecken als der planus hat darauf er stet.
+
+Solichs magst du auch gebrauchen mit den vngeregulirten cörperen / wo sie in einer spera vberall anrüren.
+
+Ein yedlich corpus das mit geraden ebnen beschlossen wirt das muß eck vnd scharpf seyten haben.
+
+Das heyst ein scharpfe seytē / da zwo ebnen zůsamen stossen / sie sein im winckel weyt oder eng.
+
+Ein yedlich gantz kugelt ding hat kein eck / es sey ablang oder rund.
+
+Auch sind noch vill hübscher corpora zůmachen / die auch in einer holen kugel mit all jren ecken an rüren / aber sie haben vngleyche felder / der selben wil jch eins teyls hernach auf reyssen / vnd gantz aufgethan / auf das sie ein yetlicher selbs zamen müg legen / welicher sie aber machen will der reyß sie grösser auf ein zwifach gepabt papier / vñ schneyd mit einem scharpfen messer auf der einen seyten all ryß durch den einen pogen papiers / vnd so dan all ding auß dem vbrigē papier geledigt wirt / als dañ legt man das corpus zůsamen / so lest es sich geren in den rissen piegen / darumb nym des nachfolgeten auf reyssens acht / dan soliche ding sind zů vill sachen nütz.

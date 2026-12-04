@@ -1,0 +1,14 @@
+:folio: 0046
+:signature: [D iij v]
+:book: buch_01
+:language: de
+
+Erstlich will ich etlich lini im abschneiden ordenlich gegen einander erlengē / das verstee also . stoß zwue gerad lini .a.b. vñ .b.c. zůsamē / also das das .b. ein rechter winckel sey / vñ zeüch ein gerade lini vber ort .a / c / Darnach teil .b.c. mit .4 / punckten in .5 / gleiche felt / vnnd reiß auß disen punckten / 1 / 2 / 3 / 4 / gerad aufrecht barlinien vbersich byß an die ort lini .a.c. so werden dise linien all vier abgeschnyten / gantz vergleichlichen gegen einander / darauß man ebnē oder Corpora ziehen mag / Dise meinung ist die schlechtest doch nützlich im gebrauch / darumb hab ich die vnden aufgeryssen.
+
+.. picture:: 0046.g1.png
+   :alt: Fig. 43 — Arithmetic progression of vertical line segments (1, 2, 3, 4, b) cut by diagonal a.c of right triangle a.b.c across five equal base divisions, shown with extracted proportional segments on the right
+
+EYner andern art / vnd doch die vorig meinung / will ich linien gegen eynander erlengē / durch die verruckung der punckten / nemlich also / Mach ein zwerch lini / a.b. so lang du der bedarfst / vnnd setz vier punckten darauf / den ersten punckten / 1 / setz nahent bey dem end / b / den andern punckten / 2 / setz so weit daruon als du wilt / den drytten punckten .3. setz zweymal so weyt von einander als / 1 / 2 / den vierten punckten / 4 / setz zweymal so weyt als / 2 / 3 / diser punckten mag man so vil setzen als man wil / auch in der erweitrung in der ordnung meer oder minder than / Vnd so die punckten gesetzt sind / dann far auß jnen / mit geraden barlinien vbersich / so lang du der bedarfst / vnnd setz oben zů der lini / 1 c / 2 d / 3 e / 4 f / vnd dann zeüch auß dem puncktē / c / ein ortlini / damit schneid ab all aufrecht lini lang oder kurtz / so gewinnen sie ein rechte maß gegen einander / vnnd so man felder oder Corpora auß jn machen will / so findt sich jr breite vnd dicke oben / wen man von jren enden auß der ortlini / f / g / mit einer geraden lini vber zwerch / an die aufrecht lenger lini fert / vñ die zwerch lini behalten auch jr besonder maß gegen einander / wie ich dañ das nachfolget hab aufgeryssen.
+
+.. picture:: 0046.g2.png
+   :alt: Fig. 44 — Geometric doubling progression of vertical line segments (1 c, 2 d, 3 e, 4 f) cut by diagonal f.b over progressively doubled base intervals along a.b, shown with extracted segments on the right

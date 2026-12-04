@@ -1,0 +1,57 @@
+{
+  "folio": "0117",
+  "book": "buch_03",
+  "signature": "[K vj v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0117.g1",
+      "file": "0117.g1.png",
+      "svg_file": "",
+      "bbox": [
+        475,
+        420,
+        1110,
+        962
+      ],
+      "bbox_xyxy": [
+        475,
+        420,
+        1585,
+        1382
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua N",
+      "caption": "Roman Antiqua capital N — geometric construction in square a–b–c–d with curved top-left serif alongside three finished solid black variants.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0117.g2",
+      "file": "0117.g2.png",
+      "svg_file": "",
+      "bbox": [
+        580,
+        1720,
+        915,
+        444
+      ],
+      "bbox_xyxy": [
+        580,
+        1720,
+        1495,
+        2164
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua O",
+      "caption": "Roman Antiqua capital O — geometric construction with diagonal c–b and offset centers f, i, g alongside finished solid specimen.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

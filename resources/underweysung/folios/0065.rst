@@ -1,0 +1,14 @@
+:folio: 0065
+:signature: F
+:book: buch_02
+:language: de
+
+.. picture:: 0065.g1.png
+   :alt: Fig. 22 — Three equilateral-triangle planar tilings: regular grid (top left), twelve-pointed star ring around center a (right), and staggered running-bond triangle tiling (bottom left)
+
+ITem so man recht firung an einander setzt / so bleyben sie einmal wie das ander / aleyn das man sie vber ort / oder zwerchs mag stellē / oder man mag sie verrucken / wie die steinmetzen jre quader schliessen / wie das vnden ist auf gerissen.
+
+.. picture:: 0065.g2.png
+   :alt: Fig. 23 — Three square planar tilings: orthogonal grid (left), 45-degree diagonal lozenge grid (center), and running-bond ashlar pattern (right)
+
+ABer die rauten firung / die zwen weyt winckel / vnnd zwen eng gegen einander vber habenn / die setz zwyerley weyß also an einander. Erstlich das sie all durchs Endres creütz geschidenn werden. Zům andern setz zwo mit den seyten an einander / vnnd die dryt stoß zwerchs dorein / so sicht solichs wie ein gefirter würffel / also der massenn setz sie für vnnd für an einander / es gibt auch ein steren / so man.8.rauten mit jren spitz ecken zůsamen stest / das mag man auch than mit sechs vñ fünffen / wie das hernach ist aufgerissen.

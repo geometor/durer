@@ -1,0 +1,9 @@
+:folio: 0086
+:signature: [G v v]
+:book: buch_03
+:language: de
+
+.. picture:: 0086.g1.png
+   :alt: Fig. 6 — Construction sheet of six column capitals, base elevation, pedestal elevation, and polygonal/circular plans
+
+WEr der for beschrybnen seulen ein bauch machen will / der mag das thon durch zweyerley weg. Erstlich teyl for die seulen nach der leng in drey teyl / vnd schneid das vnder driteyl mit einer zwerch lini ab an dem selben ort / mach die seulen so dick als jr fasen vndē ist / darnach setz drey puncten / den öberen vnder der seulen fasen / vnd den vnderen ob der vnderen fasen neben an die seyten der seulen / vnnd den drytten an die stat do die seule am dikesten ist. Darnach mach ein cirkelriß dnrch die drey puncten / wie dich des ersten bůchleins .24. figur lert / darauß gewint die seul ein wol gefurmten bauch. Zům anderen / mach den bauch also / zů gleycher weyß teyl die seulen in drey teyl wie for / vnd mach die zwerch lini die den dryteyl abschneit / als breyt als vor / vñ die breyten die vber die gerad seyten lini der seulen get / die teyl in vier teyl auf ytlicher seyten. Darnach teyl die oberē zwey dryteyl mit dreyen zwerch linienn in vier gleyche teyl / des gleychenn teyl das vnderst dryteyl auch mit dreyen zwerch linien in vier teyl. Darnach laß dem bauch der seulen im vndersten dryteyl sein gröste

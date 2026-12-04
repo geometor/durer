@@ -1,0 +1,20 @@
+:folio: 0066
+:signature: [F v]
+:book: buch_02
+:language: de
+
+.. picture:: 0066.g1.png
+   :alt: Fig. 23b — Three rhombus tilings: eight-pointed rhombus star (left), isometric tumbling-block cube illusion (center), and St. Andrew's cross rhombus lattice (right)
+
+FVrbas wil ich ein fünf / sechs / siben / vnnd ein acht eck / ytlichs sünderlich zůsamen setzen / doch eins anders dann das ander.
+
+Zů einem muster setz zům ersten / drey fünf eck mit jren seytenn / auf ein zwerch lini / also das sie mit jren ecken an einander an růren / Darnach setz vnden hergegen / aber drey fünfeck mit jren seyten an die oberen / die auch mit jren ecken an einander an růren / so werden zwischē den fünfecken / ablang rauten firung / also mach das noch einmal / vnd stoß alweg solicher zwen teyl / den ein mit seinen ecken in des anderen winckel / das ist die erst meinung / vnd die gneuest zůsamen setzung der fünfeck.
+
+Darnach mach die zwey zůsamen gesetzten teyl der fünfeck / wie for / vnd setz sie darnach mit jren eckē zůsamen / also das ein ytlich fünfeck mit einer seiten vnd dreien ecken / vier ander fünfeck an růr / so werden zwischen den fünfecken zweyerley rauten firung / neben do die seytē an einander stossen enge / vnd zwischen den ecken weyter / das ist so weyt zůbrauchē als man will.
+
+Zům fünftenn setz die funfeck also an einander. Erstlich mach ein fünfeck / vnnd setz ein gleich messig fünfeck an ytliche seyten / darnach setz an die selbē fünf / fünfeck / an ein ytliche sünderlich an jr zwo seyten / zwey andre fünfeck / so werden zwischē den fünfecken fünnf schmal rauten firung. Darnach stoß fünfeck in die winckel zů rings herumb / die do worden sind / also das sie mit jren ecken die schmal rauten firungen an růren / also thů im für vnd für / so weyt du wild
+
+Du magst auch fünf rosen van den fünfecken zůsamen setzen / die all an einander anrůren / vnd darnach vmb kert / an einander hencken so oft du wild / vnd das felt darneben auß füllen war mit du wild / solichs alles ist hernach aufgerissen.
+
+.. picture:: 0066.g2.png
+   :alt: Fig. 24 — Two regular-pentagon planar tilings with rhombic interstices: tightest packing with oblong rhombi (left) and staggered packing with narrow and wide rhombi (right)

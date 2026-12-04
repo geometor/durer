@@ -1,0 +1,16 @@
+:folio: 0059
+:signature: [E iiij]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0059 (Sig. [E iiij])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00059`` (unsigned recto of leaf 4 in gathering ``E``; 1800×2843 px).
+- **Book & Section**: Book II (``buch_02``), Regular Polygons: Fig. 15 (Ptolemy's exact pentagon/decagon and mechanical heptagon from folio ``0058``), Dürer's celebrated fixed-compass (*auß vnuerruckten zirckel*) regular pentagon on a given base ``a.b`` (Fig. 16), and the exact regular 15-gon (*fünfzeheneck*) from the difference between the inscribed triangle and pentagon (Euclid IV.16, illustrated on folio ``0060`` as Fig. 17).
+- **Figure Inventory**:
+  - ``0059.g1.png`` (**Fig. 15**, ``diagram``, ``invert_png: false``): Three-part horizontal diagram under numeral ``15``: (left) circle ``a`` with diameter ``b.c``, perpendicular ``a.d``, midpoint ``e``, vertical ``7``, arc from ``d`` to ``f`` yielding ``5`` (``f.d``) and ``10`` (``f.a``); (center) regular pentagon ``1``–``5``; (right) regular decagon ``1``–``10``.
+  - ``0059.g2.png`` (**Fig. 16**, ``diagram``, ``invert_png: false``): Dürer's fixed-compass (*vnuerruckten zirckel*) regular pentagon construction with three equal circles centered at ``a``, ``b``, ``d``, vesica axis ``c.d``, intersections ``e``, ``f``, ``g``, crossing rays through ``g`` to ``h`` and ``i``, and pentagon vertices ``1``–``5``, numeral ``16`` at upper left.
+- **Typography & 1525 Orthography**:
+  - Two woodcut initials ``A`` followed by capitals ``B`` (``ABer``) and ``V`` (``AVß``).
+  - Authentic 1525 forms preserved verbatim: ``vnuerruckten``, ``machenn``, ``ytlichen ründe``, ``gee``, ``zwey Centra``, ``ein.D.`` (capital ``D``), ``bede Centro.a.b.``, ``durchschnytten``, ``durch schnyttē``, ``hynauß byß``, ``andre``, ``zůsam``, ``zirckelrys`` (alternating with ``zirckelryß``), ``zirckeltrum``, ``dryt``.

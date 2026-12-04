@@ -1,0 +1,33 @@
+{
+  "folio": "0147",
+  "book": "buch_04",
+  "signature": "[N v v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0147.g1",
+      "file": "0147.g1.png",
+      "svg_file": "",
+      "bbox": [
+        773,
+        890,
+        630,
+        1089
+      ],
+      "bbox_xyxy": [
+        773,
+        890,
+        1403,
+        1979
+      ],
+      "type": "diagram",
+      "label": "Fig. 44",
+      "caption": "Fig. 44 — Four-part construction for doubling the cube via Sporus's graduated-ruler neusis (two unit cubes a.b.c, neusis semicircle d.a.e with d.g.h.i, mean-proportional semicircle a.k.c yielding k.h, and face squares 1 and 2), printed numeral 44 at upper left.",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

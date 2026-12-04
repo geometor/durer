@@ -1,0 +1,17 @@
+:folio: 0147
+:signature: [N v v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0147 (Sig. [N v v])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00147`` (verso of fifth leaf of gathering ``N``, unnumbered; corresponds to SLUB N1525 p. 158; 1800×2869 px).
+- **Book & Section**: Book IV (``buch_04``), Delian Cube Duplication (*Duplicatio Cubi*):
+  - Top: Completion of Dürer's first cube-doubling method (Sporus / Pappus graduated-ruler neusis finding ``h.c`` such that ``g.h = h.i``, followed by the mean-proportional semicircle on ``a.h + h.c`` yielding ``k.h = 2^(1/3) * a.b``), illustrated by Fig. 44.
+  - Bottom: Generalization of the same graduated-ruler neusis construction to tripling, quadrupling, or arbitrarily scaling a cube (*dryfalten / vierfachen / oder so vil du wild ergrösseren*), continued on folio ``0148`` with Fig. 45.
+- **Figure Inventory**:
+  - ``0147.g1.png`` (**Fig. 44**, ``diagram``, ``invert_png: false``): Four vertically stacked sub-diagrams with printed numeral ``44`` at upper left: (1) two adjacent unit cubes labeled ``a``, ``b``, ``c``; (2) semicircle ``d.a.e`` centered at ``c`` with vertical radius ``c.b.a``, chord ``e.b.f``, and neusis line ``d.g.h.i``; (3) mean-proportional semicircle ``a.k.c`` with vertical segment ``h.k`` (and ``b`` marked near ``h``); (4) unit square ``1`` (edge ``a``–``b``) beside doubled-cube face ``2`` (edge ``k``–``h``).
+- **Typography & 1525 Orthography**:
+  - Ornamental woodcut initial ``W`` followed by ``Ill`` (``WIll du``).
+  - Authentic 1525 forms preserved verbatim: ``peleybt``, ``albeg``, ``piß``, ``cirkelryß``, ``egedacht`` (*ehegedacht*), ``geleyche``, ``zůfinden``, ``vñ``, ``vnnd``, ``fues``, ``zeuch``, ``vbersich``, ``nůn``, ``dryfalten``, ``vil``, ``wild``, ``ergrösseren``, ``dʒ``, ``cubus`` (genitive plural), ``stos``, ``vber ort``, ``eynfachen``, ``gradirt richtscheyt``.

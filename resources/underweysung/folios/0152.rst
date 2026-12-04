@@ -1,0 +1,30 @@
+:folio: 0152
+:signature: O ij
+:book: buch_04
+:language: de
+
+.. picture:: 0152.g1.png
+   :alt: Fig. 49 — Geometric-progression cube-scaling wedge for a 1:3 volume ratio, showing nested cube faces labeled 1/3, 1, 3, and 9
+
+NOch ist nutz zů wissen einem der ein cubum ergrösseren wil oder vilfeltigen / wie er zwischen
+zweyen vngleychen fürgebnen linien zwo ander linien die sich vergleychlich gegen den selben
+halten finden soll / also das si sich all vier vergleychlich gegen einander halten. Das
+such also.
+
+Die zwo fürgebnen vngleychen linien seyen .e.b. vnd .b.g. die setz bede in den puncten .b. in einen rechten
+winckelhacken zůsamen. Darnach zeuch die zwo linien für das eck .b. so weit gerad hinauß als du
+der bedürffen wirst / piß auf .d. vnd .c. Darnach stell zwen recht wincklich driangel .g.c.d. des rechter
+winckel sey .c. der ander dryangel .c.d.e. vnnd das .d. sey sein rechter winckel. Durch was instrument
+du das machen solt wirt hernach beschriben.
+
+Nůn bewert der Euclides in seinem sechsten buch durch die achten proposition das .c.b. ist ein mittellini
+zwischen .d.b. vnd .b.g. vnd .d.b. ist ein mittellini zwischen .c.b. vnd .b.e. daruub helt sich .g.b. zů .c.b.
+wie .c.b. zw .d.b. vnd also auch .d.b. zů .c.b. dem nach zwischen den zweyen fürgebnen linien .b.g. vnd
+b.e. sind gefunden die zwo mittellini .b.c. vnd .b.d.
+
+Aber die zwen egemelten dryangel .g.c.d. vnd .c.d.e. mach also. Nym ein winckelmeß sam .r.p.q. des
+gerechter winckel sey .p. vnd der seyten eine sam .p.q. nym hol auß / vnd in dise mit steck ein gerad richtscheyt
+sam .t.s. weliches mit der seyten des winckelmes .p.q. albeg ein rechter winckel beleyb / ja wie das
+auf vnd nider bewegt werde / das dennacht allzeyt .t.s. ein rechte parallel gegen der seyten .p.r. des winkelmeß
+.r.p.q. beleybe. So nůn das alles gemacht ist so lege die seyten .p.r. des winckelmes also auf das
+sie berür den puncten .g. also das der gerecht winckel .p. lige auf der lini .e.c. vnnd die ander seyten des

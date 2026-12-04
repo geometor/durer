@@ -1,0 +1,32 @@
+:folio: 0150
+:signature: O
+:book: buch_04
+:language: de
+
+g. wo dañ die aufrechten linien .2.3.4. durch schnytē werden / setz .b.c.d. so ist .a1. die seitē des eynfachē.
+b2. des zwifachē. c3. des dryfachen. d4. des vierfachen cubi leng / vnd halten sich geleich zůsamen / wie
+die seyten der kleynen cuborum / diß alles ist zů vill dingen nutz / dann damit mag man alle ding recht
+vnd ordenlich vergrössen / das sie jr proportion behalten. Wie du solichs hernach sihest aufgerissen.
+
+.. picture:: 0150.g1.png
+   :alt: Fig. 47 — Proportional cube-scaling chart: right angle f.e.I enclosing four nested cube-face squares along diagonal e.h with vertical lines 1, 2, 3, 4 cut by oblique scaling ray e.a.b.c.d.g
+
+ABer ein ander meynung durch die du die cubos albeg duppel grösser oder halb minder gegen
+einander machen magst / du must aber for zwen haben die duppel gegen einander gemacht
+sind.
+
+Dem thů also.
+
+Setz ein aufrechte lini .a.b. daran setz der egemelten yeder cubus seyten das sie aneinander anrüren /
+vnd das der grösser oben der kleineren vnden ste / des oberen zwei fordre eck die an der lini .a.b. stend seyen
+.c.e. aber die anderen zwey herdan seyend .f. aber des kleinerenn vnderen cubi forderen zwey eck
+bezeychen an der lini .a.b. mit .g.i. aber die eusseren zwey mit .h.k. Nůn zeuch die zwey eck .f.k. mit einer
+geradē lini zůsamen / vñ darnach gerad vbersich so weyt du wild / da setz ein .r. darnach vndersich piß
+an die lini .a.b. da setz ein .z. so du nůn auß dem eck .d. ein gerade lini zeuchst in den punctē .z. so schneid
+sie durch die zwo seyten vnden der zweyer cuborū / so du aber mit diser schlemē lini vbersich ferst piß zů
+end .x. darauß wirt d’ gebrauch zů d’ ergrösserung des cubi genumē / aber vndersich herab die verkleinerung /
+das mach also / Erstlich oben hinauß zeuch die zwerch lini des cubi .c.d. piß an die schlem lini .z.r.
+da setz ein .l. Darnach far mit einer aufrechten lini auß dem .l. vbersich an die lini .z.r. da setz ein .m.
+Darnach schleuß ein cubum .c.l.m.n. der helt zwey mal so vil innen als der cubus .c.d.e.f. diß steyget
+so oft im dupliren vbersich als du es machē kanst / wirst das gewiß vnd gerecht finden. Aber vndersich
+herab macht sich der cubus alweg vmb das halbteyl kleyner / das weret schier piß in den spitz .z. vñ diß

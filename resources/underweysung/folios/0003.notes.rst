@@ -1,0 +1,11 @@
+:folio: 0003
+:language: de
+
+Philological Audit — Folio 0003 (Front Flyleaf Recto)
+=====================================================
+
+- **BSB Scan**: ``0003`` (``bsb00084858_00003``), dimensions ``1800 x 2778 px``.
+- **Signature**: None (unprinted front flyleaf).
+- **Book / Section**: Front flyleaf recto (``role: blank``, ``skip: true``).
+- **Figures**: None.
+- **Physical details**: Blank laid paper flyleaf with very faint modern pencil notation ``1525`` in lower-right margin.

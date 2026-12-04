@@ -1,0 +1,16 @@
+:folio: 0159
+:signature: [P v]
+:book: buch_04
+:language: de
+
+zeuch recht fierungen / so sichst du das die weyter firung.d.e.grösser / vnd die neher.f.g.kleiner wirt mit sambt allem dem das dareyn felt. Wie jch dann solichs hie neben hab aufgerissen.
+
+.. picture:: 0159.g1.png
+   :alt: Fig. 54 — Perspective picture-plane intersection showing that a square d.e farther from eye a between rays a.b and a.c is larger than a nearer square f.g
+
+WAs im gesicht zwischen den zweyen gabel linien. a.b.c. beschlossen wirt vnnd sie an růret / es sey nahent oder ferr / aufrecht vber ort oder krum / dʒ scheynt dem aug.a. alles in einer grösse. Wie jch solichs hernach hab aufgerissen.
+
+.. picture:: 0159.g2.png
+   :alt: Fig. 55 — Visual equivalence between rays a.b and a.c: vertical, slanted, and curved lines touching both visual rays subtend the exact same visual angle at eye a
+
+NVn wil jch zům werck greyffen / vnnd für mich nemen den for beschribnen würffel / wie der auf seiner gefierten ebne stet / mit sambt dem liecht vnd an zeygtem schatten den er würft in den nider gedruckten vnd auf gezognen grund / wie for aufgerissen ist / wie er auch so er angesehen wirt in dem gesicht scheynt / will jch imaufreyssen also zůuersteen geben / das jch das gesicht zů puncten machen vnd zerteylen will / gleych wie das eynig ding for in zwen / in einen nider gedruckten vnd aufgezognen grund zůrteylt ist / vnd dʒ gesicht zů mercken / will jch auf die nider gelegten puncten augē reyssen / dise punctē des gesichtz stell jch auf ein seyten im aufreyssen so weyt von den zweyē gründen als jch will / vnd reyß ein aufrechte lini dardurch / die parallel gegen der seyten des nider gedruckten grundes sey / vnd setz darauf einen puncten des gesichtz zů dem aufgezognen grund hoch oder nider / darnach jch dʒ ding ansehen will / darauß miß jch die höhe / nideren / vñ tieffe / oder ferren. Den anderen punctē des gesichtz setz jch vnder dʒ ober aug / auch auf die egedachtē aufrechtē lini / auf weliche seytē des nider gedrucktē grundes jch will od’ in die mitte / darauß miß jch alle preyte zů pedē seyten ferr vnd nahent / dañ zeuch jch auß dem punctē des oberen gesichtz streim linien auf alle ding die man sehē kan / oder jch will dʒ die mit pustabē od’ zifferē gemerckt sind. Die erst streym lini des gesichtz / das zů dem aufgezognē grūd gestelt ist / zeuch jch in den punctē des liechtz.o. die ander zeuch jch vndē zů ende des liechtz cirkel. Darnach zeuch jch zwo liniē oben in die vier eck des würffels / forē fallen zwey eck. 2. 3. vnd hinden zwey eck. a. d. zůsamē. Darnach zeuch jch zwo streym linien in die zwen punctē.k.i.

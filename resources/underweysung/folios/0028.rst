@@ -1,0 +1,9 @@
+:folio: 0028
+:signature: [B vj v]
+:book: buch_01
+:language: de
+
+.. picture:: 0028.g1.png
+   :alt: Fig. 25 — Finding the exact point of tangency o between horizontal tangent c–d and large-radius circular arc a–b using auxiliary perpendicular f–g (through h, i), rectangle h–l–k–i, and bisecting vesica m–n, with numeral 25
+
+WAer ist es / das zwů linien / die da in einem punckten eyn spitzigen winckel machen / allweg enger zůsamen gezogen můgen werden / vnd doch ewigklich nymer mehr zůsamen komen des zů einer anzeigung vernym es also / Es seyen zwů barlinien / die ober .a.b. die vnder .c.d aber die zwů linien söllen bey jren enden .b.d. an end hynauß gezogen werden / oder im syñ gedacht / So du dann die ober barlini .a.b. gradirst / mit punckten vnd zallen an endlich / vnnd zeüchst dann eyn lini / von der vndern lini / auß dem punckten .c. an die ober lini .a.b. in den puncktē .1. so macht dise ortlini .c.1. ein spitz winckel .c. Darnach zeüch für vnd für / von dem punckten .c. gerad linien / an die

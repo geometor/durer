@@ -1,0 +1,19 @@
+:folio: 0006
+:signature: [A i v]
+:book: frontmatter
+:language: de
+
+Philological & Archival Audit — Folio 0006 (Sig. [A i v])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00006`` (verso of title leaf, unnumbered; 1800×2756 px).
+- **Book & Section**: Frontmatter (``frontmatter``), Dedicatory Epistle (*Widmungsvorrede*) to Willibald Pirckheimer (*herrn Wilbolden Pirckheymer*), setting forth the pedagogical and theoretical program of the *Underweysung der messung*:
+  - Critiques empirical apprenticeship without geometric foundation (*wie eyn wylder vnbeschnytener bawm*).
+  - Establishes measurement (*kunst der messung*, *zirckels vnd richtscheyt*) as the true foundation (*recht grundt*) of painting and all crafts (*Goldschmiden Bildhaweren Steynmetzen Schreyneren*).
+  - Defends visual art against Reformation iconoclasm (*Abgötterey*) via the famous sword analogy (*als eyn frůmer mañ zů eynem mord / darumb das er ein waffen an seiner seyten tregt*).
+  - Notes the classical esteem of art among Greeks and Romans, its thousand-year eclipse (*ob tausent jaren verborgen gewest*), and its Renaissance revival over the past two centuries by the Italians (*in zweyhundert jaren wider durch die Walhen an tag gebracht*).
+- **Figure Inventory**:
+  - None (``graphics: []``). Contains a large calligraphic woodcut initial ``M`` spanning six lines at upper left, treated as display typography rather than a separate figure.
+- **Typography & 1525 Orthography**:
+  - Large calligraphic initial ``M`` followed by display line ``Eynem in sonders lieben herren vnd freündt / herrn``.
+  - Authentic 1525 forms preserved verbatim: ``Wilbolden Pirckheymer``, ``Důrer``, ``deutzschen``, ``mallerey`` / ``malerey``, ``bawm``, ``wolgefalle`` (final ``-n`` omitted), ``vnbesunen``, ``dañ``, ``werckmañ``, ``werdē``, ``gekůndt``, ``messunge``, ``verstant``, ``itzt`` / ``ytzt``, ``byldnůß``, ``frůmer mañ``, ``můst``, ``Kriechen``, ``Walhen``, ``dadelen``, ``gutten``, ``weytter``, ``grüntlichen``, ``bůchlein``, ``darum``, ``erschießlich``, ``meinem wercken``, ``zůbezalen``.

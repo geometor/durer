@@ -1,0 +1,17 @@
+:folio: 0115
+:signature: [K v v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0115 (Sig. [K v v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00115`` (verso of unsigned leaf ``[K v]``; 1800×2870 px).
+- **Book & Section**: Book III (``buch_03``), second construction variant and woodcuts for Roman Antiqua capital **K** (continuing folio ``0114``), complete text and woodcuts for capital **L**, and first construction method for capital **M** (continuing onto folio ``0116``).
+- **Figure Inventory**:
+  - ``0115.g1.png`` (**Roman Antiqua K**, ``plate``, ``invert_png: true``): Construction diagram of ``K`` in square ``a, b, c, d`` with midline ``e, f`` and auxiliary centers ``g, h`` defining the compass-curved lower leg, paired with two finished solid black ``K`` specimens (curved lower leg and straight diagonal leg). (Crop widened left to ``x1=395`` to avoid clipping label ``a``/``e``.)
+  - ``0115.g2.png`` (**Roman Antiqua L**, ``plate``, ``invert_png: true``): Construction diagram of ``L`` in square ``a, b, c, d`` showing four serif circles, paired with finished solid black specimen ``L``. (Crop widened left to ``x1=575`` to preserve full ``a, c`` labels.)
+- **Typography & 1525 Orthography**:
+  - Two woodcut decorative initials: ``N`` (``NVn``) and ``D`` (``DAs``).
+  - Authentic 1525 forms preserved verbatim: ``ortzug`` / ``ortstrich``, ``schleust`` (*schließt*), ``ler bleyb`` (*leer bleibe*), ``jn`` (*ihn*), ``vorgemelten``, ``nachfolget``, ``sy`` (*sie*), ``öberen`` / ``oberen``, ``des gleychen``, ``auß wendig``, ``sol``, ``ob stet`` (*oben steht*), ``vmb deinet willen dich zů vnderrichten``.
+  - Period transparent archival tab/clip appears at far left edge (outside cropped graphics).

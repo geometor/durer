@@ -1,0 +1,8 @@
+:folio: 0170
+
+Folio 0170 — Archival Back Matter (manuscript_insert)
+===========================================
+
+- **Witness**: BSB München ``bsb00084858``, scan ``0170``.
+- **Role**: ``manuscript_insert`` (excluded from compiled edition body).
+- **Observation**: Tipped-in 16th-century manuscript slip in German cursive (14-line Lutheran verse beginning 'für gun der kirch Christlicher gemeyn / da Gottes wort wirdt predigt rein...'), not part of Dürer's printed 1525 edition.

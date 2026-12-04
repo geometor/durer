@@ -1,0 +1,11 @@
+:folio: 0015
+:signature: [A vj]
+:book: buch_01
+:language: de
+
+ein fuß auf der zirkellini in dē puncktē .9. vñ mit dē andern füß / in dē puncktē .7. vñ reyß vondañ rund herauß / eyn rundt zirckeltrum / darnach setz den eyn fuß in den punckten .7. vnd reyß mit dem andern fuß auß dem punckten .9. herauß / vnd wo sich die zwů krumen linien oben schliessen / da setz eyn punckten .c. vnnd reiß von der zirckellini / auß dem punckten .8. ein gerade lini in den punckten .c. Also thů jm auch zwischen den zweyen punckten .9. vnd .11. vnd setz oben in der runden schlyssung eyn .d. Darnach setz den zirckel / mit dem eyn fuß / im zirckelriß / in den punckten .11. vnnd mit dem andern fuß / auff die schneckenlini in den punckten .1. vnd reyß von dann vbersich hynauß / Darnach setz wider den ein fuß in den vorgemeltem punckten .1. vnd den andern in den punckten .11. vñ reyß von dañ hynaus wo dañ die krumen linien schlyssen da setz eyn .e. Also thů im darnach zů gleicher weis / auff der schneckenlini / zwischen den punckten .1 / 2. vnd .3 / 5. vnd .5 / 7. vnd .7 / 9. vnd .9 / 11. vnd bezeichen oben jr schlüs / nach einander .f.g.h.i.k. Darnach reis den blettern / auff in der schneckenlini . geradt rys .e.12 / .f.2 / .g.4 / .h.6 i.8 / k.10 / Darnach bleibt noch vber ein trum zwischen .11. vnd dem Centro .a. das zeüch auch mit dem zirckel zůsamen / vnd der schlus sey oben .l. Solichs wie oben beschriben / hab ich also nachfolget zwifeltig auff geryssen / Erstlich mit allen nöttigen rissen / darauß dise ding gemacht sind / darnach ledig / Dise verzeichnus ist zů vil dingen nützlich / Auch ist dise schneckenlini / ledig zů einem laubbossen zů brauchen / wie ich das auch hie nach hab auffgeryssen.
+
+Dise Lini dint zů eynem Bischofstab.
+
+.. picture:: 0015.g1.png
+   :alt: Fig. 12 — Full geometric construction of a Gothic bishop's crozier (Bischofstab) combining a 12-division outer semicircle, vertical staff from point 6, single-turn inward spiral to center a, and pointed foliage crockets with apices c through l

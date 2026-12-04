@@ -1,0 +1,18 @@
+:folio: 0027
+:signature: [B vj]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0027 (Sig. [B vj])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00027`` (recto of unsigned leaf ``[B vj]``, pencil pagination ``12`` at upper right; 1800×2800 px).
+- **Book & Section**: Book I (``buch_01``), Circumcircle Through Three Arbitrary Points ``a.b.c`` (Fig. 24) and Exact Determination of the Point of Tangency ``o`` Between a Large-Radius Circular Arc ``a.b`` and a Tangent Line ``c.d`` (illustrated on folio ``0028`` as Fig. 25).
+- **Figure Inventory**:
+  - ``0027.g1.png`` (**Fig. 24**, ``diagram``, ``invert_png: false``): Three non-collinear points ``a, b, c`` joined by chords ``a–b`` and ``b–c``, with vesica perpendicular bisectors intersecting at circumcenter ``d`` and the circumscribed circle passing through ``a, b, c``; numeral ``24`` at upper left.
+- **Mathematical & Terminological Notes**:
+  - Paragraph 1 solves Euclid *Elements* IV.5 (circumcircle of three points) by explicit cross-reference to ``in der .21. figur``.
+  - Paragraph 2 solves a practical draftsman's precision problem: when a huge circle is tangent to a straight line ``c.d``, the horn-angle (*enge halben der winckel*) makes visual identification of the tangency point impossible; Dürer constructs a perpendicular ``f.g`` from ``c.d`` cutting the arc at ``i``, draws parallel chord ``i.k``, completes rectangle (*ablang firung*) ``h.l.k.i``, and bisects ``h.l`` with ``m.n`` to pin down exact tangency point ``o``!
+- **Typography & 1525 Orthography**:
+  - Unprinted signature (leaf 6 of gathering B). Two large calligraphic woodcut initials: ``E`` (``ES ist nützlich``) and ``A`` (``AVch soll man``).
+  - Authentic 1525 forms and compositor quirk preserved verbatim: ``zůwyssen``, ``puncktē``, ``behend``, ``verfassen můg``, ``zweyē``, ``liniē zůsamē``, ``sůch``, ``beder`` / ``bed``, ``zwů geradē``, ``vñ``, ``ytliche``, ``erlenger``, ``teillinien``, ``růrdt``, ``auffgriesse.`` (compositor syncopated/truncated typo for *auffgerissen.*), ``zůsam``, ``nachfolgetten``, ``vnuerrückt``, ``zween``, ``ablang firung``, ``verker``, ``anrůrt``, ``auffgeriessen sihest``.

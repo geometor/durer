@@ -1,0 +1,11 @@
+:folio: 0039
+:signature: [C vj]
+:book: buch_01
+:language: de
+
+seyten abgeschnyden sind worden / vnd drag sie zů der aufrechten lini / f / vnd kum mit zal auf zal / vnd puncktir die breyten zů beyden seyten der aufrechten / f / neben dem kegel von der zal .1. herab byß auf / g / h / Darnach zeüch die gabellini Hiperbole / vonn punckt zů punckt / wie ich das hie vnden hab aufgeryssen / so eygentlich / ob schon keyn schryft dabey wer / vermeint ich / diß solt alles durch sehen käntlich seyn.
+
+.. picture:: 0039.g1.png
+   :alt: Fig. 37 — Conic section construction of the hyperbola (gabellini Hiperbole) via cone a.b.c.d.e (kegell), vertical section f.g.h (Der schnit hiperbole) divided into 12 parts, circular base plan (Der grund zum kegell), and plotted hyperbolic curve (Die lini hiperbole)
+
+ABer will ich ein lini zyehen / die in mancherley sachen zů brauchenn ist / die mach ich also / Jch reiß eyn lini vberzwerch / der anfang sey .a. vnd end .b. vnd heb nach dem .a. an zů zelen / vñ setz auf diser lini .16. punckten in gleicher weiten nach eynander / doch das zwischen dem end .b.

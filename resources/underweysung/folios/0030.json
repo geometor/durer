@@ -1,0 +1,33 @@
+{
+  "folio": "0030",
+  "book": "buch_01",
+  "signature": "[C v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0030.g1",
+      "file": "0030.g1.png",
+      "svg_file": "",
+      "bbox": [
+        1113,
+        468,
+        592,
+        1390
+      ],
+      "bbox_xyxy": [
+        1113,
+        468,
+        1705,
+        1858
+      ],
+      "type": "diagram",
+      "label": "Fig. 28",
+      "caption": "Fig. 28 — Twin stepped curves (outer e–f and inner e–g) constructed along 20-division vertical axis b–a from baseline c–b–d using constant compass step 1 1/3.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

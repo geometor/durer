@@ -1,0 +1,14 @@
+:folio: 0114
+:signature: [K v]
+:book: buch_03
+:language: de
+
+.. picture:: 0114.g1.png
+   :alt: Roman Antiqua capital H — geometric construction in square a–b–c–d alongside finished solid specimen
+
+DAs .i. mach mit einem breyten zug mitten in sein fierung / das es oben vnd vnden anrür / vnd schweyf den oben vnd vnden auß. Wie das hernach ist aufgerissen.
+
+.. picture:: 0114.g2.png
+   :alt: Roman Antiqua capital I — geometric construction of centered vertical stem alongside finished solid specimen
+
+DEß .k. den ersten zug thu forn herab in der fierung gleych mesig dem forderen zug im .h. Darnach zeuch den anderen dünnen zug von dem preyten aufrechten zug / also das er die zwerch lini mitten in der fierung .e. f. vnden anrür vber ort vbersich vnd hindersich an .a. b. vnd parallel gegen dem rechten Diameter / aber die außschweyffung an disem zug mach oben an der zwerhen .a. b. auf yetlicher seyten eyn zehenteyl preyt von d’ leng .a. b. vñ die forder außschweyffung / thů mit einem cirkelryß des Diamter nit preyter sey dañ der düñ strich preyt ist / aber des anderen cirkels Diameter / da mit du die anderē seyten außschweyfst / mach zwey mal so preit / als da ist die cirkellini damit die forigen geradē preyten aufrechtē strich außschweyfft sind. Darnach zeuch von disem dünnen zug den vnderen preyten zug vndersich herab / dz er auch parallel mit d’ fierung Diameter sey / vñ sein anfang nym auß dem spitz winckel / deñ da macht d’ dün zug an dem aufrechtē preitē / vñ zeuch in mit seiner außschweyffung biß in das eck .d. doch also / setz zwen puncten auf der lini .c. d. herfür alweg eyn zehenteyl von .c. d. darzwischen breyt / vnd zeuch den forgedachten breyten zug mit plintrissen in dz forder felt / aber darnach mustdu disen zug außschweiffen / dem thů also / setz ein puncten .g. auf die lini .e. f. so weyt von dem .f. herfür so breyt der dünner strich des bustaben ist / darein setz ein cirkel mit dem ein fues vñ den anderen in den puncten .d. vnd reyß darauß fürhin durch den preytē plintstrich / so gibt dir dise lini die vnder rundung des zipfels aber die öber außschweyffung mach also / teyl .f. d. mit einem puncten .h. in der mitt von einander / vnd setz einen cirkel mit dem einen fues darein / vnd mit dem anderen reyß auß dem .d. ein cirkellini hinfür biß an den breyten strich.

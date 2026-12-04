@@ -1,0 +1,18 @@
+:folio: 0151
+:signature: [O v]
+:book: buch_04
+:language: de
+
+get zů gleycher weyß im ab steygen zů wie for im aufsteygen / dem thů also / wo die lini .x.z. durchschneidet
+des vndersten cubi seyten .i.k. da setz ein .o. vñ zeuch darauß vndersich ein aufrechte lini an die schlemen
+.z.r. da setz ein .p. von dañ far vber zwerch gleych wincklich an die aufrechten .a.b. da setz ein .q. so
+helt diser cubus .i.o.q.p. halb so vill innen als der ober cubus / g.h.i.k. des magst du dich weyter geprauchen
+piß zů dem puncten. Solichs hab jch hernach aufgerissen.
+
+.. picture:: 0151.g1.png
+   :alt: Fig. 48 — Iterative doubling and halving wedge for cubes: vertical axis a.b with converging rays z.x and z.r stepping cubes c.l.m.n, c.d.e.f, g.h.i.k, and i.o.q.p in 2:1 volume progression
+
+DV magst auch den cubum in anderen vngleychen zalen durch das grösser oder kleiner machen /
+als wenn du for zwen cubos hast die sich dryfaltig gegen einander halten / so thů jm wie
+for geschriben ist / es sey durch was zal es wöl / als wenn du zwen cubos hast / der erst helt eyns /
+der ander drey. Wie dann das hernach ist aufgerissen.

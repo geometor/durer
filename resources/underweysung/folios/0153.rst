@@ -1,0 +1,41 @@
+:folio: 0153
+:signature: [O ij v]
+:book: buch_04
+:language: de
+
+winckelmes .q.p. lege auf der lini .d.b. da ruck das richtscheyt .t.s. also lang biß das der winckel .s. sey
+auf der lini .b.d. vnd das richtscheyt .t.s. berür den puncten .e. vnd so das alles geschicht vnd auf gerissen
+ist / dann so wirt .p.r. wie .c.g. vnd .p.s. wie .c.d. vnd .s.t. wie .d.e. vnd auß dem wirt kunt vnd offenbar
+das die zwen dryangel .g.c.d. vnd .c.d.e. sind gemacht vnd beschriben wie sie an dem anfang sind für
+genumen. Wie du das in der folgetten figur sihest aufgerissen.
+
+.. picture:: 0153.g1.png
+   :alt: Fig. 50 — Plato's mechanical cube-doubling apparatus: orthogonal right-triangle diagram e.b.c / d.b.g (left) beside the slotted carpenter's square q.p.r with sliding parallel crossbar s.t (right)
+
+NOch magst du die egedacht meynung anderst machen ausserhalb des forbeschribnen instrumentz
+oder winckelmeß / das also die zwo fürgegebne linien .a.b. vñ .b.g. sollen wider in einen
+rechten winckel .b. zůsamē gestossen werdē. Darnach beschleuß follent ein vier ecket feld .b.d.
+des ortstrich sey .a.g. den teyl mit einem puncten .e. in der mitt von ein ander / vnnd die zwo seyten .d.a.
+vnd .d.g. erlenger als weyt das not ist. Darnach leg auf den puncten .b. ein richtscheyt. also das es hin
+vnd her můg geruckt werden / so lang piß es abschneydet .d.h. vnd .d.z. der massen das die lini .e.h. vnd
+e.z. geleych lang seyen / vnnd das dʒ richtscheyt auf dem puncten .b. ligent beleyb / das vergwiset der cirkelryß.
+Nachfolget zeuch ein aufrechte lini .e.t. auf die lini .d.g. also teylet .e.t. die lini .d.g. in zwey gleyche
+teyl durch die ander propositiō des sechsten buchs Euclidis / darauß folget dʒ die recht anglich vierecket
+figur so gemacht wirt von .t.z. vñ .z.g. mit dem quadrat der linien .g.t. ist geleych dem quadrat so
+auß .t.z. gemacht wirt / nůn auf yeden teylen wirt hinzů geleget dʒ quadrat so auß .t.e. gemacht ist / dem
+nach dʒ quadrangel od’ vierecket recht wincklich figur / weliche auß .d.z. vñ .z.g. gemacht wirt mit dem
+quadrat .e.g. ist geleych dem quadrat so von .e.z. gemacht wirt. Gleycher weyß auch das qnadrangel
+oder die recht wincklich figur / weliche auß den linien .d.h. vñ .h.a. gemacht wirt mit dem quadrat von.
+a.e. gemacht ist / gleych dem quadrat so von der lini .e.h. gemacht wirt.
+
+So nůn aber wie yetzund gemacht ist die zwo linien .e.h. vnd .e.z. geleych sind / der gleychen auch die
+zwo linien .e.a. vnd .e.g. sind gleych. Darauß folget das die recht anglich vierecket figur so von .t.z. vñ
+z.g. gemacht wirt / ist geleych der recht anglichen figur mit der inhaltung / weliche von den linien .d.h.
+vnd .h.a. gemacht wirt (das ist also zůfersten die lini .d.h. wirt zů dem ersten quadrangel für die langen
+seyten / vnd .h.a. zů den kurtzen genumen / des gleychen die lini .t.z. wirt zů der langen seyten / vnd
+z.g. zů der kurtzen des anderen quadrangels genumen / also helt der quadrangel .d.h.a. so vill innen als
+der quadrangel .d.z.g. das noch weyter zůbeweren mach dise quadrangel zů rechten quadraten. Wie
+fornen im büchle in der planen in der .31. figur an zeygt ist.)
+
+Aber das das forder also sey / wirt durch die fünfzehetten proposition des sechsten buchs Euclidis angezeygt
+das sich die lini .d.z. halt zů der lini .d.h. wie sich die lini .h.a. zů der lini .g.z. helt / vnd wie sich die

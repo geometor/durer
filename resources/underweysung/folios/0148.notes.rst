@@ -1,0 +1,17 @@
+:folio: 0148
+:signature: [N vj]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0148 (Sig. [N vj])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00148`` (recto of sixth unsigned leaf of gathering ``N``, unnumbered; corresponds to SLUB N1525 p. 159; 1800×2837 px).
+- **Book & Section**: Book IV (``buch_04``), Delian Cube Duplication (*Duplicatio Cubi*):
+  - Top: Completion of the graduated-ruler neusis construction for **tripling the cube** (:math:`\sqrt[3]{3}`), illustrated by Fig. 45.
+  - Bottom: Parallel construction for **quadrupling the cube** (:math:`\sqrt[3]{4}`), continued onto folio ``0149`` with Fig. 46.
+- **Figure Inventory**:
+  - ``0148.g1.png`` (**Fig. 45**, ``diagram``, ``invert_png: false``): Four-part woodcut diagram with printed numeral ``45`` at top center: (1) three contiguous unit cubes ``a``, ``b``, ``c``, ``d``; (2) semicircle ``f.a.e`` centered at ``d`` with vertical radius ``d.b.a``, chord ``e.b.g``, and neusis secant ``f.h.I.k`` (uppercase ``I`` on the vertical axis); (3) mean-proportional semicircle ``a.l.d`` on ``a.b + i.d`` with altitude ``b.l``; (4) face square of the tripled cube labeled ``l``, ``b``.
+- **Typography & 1525 Orthography**:
+  - Large decorative woodcut initial ``D`` followed by ``Arnach`` (``DArnach``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``vñ``, ``beleyben``, ``leit`` (*liegt*), ``gewinen``, ``geleych``, ``zůfinden``, ``dryfachen``, ``Nachfolget``, ``zůsamen gestossen``, ``vnnd``, ``eynfachen``, ``dʒ``, ``dē``, ``fierteyl``, ``gradirt richtscheyt``, ``deñ``, ``gerüt`` (compositor omission of second ``r`` across ``ge= / rüt`` for *gerürt*), ``gleychē``, ``fint``, ``seitē``, ``vierfachē``, ``fues``.

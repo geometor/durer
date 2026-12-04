@@ -1,0 +1,17 @@
+:folio: 0163
+:signature: [P iij v]
+:book: buch_04
+:language: de
+
+SO du nůn die for beschribnen meynung vor augen sihest vnd verstest sie / so nym ein ander papir vnd reyß Darauf zwo kreutz linien zů rechten wincklen / vnd in der mitt da sie sich durch einander schliessen / da setz den puncten des augs / das stet hie an stat der forigen vier augen / zů disem puncten des augs můsen alle höhe / nideren / tieffen vnd preyten auf peden seyten gepracht vnd gisetzt werden / die dy forigen streym linien anzeygen.
+
+Darumb nym zwen cirkel zů deinem messen von minder yrrikeyt wegen / den einen brauch zů dem aufrechten grund / den anderen zů dem nider gedruckten.
+
+Nůn nym den cirkel den du brauchen wild zů dem aufgezognen grund / vñ setz jn mit dem einen fues auf die forgemacht lini der superficien in das aug das da gehört zů dem aufgezognen grund / vñ mit dem anderen fues setz jn auf der obgedachten lini in die streym linien die da auß dem weyteren aug in den puncten des liechtz.o.gezogen ist / vnd behalt dise höch.
+
+Darnach nym den anderen cirkel / vnd setz jn auf der superficien oder durchsichtigē lini in das ander aug das da gehört zů dem nider gedruckten grund / vnd den anderen fues setz wider auf der durchsichtigen lini in die streym lini / die da auß dem weyteren vnderen aug in den punctē des liechtz.p.gezogen ist / also trag dise zwen puncten mit den zweyen cirkelen zůsamenn zů deiner nachfolgetten kreutz lini wie hoch der punct. o. ob dem aug ste / so gibt dir der ander cirkel wie weyt der punct. p. auf der seyten stet / dise zwen puncten kumen in einen puncten den zeychen dann mit den zweyen pustaben. o.p. wo du jn hin setzt. Also thů jm mit allen streym linien die da auf der durchsichtigen lini durch streychen / vnd nym wie for gemelt alle jr höch vnd nideren von dem oberen aug mit dem ersten cirkel / des gleychen thů jm mit dem anderen cirkel auf der durchsichtigen lini bey dem vnderen aug / nym alle preyten von den durch streycheten streym linien wie weyt sie von dē aug auf der seytē sten / die trag dañ all zů dem aug deiner kreutz lini / so fallen albeg die zwen punctē die auf der durchsichtigenn lini genumen werden pey peden augen des aufgezognen vnd nider gedruckten grundes in einen puncten / wie hoch nider oder weyt sie auf einer seyten sten sollen / die bezeychen dann wo sie hin fallen albeg mit jren pustaben oder zifferen / vnd wo jch von der durchsichtigen lini rede / da verste albeg die superficien die zů negst bey den gründen aufrechten gezogen ist.
+
+Darnach zeuch die gemachtē puncten mit gestrackten linien zůsamen / so sichst du was darauß wirt / vnd auß disen dingen erferst du wo alle eck eins yetlichen dings sten soll / auch die da von dem aug nit gesehen můgen werdē / das ist ist hie mit plintryssen angezeygt. Wie jch das hernach pey seiner kreutz lini eygentlich hab aufgerissen / aber dargegē vber hab jch solichs allein was gesehē wirt aufgerissen / vnd den schatten ein wenig mit der schraffirung angezeygt dich darnach zů richten / diß ist der recht grund des abstelens was zů der malerey gehört.
+
+.. picture:: 0163.g1.png
+   :alt: Fig. 57 — Constructed central-perspective wireframe (plintryssen) of the cube, ground plane g.h.e.f, and cast shadow transferred via two compasses onto the perpendicular cross-hair reticle (kreutz lini) with eye symbol and elevated light source licht o.p

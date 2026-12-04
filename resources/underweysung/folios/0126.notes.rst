@@ -1,0 +1,15 @@
+:folio: 0126
+:signature: [L v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0126 (Sig. [L v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00126`` (recto of unsigned leaf ``[L v]``; 1800×2837 px).
+- **Book & Section**: Book III (``buch_03``), third full-page plate of the consolidated Roman Antiqua specimen gallery (**M–P**). No letterpress prose appears on this recto.
+- **Figure Inventory**:
+  - ``0126.g1.png`` (**Roman Antiqua Specimen Plate M–P**, ``plate``, ``invert_png: true``): Four-row full-page woodcut specimen plate. Row 1: **M** (construction ``a, 1, f, 2, 3, 4, 5, g, 6, b`` / ``c, e, d`` + two solids). Row 2: **M** (third solid, wrapped from row 1), **N** (construction ``e, a, b, c, f, d`` + first solid). Row 3: **N** (second and third solids, wrapped from row 2), **O** (construction ``a, b, c, d`` with oblique axis ``f, e, g`` + solid). Row 4: **P** (construction ``a, I, b, g, l, o, m, n, h, p, e, f, k, c, d`` + three solids).
+- **Archival Scan Notes**:
+  - Clear plastic page-holder clip at right outer edge (``x > 1630``) cleanly excluded from ``0126.g1.png``.
+  - Faint mirror show-through of folio ``0127`` (**Q–V**) visible in the whitespace.

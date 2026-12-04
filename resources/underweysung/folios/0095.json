@@ -1,0 +1,33 @@
+{
+  "folio": "0095",
+  "book": "buch_03",
+  "signature": "I ij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0095.g1",
+      "file": "0095.g1.png",
+      "svg_file": "",
+      "bbox": [
+        250,
+        305,
+        1050,
+        1655
+      ],
+      "bbox_xyxy": [
+        250,
+        305,
+        1300,
+        1960
+      ],
+      "type": "plate",
+      "label": "Fig. 17",
+      "caption": "Fig. 17 — Drunkard's Tomb Monument (Trunkenboldsgrab) woodcut: sarcophagus inscribed ANNO·DOMINI·1·5·2·5· surmounted by an upright beer barrel, backgammon board, two upturned platters, squat two-handled beer jug, plate, inverted tall beer glass, and basket of bread, cheese, and butter.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

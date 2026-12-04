@@ -1,0 +1,33 @@
+{
+  "folio": "0012",
+  "book": "buch_01",
+  "signature": "[A iiij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0012.g1",
+      "file": "0012.g1.png",
+      "svg_file": "",
+      "bbox": [
+        735,
+        1098,
+        750,
+        437
+      ],
+      "bbox_xyxy": [
+        735,
+        1098,
+        1485,
+        1535
+      ],
+      "type": "diagram",
+      "label": "Fig. 8",
+      "caption": "Fig. 8 — Non-uniform radial graduation of straightedge a–b by projecting 24 equal divisions of circular arc a–e from point d on baseline c–a–d, with tilted variant toward c.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

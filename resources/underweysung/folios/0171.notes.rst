@@ -1,0 +1,8 @@
+:folio: 0171
+
+Folio 0171 — Archival Back Matter (blank)
+===========================================
+
+- **Witness**: BSB München ``bsb00084858``, scan ``0171``.
+- **Role**: ``blank`` (excluded from compiled edition body).
+- **Observation**: Blank verso of the tipped-in manuscript slip on dark archival backing (BSB bsb00084858 scan 0171).

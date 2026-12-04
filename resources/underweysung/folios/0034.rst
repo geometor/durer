@@ -1,0 +1,45 @@
+:folio: 0034
+:signature: [C iij v]
+:book: buch_01
+:language: de
+
+.. picture:: 0034.g1.png
+   :alt: Fig. 33 — Stonemasons' affine stretching of semicircular arch a.b.c.d into elongated semi-elliptical arch f.g.h.i across 12 vertical divisions
+
+DIe alten haben angezeygt / das man dreyerley schnydt durch ein kegel mag thůn / die da vnder
+schydlich von einander sind vnnd die mit dem fuß des kegels nit ein gleyche zirckellini haben /
+sonst mag man den kegel in der mit von eynnander schneiden / der wirdt geformbt wie der ke
+gel / des acht man auch nit / Aber die andern drey schnyt machen / ytlicher ein sondre lini / die selben liniē
+will ich lern aufreissen / Den ersten schnyt heysen die gelerten Elipsis / der schneidet den kegel schleyms
+ab / vnnd nymbt dem fuß des kegels nichß weg / Diser schlemer schnyt mag an einer seyten höher / an
+der andern nydrer genůmen werden / also das ein seyten neher vnnd die ander weyter zů jrem fuß hat /
+Der ander schnyt ist jm aufreissen / ein barlini / mit der seyttenn des kegels .a.b. oder vmb kert / wie man
+will / den die gelerten Parabola nennen / Der dritt schnyt ist im aufreissen / eynn aufrechte barlini / mit
+der lini die da auß dem Centrum des kegels fuß vbersich gezogenn wirdet / in des kegels spitz .a. Den
+nennen sie Hiperbole / diser dreyer schnydt namen weis ich auf deutsch nit zůsagenn / wir wöllenn jn
+aber namen geben / dabey man sie kennen můg / Die Elipsis will ich ein eyer lini nennen / darumb das
+sie schyer einem ey gleich ist / Die Parabola sey genennt eyn brenn lini / darumb so man auß jr ein spie
+gel macht so zůndt sie an / Aber die Hiperbole will ich einn gabellini nennen / Nun so ich auf reissenn
+will die eyer lini Elipsis / muß ich zůuor den kegel aufreissen / vnnd den schnyt darinn anzeigenn / des
+gleichen den grund darunder machen dem thů ich also / Des kegels spitz sey oben / a. vnd der fuß vnden
+b.c.d.e. nun reiß ich auß dem .a. ein aufrechte lini herab / vnd der schlem schnyt durch den kegel sey oben
+f. vnden .g. disen schnyt .f.g. teil ich mit 11 punckten in 12 teyl / vnd heb die zal vnder dem .f. an. vnder di
+sem kegel reiß ich seyn grund / so wirdt das .a. ein Centrum . vnnd .b.c.d.e. seyn zirckellini / wie das der
+aufrecht kegel gibt / So nun auß allen punckten aufrecht linien / von jm herab fallen in den grundt / so
+durch schneyden dise linien / als .f.g. vnd die zaln die darzwischen sind .1.2.3.etc den zirckelryß / die bezey
+chen ich auch mit jren bustaben vnd zifern / So das gemacht ist alßdann nym ich ein zirckel / vnd setz jn
+im kegel mit dē ein fuß in die aufrechte lini .a. in der höch des schlemen schnydes .f.g. des punckten .1. vñ
+in diser höch setz ich den zirckel / mit dem andrn fuß / herauß an die lini .a.d. vnnd behalt dise weyten mit
+dem zirckel / vnd trag sie in den nyder gedruckten grund / vñ setz den ein fuß des zirckels / in den Centrū
+.a. vñ den andern fuß / setz ich auf die gestrackt lini .1. vñ reiß rund hynauß gegen dem .d. biß wider zů der
+lini .1. Darnach setz ich den zirckel wider mit dem ein fuß in dē kegel auf die aufrecht lini .a. in der höch
+des puncktē .2. des schnydes .f.g. vñ den andern fuß setz ich in die lini .a.d. vnd trag die selb weite wider
+in den grund / vnd setz des zirckels einen fuß / ins Centrum .a. vnd den andern fuß auff die gerad lini .2.
+vnd reiß von dañ rund gegen dem .d. biß wider auff die gerad lini .2. Also thů ich jm vort biß auff .4.
+Darnach went ich den zirckel in der zal .5. mitt dem ein fuß auf die lini .a.b. vnd trag das herab / vnnd
+reiß jm rund herum / auß dem Centrum .a. von der gestrackten .5. gegen dem .d. biß wider zů di
+ser lini / 5 / Also thů ich jm darnach durch die gantzen zal / trag all ding auß dem obern kegel in grundt /
+Darnach mach ich auß disem grund die blosse lini Elipsis also / ich reiß die leng des schnydes .f.g. auf
+recht / wie sie dann mit jren eilff punckten in 12 gleiche felt geteilt ist / vnnd reiß durch all punckten eylff
+zwerch barlinien / Darnach nym ich die breiten auß dem grund / auf der geraden lini .1. so weit sie der
+zirckel abschneydt / vñ trag sie zů dem schnyd .f.g. setz sie auf die lini .1. vnd puncktir die breytē / zů beiden

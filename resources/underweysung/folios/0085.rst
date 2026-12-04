@@ -1,0 +1,14 @@
+:folio: 0085
+:signature: [G v]
+:book: buch_03
+:language: de
+
+.. picture:: 0085.g1.png
+   :alt: Fig. 5 — Elevation of tapered column shaft with 14-tier double-helical grid projection above 16-division circular ground plan
+
+vnderen / also das die vnder fas jrer dryteyl eins fürtref / diß possament mag manicherley weyß gezird werden / aber wie ob geschriben / hab jch solichs hernach gerissen mit seinen grůnden / vnd dʒ du wissest wʒ die zierd sey die man mit dē hobel oder drewerck machen kan / so merck das sechserley sunderlicher ding sind / darauß man solichs erbet. Das erst ist ein blatte fassen / das ander ein holkelen / dʒ dryt ein auspogne wellē / dʒ viert ein eck / das fůnft ein winckel das sechst ist die schlangen lini / die man mag ziehē wie man will. Dise ding alle mag man alle zůsamen brauchen / oder eins teyls / man mag sie seycht oder tyef machen / flach oder erhaben / weyt oder eng / spitz oder stunpf / groß oder klein gegen einander / breyt oder schmal / wie man will. Aber die bescheidenheit soll ein ytlicher erbetder brauchē / dʒ er an die grossen ding die zir von grosseren dingen / vñ an die kleinen ding kleyner mache / diß will jch hernach mit zweyen fasen einer langen vnnd kurzen neben einander anzeygen / dañ eins ytlichē menschē vernunft begreyft bald / das ein lang ding billich dicker sol sein dañ ein kůrtzers seins geschlechtz. Darumb so ein bauman gesimswerck / od’ thůr gestell / vnn der gleychen machē will / so soll er die eůseren ding die weiter laufen von grösseren dingen machen / dann die inneren kurtzeren / was dem entgegen gemacht wirdt / stet vbel / das verste also / mach ein aufrechte fasen zwischē zweyen linien begriffen / die schneyd obē mit einer zwerch lini ab / vnd bezeychen oben jre eck mit .a.b. darnach setz auf die seytē ein punctē .c. vngefer zů mittel der fasen / vnd reyß zwo streim lini .a.c.b.c. Darnach setz die inner fasen die kůrtzer soll werdē / mit einer aufrechtē lini neben .a.b.
+
+.. picture:: 0085.g2.png
+   :alt: Fig. 6 (Molding Primitives) — Proportional fascia scaling triangle a.b.d.e.c alongside the six molding primitives: Ein fasen, Holkeln, Wellen, Eck, Winkell, Schlangenlini
+
+so weit von einand’ / als breit du die leysten wild haben / vñ wo sie die streim lini .c.a. anrůrt do setz ein .d. von dañ far mit einer zwerch lini an die anderē streim lini .c.b. da sie růrt setz ein .e. auß dem .e. far aufrecht herab mit einer lini so wirdt .d.e. recht proporcionirt gegen .a.b. wie das mit sambt den obgemelten sechs dingen / die zů den zirden gehörne / auch die seulen / captel fueß vñ possament / alles hernach ist aufgerissen / vnnd zů gleycher weyß wie man jm mit der fasen thůt / also thůt man auch mit den anderen forgemelten dingen.

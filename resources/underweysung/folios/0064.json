@@ -1,0 +1,105 @@
+{
+  "folio": "0064",
+  "book": "buch_02",
+  "signature": "[E vj v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0064.g1",
+      "file": "0064.g1.png",
+      "svg_file": "",
+      "bbox": [
+        398,
+        410,
+        600,
+        695
+      ],
+      "bbox_xyxy": [
+        398,
+        410,
+        998,
+        1105
+      ],
+      "type": "diagram",
+      "label": "Fig. 21c",
+      "caption": "Fig. 21c — Six-pointed compass star rosette inscribed in circle a with perimeter vertices b, c, d, e, f, g.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0064.g2",
+      "file": "0064.g2.png",
+      "svg_file": "",
+      "bbox": [
+        1041,
+        424,
+        700,
+        681
+      ],
+      "bbox_xyxy": [
+        1041,
+        424,
+        1741,
+        1105
+      ],
+      "type": "diagram",
+      "label": "Fig. 21d",
+      "caption": "Fig. 21d — Eight-fold double-ribbed Gothic compass rosette centered at a with perimeter points b through a2.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g3",
+      "graphic_id": "0064.g3",
+      "file": "0064.g3.png",
+      "svg_file": "",
+      "bbox": [
+        448,
+        1152,
+        590,
+        594
+      ],
+      "bbox_xyxy": [
+        448,
+        1152,
+        1038,
+        1746
+      ],
+      "type": "diagram",
+      "label": "Fig. 21e",
+      "caption": "Fig. 21e — Five-pointed circular-arc star inscribed in regular pentagon 1–5.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g4",
+      "graphic_id": "0064.g4",
+      "file": "0064.g4.png",
+      "svg_file": "",
+      "bbox": [
+        1110,
+        1121,
+        630,
+        618
+      ],
+      "bbox_xyxy": [
+        1110,
+        1121,
+        1740,
+        1739
+      ],
+      "type": "diagram",
+      "label": "Fig. 21f",
+      "caption": "Fig. 21f — Seven-pointed circular-arc star inscribed in regular heptagon 1–7.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

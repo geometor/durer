@@ -1,0 +1,17 @@
+:folio: 0025
+:signature: [B v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0025 (Sig. [B v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00025`` (recto of unsigned leaf ``[B v]``, pencil pagination ``11`` at upper right; 1800×2821 px).
+- **Book & Section**: Book I (``buch_01``), Bisection & Trisection Diagrams (Fig. 21, illustrating folio ``0024``) and Compass Construction of the Egg Curve (*eyer lini*, illustrated on folio ``0026`` as Fig. 22).
+- **Figure Inventory**:
+  - ``0025.g1.png`` (**Fig. 21**, ``diagram``, ``invert_png: false``): Composite 2×2 woodcut sharing numeral ``21`` at top center: (top left) vesica bisection of horizontal segment ``a–b`` at ``e`` by ``c–d``; (top right) vesica bisection of convex and concave circular arcs ``a–b`` at ``e`` and ``f`` by ``c–d``; (bottom left) trisection of vertical segment ``a–b`` by central projection from ``g`` through 3-unit parallel ``e–f`` (``1, 2``); (bottom right) trisection of oblique segment ``a–b`` across four horizontal parallel lines ``1, 2, 3, 4``.
+- **Mathematical & Terminological Notes**:
+  - Constructs a smooth multi-center compass oval / egg profile (*eyer lini*) from a 10-part horizontal line ``a.b``: upper cap centered at ``5`` (radius ``2`` units, through ``3`` and ``7``), outer lateral arcs centered at ``b`` and ``a`` (radius ``7`` units), tangent transition arcs centered at arc midpoints ``f`` and ``g``, and lower tip arc centered at midpoint ``i`` of ``h–10`` tangent to both lower flanks.
+- **Typography & 1525 Orthography**:
+  - Unprinted signature (leaf 5 of gathering B). Large calligraphic woodcut initial ``N`` (``NVn will ich leren``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``wolgestaltē ey``, ``werdt``, ``vñ``, ``eynn``, ``puncktenn``, ``dañ``, ``puncktē``, ``durchschneit``, ``anch`` (turned ``u`` for *auch*), ``puncktēten`` (line-break dittography ``puncktē`` / ``ten``), ``zwů``, ``kürtzest``, ``er reychen``, ``eyer lini``, ``auffgeriessen``.

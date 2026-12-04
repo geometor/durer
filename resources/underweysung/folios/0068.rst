@@ -1,0 +1,17 @@
+:folio: 0068
+:signature: [F ij v]
+:book: buch_02
+:language: de
+
+Zům andern stell ich sie an einander das sie allein mit jren ecken an einander anrůren / so bleyben dryangel zwischen den sechs ecken.
+
+Zům drytten stell ich sie an einander / also das ein ytliche die anderen mit zweyen seyten vnnd zweyen ecken an růr wie ich das nachfolget hab aufgerissen.
+
+.. picture:: 0068.g1.png
+   :alt: Fig. 25 — Three regular-hexagon planar tilings: edge-to-edge honeycomb (top left), vertex-to-vertex trihexagonal tiling with equilateral triangles (top right), and staggered two-edge/two-vertex tiling (bottom center)
+
+DIe sibeneck will ich zweyerley weyß zůsamen setzen. Erstlich / dʒ sie mit jren ecken an ein ander anrůren / so bleyben dryangel / vñ vierecket stern darzwischen / in dise steren / macht man firung die die eck růren / oder zeücht ein Endres creütz van einem eck zům anderen.
+
+Zům anderen / setz ich seyten / vnd zwey eck aufeinander aufrecht / vnd so jch sölich zeylen / neben einander setz / so laß ich die eck / neben an der seyten an einander an růren / so beleyben fierung / vnd der forigē steren zwischen den siben ecken / wie ich das hernach hab gerissen.
+
+Item so man die siben eck mit den seyten nach einander an einander setzt / alß das aussen zwey / vnnd innen ein eck für schiessen / so gend sie in eim cirkel heruñ / schliessen aber nit / des gleychen thůnd auch die fünfeck.

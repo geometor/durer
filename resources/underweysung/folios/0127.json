@@ -1,0 +1,33 @@
+{
+  "folio": "0127",
+  "book": "buch_03",
+  "signature": "[L v v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0127.g1",
+      "file": "0127.g1.png",
+      "svg_file": "",
+      "bbox": [
+        203,
+        330,
+        1552,
+        1913
+      ],
+      "bbox_xyxy": [
+        203,
+        330,
+        1755,
+        2243
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua Specimen Plate Q–V",
+      "caption": "Roman Antiqua Specimen Plate Q–V — four-row woodcut gallery presenting geometric square constructions and finished solid black variants for capitals Q, R, S, T, and V.",
+      "white_point": 250,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+:folio: 0022
+:signature: [B iij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0022 (Sig. [B iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00022`` (verso of ``B iij``, unnumbered; 1800×2798 px).
+- **Book & Section**: Book I (``buch_01``), Quadrant-Projected Cosine Spiral (Fig. 18): transferring orthogonal projections of 12 equal arcs of quadrant ``a.b.c`` onto radius ``c.b`` as polar radii across a 12-spoke semicircle ``a.c.b``.
+- **Figure Inventory**:
+  - ``0022.g1.png`` (**Fig. 18**, ``diagram``, ``invert_png: false``): Vertical two-part woodcut showing the upper quadrant ``a``–``b``–``c`` divided into 12 equal arcs (``1``–``11``) with vertical parallel drop lines onto ``c``–``b``, numeral ``18`` at upper left, and the lower semicircle ``a``–``c``–``b`` with 12 radial spokes (*streim linien*) and concentric circular arcs transferring distances from ``b`` to ``c`` to trace the inward spiral from ``a`` through ``1``–``11`` to ``c``. Re-cropped tightly to ``[795, 1412, 1200, 2425]`` (405×1013 px).
+- **Mathematical & Terminological Notes**:
+  - Introduces the vernacular German term *streim lini* / *stram lini* (ray/spoke line, from *Strahl/Streim*) and renders Latin *quadrans* as *auff deutzsch ein firteil von eym zirckel*.
+  - Because the 12 equal angles on the upper quadrant span $90^\circ$ while the 12 spokes on the lower semicircle span $180^\circ$, the resulting curve follows $r(\phi) = R\cos(\phi/2)$ for $\phi \in [0, \pi]$ (with $\phi$ measured from ``a``).
+- **Typography & 1525 Orthography**:
+  - Calligraphic woodcut initial ``I`` (``ITem noch will ich``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``einn``, ``deutzsch``, ``firteil``, ``zirckeltrum``, ``eylff``, ``zwölff``, ``vñ``, ``negsten``, ``zůgericht``, ``puncktē``, ``stram lini`` / ``streim lini``, ``oberē``, ``Centrū``, ``drag`` (*trag*), ``.2 / 5.`` (1525 compositor slip for ``.2 / c.``), ``tregst``, ``zůgehöreten``, ``allwegen``, ``vmlaufft``, ``dyß``, ``sichst``.

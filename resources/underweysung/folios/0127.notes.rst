@@ -1,0 +1,15 @@
+:folio: 0127
+:signature: [L v v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0127 (Sig. [L v v])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00127`` (verso of unsigned leaf ``[L v]``; 1800×2866 px).
+- **Book & Section**: Book III (``buch_03``), fourth full-page plate of the consolidated Roman Antiqua specimen gallery (**Q–V**). No letterpress prose appears on this verso.
+- **Figure Inventory**:
+  - ``0127.g1.png`` (**Roman Antiqua Specimen Plate Q–V**, ``plate``, ``invert_png: true``): Four-row full-page woodcut specimen plate. Row 1: **Q** (construction ``a, b, c, d`` with center ``f, g, e`` and extended calligraphic tail + two solid variants with sweeping tails). Row 2: **R** (construction ``a, I, q, b, g, l, o, m, n, h, e, p, f, k, c, r, d`` + two solids). Row 3: **S** (construction ``a, g, b, e, I, n, m, l, k, f, c, h, d`` + two solids), **T** (construction ``a, e, f, b, c, d``). Row 4: **T** (two solids, wrapped from row 3), **V** (construction ``a, f, g, b, c, e, d`` + solid).
+- **Archival Scan Notes**:
+  - Clear plastic page-holder clip along the left inner gutter edge (``x < 150``) cleanly excluded from ``0127.g1.png``.
+  - Right edge of ``0127.g1.png`` extends to ``x = 1755`` to preserve the full tip of the second solid **Q**'s sweeping tail.

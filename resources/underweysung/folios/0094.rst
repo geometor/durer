@@ -1,0 +1,7 @@
+:folio: 0094
+:signature: [I v]
+:book: buch_03
+:language: de
+
+.. picture:: 0094.g1.png
+   :alt: Fig. 16 — Peasants' War Monument (Bauernkriegsdenkmal) upper column woodcut: dated oat chest (ANNO DOMINI 1525), upturned cauldron, cheese bowl, butter churn, milk jug, bound wheat sheaf with farm tools, chicken coop, lard pot, and mourning peasant pierced by a sword

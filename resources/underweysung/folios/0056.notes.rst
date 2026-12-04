@@ -1,0 +1,14 @@
+:folio: 0056
+:signature: [E ij v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0056 (Sig. [E ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00056`` (verso of ``E ij``, unnumbered; 1800×2772 px).
+- **Book & Section**: Book II (``buch_02``), Plane Figures: continuation of the taxonomy of quadrilaterals (``c`` rhombus, ``d`` rhomboid/parallelogram, ``e`` right trapezoid with two equal sides, ``f`` right-angled kite/deltoid, ``g`` quadrilateral with one right angle and three equal/right sides, ``h`` irregular scalene quadrilateral, plus twelve curved-sided variants ``I``–``v``), illustrated as Fig. 8.
+- **Figure Inventory**:
+  - ``0056.g1.png`` (**Fig. 8**, ``diagram``, ``invert_png: false``): Twenty quadrilaterals arranged in four rows of five, with printed numeral ``8`` centered at top; left two columns show the eight rectilinear quadrilaterals numbered ``1``–``8`` and lettered ``a``–``h`` (note woodcut capital ``I`` or ``J``/``g`` glyph in ``7``), right three columns show twelve curved-sided quadrilaterals lettered ``I``, ``k``, ``l``, ``m``, ``n``, ``o``, ``p``, ``q``, ``r``, ``s``, ``t``, ``v``. Left page-margin binder clip excluded from crop.
+- **Typography & 1525 Orthography**:
+  - Authentic 1525 forms and abbreviations preserved verbatim: ``rautens weiß``, ``vñ``, ``stend``, ``eyn``, ``zweyē``, ``langē``, ``gegē``, ``kurtz``, ``seytten`` (alternating with ``seyten`` and ``seiten``), ``zwů``, ``dañ``, ``kürtzer``, ``machē``, ``zwen``, ``rechtē``, ``weitē``, ``winkel`` (single ``k`` after line wrap), ``wincklē``, ``werdenn``, ``nachfolget``, ``aufgeryssen``, ``des.a.b.c``, ``eynander``, ``bezeichet``.

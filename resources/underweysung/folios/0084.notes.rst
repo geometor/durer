@@ -1,0 +1,16 @@
+:folio: 0084
+:signature: [G iiij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0084 (Sig. [G iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00084`` (verso of ``G iiij``, unnumbered; 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), Column Capitals (concluded), Column Base (*füßlein* / *fueß*) & Pedestal (*bosamēt* / *bossament*):
+  - Continuation from folio ``0083`` completing capitals 4–6, sculpted ornaments (*wercklichen lauberg*, *thiers haubten*, *fögelen*, Ionic-style *vberollte zedel*).
+  - Complete geometric construction of the column base (*fueß*, height = half lower shaft diameter, divided into three tiers; explicit workshop definition of projection *auß geladen*).
+  - Geometric construction of the square pedestal (*bosamēt*, height = 1/4 total column height, 1/14 top cap and 1/7 bottom plinth moldings; continued onto folio ``0085``; illustrated on folio ``0086`` as Fig. 6).
+- **Figure Inventory**: None (full-page 38-line prose folio).
+- **Typography & 1525 Orthography**:
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``pnncten`` (turned ``u`` → ``n``), ``cirkeldrum``, ``ytzigen``, ``fůnften``, ``blate fasen``, ``gefirte drag`` / ``trag``, ``sodu``, ``vberollte zedel``, ``gefirden``, ``lauberg``, ``arbeytē``, ``sam ein stein``, ``bosamēt`` / ``bossament`` / ``bossamentz``, ``anch`` (turned ``u`` → ``n`` for *auch*), ``einsibenteyl``.

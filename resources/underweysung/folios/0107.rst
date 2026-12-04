@@ -1,0 +1,21 @@
+:folio: 0107
+:signature: [K v]
+:book: buch_03
+:language: de
+
+ES begibt sich oft das man schrift an die seulen / thürn / oder an hohen mauren macht / darumb welicher an ein thuren schreyben will das man die oberst zeyl der bustaben als wol gesech zů lesen als die vnderst / der mach sie oben gröser dañ vnden / durch ein solichen weg / stell dein gesicht so weyt von dem thurn / vnd in der höch wie du wild / diß sey ein punct .c. vñ nym für dich den weg des dryangels .a.b.c. der .16. figur des lini büchleins / vñ las das .a.b. sein die thüren höhe oder want darauf du schreyben wild. Nůn teyl in das cirkeldrum .b.e. mit puncten gleych weyten der zeylen darein du schreyben wild / vnnd als dann far auß des gesichtz puncten .c. mit geraden linien durch all puncten des cirkeldrums .b.e. biß an die aufrecht thurē höhe oder want .a.b. Darnach far mit parlinien auß disen puncten auf des thurns want vber zwerch. Zwischē die selben linien must du dein schrift setzen / da wirdt dir anzeygt wie vill die oberen bustaben grösser werden dann die vnderen / vnnd so du aber ein kurtze lini nach der langen .a.b. gleychmesig wild teylen / so reyß all linien gerad in den punctē c. vnd schneid sie mit einer aufrechten parlini .f.g. gegen dem puncten .c. ab. so wird .f.g. gleych geteylt wie .a.b. mit der sie ein parallel ist. Diß ist zůbrauchen im für oder hindersetzē zů ergrössen oder kleiner machen. Also sind all lini nach anderen zů teylen in gleychen oder vngleychen dingen / vnd in den teylen die man nit nennē kan / vñ soliche teylung hat nit allein stat in den pustabē / sonder in allen anderē dingen / vñ in sonders so man einen hohen thuren in allen gaden mit bildwercken zirē will / also dz die oberen bild gleych den vnderen scheynen kan durch disen weg geschehen / wie das hernach aufgerissen ist.
+
+.. picture:: 0107.g1.png
+   :alt: Optical tower inscription scaling diagram (DAS W GOTES BLEIBT EWIGLICH)
+
+.. line-block::
+
+   DAS · W ·
+   GOTES
+   BLEIBT
+   EWIGLICH
+   DIS · WORT
+   IST · CRISTVS
+   ALLER · CRIST
+   GLAVBIGEN
+   HEIL

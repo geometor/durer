@@ -1,0 +1,33 @@
+{
+  "folio": "0099",
+  "book": "buch_03",
+  "signature": "I iiij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0099.g1",
+      "file": "0099.g1.png",
+      "svg_file": "",
+      "bbox": [
+        155,
+        310,
+        1310,
+        1905
+      ],
+      "bbox_xyxy": [
+        155,
+        310,
+        1465,
+        2215
+      ],
+      "type": "diagram",
+      "label": "Fig. 19",
+      "caption": "Fig. 19 — Geometric tower height surveying diagram: observer eye a sights tower peak b above base c using a hinged right-angle square and sighting rule, then rotates the locked instrument horizontally into the ground plane to mark point d so that ground segment c–d equals tower height b–c.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

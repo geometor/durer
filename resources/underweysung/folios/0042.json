@@ -1,0 +1,33 @@
+{
+  "folio": "0042",
+  "book": "buch_01",
+  "signature": "[D v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0042.g1",
+      "file": "0042.g1.png",
+      "svg_file": "",
+      "bbox": [
+        469,
+        923,
+        1121,
+        1074
+      ],
+      "bbox_xyxy": [
+        469,
+        923,
+        1590,
+        1997
+      ],
+      "type": "diagram",
+      "label": "Fig. 40",
+      "caption": "Fig. 40 — Dürer's spider line (spiñen lini / epicycloid) traced by compound circular rotation of linked segments a.b and b.c across 12 angular steps.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

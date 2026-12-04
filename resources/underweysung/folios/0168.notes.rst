@@ -1,0 +1,18 @@
+:folio: 0168
+:signature: Q iij
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0168 (Sig. Q iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00168`` (printed signature ``Q iij`` at lower right; final printed recto of the 1525 first edition; 1800×2752 px).
+- **Book & Section**: Book IV (``buch_04``), Mechanical Perspective Machines & Colophon: conclusion of the three-thread perspective instructions begun on folio ``0167``, illustrated by Dürer's celebrated signed woodcut *Two Draftsmen Drawing a Lute* (dated ``1525`` above monogram ``AD``), followed by Dürer's tapered pyramidal closing colophon addressed to Willibald Pirckheimer (*günstiger liber Herr*), announcing the forthcoming *Vier Bücher von menschlicher Proportion*, warning against unauthorized reprints, and closing with *Got dem Herren sey lob vnd eer ewigklich.*
+- **Figure Inventory**:
+  - ``0168.g1.png`` (**Plate — Two Draftsmen Drawing a Lute (1525 AD)**, ``plate``, ``invert_png: true``, ``publish_png: true``): Monumental unnumbered pictorial Renaissance woodcut dated ``1525`` with Dürer's monogram ``AD`` at upper center; depicts an assistant at left stretching the long sight-thread from the weighted wall-pulley needle-eye (at right) to points on a lute resting on the workshop table while the draftsman at right adjusts the cross-threads in the upright wooden frame and plots the dotted foreshortened lute outline on the hinged drawing door.
+- **Crop Verification**:
+  - Cleanly re-cropped from ``0168.png`` to ``bbox: [78, 479, 1567, 1159]`` (``bbox_xyxy: [78, 479, 1645, 1638]``, exact 0.00 pixel diff); the prior crop did not align cleanly with the raw scan (``mean_diff=58.60``). The fresh crop encloses all four woodcut border lines (``x=95..1628``, ``y=487..1621``) with clean white margins on every edge, zero prose leakage from above (``y<=475``), and zero colophon leakage from below.
+- **Typography, 1525 Orthography & Archival Marginalia**:
+  - Printed signature ``Q iij`` set right of the final colophon line.
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``piß``, ``gar au die tafel`` (turned ``n`` for *an*), ``punctirst``, ``zůsamē``, ``sichst``, ``darauß wrt`` (compositor omission of ``i`` for *wirt*), ``Vnd damit günstiger liber Herr``, ``Got``, ``verleycht``, ``proporcion``, ``geschryben``, ``darpey meniglich``, ``vndersteen wurd``, ``außgangen büchlein``, ``geen``, ``meren``, ``zůsatz dañ ietz beschehen ist``, ``richtē``, ``Herren`` (``r`` + r-rotunda ``ꝛ``), ``eer ewigklich``.
+  - Later pale pencil inscription written in the blank space beneath the colophon (not part of the 1525 printed text): *Gedruckt zů Nůrenberg. Im 1525. Jar.*

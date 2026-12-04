@@ -1,0 +1,14 @@
+:folio: 0073
+:signature: [F v]
+:book: buch_02
+:language: de
+
+.. picture:: 0073.g1.png
+   :alt: Fig. 30 — Geometric doubling and tripling of rectangle a.b.c.d into similar rectangles l.k.i.d and q.p.o.d via mean-proportional semicircles and common diagonal
+
+VNd das man ye die forgemelteu ding wol merck van jres nutz wegen / so wil jch noch ein rechte fierūg durch die forig weyß siben mal grössern. Ich thů jm also / jch nym für mich ein recht anglige fierung .a.b.c.d. van gleychen seyten vnnd winckellen / vnd setz der selben seyten leng acht an einand’ / diser gantzen leng anfang sey .d. vñ endt .e. Darnach teylle jch .d.e. mit einem punctē .f. in der mitt von einander / vnnd nym ein cirkel setz jn mit dem ein fueß in den puncten .f. vnd reyß mit dem anderen fueß .d.e. oben herumb zůsamen. Darnach mach jch in der ersten leng die kleyn fierung .a.b.c.d. vnd dann far jch mit der lini .c.b. gerad vbersich an die cirkellini / da setz jch ein .g. So jch dann auß diser leng mit anderen solicher drey linien ein rechte firung schleüst / so helt sie sibenmal so vil innen als die erst fierung .a.b.c.d. wie jch das hab hernach gerissen.
+
+.. picture:: 0073.g2.png
+   :alt: Fig. 31 — Construction of a square seven times the area of unit square a.b.c.d via mean-proportional semicircle on 8-part baseline d.e
+
+WIll du ein rechtz quadrat auß einem vngleychseytigen dryangel machen / die gleych vill gegen einander inhalten / so thů jm also / der für geben dryangel sey .a.b.c. vnnd .a.c. sey vberzwerch die lengst seytē / vñ der winckel .b. sey vbersich gericht. Nůn zeüch auß dem winckel .b. ein aufrecht lini herab auf die zwerch lini .a.c. do hin setz ein .d. Darnach teyl .b.d. mit einem .e. in der mitt von einander. Darnach .a.b. mit einem .f. vnd .c.b. mit einem puncten .g. auch in der

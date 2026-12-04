@@ -1,0 +1,57 @@
+{
+  "folio": "0026",
+  "book": "buch_01",
+  "signature": "[B v v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0026.g1",
+      "file": "0026.g1.png",
+      "svg_file": "",
+      "bbox": [
+        640,
+        390,
+        740,
+        905
+      ],
+      "bbox_xyxy": [
+        640,
+        390,
+        1380,
+        1295
+      ],
+      "type": "diagram",
+      "label": "Fig. 22",
+      "caption": "Fig. 22 — Egg curve (eyer lini) full construction on 10-part segment a–b with centers 5, a, b, f, g, i (top) above the clean finished egg outline (bottom).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0026.g2",
+      "file": "0026.g2.png",
+      "svg_file": "",
+      "bbox": [
+        625,
+        1718,
+        870,
+        592
+      ],
+      "bbox_xyxy": [
+        625,
+        1718,
+        1495,
+        2310
+      ],
+      "type": "diagram",
+      "label": "Fig. 23",
+      "caption": "Fig. 23 — Finding the center c of circular arc a–b by intersecting two vesica perpendicular bisectors.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

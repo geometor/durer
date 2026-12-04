@@ -1,0 +1,17 @@
+:folio: 0018
+:signature: [B v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0018 (Sig. [B v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00018`` (verso of ``B``, unnumbered; 1800×2831 px).
+- **Book & Section**: Book I (``buch_01``), Full-Page Orthographic Projection of the Rising Conical Helix (Fig. 15), illustrating the construction detailed on folio ``0017``.
+- **Figure Inventory**:
+  - ``0018.g1.png`` (**Fig. 15**, ``diagram``, ``invert_png: false``): Full-page descriptive-geometry woodcut showing the planar 24-division spiral (*grund*, points ``1``–``23`` around center ``a``) at bottom, horizontal ground line ``c``–``d`` intersecting the central axis at ``b``, non-uniformly graduated vertical elevation axis ``b``–``a`` (``1``–``23``) above, vertical and horizontal projection grid plotting the rising conical helix from ``b`` to apex ``a``, and numeral ``15`` at upper left.
+- **Mathematical & Terminological Notes**:
+  - Iconic early-modern example of coupled orthographic plan (*grund*) and elevation (*auf gezogen*) projection with explicit projector lines (*nottürfftigen linien*), directly matching the method explained on folio ``0017``.
+- **Typography & 1525 Orthography**:
+  - Six-line right-margin caption beside the elevation.
+  - Authentic 1525 forms and compositor quirk preserved verbatim: ``schnech`` (compositor ``h`` for ``k`` or dialectal variant for *schneck*), ``auf gezogen``, ``nottürfftigen``.

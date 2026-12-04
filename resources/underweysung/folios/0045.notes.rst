@@ -1,0 +1,16 @@
+:folio: 0045
+:signature: D iij
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0045 (Sig. D iij)
+========================================================
+
+- **BSB scan**: ``bsb00084858_00045`` (recto, printed signature ``D iij``; 1800×2807 px).
+- **Book & Section**: Book I (``buch_01``), Mechanical Curves & Proportional Straight Lines: Fig. 42 depicting the assembled four-disk articulated curve-drawing apparatus described on folios ``0042``–``0044``, followed by the transition paragraph introducing proportional sequences of straight lines (*geraden linien*) for generating plane surfaces (*ebne feldt*) and solids (*Corpora*).
+- **Figure Inventory**:
+  - ``0045.g1.png`` (**Fig. 42**, ``diagram``, ``invert_png: false``): Assembled four-stage articulated linkage instrument mounted on a vertical fluted column with graduated rotating base collar (``1``–``7``), four progressively halved circular graduated dial disks (each numbered ``1``–``12``), telescoping fluted rods, and a telescoping terminal needle; printed numeral ``42`` near center.
+- **Typography & 1525 Orthography**:
+  - Calligraphic woodcut initial ``D`` (3-line drop cap) followed by capital ``J`` + ``e`` (``DJe``).
+  - Printed signature ``D iij`` at bottom right.
+  - Authentic 1525 forms preserved verbatim: ``sort``, ``geschlechten``, ``vnderschid``, ``zůuil``, ``dañ``, ``schlechtlich``, ``vmbzogenn``, ``ebne feldt``, ``nottorft``, ``erheischen``, ``breuchliche``, ``zůerfinden``.

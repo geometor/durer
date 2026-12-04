@@ -1,0 +1,9 @@
+:folio: 0145
+:signature: [N iiij v]
+:book: buch_04
+:language: de
+
+DAs Acht corpus / mach von sechs zwelf ecketten felderen / darzwischen mach zwen vnd dreysig Dryangel / sie haben aber nit all gleych seyten / wie solichs hernach offen ist aufgerissen.
+
+.. picture:: 0145.g1.png
+   :alt: Fig. 42 — Fold-out planar net of Dürer's eighth non-Platonic solid composed of six regular dodecagons and thirty-two non-equilateral isosceles triangles

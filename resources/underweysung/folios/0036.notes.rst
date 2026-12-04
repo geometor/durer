@@ -1,0 +1,14 @@
+:folio: 0036
+:signature: [C iiij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0036 (Sig. [C iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00036`` (verso of ``C iiij``, unnumbered; 1800×2776 px).
+- **Book & Section**: Book I (``buch_01``), Conic Sections: completion of the Parabola (*brenn lini* / *parabola*) construction begun on folio ``0035``, illustrated by Fig. 35.
+- **Figure Inventory**:
+  - ``0036.g1.png`` (**Fig. 35**, ``diagram``, ``invert_png: false``): Three-part orthographic projection of the parabola — front elevation of cone ``a.b.c.d.e`` (inscribed *kegell*) with section ``f.g.h`` parallel to cone generatrix ``a.b`` (*Der schnitt parabola*, numbered ``1``–``11``), circular base plan (*Der grund zum kegell*) with concentric arcs transferring chord half-widths, and full constructed parabolic curve (*Die lini parabola*) with apex ``f``, base ``g.h``, and horizontal ordinates ``1``–``11``; printed numeral ``35`` at upper left.
+- **Typography & 1525 Orthography**:
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``gezifferirtten``, ``kumb``, ``sicht``, ``nyder getruckten``, ``vertig``, ``stel`` / ``stell``, ``stee``, ``zween``, ``bedarfst`` (compositor 2nd-person slip after *ich*), ``drag``, ``breytten``, ``zirckelris``, ``abgeschnytten``, ``puncktir``, ``Alßdann``, ``zeüch``, ``aufgeryssen``.

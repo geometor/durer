@@ -1,0 +1,33 @@
+{
+  "folio": "0128",
+  "book": "buch_03",
+  "signature": "[L vj]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0128.g1",
+      "file": "0128.g1.png",
+      "svg_file": "",
+      "bbox": [
+        143,
+        363,
+        1216,
+        1331
+      ],
+      "bbox_xyxy": [
+        143,
+        363,
+        1359,
+        1694
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua Specimen Plate X–Z",
+      "caption": "Roman Antiqua Specimen Plate X–Z — closing three-row woodcut gallery presenting geometric square constructions and finished solid black variants for capitals X, Y, and Z.",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

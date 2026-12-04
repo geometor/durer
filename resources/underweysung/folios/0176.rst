@@ -1,0 +1,7 @@
+:folio: 0176
+:language: de
+:role: calibration_target
+
+.. note:: Archival back matter (BSB bsb00084858 scan 0176).
+
+   BSB Bayerische Staatsbibliothek digital imaging color and resolution target card (digitalfoto-trainer.de 2009) photographed atop scan 0169 (BSB bsb00084858 scan 0176).

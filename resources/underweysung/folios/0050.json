@@ -1,0 +1,33 @@
+{
+  "folio": "0050",
+  "book": "buch_01",
+  "signature": "[D v v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0050.g1",
+      "file": "0050.g1.png",
+      "svg_file": "",
+      "bbox": [
+        690,
+        958,
+        581,
+        1019
+      ],
+      "bbox_xyxy": [
+        690,
+        958,
+        1271,
+        1977
+      ],
+      "type": "diagram",
+      "label": "Fig. 49",
+      "caption": "Fig. 49 — Geometric progressions of proportional vertical line segments in powers of 2 (2, 4, 8, 16) and powers of 3 (3, 9, 27, 81).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

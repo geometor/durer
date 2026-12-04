@@ -1,0 +1,7 @@
+:folio: 0157
+:signature: [O iiij v]
+:book: buch_04
+:language: de
+
+.. picture:: 0157.g1.png
+   :alt: Fig. 52 — Dual orthographic projection of a cube and its cast shadow from a point light source: elevation (Cubus aufrecht, light o) above ground line e.h–f.g and plan (Cubus Im grund, light p, hatched shadow schatten l.m.n) on ground plane e.f.g.h

@@ -1,0 +1,7 @@
+:folio: 0171
+:language: de
+:role: blank
+
+.. note:: Archival back matter (BSB bsb00084858 scan 0171).
+
+   Blank verso of the tipped-in manuscript slip on dark archival backing (BSB bsb00084858 scan 0171).

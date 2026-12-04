@@ -1,0 +1,20 @@
+:folio: 0079
+:signature: G ij
+:book: buch_03
+:language: de
+
+.. picture:: 0079.g1.png
+   :alt: Fig. 2 — Six pointed cones and pyramids erected over circular and polygonal ground plans
+
+SO dise kegel zů rechter maß auf die for angezeygten seülen gesetzt werden so zeygen sie ein corpus eines thurns an / doch sol man darnach die zirdt daran legen.
+
+Es sind dreyerley kegel zů machen / der erst das sein spitz mitten ob den fues erhaben sey.
+
+Der ander / dʒ sein spitz ob des fueß end ste / also gewint der kegel vnden im fueß an einem ort ein rechten winkel.
+
+Der dryt wirt gemacht dʒ sein spitz oben vber den fueß hinauß hang / wie das vnden ist aufgerissen.
+
+G ij
+
+.. picture:: 0079.g2.png
+   :alt: Fig. 3 — Three classes of cones/pyramids: right-centered, right-angled over base edge, and oblique overhanging apex

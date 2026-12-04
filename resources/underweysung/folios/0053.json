@@ -1,0 +1,57 @@
+{
+  "folio": "0053",
+  "book": "buch_02",
+  "signature": "E",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0053.g1",
+      "file": "0053.g1.png",
+      "svg_file": "",
+      "bbox": [
+        280,
+        958,
+        865,
+        334
+      ],
+      "bbox_xyxy": [
+        280,
+        958,
+        1145,
+        1292
+      ],
+      "type": "diagram",
+      "label": "Fig. 1",
+      "caption": "Fig. 1 — Two parallel straight lines (barlini) a.b and c.d, and two converging straight lines e.f and g.h forming a point without enclosing a plane.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0053.g2",
+      "file": "0053.g2.png",
+      "svg_file": "",
+      "bbox": [
+        105,
+        1568,
+        1030,
+        724
+      ],
+      "bbox_xyxy": [
+        105,
+        1568,
+        1135,
+        2292
+      ],
+      "type": "diagram",
+      "label": "Fig. 2",
+      "caption": "Fig. 2 — Four closed curvilinear plane figures: vesica piscis (a, b), circular segment (arc d over chord c), new-moon lune, and closed oblong oval without angles.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

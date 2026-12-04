@@ -1,0 +1,19 @@
+:folio: 0076
+:signature: [F vj v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0076 (Sig. [F vj v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00076`` (verso of ``[F vj]``, unnumbered; 1800×2849 px).
+- **Book & Section**: Book II (``buch_02``), **End of Book II** (*Endt des anderen Buchs.*):
+  - Fig. 35 illustrating the generalized Pythagorean theorem (text on folio ``0075``).
+  - Harmonic / geometric subdivision of a pointed vesica piscis (mandorla, *zwo hole cirkellini gegen einander*) by tangent circle chains and horizontal chords (Fig. 36) — a classic Gothic tracery and vault-rib proportioning device.
+  - Explicit Book II colophon: ``Endt des anderen Buchs.``
+- **Figure Inventory**:
+  - ``0076.g1.png`` (**Fig. 35**, ``diagram``, ``invert_png: false``): Two right triangles side by side — ``a.b.c`` with equilateral triangles on all three sides (left) and ``d.e.f`` with squares on all three sides (right); printed numeral ``35`` between them.
+  - ``0076.g2.png`` (**Fig. 36**, ``diagram``, ``invert_png: false``): Vertical pointed vesica piscis with apexes ``a``, ``b``, centers ``c``, ``d`` on horizontal axis, and nested pairs of mutually tangent inscribed circles bounded by horizontal chords; printed numeral ``36`` at upper left.
+- **Typography & 1525 Orthography**:
+  - Decorative woodcut initial ``W`` followed by capital ``E`` and nasal bar ``ñ`` (``WEñ``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``dʒ``, ``můß``, ``thůn``, ``obē``, ``vndē``, ``gleychē wincklē mittē``, ``d’ rechten seitē``, ``anderenn``, ``punctenn``, ``Aso`` (missing ``l`` for *Also*), ``dañ``, ``an růren``, ``öber``, ``gleychē``, ``Endt des anderen Buchs.``.

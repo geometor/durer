@@ -1,0 +1,15 @@
+:folio: 0125
+:signature: [L iiij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0125 (Sig. [L iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00125`` (verso of leaf ``L iiij``, unsigned; 1800×2868 px).
+- **Book & Section**: Book III (``buch_03``), second full-page plate of the consolidated Roman Antiqua specimen gallery (**E–L**). No letterpress prose appears on this verso.
+- **Figure Inventory**:
+  - ``0125.g1.png`` (**Roman Antiqua Specimen Plate E–L**, ``plate``, ``invert_png: true``): Four-row full-page woodcut specimen plate. Row 1: **E** (construction + solid), **F** (construction + solid). Row 2: **G** (construction ``a–h, I, k`` + two solids), **H** (construction). Row 3: **H** (solid, wrapped from row 2), **I** (construction + solid), **K** (construction). Row 4: **K** (two solids, wrapped from row 3), **L** (construction + solid).
+- **Archival Scan Notes**:
+  - Clear plastic page-holder clip visible along the left inner gutter margin (``x < 160``), cleanly excluded from ``0125.g1.png``.
+  - Faint mirror show-through of folio ``0124``'s two-line heading at top and signature ``L iiij`` at bottom left.

@@ -1,0 +1,14 @@
+:folio: 0016
+:signature: [A vj v]
+:book: buch_01
+:language: de
+
+Dise blosse lini des Bischoffstabs /
+
+.. picture:: 0016.g1.png
+   :alt: Fig. 13 — Clean outline of the Gothic bishop's crozier (Dise blosse lini des Bischoffstabs) stripped of construction aids, with vertical staff at bottom and numeral 13
+
+Dise lini dienet zů eim lawbossen.
+
+.. picture:: 0016.g2.png
+   :alt: Fig. 14 — Gothic foliage crocket (lawbossen) spiral derived from a single-turn spiral with numbered points b, 1–11, and center a rising from a curved rib, with numeral 14

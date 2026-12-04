@@ -1,0 +1,17 @@
+:folio: 0122
+:signature: L iij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0122 (Sig. L iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00122`` (recto of leaf ``L iij``, printed signature ``L iij`` at lower right; 1800×2837 px).
+- **Book & Section**: Book III (``buch_03``), woodcuts for Roman Antiqua capital **V** (continuing folio ``0121``), complete text and woodcuts for capital **X** (symmetric and raised-counter variants), and complete construction text for capital **Y** (whose woodcuts follow at the top of folio ``0123``).
+- **Figure Inventory**:
+  - ``0122.g1.png`` (**Roman Antiqua V**, ``plate``, ``invert_png: true``): Construction diagram of ``V`` in square ``a, b, c, d`` with bottom midpoint ``e``, top points ``f, g``, and four serif circles, paired with finished solid black specimen ``V``.
+  - ``0122.g2.png`` (**Roman Antiqua X**, ``plate``, ``invert_png: true``): Construction diagram of ``X`` in square ``a, b, c, d`` with verticals ``e, f`` and ``g, h`` and eight serif circles, paired with two finished solid black ``X`` specimens (symmetric left; steeper thin stroke yielding narrower upper counter right).
+- **Typography & 1525 Orthography**:
+  - Two woodcut decorative initials ``D`` (larger floral ``D`` for ``DAs .x.``; smaller square ``D`` for ``DAs .y.``).
+  - Authentic 1525 forms preserved verbatim: ``kreutz züg``, ``ender`` (*ändere*), ``vm̄`` (*umb*), ``sicht`` (*sieht*), ``vnderem``, ``spalt``, ``leine`` (*lehne*), ``jre bede teyl auf pede seyten``, ``hin`` / ``der`` and ``sey`` / ``ten`` broken across line ends without hyphen.
+  - Period transparent archival tab/clip appears at right edge near middle (outside cropped graphics).

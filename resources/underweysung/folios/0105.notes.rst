@@ -1,0 +1,19 @@
+:folio: 0105
+:signature: K
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0105 (Sig. K, cancel slip closed)
+=======================================================================
+
+- **BSB scan**: ``bsb00084858_00105`` (recto, quire signature ``K`` printed bottom right; 1800×2843 px).
+- **Cancel slip (Überklebung) state**: Same physical leaf ``K`` recto as folio ``0106``. Here the pasted-in contemporary woodcut correction flap over Fig. 26 is photographed **closed (in place)**, partially covering the middle portion of line 2 (``ill leng nym auß dem mitlen centro biß an``, fully visible on ``0106`` when lifted) while displaying the corrected narrower polar sundial diagram with two printed caption lines (``.a.b. ist die leng des stils.`` / ``a. ist der punct dorin der stil aufgericht sten soll.``).
+- **Book & Section**: Book III (``buch_03``), conclusion of the sundial treatise (*Horologia*, Figs. 26–27).
+- **Figure Inventory**:
+  - ``0105.g1.png`` (**Fig. 26 cancel slip**, ``diagram``, ``invert_png: false``): Corrected north-facing under-earth equinoctial sundial printed on pasted paper slip; labeled ``26``, ``a``, ``b``, hour marks ``7``, ``8``, ``4``, ``5`` (top and bottom), with two printed style instructions beneath.
+  - ``0105.g2.png`` (**Fig. 27**, ``diagram``, ``invert_png: false``): Double-circle graphical projection for sundials on declining or inclining walls; labeled ``27``, ``cenit``, ``b``, ``a`` (left & right), ``basis``, ``b``, upper scale ``8, 7, 6, 5, 4``, inner ``12, 1, 2, 3, 4``, lower scale ``8, 9, 10, 11, 12, 1, 2, 3, 4, 5``.
+- **Typography & 1525 Orthography**:
+  - Woodcut decorative initials ``D`` (``DAs``) and ``I`` (``ITem``); signature ``K`` set beneath final line at right.
+  - Authentic 1525 forms preserved verbatim: ``horalogium`` / ``horalogia``, ``dz`` (*das*), ``vñ`` (*vnd*), ``darzwischē``, ``machē``, ``suñ``, ``zů``, ``zůfal``, ``foderst``, ``kürtzer``, ``kurtzest``.
+  - Compositor error preserved verbatim: ``die weyß`` in the final line (for *die weyl* / *dieweil*, "because").
+  - Paragraph 2 ends at ``aufgerissen`` without a printed period.

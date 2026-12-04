@@ -1,0 +1,33 @@
+{
+  "folio": "0125",
+  "book": "buch_03",
+  "signature": "[L iiij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0125.g1",
+      "file": "0125.g1.png",
+      "svg_file": "",
+      "bbox": [
+        210,
+        405,
+        1505,
+        1790
+      ],
+      "bbox_xyxy": [
+        210,
+        405,
+        1715,
+        2195
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua Specimen Plate E–L",
+      "caption": "Roman Antiqua Specimen Plate E–L — four-row woodcut gallery presenting geometric square constructions and finished solid black variants for capitals E, F, G, H, I, K, and L.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

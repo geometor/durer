@@ -1,0 +1,19 @@
+:folio: 0075
+:signature: [F vj]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0075 (Sig. [F vj])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00075`` (recto of unsigned sixth and final leaf of gathering ``F``; 1800×2835 px).
+- **Book & Section**: Book II (``buch_02``), Area Transformations & Circle Quadrature:
+  - Conclusion of regular hexagon quadrature (Fig. 33, continued from folio ``0074``), generalizing to arbitrary regular polygons.
+  - Famous **Quadratura circuli** section (Fig. 34): Dürer notes that exact quadrature has not yet been demonstrated by scholars (*noch nit von den gelerten demonstrit*) and offers his mechanical workshop approximation (*Mechanice / aber das ist beyleyfig*), equating a square of diagonal 10 with a circle of diameter 8 (area $50$ vs. $16\pi \approx 50.265$, implying $\pi \approx 25/8 = 3.125$).
+  - Opening text of the generalized Pythagorean theorem (Euclid VI.31 / I.47) for similar figures erected on the sides of a right triangle (illustrated on folio ``0076`` as Fig. 35).
+- **Figure Inventory**:
+  - ``0075.g1.png`` (**Fig. 33**, ``diagram``, ``invert_png: false``): Regular hexagon ``a.b.c.d.e.f`` in circle with center ``g`` and three diameters, middle rectangle composed of five equilateral triangles plus two end half-triangles, and equal-area square at right; printed numeral ``33`` above center.
+  - ``0075.g2.png`` (**Fig. 34**, ``diagram``, ``invert_png: false``): Rotated square with vertical diagonal graduated ``1``–``10`` and concentric circle of diameter 8 units; printed numeral ``34`` at top apex.
+- **Typography & 1525 Orthography**:
+  - Two woodcut initials: ``V`` + ``O`` (``VOn``) and ``S`` + ``O`` (``SO``).
+  - Authentic 1525 compositor quirks preserved verbatim: ``rcheten`` (transposition for *rechten*), ``dtse`` (for *dise*), ``folgetenn``, ``zůwisen``, ``demonstrit`` (for *demonstrirt*), ``vergleychnůß``, dittography ``vnd vnd reyß`` across the line break, ``zechne``, ``seytē``.

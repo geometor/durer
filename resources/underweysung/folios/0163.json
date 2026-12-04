@@ -1,0 +1,33 @@
+{
+  "folio": "0163",
+  "book": "buch_04",
+  "signature": "[P iij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0163.g1",
+      "file": "0163.g1.png",
+      "svg_file": "",
+      "bbox": [
+        466,
+        1527,
+        1266,
+        826
+      ],
+      "bbox_xyxy": [
+        466,
+        1527,
+        1732,
+        2353
+      ],
+      "type": "diagram",
+      "label": "Fig. 57",
+      "caption": "Fig. 57 — Central-perspective wireframe (plintryssen) of the cube, ground plane g.h.e.f, and cast shadow transferred onto the perpendicular cross-hair reticle (kreutz lini) with light source licht o.p.",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

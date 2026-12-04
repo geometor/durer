@@ -1,0 +1,33 @@
+{
+  "folio": "0133",
+  "book": "buch_04",
+  "signature": "[M iij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0133.g1",
+      "file": "0133.g1.png",
+      "svg_file": "",
+      "bbox": [
+        439,
+        995,
+        1058,
+        1177
+      ],
+      "bbox_xyxy": [
+        439,
+        995,
+        1497,
+        2172
+      ],
+      "type": "diagram",
+      "label": "Fig. 29",
+      "caption": "Fig. 29 — Regular Tetrahedron (dryanglich corpus): unfolded 4-triangle polyhedral net (left), orthographic elevation in circumcircle a.b.c.d (upper right), and orthographic ground plan in circumcircle d.a.b.c (lower right), printed numeral 29.",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

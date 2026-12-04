@@ -1,0 +1,9 @@
+:folio: 0056
+:signature: [E ij v]
+:book: buch_02
+:language: de
+
+vier gleiche seyten / vnd wirdt rautens weiß gezogen / gewint zweyerley eck / vñ die gegen einander vber stend / sind gleich an einander / dise fierung sey.c. Die viert fierung / ist auch eyn rauten / aber mit zweyē langē seyten gegē einander vber / vñ die andern zwo sind kurtz dise fierung sey.d. Die fünft fierung hat zwey rechte eck / zwo gleiche seytten / vnd zwey vngleiche eck / vnnd zwů vngleich seytten / da auch in den vngleichen seiten eine lenger dañ die ander ist / dise fierung sey.e. Die sechst fierung hat ein rechten winckel / zwů recht seyten / vnd zwů vngleich doch ist der selben eine so lang als die ander / die mag man lenger oder kürtzer machē / dañ die rechten seyten sind / vñ hat zwen eng ein rechtē vñ ein weitē winckel dise fierung sey.f. Aber ist ein fierung eins rechten winckels / dreyer rechten seiten / vñ dreyer vngleicher winkel dise fierung sey.g. Darnach ist ein fierung von vier vngleichen wincklē vñ seyten / dise fierung sey / h. Der gleichen fierung mügen mancherley weiß gezogen werdenn / als mit krumen linien / auß oder eingebogen / wie ich das nachfolget mancherley weiß zů ziehen hab aufgeryssen / in ordnung des.a.b.c nach eynander bezeichet.
+
+.. picture:: 0056.g1.png
+   :alt: Fig. 8 — Twenty quadrilaterals labeled a through v (straight-sided 1 a through 8 h on the left and twelve curved-sided variants I through v on the right)

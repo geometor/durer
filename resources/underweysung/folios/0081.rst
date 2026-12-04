@@ -1,0 +1,9 @@
+:folio: 0081
+:signature: G iij
+:book: buch_03
+:language: de
+
+.. picture:: 0081.g1.png
+   :alt: Five stepped Gothic cornice/plinth elevation profiles alongside six polygonal, cusped, ribbed, and quatrefoil Gothic pier ground plans
+
+G iij

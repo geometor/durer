@@ -1,0 +1,17 @@
+:folio: 0032
+:signature: [C ij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0032 (Sig. [C ij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00032`` (verso of ``C ij``, unnumbered; 1800×2775 px).
+- **Book & Section**: Book I (``buch_01``), Perspective/Projective Graduation of a Shortened Vertical Spine ``a.b`` via a 5:6 Right Triangle ``a.b.c`` (Fig. 31, continuing folio ``0031`` Paragraph 3) and Introduction of the Wide Overhanging Arch Curve (*bogens weis weyt vber die aufrecht lini .a.b*) for Corinthian/Ionic capital foliage (*jn den blettern / vnder ein horn neifen vnder ein captel*, continuing onto folio ``0033``).
+- **Figure Inventory**:
+  - ``0032.g1.png`` (**Fig. 31**, ``diagram``, ``invert_png: false``): Large 5:6 right-angled projection triangle ``a.b.c`` (vertical leg ``a``–``b`` marked ``1``–``5`` from top down and uniformly divided ``1``–``19`` from bottom up; horizontal leg ``b``–``c`` marked ``1``–``6``; shorter segment ``b``–``a`` leaned rightward to meet hypotenuse ``a``–``c`` and graduated ``1``–``19`` by rays toward ``c``); numeral ``31`` centered above the hypotenuse.
+- **Mathematical & Terminological Notes**:
+  - Purely straight-line harmonic/projective transformation (*perspectivity* from center ``c`` between lines ``a–b`` and inclined ``b–a``) replacing the circular arc of Fig. 8, producing larger intervals at the bottom and progressively tighter intervals toward the apex; explicitly notes the controlling parameter (*ye lenger soll man die zwů lini / b / c / vnd / a / c / machen*) governing the strength of foreshortening.
+- **Typography & 1525 Orthography**:
+  - Large calligraphic woodcut initial ``S`` (``SO nun dise kurtze``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``ortstrich``, ``fürgenomen``, ``anrůrt``, ``langenn``, ``streim liniem`` (compositor ``m`` for ``n`` in *linien*), ``zyfer``, ``vergleichlich``, ``ye meer``, ``zwů``, ``dest weyter``, ``hynder sich leinen``, ``theyllung``, ``aufgeryssen``, ``vorbeschrybnen``, ``kumbt``, ``bogens weis``, ``zubrauchen``, ``horn neifen`` (variant of *hornaffen* = capital volute), ``captel`` (syncopated *capitel*).

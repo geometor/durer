@@ -1,0 +1,18 @@
+:folio: 0085
+:signature: [G v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0085 (Sig. [G v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00085`` (recto of unsigned fifth leaf of gathering ``G``; 1800×2868 px).
+- **Book & Section**: Book III (``buch_03``), Helical Column Grid (Fig. 5), Six Architectural Molding Primitives & Proportional Scaling of Moldings:
+  - Continuation from folio ``0084`` concluding the pedestal (*possament*) molding profile.
+  - Taxonomy of the **six ornamental primitives** of joinery and turning (*mit dē hobel oder drewerck*): (1) *Ein fasen* (fillet/fascia), (2) *Holkeln* (cavetto/hollow), (3) *Wellen* (torus/ovolo), (4) *Eck* (acute bevel/arrises), (5) *Winkell* (right-angle rebate), (6) *Schlangenlini* (cyma / ogee curve).
+  - Optical/proportional scaling law for nested doorframes and cornices via radiating lines (*streim lini*) ``a.c.b.c`` cutting proportional width ``d.e`` from outer fascia ``a.b``.
+- **Figure Inventory**:
+  - ``0085.g1.png`` (**Fig. 5**, ``diagram``, ``invert_png: false``): Full-height left-margin elevation of the tapered 14-tier double-helical gridded column shaft (vertical tiers numbered ``1``–``14``, horizontal projections ``1``–``9``) above its 16-division circular ground plan (``1``–``16``); printed numeral ``5`` at top left.
+  - ``0085.g2.png`` (**Fig. 6 — Molding Primitives**, ``diagram``, ``invert_png: false``): Lower-center proportional triangle ``a.b.d.e.c`` paired with calligraphic labels and drawn profiles of the six molding primitives (*Ein fasen*, *Holkeln*, *Wellen*, *Eck*, *Winkell*, *Schlangenlini*) with printed ``6`` at top right.
+- **Typography & 1525 Orthography**:
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``possament``, ``wʒ`` (*was*), ``erbet`` / ``erbetder`` (*arbeitet* / *Arbeiter*), ``auspogne wellē``, ``stunpf``, ``geschlechtz``, ``od’``, ``vnn``, ``eůseren``, ``streim lini``, ``gehörne`` (transposition for *gehören*).

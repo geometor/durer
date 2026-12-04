@@ -1,0 +1,9 @@
+:folio: 0135
+:signature: [M iiij v]
+:book: buch_04
+:language: de
+
+.. picture:: 0135.g1.png
+   :alt: Fig. 31 — Regular Icosahedron: unfolded 20-triangle polyhedral net (left), printed numeral 31 (upper right), orthographic elevation inscribed in circumcircle labeled a, f, b, e, c, d, 6, 5, 2, 4, 3, 1 (upper right), and orthographic ground plan inscribed in circumcircle labeled e, 5, 4, f, d, a, 1, 6, 3, b, 2, c (lower right)
+
+DAs viert corpus ist wie ein vierecketer würffel dz hat sechs gefierter recht wincklicher ebner felder / vnd acht rechter dryecketer eck / vnd zwelff scharpfer seyten / Wie jch das hernach gantz offen / darnach zůgethan vnd in grund gelegt / vnd wider aufgezogen alles aufgerissen hab.

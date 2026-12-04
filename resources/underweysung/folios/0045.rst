@@ -1,0 +1,9 @@
+:folio: 0045
+:signature: D iij
+:book: buch_01
+:language: de
+
+.. picture:: 0045.g1.png
+   :alt: Fig. 42 — Dürer's four-disk articulated serpentine-curve drafting instrument (schlangen lini jnstrument) with graduated dial disks (1–12), telescoping fluted shafts, rotational graduated base sleeve (1–7), and telescoping pointer needle
+
+DJe geraden linien / halten sich in der leng / gar mancherley sort in jren geschlechten gegen eynander / der selben vnderschid will ich eins teyls anzeigen / darum das sie zůuil dingen nütz sind dañ man kan mancherley werck darauß machen / dieweil es nit schlechtlich bey den linien bleiben wirdet / sonder die můgen vmbzogenn werden vnnd ebne feldt oder gantze Corpora machen / wie dann das die werck auß nottorft erheischen / darauß vil breuchliche vnnd nütze ding zůerfinden sind /

@@ -1,0 +1,20 @@
+:folio: 0064
+:signature: [E vj v]
+:book: buch_02
+:language: de
+
+.. picture:: 0064.g1.png
+   :alt: Fig. 21c — Six-pointed compass star rosette inscribed in circle a with perimeter points b, c, d, e, f, g
+
+.. picture:: 0064.g2.png
+   :alt: Fig. 21d — Eight-fold double-ribbed Gothic compass rosette centered at a with perimeter points b through a2
+
+.. picture:: 0064.g3.png
+   :alt: Fig. 21e — Five-pointed circular-arc star inscribed in a regular pentagon (1–5)
+
+.. picture:: 0064.g4.png
+   :alt: Fig. 21f — Seven-pointed circular-arc star inscribed in a regular heptagon (1–7)
+
+NVn will ich etlich ecket figuren zůsamen versetzenn / wie man sie in eim estrich ein bringen mag. Erstlich die dryangel sind forn bey den cirkellinien angezeygt / aber doch wil ich sie hernach ausserhalb der cirkellini aufreyssen / vñ durch ein andre weyß leren an einander setzen. Erstlich also / ich setz.6.dryangel mit jren ecken / in einem Centrū.a.zůsamen. Darnach setz ich aussen auf ein ytliche seyten der sechs dryangel wider in solichē dryangel / Darnach zeüch ich die eck der dryangel aussen mit linien zůsamenn / so sind es auch dryangel / darnach mach ich wider auf die seyten dryangel / also für vñ für.
+
+Noch mag man die dryangel also zůsamen stelen / das auch kein felt darzwischen bleybt / so die dryangel ferzuckt werdē / also das alweg ein eck eines dryangels mitten vnder des anderen seiten kum / Weñ man.6.dryangel mit jren spitzen zůsamen setzt / so würt ein.6.eck darauß / darnach mag man vberall dryangel daran hencken.

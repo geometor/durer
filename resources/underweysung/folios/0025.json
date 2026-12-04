@@ -1,0 +1,33 @@
+{
+  "folio": "0025",
+  "book": "buch_01",
+  "signature": "[B v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0025.g1",
+      "file": "0025.g1.png",
+      "svg_file": "",
+      "bbox": [
+        245,
+        425,
+        965,
+        1020
+      ],
+      "bbox_xyxy": [
+        245,
+        425,
+        1210,
+        1445
+      ],
+      "type": "diagram",
+      "label": "Fig. 21",
+      "caption": "Fig. 21 — Four constructions: perpendicular bisection of segment a–b and of convex/concave circular arcs a–b (top), and two trisections of segment a–b via parallel projection and four equidistant parallels (bottom).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

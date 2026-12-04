@@ -1,0 +1,14 @@
+:folio: 0049
+:signature: [D v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0049 (Sig. [D v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00049`` (recto, unprinted 5th leaf of quire D; 1800×2807 px).
+- **Book & Section**: Book I (``buch_01``), Proportional Straight Lines & Euclidean Tangency: continuation from folio ``0048`` detailing variable-radius concave and convex circular cuts, explicit citation of Euclid's *Elements* Book III, Theorem 10 / Proposition 11 (collinearity of centers ``a``, ``b`` and point of internal tangency ``3``), and straight-ray cutting pencils, all illustrated together in Fig. 48.
+- **Figure Inventory**:
+  - ``0049.g1.png`` (**Fig. 48**, ``diagram``, ``invert_png: false``): Composite four-part figure under printed numeral ``48`` — upper left: two concave arcs cutting verticals ``1, 2, 3, 4`` on ``a``–``b``; upper center: two convex arcs cutting verticals ``1, 2, 3, 4`` on ``a``–``b``; upper right: Euclid III.11 internally tangent circles ``1, 2, 3`` with collinear line through centers ``a`` and ``b`` to tangency point ``3``; lower left: three straight rays radiating from ``a`` across verticals ``1, 2, 3, 4``.
+- **Typography & 1525 Orthography**:
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``zirkel`` (without *c* alongside ``zirckel``), ``egemelten``, ``vonn dañ``, ``wildt`` / ``wild``, ``geschicklikeyt``, ``Euclides beyst`` (*weist/beweist*), ``zehetten theorema in der eylften propositzen``, ``stend``, ``beder`` / ``bede``, ``puncktē``, ``Centrū``, ``zwů``, ``anrůrē``, ``anderst``, ``fürgestelten``, ``mynder``, ``nachfolget``, ``aufgeryssen``.

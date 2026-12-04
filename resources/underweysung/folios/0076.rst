@@ -1,0 +1,14 @@
+:folio: 0076
+:signature: [F vj v]
+:book: buch_02
+:language: de
+
+.. picture:: 0076.g1.png
+   :alt: Fig. 35 — Generalized Pythagorean theorem on right triangles a.b.c (equilateral triangles) and d.e.f (squares)
+
+WEñ man zwo hole cirkellini gegen einander schleüst / also das dʒ feldt schmal vñ lang wirdt vñ so man das mit zwerch linien ordenlich teylen vnnd abschneyden will / dem můß man also thůn. Reyß ein aufrechte gerade lini obē .a. vndē .b. Darnach reyß ein zwerch lini zů gleychē wincklē mittē dardurch / vñ setz in der zwerch lini auf d’ rechten seitē / so weit hindan als du wilt ein puncten .c. des gleychen setz auf die linck seyten in gleycher weyten ein puncten .d. vnd setz ein cirkel mit dem ein fueß in den puncten .c. vnnd den anderenn in den puncten .a. von dann reyß herab biß in den punctenn .b. Aso thů jm auch van der anderen seyten auß dem punctenn .d. so das gethan ist / als dañ reyß mit einem cirkel zwo cirkellini / die erst ob der zwerch lini / die ander darunder / also das sie bede ytliche an einem teyl die zwerch lini / auch ytliche auf beden seyten die zwo holen linien an růren / Darnach zeüch zwo zwerch lini ob vnnd vnder den zweyen cirkellinien. Darnach reyß aber zwo ander kleiner cirkellini / die bede mit jrem teyl die zwo gezognen cirkellini / die öber vñ vnder an růren / des gleychē ytliche auf beden seyten die zwo holen linien / vnnd reyß aber zwo zwerch linien darob vnnd darunder. Darnach far also fort hinauß so weyt du magst / diß wirdt ordenlich ab geteylt / wie jch dʒ hernach hab aufgerissen / auß disem wirdt vil dings gemacht.
+
+.. picture:: 0076.g2.png
+   :alt: Fig. 36 — Pointed vesica piscis formed by circular arcs from centers c and d through apexes a and b, subdivided by chains of tangent inscribed circles and horizontal chords
+
+Endt des anderen Buchs.

@@ -1,0 +1,57 @@
+{
+  "folio": "0106",
+  "book": "buch_03",
+  "signature": "K",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0106.g1",
+      "file": "0106.g1.png",
+      "svg_file": "",
+      "bbox": [
+        385,
+        365,
+        645,
+        370
+      ],
+      "bbox_xyxy": [
+        385,
+        365,
+        1030,
+        735
+      ],
+      "type": "diagram",
+      "label": "Fig. 26 (original state under flap)",
+      "caption": "Fig. 26 (cancel flap lifted) — Original cancelled woodcut diagram of the north-facing under-earth equinoctial sundial.",
+      "white_point": 247,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0106.g2",
+      "file": "0106.g2.png",
+      "svg_file": "",
+      "bbox": [
+        125,
+        895,
+        1275,
+        1170
+      ],
+      "bbox_xyxy": [
+        125,
+        895,
+        1400,
+        2065
+      ],
+      "type": "diagram",
+      "label": "Fig. 27",
+      "caption": "Fig. 27 — Graphical construction for sundials on arbitrarily declining or inclining walls (same leaf K recto with upper cancel flap lifted).",
+      "white_point": 247,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

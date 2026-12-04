@@ -1,0 +1,16 @@
+:folio: 0029
+:signature: C
+:book: buch_01
+:language: de
+
+ober lini .a.b. in all punckten .2 / 3 / 4 / ꝛc . also in eyn vnentliche zal / so neygt sich dise ortlini stettiglich / neher zů der barlini / c / d / vñ macht für vnd für eyn engern winckel / darumb das sie stetz neher zů der andern laufft / vnd komen doch ewigklich nymer meer zůsamen / wie ich das hie vnden hab auffgeryssen.
+
+.. picture:: 0029.g1.png
+   :alt: Fig. 26 — Parallel lines a–b and c–d with rays from c to points 1–7 along a–b demonstrating an infinite sequence of decreasing acute angles that never collapse to zero, with numeral 26
+
+ES mag ein ewige lini erdacht werden / die da stettiglich zů eim Centrum eynwartz / auch an dem andern teyl in die weyten vber einander laufft / vñ nymer mehr zů keym end kombt / Dise lini kan man mit der hand der vnentlichen grösse vnd kleine halben nit machen / Dann jr anfang vnd end so sie nit sind / ist es nit zů finden / das fast allein der verstād / Aber ich will sie vnden mit eim anfang vñ end / so vil dañ müglich ist anzeigē / Ich heb an bey eim punckten .a. vñ zeüch dise lini zirckelsweis hynein / als solt sie zů eim Centrū lauffen / vñ so offt sie in eynander lanfft / brich ich der weiten zwischē der lini ein halbteil ab / des gleichē thů ich so ich mit der lini vom .a. herauß lauff / so offt ich mit jr vber eynander lauff / so offt gib ich der lini eyn halbteyl zů / von der weyten / Also laufft dise lini ye lenger ye enger hynein / vnnd lenger ye weyter herauß / vnnd kumbt doch nymer meer zů keim ende / weder hynein noch herauß wie ich das zůuerstehen hie vnden hab auffgeriessen.
+
+.. picture:: 0029.g2.png
+   :alt: Fig. 27 — The eternal spiral (ewige lini / logarithmic spiral) starting at tick a, halving its radial gap on each inward turn and expanding geometrically on each outward turn without ever terminating, with numeral 27
+
+HYenach will ich aber ein breuchliche lini lerē machē / die sich einen sondern weg beügt / Erstlich mach ein zwerch lini .c.d. die theyl mit 9 punckten in 10 gleiche felt / vnd auff den mittel punckten 5 stel eyn auffrechte lini / zů gleichen wincklen die sey oben .a. vnden .b. Dise lini .a / b / theyl mit 19 punckten in 20 gleiche felt / vñ heb von vnden an zů zelen vbersich / 1 / 2 / 3 / ꝛc. Darnach nym eyn richtscheyt vnnd stich die leng b / d / darauff / diser leng end bezeichen mit / e / f / mit diser leng werden alle punckten der krumen lini anzeigt die man hie machen will oder soll / Darnach nym eyn theyl auß b / d vnd teyl jn in 3 gleiche felt / mit der selben dritteyl einem / erlenger den fürgenomen theyl / vnnd nym eyn zirckel thů jn auff so weyt diser erlengt theyl ist / vnd behalt jn stett / vnd miß also mit / setz jn mit dem eyn fuß in den punckten .d. vnd mit dem andern fuß reiß ein rundes zirckeltrum vbersich / Darnach nym

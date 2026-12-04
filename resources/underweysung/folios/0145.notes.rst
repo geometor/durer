@@ -1,0 +1,15 @@
+:folio: 0145
+:signature: [N iiij v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0145 (Sig. [N iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00145`` (verso of ``N iiij``, unnumbered; corresponds to SLUB N1525 p. 156; 1800×2869 px). Reverse bleed-through from Fig. 41 on recto ``0144`` is visible behind the net.
+- **Book & Section**: Book IV (``buch_04``), Non-Platonic Polyhedral Nets: eighth non-Platonic solid — **Hexa-Dodecagonal 38-hedron** (6 regular dodecagons + 32 non-equilateral isosceles triangles grouped in eight 4-triangle clusters, Fig. 42). Dürer explicitly observes that its edges are not all equal (*sie haben aber nit all gleych seyten*), distinguishing this non-Archimedean solid from the seven true Archimedean solids of Figs. 35–41.
+- **Figure Inventory**:
+  - ``0145.g1.png`` (**Fig. 42**, ``diagram``, ``invert_png: false``): Planar fold-out net of 6 regular dodecagons in a Latin cross (``1-3-1-1``) with 32 triangular faces arranged in eight 4-triangle corner clusters along the central spine, with printed numeral ``42`` (using the early ``z``-shaped ``2``) above the top dodecagon.
+- **Typography & 1525 Orthography**:
+  - Large decorative woodcut initial ``D`` followed by ``As`` (``DAs Acht``).
+  - Authentic 1525 forms preserved verbatim: ``zwelf ecketten``, ``felderen``, ``zwen`` (masculine plural agreeing with ``Dryangel``), ``dreysig`` (hyphenated ``drey= / sig`` across lines), ``Dryangel`` (capital ``D``), ``gleych``, ``solichs``.

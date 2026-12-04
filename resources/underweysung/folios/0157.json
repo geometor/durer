@@ -1,0 +1,33 @@
+{
+  "folio": "0157",
+  "book": "buch_04",
+  "signature": "[O iiij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0157.g1",
+      "file": "0157.g1.png",
+      "svg_file": "",
+      "bbox": [
+        260,
+        180,
+        1515,
+        2365
+      ],
+      "bbox_xyxy": [
+        260,
+        180,
+        1775,
+        2545
+      ],
+      "type": "diagram",
+      "label": "Fig. 52",
+      "caption": "Fig. 52 — Dual orthographic projection of a cube (Cubus aufrecht and Cubus Im grund) illuminated by point light o/p casting hatched shadow (schatten) l.m.n on plane e.f.g.h.",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

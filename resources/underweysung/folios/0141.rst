@@ -1,0 +1,9 @@
+:folio: 0141
+:signature: [N ij v]
+:book: buch_04
+:language: de
+
+.. picture:: 0141.g1.png
+   :alt: Fig. 38 — Fold-out planar net of the Archimedean truncated octahedron [4.6.6] composed of eight regular hexagons and six squares
+
+DAs Fünft corpus / so dʒ offen ist / hat es achtzehē gefierte / vnd acht Dryangliche felder / so man darauß ein corpus schleust / gewint das vier vnd zweintzig eck / vnd acht vnnd viertzig scharpfer seyten.

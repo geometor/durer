@@ -1,0 +1,7 @@
+:folio: 0128
+:signature: [L vj]
+:book: buch_03
+:language: de
+
+.. picture:: 0128.g1.png
+   :alt: Roman Antiqua Specimen Plate X–Z — closing woodcut gallery of capitals X, Y, and Z with geometric square constructions and finished solid letter variants

@@ -1,0 +1,11 @@
+:folio: 0019
+:signature: B ij
+:book: buch_01
+:language: de
+
+Hie sichstu den Schnecken bloß
+
+Auß disem dryangel .a.b.c. ist die lini .a.b. darauß die schneckē lini geteylt ist gemacht.
+
+.. picture:: 0019.g1.png
+   :alt: Fig. 16 — Bare rising conical helix (Hie sichstu den Schnecken bloß, points b and 1–23 to apex a) above the right-triangle non-uniform graduation diagram a.b.c with 24-part arc b–e projecting onto vertical axis b–a, with numeral 16

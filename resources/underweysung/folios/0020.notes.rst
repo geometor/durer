@@ -1,0 +1,18 @@
+:folio: 0020
+:signature: [B ij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0020 (Sig. [B ij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00020`` (verso of ``B ij``, unnumbered; 1800×2831 px).
+- **Book & Section**: Book I (``buch_01``), Cylindrical Helix / Screw Line (*schrauffen lini*): orthographic projection from a 12-division circular ground plan (*rechtē zirckelryß*) onto a uniformly graduated vertical elevation axis ``a.b`` (illustrated on folio ``0021`` as Fig. 17), with practical applications to stonemasons' spiral staircases (*stygen* with solid, hollow, or open-well twisted spindles via *grundbretter*) and single- to quadruple-start mechanical lifting screws (*schrauffen von eim zweyen dreyē oder vier gengen*).
+- **Figure Inventory**:
+  - None (text-only folio; ``graphics: []``).
+- **Mathematical & Terminological Notes**:
+  - Recognizes that projecting uniform angular rotation on a cylinder against uniform vertical elevation produces the cylindrical helix (*schrauffen lini*), whose orthographic elevation is a sine wave (Fig. 17).
+  - Notes double-flight staircases (*zwifach machen in seinem gang*) and open-well twisted newels (*holl machē / oder gewundene also das man von oben dar durch byß auf den grund sicht*), executed in stereotomy by shifting wooden base templates (*verrückung der grundbretter*).
+- **Typography & 1525 Orthography**:
+  - Decorative hourglass / goblet-shaped colophon-style typesetting at the lower half of the page. Calligraphic woodcut initial ``I`` (``ITem noch eyn andre``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``rechtē``, ``steynmetzen`` / ``Steynmetzeu`` (turned ``n`` for *Steynmetzen*), ``stygen``, ``billicher eynn schrauffen lini``, ``darnmb`` (turned ``u`` for *darumb*), ``machenn``, ``geradenn``, ``zůgleichen winckelen``, ``zůzelen``, ``kumt``, ``ziehē vñ füren``, ``schneckē``, ``machē``, ``thůe``, ``vberlauffung``, ``auffgeriessen``, ``schneckenn``, ``můgenn``, ``gezogenn``, ``solchē``, ``spindel``, ``holl``, ``verrückung der grundbretter``, ``vorgemeltē``, ``dreyē``, ``gengen``, ``zůuerwundern``.

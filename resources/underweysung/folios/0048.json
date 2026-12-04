@@ -1,0 +1,57 @@
+{
+  "folio": "0048",
+  "book": "buch_01",
+  "signature": "[D iiij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0048.g1",
+      "file": "0048.g1.png",
+      "svg_file": "",
+      "bbox": [
+        495,
+        340,
+        1025,
+        954
+      ],
+      "bbox_xyxy": [
+        495,
+        340,
+        1520,
+        1294
+      ],
+      "type": "diagram",
+      "label": "Fig. 46",
+      "caption": "Fig. 46 — Concave quarter-circle arc inside rectangle a.b.c.d generating proportional vertical ordinates e, f, g, h in upright and 90-degree rotated orientations with extracted segments below.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0048.g2",
+      "file": "0048.g2.png",
+      "svg_file": "",
+      "bbox": [
+        447,
+        1600,
+        547,
+        462
+      ],
+      "bbox_xyxy": [
+        447,
+        1600,
+        994,
+        2062
+      ],
+      "type": "diagram",
+      "label": "Fig. 47",
+      "caption": "Fig. 47 — Concave quarter-circle b.c centered at a divided into five equal arc segments (1, 2, 3, 4) projecting vertical lines to the baseline, with extracted segments on the right.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

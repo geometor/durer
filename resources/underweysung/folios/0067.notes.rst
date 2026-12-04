@@ -1,0 +1,17 @@
+:folio: 0067
+:signature: F ij
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0067 (Sig. F ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00067`` (recto of leaf ``F ij``, printed signature ``F ij`` at bottom right; 1800×2835 px).
+- **Book & Section**: Book II (``buch_02``), Planar Polygon Tilings: Dürer's two celebrated pentagonal rosette tilings implementing folio ``0066`` paragraphs 4 and 5 (proto-Penrose 5-fold pentagon-and-rhombus tiling and five-rose cluster), followed by the opening of the three regular-hexagon tilings (continuing on folio ``0068`` as Fig. 25).
+- **Figure Inventory**:
+  - ``0067.g1.png`` (**Fig. 24b**, ``diagram``, ``invert_png: false``): Unnumbered woodcut of Dürer's 5-fold pentagonal rosette tiling (central dotted pentagon surrounded by 5 edge-adjacent pentagons, 10 outer pentagons, and narrow 36°-rhombus interstices; implementing ``0066`` paragraph 4).
+  - ``0067.g2.png`` (**Fig. 24c**, ``diagram``, ``invert_png: false``): Unnumbered woodcut of five pentagon-roses (*fünf rosen*, each a central pentagon surrounded by five pentagons) linked vertex-to-vertex (implementing ``0066`` paragraph 5). Right page-margin binder clip excluded.
+- **Typography & 1525 Orthography**:
+  - Woodcut initial ``I`` followed by capital ``T`` (``ITem``).
+  - Printed signature ``F ij`` below right of final line.
+  - Authentic 1525 forms preserved verbatim: ``dreyerley weyß``, ``in ein ander``, ``an růren``, ``nichts lers von feldt``.

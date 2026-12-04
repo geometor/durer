@@ -1,0 +1,10 @@
+:folio: 0104
+:signature: [I vj v]
+:book: buch_03
+:language: de
+
+.. picture:: 0104.g1.png
+   :alt: Fig. 25 (upper) — Orthographic side elevation of the chamfered octagonal sundial cube showing Zenit, Mitdag lini, Mitdag, Mitnacht, Axt der welt, Dag vnd nacht teiler, and basis
+
+.. picture:: 0104.g2.png
+   :alt: Fig. 25 — Three-dimensional polyhedral octagonal sundial block showing all visible dial faces, gnomons, and orientation labels (Zenit, polo artico, Mitnacht, equinocial, Oriental, Occidental, polo antartico, basis)

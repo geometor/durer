@@ -1,0 +1,11 @@
+:folio: 0004
+:language: de
+
+Philological Audit — Folio 0004 (Front Flyleaf Verso)
+=====================================================
+
+- **BSB Scan**: ``0004`` (``bsb00084858_00004``), dimensions ``1800 x 2702 px``.
+- **Signature**: None (unprinted front flyleaf verso).
+- **Book / Section**: Front flyleaf verso (``role: blank``, ``skip: true``).
+- **Figures**: None.
+- **Physical details**: Completely blank verso; transparent digitization clip visible at left edge.

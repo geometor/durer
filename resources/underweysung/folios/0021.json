@@ -1,0 +1,33 @@
+{
+  "folio": "0021",
+  "book": "buch_01",
+  "signature": "B iij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0021.g1",
+      "file": "0021.g1.png",
+      "svg_file": "",
+      "bbox": [
+        335,
+        255,
+        800,
+        2150
+      ],
+      "bbox_xyxy": [
+        335,
+        255,
+        1135,
+        2405
+      ],
+      "type": "diagram",
+      "label": "Fig. 17",
+      "caption": "Fig. 17 — Full orthographic plan-and-elevation projection of the cylindrical helix (schrauffen lini) from a 12-division circle across baseline c–d onto uniformly graduated vertical axis b–a.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

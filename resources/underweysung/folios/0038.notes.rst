@@ -1,0 +1,15 @@
+:folio: 0038
+:signature: [C v v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0038 (Sig. [C v v])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00038`` (verso of unprinted ``[C v]``; 1800×2776 px).
+- **Book & Section**: Book I (``buch_01``), Conic Sections & Catoptrics: Fig. 36 illustrating the burning-mirror optical demonstration from folio ``0037``, followed by the opening of the Hyperbola (*gabel lini Hiperbole*) construction (continued and illustrated on folio ``0039``).
+- **Figure Inventory**:
+  - ``0038.g1.png`` (**Fig. 36**, ``diagram``, ``invert_png: false``): Three-part composite optical and conic plate — left: equilateral cone ``a.b.e.d`` with parabolic cut ``g``–``f.g`` (``1``–``11``) and circular base plan (``b``, ``a``, ``d``, ``e``, ``f``, ``h``, ``g``); upper right: law-of-reflection diagram with light source ``c``, horizontal mirror plane ``a.e.b``, semicircle about reflection point ``e``, virtual image ``f``, standing woodcut figure (*mändlein*) sighting from eye ``d``, and printed numeral ``36``; lower right: parabolic burning mirror labeled ``parabola`` / ``Brenspiegel`` (``g``, ``f``, ``h``) reflecting parallel rays to the focus.
+- **Typography & 1525 Orthography**:
+  - Ornamental woodcut initial ``N`` (3-line drop cap) followed by capital ``V`` (``NVn``).
+  - Authentic 1525 forms preserved verbatim: ``fürbaß``, ``gabel lini Hiperbole``, ``ebenn``, ``abgeschnytten``, ``puncktē``, ``zyfern``, ``Cētrum``, ``zirckelryß``, ``bustaben`` (without *ch*), ``eynn``, ``vñ``, ``dañ``, ``ab geschnyden``.

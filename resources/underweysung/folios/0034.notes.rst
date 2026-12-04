@@ -1,0 +1,16 @@
+:folio: 0034
+:signature: [C iij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0034 (Sig. [C iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00034`` (verso of ``C iij``, unnumbered; 1800×2776 px).
+- **Book & Section**: Book I (``buch_01``), Fig. 33 (affine arch elongation from folio ``0033``) followed by Dürer's celebrated introduction of the three conic sections (*dreyerley schnydt durch ein kegel*) with his vernacular German coinages — *Elipsis* = *eyer lini*, *Parabola* = *brenn lini*, *Hiperbole* = *gabellini* — and the orthographic projection construction of the ellipse (*Elipsis*) in elevation and ground plan (*grund*), illustrated on folio ``0035`` as Fig. 34.
+- **Figure Inventory**:
+  - ``0034.g1.png`` (**Fig. 33**, ``diagram``, ``invert_png: false``): Twin rectangular grids ``a.b.c.d`` (left, semicircular arch, midpoint ``e``/``6``) and ``f.g.h.i`` (right, elongated semi-elliptical arch), both divided into 12 vertical strips numbered ``1``–``11``, linked by horizontal ordinate projection lines, with printed numeral ``33`` above.
+- **Mathematical & Terminological Notes**:
+  - Introduces the three classical Apollonian conic sections in German technical prose: *eyer lini* (ellipse, noting its egg-like contour, though Dürer's descriptive-geometry construction is mathematically exact), *brenn lini* (parabola, referencing burning mirrors *spiegel ... zůndt sie an*), and *gabellini* (hyperbola, "fork-line").
+  - Uses descriptive geometry (*aufreissen* = vertical elevation + *nyder gedruckten grund* = horizontal plan view) with 12 horizontal cutting slices (11 interior points ``1``–``11`` along oblique cut ``f.g``) to transfer chord half-widths from concentric circular cross-sections in the plan onto the true length of ``f.g``.
+  - Preserves 1525 orthography verbatim: ``schleyms``, ``nichß``, ``barlini``, ``zůsagenn``, ``eyer lini``, ``brenn lini``, ``gabellini``, ``bustaben``, ``andrn``, ``Centrū``, ``puncktē``, ``breytē``, ``ꝛc``.

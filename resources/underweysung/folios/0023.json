@@ -1,0 +1,33 @@
+{
+  "folio": "0023",
+  "book": "buch_01",
+  "signature": "B iiij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0023.g1",
+      "file": "0023.g1.png",
+      "svg_file": "",
+      "bbox": [
+        45,
+        1070,
+        1455,
+        720
+      ],
+      "bbox_xyxy": [
+        45,
+        1070,
+        1500,
+        1790
+      ],
+      "type": "diagram",
+      "label": "Fig. 19",
+      "caption": "Fig. 19 — Three-turn Archimedean spiral stepped by compass from 36 divisions on radius 12–a across 12 radial spokes (left) and clean three-turn spiral with horizontal top tangent (right).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}
