@@ -1,0 +1,15 @@
+:folio: 0095
+:signature: I ij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0095 (Sig. I ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00095`` (recto of ``I ij``, printed signature ``I ij`` at lower right; 1800×2818 px).
+- **Book & Section**: Book III (``buch_03``), Drunkard's Tomb Monument (*Trunkenboldsgrab*, Fig. 17, illustrating the second paragraph of ``0093``) and opening of the Round Market Tower (*ein festen runden thuren*, calligraphic woodcut initial ``S``).
+- **Figure Inventory**:
+  - ``0095.g1.png`` (**Fig. 17**, ``plate``, ``invert_png: true``, ``publish_png: true``): Pictorial Renaissance satirical woodcut numbered ``17`` at upper left, showing the monumental sarcophagus dated ``ANNO · DOMINI · 1 · 5 · 2 · 5 ·`` supporting an upright beer barrel, game board, two stacked upturned dishes, two-handled squat beer pitcher, plate, inverted tall beer goblet, and crowning basket of bread, cheese, and butter.
+- **Archival & Copy-Specific Details**:
+  - Calligraphic woodcut initial ``S`` opens the lower Round Market Tower section (``SO jch foren von den lengletten corperen ...``).
+  - Faint bleed-through from the 24 lines of prose on verso ``0096`` visible in the upper blank field.

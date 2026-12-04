@@ -1,0 +1,57 @@
+{
+  "folio": "0061",
+  "book": "buch_02",
+  "signature": "[E v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0061.g1",
+      "file": "0061.g1.png",
+      "svg_file": "",
+      "bbox": [
+        120,
+        496,
+        1237,
+        642
+      ],
+      "bbox_xyxy": [
+        120,
+        496,
+        1357,
+        1138
+      ],
+      "type": "diagram",
+      "label": "Fig. 19",
+      "caption": "Fig. 19 — Mechanical constructions of the regular 11-gon (left, vertices 1–11) and regular 13-gon (right, vertices 1–13) inscribed in circles.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0061.g2",
+      "file": "0061.g2.png",
+      "svg_file": "",
+      "bbox": [
+        107,
+        1806,
+        1290,
+        356
+      ],
+      "bbox_xyxy": [
+        107,
+        1806,
+        1397,
+        2162
+      ],
+      "type": "diagram",
+      "label": "Fig. 20",
+      "caption": "Fig. 20 — Dürer's mechanical trisection of circular arc a.b into three equal arcs via points l and m.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

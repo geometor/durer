@@ -1,0 +1,33 @@
+{
+  "folio": "0086",
+  "book": "buch_03",
+  "signature": "[G v v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0086.g1",
+      "file": "0086.g1.png",
+      "svg_file": "",
+      "bbox": [
+        265,
+        365,
+        1410,
+        1470
+      ],
+      "bbox_xyxy": [
+        265,
+        365,
+        1675,
+        1835
+      ],
+      "type": "diagram",
+      "label": "Fig. 6",
+      "caption": "Fig. 6 — Proportional construction sheet of six column capitals (captel) with height graduations, column base elevation, pedestal (bossament) elevation, and octagonal, square, concave, and circular ground plans.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

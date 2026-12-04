@@ -1,0 +1,33 @@
+{
+  "folio": "0005",
+  "book": "frontmatter",
+  "signature": "[A i r]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0005.g1",
+      "file": "0005.g1.png",
+      "svg_file": "",
+      "bbox": [
+        100,
+        375,
+        1360,
+        970
+      ],
+      "bbox_xyxy": [
+        100,
+        375,
+        1460,
+        1345
+      ],
+      "type": "plate",
+      "label": "Title Page (1525)",
+      "caption": "Title page of Albrecht Dürer's Underweysung der messung (Nuremberg, 1525) with calligraphic woodcut initial V, inverted-pyramid Fraktur title, date M. D. X X v., and Imperial privilege.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

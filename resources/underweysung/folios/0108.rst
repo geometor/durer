@@ -1,0 +1,15 @@
+:folio: 0108
+:signature: K ij
+:book: buch_03
+:language: de
+
+SO dañ die bauleüt auch maler vnd ander etwan schrift an die hohen gemeüer pflegen zů machen / so thůt not das sie recht bustaben leren machen / Darumb will ich hie ein wenig dafon anzeygen / erstlich ein Lateinisch .a b c. für schreyben / darnach ein textur / die zwo schrift man gewonlich zů solichen dingen braucht.
+
+Zů dem ersten vñ Lateinischē bustabē mach zů einē yetlichen ein rechte fierung darein er verfast werd aber so du den bustaben darein zeuchst so mach sein grösseren zug breyt ein zehenteyl von der fierung / seyten leng / vnd den dünneren zug mach eyns driteyls breyt von dem breyten / das merck durch all bustaben durch das gantz .a b c.
+
+Erstlich mach das .a. also / bezeychen die eck seiner fierung mit .a. b. c. d. das thů zů allen bustaben / vñ zerteyl dise fierung mit zweyen kreütz linien die aufrecht .e. f. die zwerch .g. h. Darnach setz vnden in der fierung bey .c. d. zwen puncten .i. k. eyn zehen teyl hinein / vnd zeuch den dünnen strich des bustaben von dem .i. vbersich an die fierung von dañ zeuch den breyten strich wider herab / also das jre beder breyten aussen die zwen puncten .i. k. an rüren / so beleybt mitten ein dryangel / aber der punct .e. kumpt oben mitten in den bustaben. Darnach zeuch das .a. vnder dem zwerch strich .g. i. zůsamē / den strich mach eynes dritteyls breyt von der grösseren breyten. Darnach laß an dem breyten strich oben ein rund cirkeldrum hindersich vber die fierung auß streychen / vnd nym den bustaben oben mit einer schlangenlini ab / also das die hölen gegen dem dünnen strich ste / vnd schweyf des bustaben strich vnden auf beden seyten auß / also das sie der fierung eck .c. d. rüren / das thů mit einem cirkeldrum des halben Diameter eyn siben teyl von der fierung seyten hab / aber innen hinein laß den auß drit von der grösseren breyten des strichs zwey driteyl weyt fürdretten / das nym zů bedem teyl mit einem cirkeldrum auß des Diameter des breyten strichs breyt sey.
+
+Item dises .a. magst du auch oben mit der fierung blat ab nemen vnd den bustaben auf beden seyten außschweyffen wie vnden / doch das der lenger teyl foren werde / aber oben müsen die strich ein wenig neher zůsamen geruckt werden. Diser dreyer meynung must du dich gebrauchen / weliche dir am basten gefelt / vnd merck zů gleycher weyß wie diser bustab .a. oben vnd vnden außgeschweyft wirdt / also solst du auch außschweyffen die bustaben der strich ortschelchz gezogen werden / als da ist .v. x. y. aber doch ein wenig geendert / wie du hernach hören wirst. Item das .a. magst du noch anderst machen / nemlich oben scharpf / so leinen sich die strich oben neher zůsamen. Darnach ruck den zwerch zug ein wenig mer herab / vñ mach jn noch so breyt als for / du magst auch den strich oben stunpf abschneyden oder fornen auß schweyffen. Vnd diser bustab ist hernach aufgerissen.
+
+.. picture:: 0108.g1.png
+   :alt: Roman Antiqua capital A — geometric square construction and three solid variants

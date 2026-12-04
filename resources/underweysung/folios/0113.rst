@@ -1,0 +1,13 @@
+:folio: 0113
+:signature: [K iiij v]
+:book: buch_03
+:language: de
+
+JTem das .g. mach zů gleycher weyß wie foren das .c. beschriben ist / allein vor der lini .g. h. zeuch den breiten strich des bustaben von der rundirung gerad vbersich biß an die lini .e. f. vnd schweyff in oben auß wie du vor gelert bist / aber vnden laß die eck vnd winckel beleyben.
+
+Oder mach das .g. also in die forgeteylte fierung / reyß ein Diameter .c. b. vnd setz den cirkel mit dem ein fues in den puncten .i. vnd mit dem anderen reyß ein cirkeldrum auß dem .e. biß mitten auf .c. d. da hin setz ein .l. also reyß auch von dem .e. vbersich an die lini .a. b. biß an die aufrechten .g. da hin setz ein .z. Darnach setz auf die lini .g. h. ein puncten in eyn zehenteyl von der leng .g. h. vñ zeuch mit der hand .l. m. rund zůsamen. Darnach zeuch auß dem .z. vbersich ein ortlini so lang des bustabē strich breyt ist / vnd neyg die lini mitten zwischen die cirkellini vnd der aufrechten .g. h. von disem ende zeuch mit der hand ein runde lini biß an die lini .a. b. da die cirkellini an rürt. Darnach schneyd .g. h. vnden mit einem puncten .n. ein dritteyl ab / also hoch zeuch den breyten aufrechten zug von dem .m. vbersich / vnd mach die außschweyffung oben noch so breyt als der zug ist. Darnach setz den cirkel mit dem ein fues so weyt ob dem .i. als breyt des bustaben breyter zug ist / in den Diametr .c. b. vnd reyß mit der weyten .e. i. mit dem anderen fues ein cirkellini die die eusser cirkellini oben rür / vnd ende vnden ob dem .l. Darnach zeuch die lini von der hand zů dem breyten aufrechten zug bey der höhe des .m. vnd zeuch auch oben von der hand die kleiner breyten des bustaben zugs. Wie dz hernach ist auf gerissen.
+
+.. picture:: 0113.g1.png
+   :alt: Roman Antiqua capital G — two geometric constructions above two finished solid black specimens
+
+JTem das .h. mach in seiner fierung von zweyen der grösserenn breyten aufrechten zügen so hoch die fierug ist / also das ire eussere außschweyffung die vier eck der fierung .a. c. vnd .b. d. anrüren / vñ wie du die breyten aufrechten züg der bustaben oben vñ vnden auf beden seyten außschweyffen solt / bist du foren bericht / dañ ein yetlicher bustab ist in einem yetlichen breyten aufrechten strich oben vnd vnden in seiner außschweyffung / dreymal so breyt als in der mitt / wo anderst kein dünner strich daran felt / so das gethan ist als dañ mach den dünnen zwerch zug zwischen den aufrechten mitten auf der lini .e. f. Wi. das vnden ist aufgerissen.

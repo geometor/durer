@@ -1,0 +1,57 @@
+{
+  "folio": "0114",
+  "book": "buch_03",
+  "signature": "[K v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0114.g1",
+      "file": "0114.g1.png",
+      "svg_file": "",
+      "bbox": [
+        245,
+        370,
+        1000,
+        446
+      ],
+      "bbox_xyxy": [
+        245,
+        370,
+        1245,
+        816
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua H",
+      "caption": "Roman Antiqua capital H — geometric construction in square a–b–c–d with serif circles alongside finished solid specimen.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0114.g2",
+      "file": "0114.g2.png",
+      "svg_file": "",
+      "bbox": [
+        315,
+        995,
+        860,
+        460
+      ],
+      "bbox_xyxy": [
+        315,
+        995,
+        1175,
+        1455
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua I",
+      "caption": "Roman Antiqua capital I — geometric construction of centered vertical stem with serif circles alongside finished solid specimen.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

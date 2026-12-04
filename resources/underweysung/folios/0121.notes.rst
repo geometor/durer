@@ -1,0 +1,18 @@
+:folio: 0121
+:signature: [L ij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0121 (Sig. [L ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00121`` (verso of leaf ``L ij``, unsigned; 1800×2868 px).
+- **Book & Section**: Book III (``buch_03``), finished solid **S** specimens (continuing folio ``0120``), complete text and woodcuts for capital **T** (two variants: flared horned crossbar and straight-top asymmetric crossbar), and complete construction text for capital **V** (whose woodcuts follow at the top of folio ``0122``).
+- **Figure Inventory**:
+  - ``0121.g1.png`` (**Roman Antiqua S specimens**, ``plate``, ``invert_png: true``): Two finished solid black specimen woodcuts of ``S`` at top of page.
+  - ``0121.g2.png`` (**Roman Antiqua T**, ``plate``, ``invert_png: true``): Construction diagram of ``T`` in square ``a, b, c, d`` with crossbar bounds ``e, f`` and large/small serif circles (including the tall upper circle extending above ``a–b``), paired with two finished solid black ``T`` specimens.
+- **Typography & 1525 Orthography**:
+  - Two woodcut decorative initials ``D`` (larger floral ``D`` for ``DAs .t.``; smaller square ``D`` for ``DAs .v.``).
+  - Compositor quirks preserved verbatim: ``dz .i. igemacht ist`` (line 2, intrusive initial ``i`` before ``gemacht``), ``vn`` / ``der`` (lines 3–4, broken without hyphen), ``aufre`` / ``chter`` (lines 13–14, broken without hyphen).
+  - Authentic 1525 forms preserved verbatim: ``söllen`` / ``sollen``, ``scherpf``, ``abschnid``, ``engē wincklen``, ``nůn`` (*nur/nun*), ``schlecht eck`` (*gerades/schlichtes Eck*), ``peleyb`` / ``beleyben``, ``vmbs halbteyl``, ``sunst las``.
+  - Period transparent archival tab/clip appears at far left edge (outside cropped graphics).

@@ -1,0 +1,17 @@
+:folio: 0060
+:signature: [E iiij v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0060 (Sig. [E iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00060`` (verso of unsigned leaf ``[E iiij]``; 1800×2772 px).
+- **Book & Section**: Book II (``buch_02``), Regular Polygons: Fig. 17 (exact 15-gon from folio ``0059``), Dürer's famous three-vesica (*drey fischs blosen*) workshop construction of the regular nonagon (Fig. 18), mechanical rule for the regular 11-gon (``1/4 + 1/32 = 9/32`` of diameter, explicitly distinguished as *Mechanice* rather than *demonstratiue*), and opening of the 13-gon construction (continuing on folio ``0061`` as Fig. 19).
+- **Figure Inventory**:
+  - ``0060.g1.png`` (**Fig. 17**, ``diagram``, ``invert_png: false``): Two-part diagram with numeral ``17`` centered between circles: (left) circle ``a`` with chords ``3`` (``b.c``), ``5`` (``b.d``), and bisected remainder ``15`` (``e.c``); (right) inscribed regular 15-gon ``1``–``15`` around ``a``.
+  - ``0060.g2.png`` (**Fig. 18**, ``diagram``, ``invert_png: false``): Large circle with three vesica piscis (*fischblosen*) petals meeting at ``a`` and pointing to ``b``, ``c``, ``d``, trisected radius ``b.a`` (``1``, ``2``), horizontal chord ``e.f`` through ``2``, inner circle through ``e`` and ``f``, and smaller inscribed regular nonagon ``1``–``9`` at right; numeral ``18`` at upper left. Left page-margin binder clip excluded.
+- **Typography & 1525 Orthography**:
+  - Woodcut initials ``E`` + ``I`` (``EIn``) and ``S`` + ``O`` (``SO``).
+  - Latin mathematical contrast ``Mechanice`` vs. ``demonstratiue`` set in Roman (Antiqua) type inside the Fraktur body.
+  - Authentic 1525 forms preserved verbatim: ``neün eck``, ``fischs blosen`` / ``fischblosen``, ``gleiche felt``, ``zůbeden``, ``vndden`` (set tight), ``zů ring herumb``, ``geet``, ``zůneün``, ``eylf eck``, ``erleng jn``, ``tryt beileüftig``, ``halbenn``.

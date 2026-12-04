@@ -1,0 +1,33 @@
+{
+  "folio": "0039",
+  "book": "buch_01",
+  "signature": "[C vj]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0039.g1",
+      "file": "0039.g1.png",
+      "svg_file": "",
+      "bbox": [
+        270,
+        642,
+        1022,
+        1421
+      ],
+      "bbox_xyxy": [
+        270,
+        642,
+        1292,
+        2063
+      ],
+      "type": "diagram",
+      "label": "Fig. 37",
+      "caption": "Fig. 37 — Conic section construction of the hyperbola (Die lini hiperbole) from cone a.b.c.d.e (kegell), vertical section f.g.h (Der schnit hiperbole), and circular base plan (Der grund zum kegell).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

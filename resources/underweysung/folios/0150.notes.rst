@@ -1,0 +1,17 @@
+:folio: 0150
+:signature: O
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0150 (Sig. O)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00150`` (recto of ``O``, printed signature ``O`` at lower right; corresponds to SLUB N1525 p. 161; 1800×2837 px).
+- **Book & Section**: Book IV (``buch_04``), Delian Cube Duplication (*Duplicatio Cubi*):
+  - Top: Completion of the proportional cube-scaling chart (*winckelhacken* with scaling ray ``e.a.b.c.d.g``), illustrated by Fig. 47.
+  - Bottom: **Geometric-progression wedge** (*albeg duppel grösser oder halb minder*) for iteratively doubling upward or halving downward any cube once a single 2:1 pair of cubes is known, via two converging rays ``z.x`` and ``z.r`` along vertical axis ``a.b`` (continued on folio ``0151`` with Fig. 48).
+- **Figure Inventory**:
+  - ``0150.g1.png`` (**Fig. 47**, ``diagram``, ``invert_png: false``): Proportional scaling chart with printed numeral ``47`` at upper right: right angle ``f.e.I`` enclosing four nested unit-to-quadruple cube-face squares along diagonal ``e.h``, vertical parallels ``1, 2, 3, 4``, and oblique scaling ray ``e.a.b.c.d.g``.
+- **Typography & 1525 Orthography**:
+  - Large ornamental woodcut initial ``A`` followed by ``Ber`` (``ABer``); centered subheading ``Dem thů also.``.
+  - Authentic 1525 forms, abbreviations, and compositor slips preserved verbatim: ``dañ``, ``schnytē``, ``.a1.`` / ``b2.`` / ``c3.`` / ``d4.``, ``seitē``, ``eynfachē``, ``zwifachē``, ``geleich``, ``cuborum``, ``ordenlich``, ``sihest``, ``albeg``, ``duppel``, ``egemelten``, ``kleineren`` / ``kleinerenn``, ``fordre``, ``stend``, ``seyend .f.`` (compositor fusion of ``seyen .d.f.``), ``geradē``, ``vñ``, ``punctē``, ``cuborū``, ``schlemē``, ``d’ gebrauch zů d’ ergrösserung`` (``d’`` contractions for *der*), ``genumē``, ``an die lini .z.r.`` (compositor slip for ``.z.x.``; cf. folio ``0151``), ``machē``, ``halbteyl``.

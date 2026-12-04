@@ -1,0 +1,16 @@
+:folio: 0055
+:signature: E ij
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0055 (Sig. E ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00055`` (recto of ``E ij``, printed signature ``E ij`` at bottom right; 1800×2806 px).
+- **Book & Section**: Book II (``buch_02``), Plane Figures: mixed-line and curved angles (Fig. 6, continuing from folio ``0054``), classification of triangles — equilateral, isosceles, and scalene in straight, concave, convex, and serpentine variants (Fig. 7), and opening of the classification of quadrilaterals (squares ``a`` and rectangles ``b``, continuing onto folio ``0056``).
+- **Figure Inventory**:
+  - ``0055.g1.png`` (**Fig. 6**, ``diagram``, ``invert_png: false``): Two rows of ten angles constructed from straight and circularly curved lines (concave and convex), with printed numeral ``6`` centered in the lower row.
+  - ``0055.g2.png`` (**Fig. 7**, ``diagram``, ``invert_png: false``): Four rows of three triangles (equilateral, isosceles, scalene): straight-sided, inward-curved (*einwartz gebogen*), outward-curved (*außwartz gebogen*), and serpentine-sided (*schlangen weiß*), with printed numeral ``7`` above the upper row.
+- **Typography & 1525 Orthography**:
+  - Two woodcut initials ``W`` followed by capital ``E`` (``WEyter``).
+  - Authentic 1525 forms and abbreviations preserved verbatim: ``sölcher``, ``aufgeryssen``, ``Dañ``, ``schlyssen``, ``dryangel``, ``geradē``, ``vonn zweyenn gleichenn / vnnd vonn einer vngleichenn seitenn``, ``vñ``, ``außwartz``, ``einwartz``, ``werdē``, ``můglet``, ``dariñ``, ``zirckellinien``, ``rechtenn wincklen``, ``zwů``, ``fierung``, ``sey.a.``, ``sey.b.``.

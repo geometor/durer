@@ -1,0 +1,57 @@
+{
+  "folio": "0016",
+  "book": "buch_01",
+  "signature": "[A vj v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0016.g1",
+      "file": "0016.g1.png",
+      "svg_file": "",
+      "bbox": [
+        485,
+        375,
+        985,
+        1070
+      ],
+      "bbox_xyxy": [
+        485,
+        375,
+        1470,
+        1445
+      ],
+      "type": "diagram",
+      "label": "Fig. 13",
+      "caption": "Fig. 13 — Finished outline of the Gothic bishop's crozier (Dise blosse lini des Bischoffstabs) stripped of construction lines.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0016.g2",
+      "file": "0016.g2.png",
+      "svg_file": "",
+      "bbox": [
+        750,
+        1455,
+        730,
+        890
+      ],
+      "bbox_xyxy": [
+        750,
+        1455,
+        1480,
+        2345
+      ],
+      "type": "diagram",
+      "label": "Fig. 14",
+      "caption": "Fig. 14 — Gothic foliage crocket (lawbossen) spiral rising from a curved rib with divisions b, 1–11 around center a.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

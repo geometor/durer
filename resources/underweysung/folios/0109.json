@@ -1,0 +1,33 @@
+{
+  "folio": "0109",
+  "book": "buch_03",
+  "signature": "[K ij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0109.g1",
+      "file": "0109.g1.png",
+      "svg_file": "",
+      "bbox": [
+        585,
+        1705,
+        945,
+        510
+      ],
+      "bbox_xyxy": [
+        585,
+        1705,
+        1530,
+        2215
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua B (constructions)",
+      "caption": "Roman Antiqua capital B — two geometric square constructions (symmetric 1/2 split and 4:5 pen-ductus split with oblique axes).",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

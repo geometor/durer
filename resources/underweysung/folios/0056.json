@@ -1,0 +1,33 @@
+{
+  "folio": "0056",
+  "book": "buch_02",
+  "signature": "[E ij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0056.g1",
+      "file": "0056.g1.png",
+      "svg_file": "",
+      "bbox": [
+        420,
+        902,
+        1202,
+        1100
+      ],
+      "bbox_xyxy": [
+        420,
+        902,
+        1622,
+        2002
+      ],
+      "type": "diagram",
+      "label": "Fig. 8",
+      "caption": "Fig. 8 — Taxonomy of twenty quadrilaterals: eight rectilinear forms (1 a through 8 h) and twelve curved-sided forms (I through v).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

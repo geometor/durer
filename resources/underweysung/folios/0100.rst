@@ -1,0 +1,47 @@
+:folio: 0100
+:signature: [I iiij v]
+:book: buch_03
+:language: de
+
+ES ist auch den steinmetzen / maleren / vnd schreyneren nutz das sie an die thürn heuser vnd
+gemeur ein gemeine sonnē or konnen aufrichten / des halben will jch nachfolget ein wenig
+darfan anzeygen / so vil für den gemeinen man not ist / vnd die klein or von .12. stunden leren
+machen.
+
+Erstlich lerren auß einem puncten der ob einer geraden lini stet ein aufrechte lini ziehen / wie dʒ foren in
+dem bůchlein der linien auch angezeyt ist / aber zů mererem verstand find das also. Reyß ein lini .a.b.
+darob setz ein puncten .c. vnd setz einen cirkel mit dem ein fues darein / vnnd mit dem anderen reyß ein
+cirkeldrum vber die geraden .a.b. vñ wo sie die durch schneydet da setz .d. e. Darnach setz den cirkel mit
+dem einen fues in den puncten .d. vnd den anderen thů angeferlich so weyt auf als du wild / vnnd reyß
+mit ein cirkeltrum durch die lini .a. b. vbersich vnd vndersich / des gleychen thů jm auß dem puncten .e.
+mit vnuerrucktem cirkel / wo dann diese zwen krum ryß an einander durch schneyden da setz oben ein .f.
+vnd vnden ein .g. darnach reyß .c.f. vnd .g. gerad zůsamen / vnnd wo .a.b. durchschnitten wirt da setz
+ein .h. so wirdt .c.h.g. ein aufrechte lini zů gleychen winckelen / diß ist ertstlich not zů den horalogien auf
+das du wissest was ein aufrechte lini sey / wie das hernach ist aufgerissen.
+
+.. picture:: 0100.g1.png
+   :alt: Fig. 20 — Compass construction for dropping a perpendicular c–h–g from point c onto line a–b
+
+WEyter mach ein vierteyl eines cirkels des centrum sey .a. vnd die ende .b. c. disen bogen teyl in
+neuntzig teyl oder grad / zům erstē teyl jn in drey teyl / darnach teyl yetlichē driteyl auch in drey
+teyl der werden neun / darnach teyl yetlichen neun teyl in zwey so werdē .18. darnach teyl ein
+yetlichen achtzehen teyl in fünf teyl so werden im cirkeltrum neuntzig teyl / vnd stell disen quadrantē
+.c.a. aufrecht / vñ .a.b. vberzwerch / vñ die grad sölleu von dē .b. vbersich gezelt werden gegē dem .c.
+wo du nůn in einer stat bist vud wild ein horalogium machen / so such zů dem ersten durch ein instrument /
+oder in tafelen darzů gemacht / wie hoch der polus ob dem erdrich erhaben sey / also zů Nůremberg
+ist sein höch neun vnd vierzig grad / so zel von dem .b. vbersich biß zů end des neun vnd vierzigsten
+grades do setz ein .d. vñ zeuch .a.d. gerad zůsamē / dise lini .a.d. nent man Lateinisch axem mundi / das
+ist die axt daran die gantz welt vmb get. Darnach zeuch ein andere aufrechte lini wie du foren gelert
+bist auß dem puncten .d. auf die lini .a. b. zů rechten winckelen / in den selben puncten setz ein .e. dise lini
+nent man in Latein muralem / aber Teutsch mauerlini / darauß die aufrechten horalogia an die maueren
+gemacht werden. Darnach zeuch ein gerade lini auß dem puncten .e. an die lini .a.d. zů gleychen
+winckelen auß der vorgendē regel / wo dise lini die axt oder stangē lini d’ welt durch schneydet / da setz
+ein .f. dise lini nent man in Latein equinotialē / dʒ ist die lini die die axt lini d’ welt in der mitt zů gleychē
+wincklen von einander scheydet / all dise linien sind nůn recht gestelt auf Nůremberg / wie das hernach
+ist aufgerissen darauß man die horalogia machen kan / vnd diser quadrant soll so gros gemacht werden
+das du das horalogium darauß mahen můgest / dann du must sein stettigs gebrauchen vnd darauß
+arbeyten / der dryangel .a. e. d. mag von holtz oder metall gemacht werden darnach man die stil
+oder zeyger der oren ein leget / an der mauren sol .d. ein geheft werden / vnd .a. ledig gegen dem polus vnder
+der erden / so in Latein Antarticus genent wirt steen / auf der ebne soll .a. ein geheft werden / vnd .d.
+aufgericht in den polum articum / so .e. d. im plano oder auf der ebne ligt so weyset .d. a. die höch des
+equinocialis.

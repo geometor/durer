@@ -1,0 +1,57 @@
+{
+  "folio": "0070",
+  "book": "buch_02",
+  "signature": "[F iij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0070.g1",
+      "file": "0070.g1.png",
+      "svg_file": "",
+      "bbox": [
+        420,
+        795,
+        1170,
+        1031
+      ],
+      "bbox_xyxy": [
+        420,
+        795,
+        1590,
+        1826
+      ],
+      "type": "diagram",
+      "label": "Fig. 27",
+      "caption": "Fig. 27 — Three regular octagonal planar tilings leaving interstitial triangles, diagonal squares, and upright squares.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0070.g2",
+      "file": "0070.g2.png",
+      "svg_file": "",
+      "bbox": [
+        622,
+        1818,
+        814,
+        532
+      ],
+      "bbox_xyxy": [
+        622,
+        1818,
+        1436,
+        2350
+      ],
+      "type": "diagram",
+      "label": "Fig. 27b (Polygons 3–8)",
+      "caption": "Six pairs of interpenetrating rotated regular polygons inscribed in a circle, numbered 3, 4, 5, 6, 7, and 8.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

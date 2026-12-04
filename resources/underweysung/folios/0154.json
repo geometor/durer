@@ -1,0 +1,33 @@
+{
+  "folio": "0154",
+  "book": "buch_04",
+  "signature": "O iij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0154.g1",
+      "file": "0154.g1.png",
+      "svg_file": "",
+      "bbox": [
+        444,
+        669,
+        567,
+        706
+      ],
+      "bbox_xyxy": [
+        444,
+        669,
+        1011,
+        1375
+      ],
+      "type": "diagram",
+      "label": "Fig. 51",
+      "caption": "Fig. 51 — Hero of Alexandria's neusis construction for two mean proportionals (rectangle a.b.g.d, center e, perpendicular e.t, and rotating secant h.b.z with e.h = e.z), printed numeral 51 at upper right.",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

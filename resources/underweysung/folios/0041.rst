@@ -1,0 +1,9 @@
+:folio: 0041
+:signature: D
+:book: buch_01
+:language: de
+
+wirdet dir das lentzlein vorn mit der spitz dise lini furen / wie sie werdenn soll / Dise mein meinung hab ich nachfolget aufgeryssen.
+
+.. picture:: 0041.g1.png
+   :alt: Fig. 39 — Mechanical wooden drafting apparatus (werckzeüg) for tracing Dürer's shell curve (Muschellini): slotted horizontal base bar a–b graduated 1–31, vertical twin-guide post graduated 1–32 at division 16, and sliding spear-tipped rod (lentzlein) rolling on a wheel (redlein)

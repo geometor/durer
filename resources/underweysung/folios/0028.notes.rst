@@ -1,0 +1,17 @@
+:folio: 0028
+:signature: [B vj v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0028 (Sig. [B vj v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00028`` (verso of unsigned leaf ``[B vj]``, unnumbered; 1800×2798 px).
+- **Book & Section**: Book I (``buch_01``), Tangency Point Determination (Fig. 25, illustrating folio ``0027`` Paragraph 2) and Asymptotic Convergence of Acute Angles Between Parallel Lines (continuing onto folio ``0029`` as Fig. 26).
+- **Figure Inventory**:
+  - ``0028.g1.png`` (**Fig. 25**, ``diagram``, ``invert_png: false``): Large vesica woodcut locating exact tangency point ``o`` where horizontal line ``c``–``d`` touches circular arc ``a``–``b``: small vesica ``f``–``g`` at left yields perpendicular through ``h`` (on ``c–d``) and ``i`` (on ``a–b``); parallel chord ``i``–``k`` defines rectangle ``h``–``l``–``k``–``i``; grand vesica ``m``–``n`` bisects ``h``–``l`` vertically through exact tangency point ``o``; numeral ``25`` at upper left.
+- **Mathematical & Terminological Notes**:
+  - Introduces the mathematical concept of potential infinity (*an end hynauß gezogen werden / oder im syñ gedacht*, *zallen an endlich*): rays from ``c`` to points ``1, 2, 3, ...`` on parallel line ``a.b`` diminish the acute angle at ``c`` indefinitely without ever collapsing onto ``c.d``.
+- **Typography & 1525 Orthography**:
+  - Large calligraphic woodcut initial ``W`` (``WAer ist es``).
+  - Authentic 1525 forms preserved verbatim: ``WAer`` (*Wahr*), ``zwů``, ``ewigklich nymer mehr``, ``vernym``, ``söllen``, ``an end``, ``im syñ``, ``gradirst``, ``zallen an endlich``, ``zeüchst``, ``puncktē``, ``spitz winckel``, ``für vnd für``.

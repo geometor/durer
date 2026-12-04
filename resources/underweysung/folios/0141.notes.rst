@@ -1,0 +1,15 @@
+:folio: 0141
+:signature: [N ij v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0141 (Sig. [N ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00141`` (verso of ``N ij``, unnumbered; corresponds to SLUB N1525 p. 152; 1800×2869 px). Faint bleed-through from folio ``0140`` (Fig. 37 and prose) is visible; a small early handwritten ``4`` appears in the right margin.
+- **Book & Section**: Book IV (``buch_04``), Archimedean Polyhedral Nets: Fig. 38 (**Truncated Octahedron**, ``[4.6.6]``, described on folio ``0140``), followed by the text introducing the fifth semi-regular solid — **Rhombicuboctahedron** (``[3.4.4.4]``, 18 squares + 8 equilateral triangles, :math:`V=24, E=48, F=26`, illustrated full-page on folio ``0142`` as Fig. 39).
+- **Figure Inventory**:
+  - ``0141.g1.png`` (**Fig. 38**, ``diagram``, ``invert_png: false``): Planar fold-out net of the truncated octahedron (central regular hexagon radiating five alternating hexagon/square arms plus a lower spine of square–hexagon–hexagon), with printed numeral ``38`` at upper left.
+- **Typography & 1525 Orthography**:
+  - Large woodcut initial ``D`` followed by ``As`` (``DAs Fünft``).
+  - Authentic 1525 forms and printer abbreviations preserved verbatim: ``Fünft``, ``dʒ`` (*das* abbreviation), ``achtzehē`` (macron over final ``e``), ``gefierte`` (*geviertete* = square), ``Dryangliche`` (capital ``D``), ``darauß``, ``schleust`` (*schließt*), ``zweintzig`` (spelled with ``i`` rather than ``y``), ``vnd acht vnnd viertzig``, ``scharpfer`` (broken ``schar / pfer`` without hyphen).

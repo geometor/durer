@@ -1,0 +1,16 @@
+:folio: 0026
+:signature: [B v v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0026 (Sig. [B v v])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00026`` (verso of unsigned leaf ``[B v]``, unnumbered; 1800×2798 px).
+- **Book & Section**: Book I (``buch_01``), Egg Curve (*eyer lini*, Fig. 22, illustrating folio ``0025``) and Finding the Center of a Circular Arc (Euclid *Elements* III.25, Fig. 23).
+- **Figure Inventory**:
+  - ``0026.g1.png`` (**Fig. 22**, ``diagram``, ``invert_png: false``): Vertical double woodcut of the compass egg curve (*eyer lini*) — upper full construction diagram on 10-part horizontal diameter ``a``–``b`` (``1``–``9``) with circle centered at ``5``, lateral arcs from ``a`` and ``b`` meeting at ``e``, parallel chord ``c``–``10``–``d``, arc midpoints ``f`` and ``g``, lower flank intersection ``h``, and tip center ``i``, set directly above the bare egg curve (*bloß*), with numeral ``22`` at left.
+  - ``0026.g2.png`` (**Fig. 23**, ``diagram``, ``invert_png: false``): Circular arc ``a``–``b`` with two vesica perpendicular bisectors struck from ``a`` and ``b`` intersecting below at center ``c``, with numeral ``23`` at lower left.
+- **Typography & 1525 Orthography**:
+  - Large calligraphic woodcut initial ``E`` (``ES wirdet von notten``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``notten``, ``wyß``, ``Centrū``, ``fürgegebē``, ``bedarfst`` / ``bedarffst``, ``puncktenn``, ``rundt``, ``follent``, ``fer``, ``zwů``, ``liniē``, ``bas`` (compositor ``b`` for ``d`` in *das Centrum*), ``fůnden``, ``auffgeriessen``.

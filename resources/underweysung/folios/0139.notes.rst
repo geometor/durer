@@ -1,0 +1,15 @@
+:folio: 0139
+:signature: [N v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0139 (Sig. [N v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00139`` (verso of ``N``, unnumbered; corresponds to SLUB N1525 p. 150; 1800×2867 px). Faint bleed-through from folio ``0138`` (Fig. 35 and text) is visible across the page; a small early handwritten ``2`` appears in the outer left margin.
+- **Book & Section**: Book IV (``buch_04``), Archimedean Polyhedral Nets: Fig. 36 (**Truncated Cube**, ``[3.8.8]``, described on folio ``0138``), followed by the text introducing the third semi-regular solid — **Cuboctahedron** (``[3.4.3.4]``, 6 squares + 8 equilateral triangles, :math:`V=12, E=24, F=14`, illustrated on folio ``0140`` as Fig. 37).
+- **Figure Inventory**:
+  - ``0139.g1.png`` (**Fig. 36**, ``diagram``, ``invert_png: false``): Planar fold-out net of the truncated cube (6 regular octagons arranged in a cross with 8 equilateral triangles attached along diagonal edges), with printed numeral ``36`` above the top octagon.
+- **Typography & 1525 Orthography**:
+  - Large woodcut initial ``D`` followed by ``As`` (``DAs Dryt``).
+  - Authentic 1525 forms and printer abbreviations preserved verbatim: ``Dryt``, ``vngeregulirt``, ``viereckete``, ``dryangliche``, ``zůsamē`` (macron over ``e``), ``zwelf``, ``vñ vier vñ zweyntzig``.

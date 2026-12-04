@@ -1,0 +1,7 @@
+:folio: 0136
+:signature: [M vj]
+:book: buch_04
+:language: de
+
+.. picture:: 0136.g1.png
+   :alt: Fig. 34 — Unfolded Sphere (Kugel) net of 16 meridian gores subdivided by latitude parallels, labeled a (north pole), c (south pole), and equatorial markers b/4, 1, d/2, and 3, with printed numeral 34 at top

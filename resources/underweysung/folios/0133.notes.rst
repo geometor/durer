@@ -1,0 +1,16 @@
+:folio: 0133
+:signature: [M iij v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0133 (Sig. [M iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00133`` (verso of leaf ``M iij``, unsigned; 1800×2867 px).
+- **Book & Section**: Opening of **Book IV** (``buch_04``, *Das Viert büchlein.*), classifying three classes of solids (*Corpora*: prisms/columns, pyramids/cones, and Euclid's five *corpora regularia* — Platonic solids), followed by the first Platonic solid (**Regular Tetrahedron**, *ein dryanglich corpus*, Fig. 29) and the opening line of the second Platonic solid (**Regular Octahedron**, *wie ein diamant punct*, continuing onto folio ``0134``).
+- **Figure Inventory**:
+  - ``0133.g1.png`` (**Fig. 29**, ``diagram``, ``invert_png: false``): Regular Tetrahedron (*dryanglich corpus*) three-part woodcut diagram with printed numeral ``29`` (continuing Book III's consecutive figure sequence): unfolded 4-triangle net (*aufgethan*) on left; circumscribed orthographic elevation (*aufgezogen*, ``a, b, c, d``) at upper right; circumscribed orthographic ground plan (*in grund gelegt*, ``d, a, b, c``) at lower right.
+- **Typography & 1525 Orthography**:
+  - Famous 1525 woodcut-initial compositor error: the 5-line calligraphic initial is an **``F``** set in place of **``V``** (``FNder maß`` for *Vnder maß*), preserved verbatim. Line 1 is set in large display Fraktur type.
+  - Lower paragraph opens with a 2-line calligraphic woodcut initial ``D`` + ``As`` (``DAs ander corpus``), breaking across the page turn at ``vier=`` (continued on folio ``0134``).
+  - Authentic 1525 forms preserved verbatim: ``machē``, ``werdē``, ``dañ``, ``dz``, ``Zům``, ``drytten``, ``Euklides``, ``fünffe``, ``künnen``, ``rüren``, ``mügen``, ``werdenn``, ``zů vill``, ``dryanglich``, ``dryeckete`` vs. ``drieckete``, ``scharpfe``, ``aufgethan``, ``zůgettan`` (double ``t``, no ``h``), ``diamant punct``.

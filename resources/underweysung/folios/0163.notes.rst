@@ -1,0 +1,19 @@
+:folio: 0163
+:signature: [P iij v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0163 (Sig. [P iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00163`` (verso of ``P iij``, unnumbered; 1800×2776 px).
+- **Book & Section**: Book IV (``buch_04``), Perspective Coordinate Transfer: transferring horizontal widths (plan eye) and vertical heights (elevation eye) from the vertical picture-plane line (*superficies*) of **Fig. 56** using two compasses onto a perpendicular cross-hair reticle (*kreutz lini*) centered on the principal point (*aug*), yielding the complete transparent wireframe (*plintryssen*) of the cube, ground plane, and cast shadow in **Fig. 57**.
+- **Collation Note (BSB Lacuna)**:
+  - The closing sentence (*aber dargegē vber hab jch solichs allein was gesehē wirt aufgerissen*) refers to **Fig. 58** on leaf ``[P iiij]`` recto, which (together with ``[P iiij v]`` containing Figs. 59–60) is **absent/excised** from the digitized Munich BSB exemplar ``bsb00084858``; scan ``0164`` proceeds directly to quire ``Q`` (**Fig. 61**).
+- **Figure Inventory**:
+  - ``0163.g1.png`` (**Fig. 57**, ``diagram``, ``invert_png: false``): Central-perspective wireframe construction with printed numeral ``57`` at upper center, elevated light circle ``licht`` / ``o p`` at upper right above the cross-hair reticle centered on a small drawn eye symbol, foreshortened ground plane ``g h e f``, wireframe cube vertices ``1 2 3 4`` / ``a b c d``, and cast shadow polygon.
+- **Crop Verification**:
+  - Cleanly re-cropped from ``0163.png`` to ``bbox: [466, 1527, 1266, 826]`` (``bbox_xyxy: [466, 1527, 1732, 2353]``); the prior crop ``(466, 1500, 1697, 2353)`` had leaked the final line of prose across ``y=1500..1526`` and clipped the bottom-right corner label ``f`` at ``x=1709..1712``. The updated crop removes all prose leakage while fully capturing ``licht``, ``57``, ``g``, and ``f``.
+- **Typography & 1525 Orthography**:
+  - Woodcut initial ``S`` + capital ``O`` (``SO du nůn``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``Darauf`` (capital ``D`` mid-sentence), ``můsen``, ``gepracht vnd gisetzt`` (compositor ``i`` for *gesetzt*), ``die dy``, ``yrrikeyt``, ``fues``, ``durchsichtigē``, ``punctē``, ``zůsamenn``, ``nachfolgetten``, ``durch streycheten``, ``dē``, ``seytē``, ``dañ``, ``albeg``, ``durchsichtigenn``, ``pey peden``, ``gemachtē``, ``gestrackten``, ``erferst``, ``můgen werdē``, ``das ist ist hie`` (compositor dittography *ist ist* preserved verbatim), ``plintryssen``, ``dargegē``, ``gesehē``, ``schraffirung``, ``abstelens``.

@@ -1,0 +1,15 @@
+:folio: 0102
+:signature: [I v v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0102 (Sig. [I v v])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00102`` (verso of unsigned leaf ``[I v]``, 1800×2848 px).
+- **Book & Section**: Book III (``buch_03``), Unified Vertical, Horizontal, and Equinoctial Sundial Master Construction (Fig. 23) and opening of the Polyhedral Truncated-Cube Sundial Block (*cubum an etlichen orten beschneiden*, calligraphic woodcut initial ``Z``).
+- **Figure Inventory**:
+  - ``0102.g1.png`` (**Fig. 23**, ``diagram``, ``invert_png: false``): Master gnomonic diagram numbered ``23`` at upper left combining three coupled dials along vertical meridian ``l``–``k``: top vertical wall dial centered at ``v`` (*Das gehört an die aufrecht mauer*, *Vor mitdag* / *nach mitdag*), middle equinoctial band centered at ``m`` between ``p``–``q`` and ``r``–``s`` (*Gegen dem vntergāg* / *Gegen dem aufgang*), and bottom horizontal dial centered at ``x`` (*Das gehört auf den orizon oder ebne*, *Vor mitdag* / *Nach mitdag*).
+- **Archival & Copy-Specific Details**:
+  - Calligraphic woodcut initial ``Z`` opens the lower polyhedral-sundial section (``ZV disen horalogien ...``); faint later pencil ``+`` mark in the left margin beside the ``Z``.
+  - Notice line 8 of the lower paragraph prints ``vnden das .e.`` (the label ``e`` for *basis* in the prose, whereas Fig. 24 on ``0103`` marks the bottom face ``5`` / ``Basis``).

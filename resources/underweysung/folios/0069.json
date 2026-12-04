@@ -1,0 +1,33 @@
+{
+  "folio": "0069",
+  "book": "buch_02",
+  "signature": "F iij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0069.g1",
+      "file": "0069.g1.png",
+      "svg_file": "",
+      "bbox": [
+        35,
+        363,
+        1434,
+        1562
+      ],
+      "bbox_xyxy": [
+        35,
+        363,
+        1469,
+        1925
+      ],
+      "type": "diagram",
+      "label": "Fig. 26",
+      "caption": "Fig. 26 — Pentagonal and decagonal planar tessellations and polygon rings (two rectangular pentagonal/rhombic grids, decagon ring, and open pentagon ring).",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

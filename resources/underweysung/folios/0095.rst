@@ -1,0 +1,14 @@
+:folio: 0095
+:signature: I ij
+:book: buch_03
+:language: de
+
+.. picture:: 0095.g1.png
+   :alt: Fig. 17 — Drunkard's Tomb Monument woodcut inscribed ANNO DOMINI 1525 with beer barrel, game board, dishes, beer jug, inverted glass, and bread-cheese basket
+
+SO jch foren von den lengletten corperen ein wenig angezeygt hab / wil jch nůn ein festen runden
+thuren leren machen allein das blos corpus on alle zierd / welicher aber einen solichenn thuren
+bawen wölle der ziere jn nach seinem gefallen / diser thuren soll gemacht werden in einer stat
+an dem aller gelegesten ort vnnd mitten auf einen marckt gestelt / auf das man vber die gantzen stat
+darauß sehe / vñ das sich die fremden in allen gassen nach dissem thuren wissen zůrichtē / diser marckt
+soll auf das aller wenigst so weyt sein das ein seyten von seiner fierung fünf hundert schuch er lang

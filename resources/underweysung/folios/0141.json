@@ -1,0 +1,33 @@
+{
+  "folio": "0141",
+  "book": "buch_04",
+  "signature": "[N ij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0141.g1",
+      "file": "0141.g1.png",
+      "svg_file": "",
+      "bbox": [
+        577,
+        365,
+        952,
+        1249
+      ],
+      "bbox_xyxy": [
+        577,
+        365,
+        1529,
+        1614
+      ],
+      "type": "diagram",
+      "label": "Fig. 38",
+      "caption": "Fig. 38 — Fold-out planar net of the Archimedean truncated octahedron ([4.6.6], 8 regular hexagons and 6 squares), printed numeral 38 at upper left.",
+      "white_point": 250,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

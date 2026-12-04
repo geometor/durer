@@ -1,0 +1,17 @@
+:folio: 0111
+:signature: [K iij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0111 (Sig. [K iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00111`` (verso of leaf ``K iij``, unsigned; 1800×2850 px).
+- **Book & Section**: Book III (``buch_03``), finished solid **C** specimens (continuing the construction from folio ``0110``) followed by the complete text and woodcuts for Roman Antiqua capital **D** (two geometric construction methods: symmetric compass bowl and diagonal pen-ductus bowl along ``c–b``).
+- **Figure Inventory**:
+  - ``0111.g1.png`` (**Roman Antiqua C specimens**, ``plate``, ``invert_png: true``): Two finished solid black specimen woodcuts of ``C`` at top of page (symmetric circular ductus left; slanted pen-ductus right).
+  - ``0111.g2.png`` (**Roman Antiqua D**, ``plate``, ``invert_png: true``): Two woodcut construction diagrams inside squares ``a, b, c, d`` (left: quartered by ``g, h`` and ``e, f`` with center ``i`` and auxiliary points ``k, l``; right: diagonal ``c, b`` with center ``i`` and shifted center ``m``) directly above two finished solid black ``D`` specimens.
+- **Typography & 1525 Orthography**:
+  - Woodcut decorative initial ``D`` (``DAs``).
+  - Authentic 1525 forms preserved verbatim: ``nachfolgeten`` (*nachfolgenden*), ``darfon`` (*davon*), ``fueß`` / ``fues`` (both spellings occur within two lines), ``cirkeldrum`` (*Zirkelbogen/Trumm*), ``vnueruckten`` (*unverrücktem*), ``düñ``, ``zůsamen``, ``thů``, ``vñ``, ``schneydē``, ``gezogē``.
+  - Period transparent archival tab/clip appears at far left edge (outside cropped graphics).

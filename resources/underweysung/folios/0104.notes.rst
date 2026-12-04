@@ -1,0 +1,16 @@
+:folio: 0104
+:signature: [I vj v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0104 (Sig. [I vj v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00104`` (verso of final leaf ``[I vj]`` of gathering ``I``, immediately preceding ``K`` = ``0105``; 1800×2848 px).
+- **Book & Section**: Book III (``buch_03``), Polyhedral Octagonal-Prism Sundial Block (Fig. 25, illustrating the chamfered-cube construction described on ``0102``–``0103``).
+- **Figure Inventory**:
+  - ``0104.g1.png`` (**Fig. 25 (orthographic elevation)**, ``diagram``, ``invert_png: false``): Upper orthographic elevation of the 8-faced chamfered cube with continuous meridian line (*Mitdag lini*), world axis (*Axt der welt*), equinoctial (*Dag vnd nacht teiler*), and cardinal faces (*Zenit*, *Mitdag*, *Mitnacht*, *basis*).
+  - ``0104.g2.png`` (**Fig. 25**, ``diagram``, ``invert_png: false``): Lower three-dimensional perspective gnomonic diagram numbered ``25`` at upper left showing the finished polyhedral sundial block with projecting gnomons and engraved hour faces (*Auf dem plano / zenit*, *Gegen dem polo artico*, *gegen Mitnacht aufrecht*, *Gegen dem equinocial vnter der erden*, *Occidental auf der andern seiten*, *Gegen dem polo antartico vnter der erden*, *Oriental*, *Mitdag aufgericht*, *Gegen dem Equinocial*, *Axis mundi*, *equinocial*, *basis*).
+- **Archival & Copy-Specific Details**:
+  - Diagram-only verso (no body prose outside woodblock diagram callouts).
+  - Clean impression completing gathering ``I`` with no missing leaves before gathering ``K`` (``0105``).

@@ -1,0 +1,33 @@
+{
+  "folio": "0100",
+  "book": "buch_03",
+  "signature": "[I iiij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0100.g1",
+      "file": "0100.g1.png",
+      "svg_file": "",
+      "bbox": [
+        700,
+        880,
+        585,
+        460
+      ],
+      "bbox_xyxy": [
+        700,
+        880,
+        1285,
+        1340
+      ],
+      "type": "diagram",
+      "label": "Fig. 20",
+      "caption": "Fig. 20 — Compass construction for dropping a perpendicular c–h–g from external point c onto straight line a–b via auxiliary arc intersections d, e and vesica arcs f, g.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

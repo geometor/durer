@@ -1,0 +1,7 @@
+:folio: 0174
+:language: de
+:role: blank
+
+.. note:: Archival back matter (BSB bsb00084858 scan 0174).
+
+   Blank back pastedown with small modern binder's mark 'Werz.' at lower right (BSB bsb00084858 scan 0174).

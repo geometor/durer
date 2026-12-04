@@ -1,0 +1,57 @@
+{
+  "folio": "0011",
+  "book": "buch_01",
+  "signature": "A iiij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0011.g1",
+      "file": "0011.g1.png",
+      "svg_file": "",
+      "bbox": [
+        425,
+        954,
+        720,
+        788
+      ],
+      "bbox_xyxy": [
+        425,
+        954,
+        1145,
+        1742
+      ],
+      "type": "diagram",
+      "label": "Fig. 7",
+      "caption": "Fig. 7 — Two-turn Archimedean spiral (Die Schnecken lini) constructed in a 12-division circle around center a with graduated radius a–b (1–23) and spiral points 1–23.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0011.g2",
+      "file": "0011.g2.png",
+      "svg_file": "",
+      "bbox": [
+        415,
+        1738,
+        680,
+        604
+      ],
+      "bbox_xyxy": [
+        415,
+        1738,
+        1095,
+        2342
+      ],
+      "type": "diagram",
+      "label": "Fig. 7b",
+      "caption": "Fig. 7b — Finished Archimedean spiral (Schnecken lini ledig) stripped of construction aids, with two parallel horizontal tangents drawn leftward.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

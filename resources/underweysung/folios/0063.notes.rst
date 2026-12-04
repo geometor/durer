@@ -1,0 +1,16 @@
+:folio: 0063
+:signature: [E vj]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0063 (Sig. [E vj])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00063`` (unsigned recto of leaf 6 in gathering ``E``; 1800×2835 px).
+- **Book & Section**: Book II (``buch_02``), Circle Packings & Rosette Traceries: completion of the 8-fold Gothic rosette text from folio ``0062``, construction of 5-pointed and 7-pointed circular-arc stars (illustrated on folio ``0064``), closing remark on Gothic tracery (*maßwerchs / Durch die drümer des cirkels*), followed by the first three circle-packing and rosette diagrams described on folio ``0062``.
+- **Figure Inventory**:
+  - ``0063.g1.png`` (**Fig. 21a**, ``diagram``, ``invert_png: false``): 3×3 square grid containing nine mutually tangent circles (implementing ``0062`` paragraph 1; unnumbered on block).
+  - ``0063.g2.png`` (**Fig. 21b**, ``diagram``, ``invert_png: false``): Rectangle ``1.2.3.4`` divided into 24 equilateral triangles (whole and half) with vertices lettered ``a``–``r`` and circles producing 7 full + 10 half = 12 circles (implementing ``0062`` paragraph 2; unnumbered on block).
+  - ``0063.g3.png`` (**Fig. 21**, ``diagram``, ``invert_png: false``): Twelve circles of equal radius passing through common center ``a`` (labeled ``1``–``12``) with four concentric inner circles labeled ``a``, ``b``, ``c``, ``d``, ``e``, printed numeral ``21`` at upper left (implementing ``0062`` paragraph 3).
+- **Typography & 1525 Orthography**:
+  - Authentic 1525 forms and quirks preserved verbatim: ``puncten.10.`` (set with digits ``10``, likely compositor misreading of manuscript letter label), ``forgemelten``, ``sechs spitzige bletter`` (text says *sechs* for the 8-petal rosette), ``centra``, ``bustaben``, ``bletteren``, ``steren`` / ``sterē``, ``zůreysen``, ``sibenn eck``, ``stett``, ``sichstu wʒ`` (*siehst du was*), ``disse``, ``sölichs``, ``würst du geursacht``, ``maßwerchs / Durch die drümer``.

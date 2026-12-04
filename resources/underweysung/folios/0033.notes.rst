@@ -1,0 +1,15 @@
+:folio: 0033
+:signature: C iij
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0033 (Sig. C iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00033`` (recto of ``C iij``, 1800×2806 px).
+- **Book & Section**: Book I (``buch_01``), concluding lines and woodcut diagram (Fig. 32) of the curved tower-roof profile (*thuren dach*) with inward-tapering wall thickness, followed by the stonemasons' affine arch-stretching method (*ein halben zirckelryß oder bogen lini in die leng ... ziehen*, illustrated as Fig. 33 on folio ``0034``).
+- **Figure Inventory**:
+  - ``0033.g1.png`` (**Fig. 32**, ``diagram``, ``invert_png: false``): Vertical elevation of a curved tower roof (*thuren dach*) bending leftward at the crown, with base ``c``–``d`` divided into segments ``1``–``9`` (``b``/``5`` at the vertical axis), vertical divisions ``1``–``19`` up to ``a``, corresponding radial chords ``1``–``19`` around the outer curve to left ``a``, inner tapering masonry profile curve, and printed numeral ``32`` on the left.
+- **Mathematical & Terminological Notes**:
+  - Transitions from applied architectural curve construction (*thuren dach*, *mauren dicken*) into horizontal affine stretching of a semicircle into a semi-ellipse (*bogen lini in die leng ... ziehen*) for vaulting (*gewelb*) by transferring 11 ordinate heights from a 12-strip semicircular grid (``a.b.c.d``) across to a wider 12-strip rectangular grid (``f.g.h.i``).
+  - Preserves 1525 diplomatic orthography and compositor quirks verbatim: ``thuren dach``, ``düner``, ``dañ``, ``aufgeryssen``, ``VOn nötten``, ``Steynmetzen``, ``vierrung`` (line-split ``vier`` / ``rung``), ``eym puncktenn``, ``lini /.d/`` (compositor omission of ``c`` before ``.d``), ``geradē``, ``bogē``, ``firung`` / ``fierung``, ``creutz linien``.

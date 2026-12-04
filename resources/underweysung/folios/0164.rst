@@ -1,0 +1,13 @@
+:folio: 0164
+:signature: Q
+:book: buch_04
+:language: de
+
+SO nůn der würffel abgestolen auf sein gefierten abgestolnen feld stet vnd gemacht ist / als dañ stell das liecht vnd mach den schatten von dem würffel auf sein planum. Aber das zů finden dem thů also.
+
+Stell das liecht ob dem aug in die höch auf weliche seytē du wilt / diß liecht sey.o. aber jch stell es gleych an die stat wie es foren beschriben ist. So nůn das gestelt ist dann zeuch auß dem punctnn. o. ein aufrechte lini vndersich herab / darauf gehört zůsetzen ein punct. p. da pey das vnder liecht verstanden wirt. Ist nůn sach das jch das liecht ferr setzen will so setz jch den puncten.o. auf der lini die vom.o. herab gezogen ist dester höher. So jch aber das liecht neher haben will so ruck jch den puncten.p. dest ferrer herab. Aber hie will jch es angefert in der weyten setzen / wie es foren stet. So nun diß zwen punctē des liechtz.o.p.gemacht sind. Als dann zeuch gerad streym lini auß dem liecht.o. durch die drey oberen eck des würffels.2. 3. 4. vñ laß die radios fürab streychen. Darnach reyß aber gerad linien auß dem puncten. p. durch die vnderen drey eck des würffels. b. c. d. wo dann dise drey streym linien die oberen drey streym linien des liechtz. o. abschneyden da setz drey puncten. l. m. n. Darnach zeuch mit geraden linien zůsamen.b.l.vnd.l.m.vnd.m.n. vnd.n. d. Also ist der schatten des würffels recht gemacht in seim abstelen / wie im forderen beschriben. Vnnd das klerlich zů sehen hab jch all ding hie nach mit seiner zůgehörung aufgerissen / darin wirst du gleych das forig finden.
+
+Hab auch darnach sunderlich was zům gemel pleyben sol allein aufgerissen vnd geschraffirt solichs dest pas zůuersten.
+
+.. picture:: 0164.g1.png
+   :alt: Fig. 61 — Direct central-perspective shadow construction on the foreshortened cube using elevated light o and ground-plane foot p along vertical axis a.a–b.b, with fold-out extension slip showing a standing Renaissance observer sighting the perspective eye ray

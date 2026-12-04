@@ -1,0 +1,33 @@
+{
+  "folio": "0008",
+  "book": "buch_01",
+  "signature": "[A ij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0008.g1",
+      "file": "0008.g1.png",
+      "svg_file": "",
+      "bbox": [
+        515,
+        1385,
+        1050,
+        450
+      ],
+      "bbox_xyxy": [
+        515,
+        1385,
+        1565,
+        1835
+      ],
+      "type": "diagram",
+      "label": "Fig. 3",
+      "caption": "Fig. 3 — Straight parallel lines, concentric circular arcs, parallel serpentine lines, and two plumb lines converging to the Earth's center a.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

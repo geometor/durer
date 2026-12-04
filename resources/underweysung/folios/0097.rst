@@ -1,0 +1,7 @@
+:folio: 0097
+:signature: I iij
+:book: buch_03
+:language: de
+
+.. picture:: 0097.g1.png
+   :alt: Fig. 18 — Round Market Tower elevation (200-foot tapered masonry shaft, 18-step circular base with scale figure, 8-foot gallery, 50-foot vaulted spire, belfry, cupola, and finial)

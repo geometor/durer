@@ -1,0 +1,23 @@
+:folio: 0158
+:signature: P
+:book: buch_04
+:language: de
+
+.. picture:: 0158.g1.png
+   :alt: Fig. 53 — Visual angle and distance from eye a to equal-sized lines b.c (too close, obscuring sight), d.e (optimal viewing distance), and f.g (too far, rays converging too closely to resolve)
+
+SO du nůn disen for beschribnen würffel auf seinem gefiertē feld mit liecht vnd schatten in ein abgestolen gemel wilt pringen / so thůt for not das du wist was darzů gehör / vnd durch was mittel das zůmachen sey.
+
+Darumb muß zům ersten gesetzt werden der punct des augs.
+
+Zům anderen das ding dʒ da gesehen soll werdē / gleych dargegen oder auf einer seitē.
+
+Das dryt ist das liecht / an das nichts gesehen wirt / wie for gemelt.
+
+Das aug sicht allein durch gerad linien die ding die for jm sind / vnd mag durch kein krume lini sehenn / darumb wen zwey gleyche vndurchsichtige ding hinder einander stend / vnd das aug gerad dargegen / so kan allein das forder vnd das hinder nit gesehen werden. Darumb wen vill gesehen soll werden so můsen die selben ding von einander geteylt werden / auf das solichs die streym linien des gesichts begreiffen mögen.
+
+Es muß auch ein zimliche weyten oder lenge sein zwischen dem aug vnd dem das da gesehen soll werden. Darumb soll man das ding das da gesehen wirt nicht so nahent zům aug stellen dʒ es nit mit zů deckt wirt / vnd das gesicht verhalt / dañ es werden auß dem kleinen teyl des gsichtz in rechter weyten vill grosser ding gesehen. Auch soll das ding nit zů weyt gestelt werdē damit es dem gsicht nit verlorē werd / dañ wañ ein ding so gar weyt stet / so schlahen sich die streym linien bey dem aug so nahent zůsamen / das dʒ aug das klein feld zwischen den streym linien nit mer sehē kan. Diß ist hie ein gleichnuß aufgerissen / dich darnach zůrichten.
+
+Aber das verste also / setz ein puncten.a. der sey dein fürgenumen aug / vnnd setz gantz nahent darfür / ein lini. b. c. vnnd laß auß dem puncten. a. genn streym lini an pede end.b.c. so finst du dein aug gantz verdeckt. Darnach thů dise lini.b.c. hinweg vnd setz ein andre lini. d.e. in einer zimlichenn weyten hinauß / vnnd zeuch streym linien auß dem. a. an pede ort.d.e. diß wirt das aug wol sehen / nůn werdt dise lini. d. e. aber dannen than vnnd werd gantz ferr ein lini.f.g.gesetzt / vnnd zeuch wider auß dem. a. streym linien an die ort.f.g. so schlahen sich hinden bey dem aug.a. die streym linien so nahent zůsamē das dʒ aug das feld dar zwischen nit wol merr erkennē kan. Darum̄ wenn man ein menschen so gar weyt von feren sicht / so erkent jn das gsicht von seiner schwacheyt wegen nit. Darumb muß in solichen dingen das so kentlich gesehen soll werden in einer erkentlichen weyten sten. Aber lantschafften zů sehen vnd machen da man etwan sechs oder siben meyl sicht / hat es aber sein sunder art.
+
+Nůn merck das zwischen der weyten des augs vnd des das gesehē wirt soll genumen werden ein ebne durchsichtige abschneydung aller der streym linien die auß dem aug fallen auf die ding die es sicht / diß eben durchsichtig feld mag im abschneiden nahent zů dem aug oder ferr darfon / vnd nahent zů dem ding das es sicht gestelt werden / wirt die ebne nahent zů dem gesicht gestelt / so gefelt das gemel das da werden soll klein darauf / ruckt man aber die abschneydent ebne weyt vom aug / vnnd nahent zů dem ding das man sicht / so felt das gemel grösser darauf / des nym ein solichē verstand / setz zwo lini mit jren beden ortten an einander / also das sie ein spitzigen winckel geben / der sey a.vñ die zwey anderen end der zweyen linien sein. b.c. darzwischen setz zwo aufrecht lini die weyter vom.a.sey.d.e. die neher bey dem.a.sey.f.g. wo dann dise zwo lini.d.e.vñ f.g. von den zweyenn gabletten linien.b.c. abgeschniten werden / auß den selben linien

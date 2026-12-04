@@ -1,0 +1,33 @@
+{
+  "folio": "0153",
+  "book": "buch_04",
+  "signature": "[O ij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0153.g1",
+      "file": "0153.g1.png",
+      "svg_file": "",
+      "bbox": [
+        496,
+        540,
+        939,
+        685
+      ],
+      "bbox_xyxy": [
+        496,
+        540,
+        1435,
+        1225
+      ],
+      "type": "diagram",
+      "label": "Fig. 50",
+      "caption": "Fig. 50 — Plato's mechanical cube-doubling apparatus (Instrumentum Platonis): orthogonal right-triangle diagram e.b.c / d.b.g (left) and slotted carpenter's square q.p.r with sliding parallel straightedge s.t (right), printed numeral 50 at upper right.",
+      "white_point": 250,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

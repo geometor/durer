@@ -1,0 +1,18 @@
+:folio: 0012
+:signature: [A iiij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0012 (Sig. [A iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00012`` (verso of ``A iiij``, unnumbered; 1800×2828 px).
+- **Book & Section**: Book I (``buch_01``), Variable-Pitch Spiral (*geendert schneckenlini*): projective non-uniform graduation of the straightedge ``a.b`` via equal angular subdivisions of circular arc ``a.e`` projected from point ``d`` (Fig. 8), plus the tilted-ruler variant toward ``c`` and setup for plotting the resulting spiral inward from the outer circle (illustrated on folio ``0013`` as Fig. 9).
+- **Figure Inventory**:
+  - ``0012.g1.png`` (**Fig. 8**, ``diagram``, ``invert_png: false``): Baseline ``c``–``a``–``d``, vertical segment ``a``–``b`` graduated ``1``–``23`` from top down by 23 rays from ``d`` through 24 equal divisions of circular arc ``a``–``e`` (ending on hypotenuse ``d``–``b``), plus a second tilted segment ``a``–``b`` leaned leftward toward ``c`` and numeral ``8`` at left.
+- **Mathematical & Terminological Notes**:
+  - Generates a non-uniform (tangent-spaced: $r_k \propto \tan(k\,\Delta\theta)$) radial ruler where outer turns widen progressively and inner turns tighten, anticipating logarithmic-style aesthetic proportion (*wie eins hübscher dann das ander ist*).
+  - Notes explicitly that the resulting spiral turns do not run equidistantly (*laufft nit parweis vbereinander*).
+- **Typography & 1525 Orthography**:
+  - Two large calligraphic woodcut initials: ``N`` (``NVn will ich``) and ``W`` (``WIltu aber``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``egemachte``, ``mus``, ``anderst``, ``puncktirn``, ``einn``, ``puncktē``, ``ortlini``, ``vñ``, ``an růrt``, ``erscheindt``, ``fellt``, ``zwisschen`` (double ``s`` across line break ``zwis`` / ``schen``), ``Dyß``, ``Sölche zů rüstung``, ``parweis``, ``leyn``, ``allding``, ``finstu``, ``gestochē``, ``alßdañ``, ``vndē``, ``anff`` (turned ``u`` for *auff*), ``negsten``, ``geloffen``, ``sichstu``, ``zwyr`` (*zweimal*), ``fordern``.

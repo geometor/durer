@@ -1,0 +1,33 @@
+{
+  "folio": "0093",
+  "book": "buch_03",
+  "signature": "I",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0093.g1",
+      "file": "0093.g1.png",
+      "svg_file": "",
+      "bbox": [
+        20,
+        1485,
+        1675,
+        625
+      ],
+      "bbox_xyxy": [
+        20,
+        1485,
+        1695,
+        2110
+      ],
+      "type": "plate",
+      "label": "Fig. 16 (base)",
+      "caption": "Fig. 16 (base) — Peasants' War Monument (Bauernkriegsdenkmal) base woodcut: two-tier square plinth (20 and 10 feet) surrounded by bound cattle, sheep, and pigs, topped at the corners by baskets of cheese, butter, eggs, onions, and herbs.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

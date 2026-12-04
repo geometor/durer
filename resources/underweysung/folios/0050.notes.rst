@@ -1,0 +1,15 @@
+:folio: 0050
+:signature: [D v v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0050 (Sig. [D v v])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00050`` (verso of unprinted ``[D v]``; 1800×2772 px).
+- **Book & Section**: Book I (``buch_01``), Proportional Straight Lines: tripartite classification of line proportions into even geometric powers (root 2: ``2, 4, 8, 16``), odd geometric powers (root 3: ``3, 9, 27, 81``), and incommensurable ratios (*die man durch die zal nit mag auß sprechen*), illustrated by Fig. 49, followed by the opening of the construction of a third proportional (*ein drytte vnd kürtzeste darzů finden*, continued on folio ``0051``).
+- **Figure Inventory**:
+  - ``0050.g1.png`` (**Fig. 49**, ``diagram``, ``invert_png: false``): Two families of vertical graduated line segments — left: geometric powers of 2 (``2, 4, 8, 16``); right: geometric powers of 3 (``3, 9, 27, 81``); printed numeral ``49`` between them.
+- **Typography & 1525 Orthography**:
+  - Two 3-line ornamental woodcut initials: ``D`` followed by capital ``J`` (``DJe``) and calligraphic ``J`` followed by capital ``T`` (``JTem``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``abgeschnytten``, ``wurtzel``, ``halt`` / ``helt``, ``bederley``, ``meern``, ``myndern``, ``steigenn``, ``negsten fordern``, ``zweey`` (compositor double *e*), ``zall``, ``anfgeryssen`` (compositor turned *u* for *aufgeryssen*), ``Steinmetzen``, ``außzůgen``, ``zyehen``, ``zwů``, ``lengerē``, ``mynst``, ``langē``, ``woll nyder``, ``gegē``.

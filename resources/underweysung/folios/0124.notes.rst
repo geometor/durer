@@ -1,0 +1,15 @@
+:folio: 0124
+:signature: L iiij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0124 (Sig. L iiij)
+========================================================
+
+- **BSB scan**: ``bsb00084858_00124`` (recto of leaf ``L iiij``, signed ``L iiij`` at bottom right; 1800×2837 px).
+- **Book & Section**: Book III (``buch_03``), closing note on Roman Antiqua initial capitals (*Versalien*, one-third larger than the regular line of script) followed by the opening plate of the consolidated full-page Roman Antiqua specimen gallery (**A–D**).
+- **Figure Inventory**:
+  - ``0124.g1.png`` (**Roman Antiqua Specimen Plate A–D**, ``plate``, ``invert_png: true``): Four horizontal rows presenting **A**, **B**, **C**, and **D**. Each row begins with a square geometric construction (``a, b, c, d`` with auxiliary points ``e, f, g, h, I, k, l, m, n, o, p, q, r, s``) followed by three finished solid black woodcut variants. Note: printed signature ``L iiij`` shares the lower vertical baseline of row D's bottom label ``h`` and appears in the lower-right corner of the plate crop.
+- **Typography & 1525 Orthography**:
+  - Authentic 1525 spellings preserved verbatim: ``diser``, ``gleycher``, ``maß``, ``eyns``, ``dritteyls``, ``grosser``, ``dañ``, ``gemeyn``, ``zeyl``, and the spelling contrast ``schrift`` (line 1) vs. ``schryft.`` (line 2).
+  - Faint mirror show-through of the verso plate (**E–L**, folio ``0125``) is visible in the blank spaces between solid letters.

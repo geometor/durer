@@ -1,0 +1,7 @@
+:folio: 0142
+:signature: N iij
+:book: buch_04
+:language: de
+
+.. picture:: 0142.g1.png
+   :alt: Fig. 39 — Full-page fold-out planar net of the Archimedean rhombicuboctahedron [3.4.4.4] composed of eighteen squares and eight equilateral triangles

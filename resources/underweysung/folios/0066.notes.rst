@@ -1,0 +1,16 @@
+:folio: 0066
+:signature: [F v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0066 (Sig. [F v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00066`` (verso of leaf ``F``, unnumbered; 1800×2849 px).
+- **Book & Section**: Book II (``buch_02``), Planar Polygon Tilings: three rhombus tilings from folio ``0065`` (top row), followed by Dürer's celebrated discourse on regular-pentagon tilings (*fünfeck*) with rhombic interstices — tightest packing (*die gneuest zůsamen setzung*), two-rhombus staggered packing (both shown below as Fig. 24), and the famous 5-fold pentagonal rosette (*fünf rosen*, proto-Penrose tiling illustrated on folio ``0067``).
+- **Figure Inventory**:
+  - ``0066.g1.png`` (**Fig. 23b**, ``diagram``, ``invert_png: false``): Three unnumbered square-framed rhombus tilings in a horizontal row implementing folio ``0065`` paragraph 2: (left) 8-pointed rhombus star; (center) isometric 3-rhombus tumbling-cube tiling; (right) St. Andrew's cross rhombus grid.
+  - ``0066.g2.png`` (**Fig. 24**, ``diagram``, ``invert_png: false``): Two framed regular-pentagon tilings side-by-side with printed numeral ``24`` centered between them: (left) tightest pentagon packing with uniform oblong rhombi; (right) staggered pentagon packing with narrow and wide rhombi.
+- **Typography & 1525 Orthography**:
+  - Woodcut initial ``F`` followed by capital ``V`` (``FVrbas``).
+  - Authentic 1525 forms and quirks preserved verbatim: ``FVrbas``, ``sünderlich``, ``seytenn``, ``ablang``, ``gneuest``, ``for``, ``zůbrauchē``, ``Zům fünftenn`` (text says *fifth* / *Zům fünftenn* for the pentagon-rosette construction), ``funfeck`` (without umlaut alongside ``fünfeck``), ``fünnf`` (double ``n``), ``wild`` (without final period), ``van`` (*von*), ``vmb kert``, ``war mit`` (*womit*).

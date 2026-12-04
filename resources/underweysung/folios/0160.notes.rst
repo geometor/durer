@@ -1,0 +1,15 @@
+:folio: 0160
+:signature: P ij
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0160 (Sig. P ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00160`` (printed signature ``P ij`` at foot; recto of second leaf of quire ``P``; 1800×2798 px).
+- **Book & Section**: Book IV (``buch_04``), Perspective Ray Construction: continuation of folio ``0159``, directing visual rays from the lower plan eye to the ground plane corners ``f.g.h.e.``, cube vertices ``b2.c3.d4.a1.``, and shadow vertices ``l.m.n.``, then introducing the vertical transparent picture plane (*superficien* / *durchsichtiger planus*) intersecting all visual rays and marking the two corresponding principal-point eye symbols on the picture-plane line (illustrated across the two-page spread **Fig. 56** on folios ``0161``–``0162``).
+- **Figure Inventory**:
+  - None (full prose page; lower half blank).
+- **Typography & 1525 Orthography**:
+  - Printed signature ``P ij`` below line 19.
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``liniē``, ``pedeudet``, ``pede``, ``vud`` (turned ``n`` for *vnd* in ``fornen.g.f.vud hinden.e.h.``), ``punctē``, ``gesichtz``, ``dañ``, ``mitt.d4.``, ``gezogē``, ``superficien``, ``planus`` / ``planum``, ``aufreyssenn``, ``pey``, ``gründē``, ``scheynnen``, ``můssen``, ``stenn``, ``gemelß``, ``rechtenn angelen``, ``oderfürsich`` (fused in print), ``leynenn``, ``an růren``, ``zerspaltung``, ``pringt``, ``leychtickeit``, ``arbeyt``.

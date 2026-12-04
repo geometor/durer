@@ -1,0 +1,19 @@
+:folio: 0132
+:signature: M iij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0132 (Sig. M iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00132`` (recto of leaf ``M iij``, signed ``M iij`` at lower right; 1800×2837 px).
+- **Book & Section**: Book III (``buch_03``) closing specimen plate and explicit colophon (*Hie endet sich das Dryt büchlein.*), directly preceding the opening of Book IV on its verso (folio ``0133``, ``[M iij v]``).
+- **Archival Collation Note**:
+  - In ``bsb00084858``, leaf ``M ij`` is wanting between folio ``0131`` (``[M v]``) and this leaf ``M iij`` (folio ``0132``).
+- **Figure Inventory**:
+  - ``0132.g1.png`` (**Gothic Textura Specimen Plate**, ``plate``, ``invert_png: true``): Full-page woodcut alphabet plate in two sections corresponding to Dürer's closing paragraph on folio ``0131``:
+    - **Upper section (rows 1–3)**: 23 ornate Gothic Textura initial capitals (*Versalien*), each keyed by a tiny lowercase reference letter printed directly above it: ``A–H`` (row 1), ``I, K, L, M, N, O, P, R`` (row 2), ``S, T, V, X, Y, Z, Q`` followed by an 8-petal floral rosette (row 3 — note ``Q`` placed after ``Z``).
+    - **Lower section (rows 4–7)**: 26 newer/freer Gothic Textura minuscules (``a–h``, ``i–q``, ``r, ſ, s, t, u, v, w, x``, ``y, z``), showing the 3½-square stem height, split/flourished terminals, both long ``ſ`` and short ``s``, and breve-marked ``u`` and ``y``.
+- **Typography & Archival Notes**:
+  - Book III colophon centered beneath the alphabet plate: ``Hie endet sich das Dryt büchlein.``; printed signature ``M iij`` to its right.
+  - Water stain along right margin and faint mirror show-through of folio ``0133`` (Book IV opening and Fig. 29 tetrahedron circles).

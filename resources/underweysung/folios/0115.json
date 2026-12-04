@@ -1,0 +1,57 @@
+{
+  "folio": "0115",
+  "book": "buch_03",
+  "signature": "[K v v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0115.g1",
+      "file": "0115.g1.png",
+      "svg_file": "",
+      "bbox": [
+        395,
+        605,
+        1300,
+        470
+      ],
+      "bbox_xyxy": [
+        395,
+        605,
+        1695,
+        1075
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua K",
+      "caption": "Roman Antiqua capital K — geometric construction with compass-curved lower leg alongside two finished solid black variants.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0115.g2",
+      "file": "0115.g2.png",
+      "svg_file": "",
+      "bbox": [
+        575,
+        1295,
+        980,
+        453
+      ],
+      "bbox_xyxy": [
+        575,
+        1295,
+        1555,
+        1748
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua L",
+      "caption": "Roman Antiqua capital L — geometric construction combining stems of I and foot of E alongside finished solid specimen.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

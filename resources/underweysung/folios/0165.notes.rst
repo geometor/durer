@@ -1,0 +1,17 @@
+:folio: 0165
+:signature: [Q v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0165 (Sig. [Q v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00165`` (verso of ``Q``, unnumbered; 1800×2776 px).
+- **Book & Section**: Book IV (``buch_04``), Shaded Cube & Mechanical Perspective Apparatus: **Fig. 62** presenting the clean shaded perspective cube (*was zům gemel pleyben sol*) promised at the end of folio ``0164``, followed by the transition to mechanical drawing aids and the centered subheading *Ein anders will jch leren was man sicht wie man das mag durchzeychnen* launching Dürer's detailed carpentry specification for the hinged glass-frame tracing apparatus with lead-screw horizontal travel and vertical sight-rod (continued on folio ``0166`` and depicted in the iconic portrait woodcut on folio ``0167``).
+- **Figure Inventory**:
+  - ``0165.g1.png`` (**Fig. 62**, ``diagram``, ``invert_png: false``): Clean shaded perspective woodcut with printed numeral ``62`` at upper center, radiant circular sun light source at upper right, shaded cube resting on a thick beveled square plank, and diagonally/horizontally hatched cast shadow on the slab surface.
+- **Crop Verification**:
+  - Existing crop ``0165.g1.png`` verified at ``bbox: [420, 277, 1250, 835]`` (``bbox_xyxy: [420, 277, 1670, 1112]``, exact 0.00 pixel diff); encloses the full sun rays (top ``y=299``, right ``x=1659``), numeral ``62``, and beveled slab (left ``x=440``, bottom ``y=1102``) while cleanly excluding woodcut initial ``Z`` starting at ``y=1116``.
+- **Typography & 1525 Orthography**:
+  - Two woodcut initials: ``Z`` + capital ``V`` (``ZV gleycher weyß``) and ``W`` + capital ``I`` (``WIlt du durch zeychnen``); centered subheading without terminal punctuation.
+  - Authentic 1525 forms preserved verbatim: ``söliche``, ``pringen``, ``vnderweyssen``, ``drey feden`` (*Fäden*), ``růst`` (*rüste*), ``reyn``, ``ram``, ``pret``, ``preyt``, ``panden`` / ``pant``, ``pret spil`` (*Brettspiel*, backgammon board hinge analogy), ``behaltē``, ``seytē``, ``klöblein``, ``mitt eysnen stenglen``, ``hecklein``, ``flech``, ``thůst``, ``gentze``, ``außgenumen``, ``darfan``, ``schiebē můg``, ``dē``, ``holl``, ``örter``, ``por`` (*bohr*), ``schraufen``, ``rundē löcheren``, ``zepf``, ``nuet`` (*Nut*), ``vberschus``, ``zwerchē plat auflige``.

@@ -1,0 +1,16 @@
+:folio: 0130
+:signature: M
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0130 (Sig. M)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00130`` (recto of leaf ``M``, signed ``M`` at bottom right; 1800×2837 px).
+- **Book & Section**: Book III (``buch_03``), continuation of the **Gothic Textura Minuscules** treatise, completing ``.e.`` (continued from folio ``0129``) and constructing ``.t., .l., .ſ.`` (long s), ``.f., .h., .k., .d., .o., .p., .a., .z.`` (three/two variants), and the opening of ``.g.`` (continuing onto folio ``0131`` across the hyphenated break ``for= / der``).
+- **Figure Inventory**:
+  - None (full text page, 49 lines of Fraktur prose + signature ``M``).
+- **Typography & 1525 Orthography**:
+  - Long s ``.ſ.`` (U+017F) is explicitly preserved in paragraphs 4 and 5 (``Das .ſ. mach wie dz .l.`` / ``Das .f. mach wie das .ſ.``) to distinguish Dürer's tall long-s construction from short/round ``.s.`` on folio ``0131`` (``Das kurtz .s.``).
+  - Compositor quirks & authorial slips preserved verbatim: ``verzucktd`` (para 10, turned/mis-set ``d`` for ``e``), ``foderen`` (para 8, missing first ``r``), ``denn hinderen aufrechtenn`` (para 14, doubled ``n``), ``pustabenn`` (para 5), ``zur lincken seytē`` in ``.k.`` (para 7 — printmaker's mirror-image slip for the right side of the stem).
+  - Authentic 1525 forms preserved verbatim: ``zůgebē``, ``einē preytē``, ``verzucktē``, ``seytē``, ``forderē``, ``fierūg``, ``darzwischē``, ``düñ``, ``ortschelchs``, ``ratlicher``, ``gepugt``, ``peleybt``, ``prochnen`` / ``prochen``, ``herdan``, ``quadratz``, ``außschweyffung``, ``deß``, ``vnnd``, ``vñ``, ``dz``, ``dañ``.

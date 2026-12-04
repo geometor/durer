@@ -1,0 +1,17 @@
+:folio: 0154
+:signature: O iij
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0154 (Sig. O iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00154`` (recto of ``O iij``, printed signature ``O iij`` at lower right; corresponds to SLUB N1525 p. 165; 1800×2837 px).
+- **Book & Section**: Book IV (``buch_04``), Delian Cube Duplication (*Duplicatio Cubi*):
+  - Top: Conclusion of **Hero of Alexandria's Neusis proof** (citing **Euclid, Elements VI.4**, *die vierten proposition des sechsten buchs Euclidis*), demonstrating that ``a.h`` and ``g.z`` are two mean proportionals (*zwo medie proportionals*) between ``a.b`` and ``b.g``, followed by an explicit glossary distinction between *quadrat* (square) and *quadrangel* (rectangle), illustrated by Fig. 51.
+  - Bottom: General rule for doubling, tripling, or multiplying any cube via *medias proporcionales* (erecting the scaled cube on the shorter mean proportional), followed by Dürer's applied artillery/foundry example (**scaling cast-metal cannonballs by weight** — *püxen kugel*, from 1 pound up to 100 pounds, inscribed in scaled cubes, illustrated on folio ``0155``).
+- **Figure Inventory**:
+  - ``0154.g1.png`` (**Fig. 51**, ``diagram``, ``invert_png: false``): Hero's neusis construction showing rectangle ``a.b.g.d``, diagonal ``a.g``, center ``e``, vertical bisector ``e.t``, and rotating secant ``h.b.z`` with ``e.h = e.z`` (plus left midpoint label on the horizontal line through ``e``), printed numeral ``51`` at upper right. Re-cropped top boundary cleanly to ``y0=669`` for uniform 24 px padding on all four sides.
+- **Typography & 1525 Orthography**:
+  - Large decorative woodcut initial ``S`` followed by ``O`` (``SO du``); centered subheading ``Aber ein exempel zů dem gewicht wil jch herzů setzen / also.``.
+  - Authentic 1525 forms, abbreviations, and compositor quirks preserved verbatim: ``geleychē``, ``vñ``, ``offenwar`` (*offenbar*), ``vnnd``, ``medie proportionals`` / ``medias proporcionales``, ``vnderschid``, ``quadrangel hal`` (compositor wrong sort ``l`` for ``t`` in *hat*), ``foren``, ``nůn``, ``beschribnenn`` (double final ``n``), ``setzē``, ``neñet`` (*nennet*), ``cubū``, ``gefilfeltigt``, ``püxen kugel``, ``pfund`` vs. ``pfunt``, ``stettiglich``, ``reyssest`` vs. ``reysest``, ``dañ``, ``gossen wirt``, ``piß``.

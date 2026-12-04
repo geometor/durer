@@ -1,0 +1,57 @@
+{
+  "folio": "0013",
+  "book": "buch_01",
+  "signature": "[A v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0013.g1",
+      "file": "0013.g1.png",
+      "svg_file": "",
+      "bbox": [
+        40,
+        460,
+        1485,
+        748
+      ],
+      "bbox_xyxy": [
+        40,
+        460,
+        1525,
+        1208
+      ],
+      "type": "diagram",
+      "label": "Fig. 9",
+      "caption": "Fig. 9 — Modified variable-pitch spiral (Die geendert schnecken lini) shown in its 12-division construction circle (left) and free with parallel leftward tangents (right).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0013.g2",
+      "file": "0013.g2.png",
+      "svg_file": "",
+      "bbox": [
+        340,
+        1574,
+        865,
+        754
+      ],
+      "bbox_xyxy": [
+        340,
+        1574,
+        1205,
+        2328
+      ],
+      "type": "diagram",
+      "label": "Fig. 10",
+      "caption": "Fig. 10 — Outward radial line segments set onto the modified spiral from center a through points 1–23.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

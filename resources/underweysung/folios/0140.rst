@@ -1,0 +1,9 @@
+:folio: 0140
+:signature: N ij
+:book: buch_04
+:language: de
+
+.. picture:: 0140.g1.png
+   :alt: Fig. 37 — Fold-out planar net of the Archimedean cuboctahedron [3.4.3.4] arranged as a four-armed pinwheel of six squares and eight equilateral triangles
+
+DAs Viert corpus / hat offen acht sechs ecketter / vnd sechs vier ecketter felder / so man diß zůsamen leget / so gewint das corpus vier vñ zweyntzig eck / vnd sechs vnd dreysig scharpfer seyten.

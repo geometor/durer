@@ -1,0 +1,57 @@
+{
+  "folio": "0076",
+  "book": "buch_02",
+  "signature": "[F vj v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0076.g1",
+      "file": "0076.g1.png",
+      "svg_file": "",
+      "bbox": [
+        616,
+        374,
+        854,
+        514
+      ],
+      "bbox_xyxy": [
+        616,
+        374,
+        1470,
+        888
+      ],
+      "type": "diagram",
+      "label": "Fig. 35",
+      "caption": "Fig. 35 — Generalized Pythagorean theorem demonstrated on right triangles: equilateral triangles erected on the sides of triangle a.b.c (left) and squares erected on the sides of triangle d.e.f (right).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0076.g2",
+      "file": "0076.g2.png",
+      "svg_file": "",
+      "bbox": [
+        507,
+        1463,
+        1125,
+        811
+      ],
+      "bbox_xyxy": [
+        507,
+        1463,
+        1632,
+        2274
+      ],
+      "type": "diagram",
+      "label": "Fig. 36",
+      "caption": "Fig. 36 — Pointed vesica piscis (mandorla) formed by intersecting arcs from centers c and d through apexes a and b, systematically subdivided by chains of mutually tangent inscribed circles and horizontal chords.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

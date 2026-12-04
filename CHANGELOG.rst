@@ -2,6 +2,15 @@
 Changelog
 =========
 
+0.2.0
+-----
+*2026-12-04*
+
+- **Complete 176-Scan Archival Witness & Source-First Assembly (`geometor.durer.assemble`)**:
+  - Ingested and visually transcribed all 176 scans (165 content folios ``0005``–``0169`` plus 11 classified non-content scans) of Albrecht Dürer's 1525 Nuremberg *editio princeps* from Bayerische Staatsbibliothek München (MDZ ``bsb00084858``, VD16 D 2856) under ``resources/underweysung/folios/``, including 196 cropped woodcut graphics (39 plates + 157 geometric diagrams), dual-state capture of the leaf ``K`` cancel slip (``0105``/``0106``), fold-out slip Fig. 61 (``0164``), and exact documentation of the 7-leaf collation lacuna (``H``, ``H iij``, ``H iiij``, ``[H vj]``, ``M ij``, ``[M v]``, ``[P iiij]``).
+  - Implemented deterministic source-first Book Codex assembler ``src/geometor/durer/assemble.py`` (``EDITION_SLUG = "underweysung"``, ``assemble_edition``) compiling 100% of ``docsrc/underweysung/`` strictly from ``resources/underweysung/``: 5 declarative ``.. collection::`` containers, apparatus files, 5 container summaries, all 17 treatise units across 4 synchronized tracks (``index.rst``, ``de.rst`` compiled directly from verbatim 1525 folios with Fraktur ``=``/``-`` hyphenation healing and BSB collation-gap guards, ``summary.rst``, and ``notes.rst`` with BSB + GitHub **Archival Folio Provenance** tables), 196 dark-mode inverted ``archival-plate`` woodcut PNGs, and live verified ``docsrc/sources/_stats.rst.inc``.
+  - Added ``tests/test_assemble.py`` verifying 176-scan coverage, zero-diff ``--check`` parity, byte-for-byte cold-rebuild determinism from ``resources/underweysung/`` into ``tmp_path``, and strict prohibition of ``.. py_file::`` and inline ``.. folio::`` directives.
+
 0.1.5
 -----
 *2026-11-15*

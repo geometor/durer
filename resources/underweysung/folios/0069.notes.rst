@@ -1,0 +1,16 @@
+:folio: 0069
+:signature: F iij
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0069 (Sig. F iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00069`` (recto, quire signature ``F iij`` printed bottom right; 1800×2835 px).
+- **Book & Section**: Book II (``buch_02``), planar tilings (*Ebne Pflasterung / Zusammenschliessung*). Visual completion of pentagonal/decagonal tessellations (Fig. 26) and textual introduction to the three regular octagonal tessellations (illustrated on folio ``0070`` as Fig. 27).
+- **Figure Inventory**:
+  - ``0069.g1.png`` (**Fig. 26**, ``diagram``, ``invert_png: false``): Composite 4-part woodcut diagram displaying two rectangular framed pentagonal/rhombic tessellations (with printed numeral ``26`` between them at top), a lower-left closed ring of ten regular decagons joined with a square keystone at top, and a lower-right open horseshoe ring of seven regular pentagons. Faint period pencil loop visible on the right edge of the top-right panel in the BSB copy.
+- **Typography & 1525 Orthography**:
+  - Woodcut decorative initial ``F`` followed by capital ``V`` (``FVrter``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``vñ`` (*vnd*), ``anrürē``, ``darzwischē``, ``egemeltē``, ``zůsamē``, ``einand’`` (*einander* with superscript ``-er`` hook), ``braucht`` (for *brauchen*), ``van`` (for *von*), ``dryangel``, ``fierung``.
+  - Sentence continues without terminal punctuation onto folio ``0070`` (``...vber bleyben / das man etwas geschicktes...``).

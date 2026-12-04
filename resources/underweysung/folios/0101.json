@@ -1,0 +1,57 @@
+{
+  "folio": "0101",
+  "book": "buch_03",
+  "signature": "[I v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0101.g1",
+      "file": "0101.g1.png",
+      "svg_file": "",
+      "bbox": [
+        370,
+        330,
+        785,
+        765
+      ],
+      "bbox_xyxy": [
+        370,
+        330,
+        1155,
+        1095
+      ],
+      "type": "diagram",
+      "label": "Fig. 21",
+      "caption": "Fig. 21 — 90-degree gnomonic quadrant calibrated for Nuremberg (49° latitude): vertical Zenit c–a, horizontal in plano a–b, Axis mundi a–d, murale d–e, and Equinotial e–f, with 5-degree arc graduations (5–90).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0101.g2",
+      "file": "0101.g2.png",
+      "svg_file": "",
+      "bbox": [
+        145,
+        1534,
+        1215,
+        542
+      ],
+      "bbox_xyxy": [
+        145,
+        1534,
+        1360,
+        2076
+      ],
+      "type": "diagram",
+      "label": "Fig. 22",
+      "caption": "Fig. 22 — Equinoctial and south-facing (mitag) sundial construction: 24-part circle centered at m between parallel lines p–q, g–h, and r–s (labeled vntergang, Aufgang, and hours 7–5 along k–l), with inset Nuremberg reference quadrant (Zenit, orizon, Axis, equinotial, mytag) at left.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

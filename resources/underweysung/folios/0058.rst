@@ -1,0 +1,16 @@
+:folio: 0058
+:signature: [E iij v]
+:book: buch_02
+:language: de
+
+vbersich vnd vndersich zů gleichen winckeln / vñ wo die den zirckel oben růrt da setz ich ein.d.vñ vnden eyne, Darnach zeuch ich.b.d.vñ.d.c.vnd.c.e.vnd.e.b.zůsamen mit geraden linien / dise rechte viereckete figur růrt den zirckel vberall gleich / wie ich das vnden hab auf geryssen.
+
+.. picture:: 0058.g1.png
+   :alt: Fig. 13 — Regular square b.d.c.e inscribed in circle a with orthogonal diameters b.c and d.e
+
+NVn schickt es sich am negsten ein 8 eck zů machen / dem thůe also / Nym den obgemachtenn zirckelriß / vnd behalt darinn die seiten.b.d.vnd teil die zirckellini darzwischen in zwey teyl / in disen punckten setz ein.f.Darnach reiß.f.d.gerad zůsamen / diß wirdet ein seiten eins achten eckes im zirckel herum / Nun begibt sich ein.16.eck. so du die zirckellini.f.d.mit eim puncktē.g. entzwey teylst / vnd.g.d.zůsamen reist / die ist ein seyten eins.16.ecks / das im zirckel herumb langt / wie ich das in disen dreyen figuren hie vnden hab aufgeryssen.
+
+.. picture:: 0058.g2.png
+   :alt: Fig. 14 — Three-part diagram showing quadrant arc bisections for 8-gon and 16-gon on the left, regular octagon (1–8) in the center, and regular hexadecagon (1–16) on the right
+
+NVn ist von nötten ein fünfeck zůmachen / in ein zirckelryß / dem thůe also / Reiß auß einē Centrum.a.ein zirckelryß / vnd zeüch ein zwerchlini durch das Centrū.a. vnd da sie zů beden seyten die zirckellini durch schneidet / da setz.b.c.Darnach zeüch durch dʒ Centrū.a.ein aufrechte lini zů gleychē wincklen / vñ wo sy eben die zirckellini durch schneydet / do setz ein.d. Darnach reiß ein gerade lini.e.d.vñ nym ein zirckel / setz jn mit dem ein fuß in den puncktē.e.den andern in das.d.vñ reiß von dañ herab auf die zwerch lini.b.c.wo sie die durchschneidt da setz ein.f.vñ reiß.f.d.gerad zů samē / dise lenge.f.d.ist ein seitē eins fünfteyls / dʒ ecket im zirckel herum dryt / so ist.f.a.ein seytē eins zehenecks / Darnach teyl.a.c.mit einem punckten.e.in zwey gleiche teyl / so du dañ auß dem punckten.e.mit einer aufrechten lini vbersich ferst / biß an die zirckellini / so hast du ein sibenteil des zirckels Mechanice / wie ich das vnden hab aufgeryssen.

@@ -1,0 +1,27 @@
+:folio: 0101
+:signature: [I v]
+:book: buch_03
+:language: de
+
+.. picture:: 0101.g1.png
+   :alt: Fig. 21 — 90-degree gnomonic quadrant for Nuremberg (latitude 49 degrees) showing Zenit, in plano, Axis mundi a–d, murale d–e, and Equinotial e–f
+
+NVn fahe an das horalogium zůmachen / vñ reyß ein gerade lini .g.h. vnd reyß ein andre gerade
+aufrechte .k.l. zů gleychen wincklen mitten dardurch / vñ da sie an einander durchschneydē
+da setz ein .m. Darnach nym mit einem cirkel auß den quadranten die leng der lini equinoctialis
+.e.f. vnd setz in mitt den einen fueß in den puncten .m. vnd mit dem anderen reyß ein cirkellini / dise
+wirdt durch die zwo vorgerissnen geraden linien .g.h. vn .k.l. in vier geleyche teyl geteylt / vnd wo die cirkellini
+die lini .k.l. durchschneydet / da setz .n. o. durch diese zwen puncten reyß zwo gerad linien .p.q. vñ
+.r.s. die parallel seyen mit der lini .g.h. Darnach teyl yetlichs vierteyl in der cirkellini mit puncten in .6.
+geleyche felt so werdenn vier vnd zweyntzig gleycher teyl in der cirkellini. Darnach zeuch gerad linien
+in der cirkellini durch die puncten die gegen einander vber sten durch das centrum .m. vnd gar hinauß
+zů den zweyen linien .p. q. vnd .r. s. vnd such auß den linien des quadranten albeg gar fleyssig wo ein
+yetlichs horalogium hin gehört zůmachen / aber das obgemelt ist hernach aufgerissen.
+
+.. picture:: 0101.g2.png
+   :alt: Fig. 22 — Equatorial and meridian sundial projection grid (vntergang, Aufgang, hours 7–5) with inset reference quadrant (Zenit, orizon, Axis, equinotial, mytag)
+
+ALso dienet das obgemelt gegen dem equinoctial vnd mitag den stil mitten im centrum .m.
+mach aufrecht gegen dem equinotial / sein leng nym auß den centrū .m. biß in puncten .n. od’ .o.
+Die stil im oriental vnd occidental mach auch also / nym jr leng aus den halben diameter jres
+equinoctials cirkel. Darnach nym mit einem cirkel auß den vorgemachten driangel die leng .d. e. vnd

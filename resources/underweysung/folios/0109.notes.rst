@@ -1,0 +1,17 @@
+:folio: 0109
+:signature: [K ij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0109 (Sig. [K ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00109`` (verso of leaf ``K ij``, unsigned; 1800×2850 px).
+- **Book & Section**: Book III (``buch_03``), Roman Antiqua capital **B** (two geometric construction methods: symmetric bisection and 4:5 pen-ductus bowl construction). Finished solid ``B`` specimens follow at the top of folio ``0110``.
+- **Figure Inventory**:
+  - ``0109.g1.png`` (**Roman Antiqua B constructions**, ``plate``, ``invert_png: true``): Two woodcut construction diagrams of ``B`` side by side inside squares ``a, b, c, d``. Left diagram uses midline axes ``e, f``, ``g, h`` and auxiliary centers ``i, k, l, m, n, o, p, q, r, s``; right diagram shows the 4:5 bowl split with slanted tangent ``g, h`` and compass-shift diagonals ``i, b`` and ``k, f``.
+- **Typography & 1525 Orthography**:
+  - Woodcut decorative initial ``F`` (``FVrter``).
+  - Compositor quirks preserved verbatim: ``.c. f.`` (line 2, for ``.c. d.``), ``daruach`` (turned ``n`` for ``darnach``), ``Dicameter`` (line 23, for ``Diameter``), ``von .c. c. ob dem .c.`` (para 2, for ``.a. c.``).
+  - Authentic 1525 forms preserved verbatim: ``bustabē`` / ``pustabē``, ``breyten`` / ``preyten``, ``vō einand’``, ``vñ``, ``dz``, ``dañ``, ``denacht`` (*dennoch*), ``beuch`` (*Bäuche*).
+  - Period handwritten ink numerals ``1 2 3 4 5 6 7 8 9 0 1`` appear in the lower-left blank margin of the BSB copy, plus ``7 1`` at bottom right corner.

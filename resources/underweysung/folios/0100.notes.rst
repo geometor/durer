@@ -1,0 +1,16 @@
+:folio: 0100
+:signature: [I iiij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0100 (Sig. [I iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00100`` (verso of ``I iiij``, 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), Opening of the Sundial (*horalogia* / *sonnē or*) Treatise: perpendicular construction (Fig. 20) and 90-degree gnomonic quadrant setup for Nuremberg's latitude of 49° (*axem mundi*, *muralem* / *mauerlini*, *equinotialē*, *Antarticus*, *polum articum*).
+- **Figure Inventory**:
+  - ``0100.g1.png`` (**Fig. 20**, ``diagram``, ``invert_png: false``): Compass-and-straightedge construction numbered ``20`` at upper left showing how to drop a perpendicular ``c``–``h``–``g`` from external point ``c`` onto straight line ``a``–``b`` via intersections ``d``, ``e`` and symmetrical arcs meeting at ``f`` and ``g``.
+- **Archival & Copy-Specific Details**:
+  - Two calligraphic woodcut initials: ``E`` (``ES ist auch den steinmetzen ...``) and ``W`` (``WEyter mach ein vierteyl ...``).
+  - Faint later pencil ``+`` mark in the left margin beside the ``W`` initial.
+  - Authentic 1525 compositor anomalies preserved verbatim: ``angezeyt`` (line 6), ``ertstlich`` (line 13), turned-``n`` ``sölleu`` (para 3 line 5) and ``vud`` (para 3 line 6), ``mahen`` for *machen* (para 3 line 16).

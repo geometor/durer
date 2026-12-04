@@ -1,0 +1,14 @@
+:folio: 0103
+:signature: [I vj]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0103 (Sig. [I vj])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00103`` (recto of unsigned final leaf ``[I vj]`` of gathering ``I``; 1800×2843 px).
+- **Book & Section**: Book III (``buch_03``), Octagonal-Truncated Cube Polyhedral Sundial geometry (continuation from ``0102`` and Fig. 24 chamfering template for Nuremberg 49° / 41° co-latitude).
+- **Figure Inventory**:
+  - ``0103.g1.png`` (**Fig. 24**, ``diagram``, ``invert_png: false``): Geometric square-and-circle template numbered ``24`` at upper left showing the square face ``k``–``l``–``m``–``n`` with inscribed 4×90° graduated circle centered at ``c``, orthogonal ``orizon`` (``mitdag a`` [7] to ``b mitnacht`` [3]) and vertical ``Zenit`` ``d`` [1] to ``Basis`` [5], and tilted ``Axis mundi`` (``f`` [2] to ``g`` [6]) and ``Equinotial`` (``h`` [8] to ``i`` [4]) defining the four chamfer cuts creating 8 numbered rectangular faces (``1``–``8``).
+- **Archival & Copy-Specific Details**:
+  - Authentic 1525 compositor forms preserved verbatim: ``mit jem puncten`` (line 3, missing ``r`` for *jrem*), ``krůtz lini`` (line 10, for *kreutz lini*), ``gegenn`` (line 4), ``formirenn`` / ``linienn`` (line 8).

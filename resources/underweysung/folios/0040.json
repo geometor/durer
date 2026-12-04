@@ -1,0 +1,33 @@
+{
+  "folio": "0040",
+  "book": "buch_01",
+  "signature": "[C vj v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0040.g1",
+      "file": "0040.g1.png",
+      "svg_file": "",
+      "bbox": [
+        580,
+        817,
+        1014,
+        897
+      ],
+      "bbox_xyxy": [
+        580,
+        817,
+        1594,
+        1714
+      ],
+      "type": "diagram",
+      "label": "Fig. 38",
+      "caption": "Fig. 38 — Dürer's shell curve (Ein muschellini / conchoid) generated from 16 pairs of equal-index points along baseline a.b and the vertical axis at 13.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

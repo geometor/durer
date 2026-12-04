@@ -1,0 +1,18 @@
+:folio: 0014
+:signature: [A v v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0014 (Sig. [A v v])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00014`` (verso of unsigned leaf ``[A v]``, unnumbered; 1800×2828 px).
+- **Book & Section**: Book I (``buch_01``), Ordering the Lengths of Radial Lines and Pointed Leaves (*bletter*) on the Spiral (Fig. 11), followed by the Single-Turn Spiral for a Bishop's Crozier (*Bischoffstab*, continuing onto folios ``0015``–``0016``).
+- **Figure Inventory**:
+  - ``0014.g1.png`` (**Fig. 11**, ``diagram``, ``invert_png: false``): Modified spiral with compass-struck pointed-arch leaves erected between successive numbered spiral points, their apices labeled alphabetically (``c, d, e, f, g, h, i, k, l, m, n, o, p, q, r, s, t, u, x, y, z, ...``), chords joining consecutive apices to determine the lengths of the outward radial lines, midrib lines drawn toward center ``a``, two leftward horizontal tangents, and numeral ``11`` at lower left.
+- **Mathematical & Terminological Notes**:
+  - Each leaf (*blat*) is a Gothic equilateral pointed arch (*vesica*) struck with compass radius equal to the chord between consecutive spiral points; the chords ``c–d``, ``d–e``, ``e–f``, ... form a circumscribed polygonal envelope cutting off the outward radial lines of Fig. 10 in regular diminishing proportion.
+  - Introduces the single-revolution (12-part) spiral applied to a Gothic bishop's crozier (*Bischoffstab*) by retaining the upper-left semicircle (points ``6``–``12``) plus the inward single-turn spiral and vertical staff descending from point ``6``.
+- **Typography & 1525 Orthography**:
+  - Two large calligraphic woodcut initials: ``W`` (``WYe du aber``) and ``F`` (``FOrthyn will ich``).
+  - Authentic 1525 forms and compositor quirk preserved verbatim: ``sollt``, ``yetlichen``, ``würdt``, ``vondañ``, ``eynn``, ``schlüß``, ``dañ``, ``zeüchst``, ``.c.d. vnd .d.e. vnd .f.g.ꝛc`` (compositor omits ``.e.f.``), ``bůchstabenn``, ``gestragten``, ``zall all``, ``bletter``, ``füglich``, ``eym``, ``willt``, ``geradt``, ``sichestu``, ``hieunden``, ``FOrthyn``, ``Centrū``, ``stendt anderst``, ``zentrum``, ``vmher ferst``, ``herūm``, ``disse``, ``breuchlich``, ``Bischoffstab``, ``zů sambt``.

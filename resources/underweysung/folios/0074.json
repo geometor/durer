@@ -1,0 +1,33 @@
+{
+  "folio": "0074",
+  "book": "buch_02",
+  "signature": "[F v v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0074.g1",
+      "file": "0074.g1.png",
+      "svg_file": "",
+      "bbox": [
+        508,
+        930,
+        979,
+        969
+      ],
+      "bbox_xyxy": [
+        508,
+        930,
+        1487,
+        1899
+      ],
+      "type": "diagram",
+      "label": "Fig. 32",
+      "caption": "Fig. 32 — Two methods for transforming a scalene triangle a.b.c into an equal-area rectangle (i.h.c.a via midpoints f.e.g; or half of enclosing rectangle a.b.d.e via vertical f.g) and equal-area squares.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

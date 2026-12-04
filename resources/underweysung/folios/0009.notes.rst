@@ -1,0 +1,19 @@
+:folio: 0009
+:signature: A iij
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0009 (Sig. A iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00009`` (recto of ``A iij``, pencil pagination ``3`` at upper right; 1800×2825 px).
+- **Book & Section**: Book I (``buch_01``), Taxonomy and kinematic generation of Planes/Surfaces (Fig. 4) and Primary Solids (*Corpora*: cube *würffel* and sphere *kugel oder sper*, Fig. 5).
+- **Figure Inventory**:
+  - ``0009.g1.png`` (**Fig. 4**, ``diagram``, ``invert_png: false``): Five surface woodcuts side-by-side — square plane labeled ``a, b, a, b``, circular disk with center ``a`` and radius to ``b`` (numeral ``4`` at lower right), convex hemisphere stacked over concave basin, curved band/hoop, and wavy/dented plane.
+  - ``0009.g2.png`` (**Fig. 5**, ``diagram``, ``invert_png: false``): Two primary solids — oblique cube labeled ``a`` on the four left vertices and ``b`` on the four right vertices, and sphere/circle with vertical rotation axis ``c``–``a``–``b``, exterior points ``d`` (left) and ``e`` (right), and numeral ``5`` between them.
+- **Mathematical & Terminological Notes**:
+  - Kinematic generation of 2D and 3D forms: square by sweeping segment ``a.b`` perpendicularly by its own length; circle by rotating segment ``a.b`` about fixed center ``a``; cube by extruding square ``a.b.b.a`` upward by its side length; sphere by revolving a circle about diameter/axis (*axt*) ``c.a.b`` from ``d`` to ``e``.
+  - Calls the sphere the most perfect solid (*kein volkumener Corpus ist / das allenthalbē gleicher ist dann ein kugel*).
+- **Typography & 1525 Orthography**:
+  - Large woodcut initial ``S`` (``SO nun von der leng``). Signature ``A iij`` at lower right.
+  - Authentic 1525 forms and compositor quirk preserved verbatim: ``drytten``, ``vierden``, ``beülette ebnen``, ``küglete``, ``brichtman``, ``eeyn`` (compositor double-``e`` typo for *eyn*), ``blatte``, ``abschnyt``, ``sambt``, ``gleichē``, ``wincklen``, ``auserhalb``, ``axt``, ``vmgewent werdē``, ``allenthalbē``, ``puncktē``, ``stett``, ``volkome``, ``volkumener``, ``sper``.

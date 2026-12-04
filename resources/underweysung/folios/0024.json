@@ -1,0 +1,33 @@
+{
+  "folio": "0024",
+  "book": "buch_01",
+  "signature": "[B iiij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0024.g1",
+      "file": "0024.g1.png",
+      "svg_file": "",
+      "bbox": [
+        425,
+        555,
+        1240,
+        717
+      ],
+      "bbox_xyxy": [
+        425,
+        555,
+        1665,
+        1272
+      ],
+      "type": "diagram",
+      "label": "Fig. 20",
+      "caption": "Fig. 20 — Six-spoke 8-division spiral inside its construction circle (left) and clean with parallel leftward horizontal tangents (right).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+:folio: 0013
+:signature: [A v]
+:book: buch_01
+:language: de
+
+Die geendert schnecken lini / Die geendert schnecken lini ledig /
+
+.. picture:: 0013.g1.png
+   :alt: Fig. 9 — Modified variable-pitch spiral: construction diagram inside 12-part circle with graduated radius a–b (left) and finished spiral with parallel leftward horizontal tangents (right), with numeral 9 centered between them
+
+ITem so du auff eyn schneckenlini bey allen zyffern der punckten / gerad linien stellē wilt / die sich nach ordnung schicken / So thu jm also / nym eyn richtscheyt / vnd laß das mit einem ort an růren den Centro .a. vnd den andern teyl leg an den punckten .12. vnnd reiß am richtscheydt von dannen gerade lini hyn auß / Also laß das richtscheydt mit dem eyn theyl stettigs an dem Centro .a. still sten / Aber mit dem andern theyl far zů rings herumb zue allen punckten der schneckenlini / als da ist zue / 1 / 2 / 3 / 4 / ꝛc / vnd reiß gerad linien hynauß / byß du herumb kumst zů dem Centro .a. diß sichstu hie vnden auff geryssen.
+
+Wie man die Linien gebürlich anff die Schneckenlini stellen soll.
+
+.. picture:: 0013.g2.png
+   :alt: Fig. 10 — Modified spiral with outward radial line segments projected from center a through points 1–23, with top vertical line at b/12, two leftward horizontal tangents, and numeral 10

@@ -1,0 +1,57 @@
+{
+  "folio": "0112",
+  "book": "buch_03",
+  "signature": "K iiij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0112.g1",
+      "file": "0112.g1.png",
+      "svg_file": "",
+      "bbox": [
+        235,
+        975,
+        1020,
+        480
+      ],
+      "bbox_xyxy": [
+        235,
+        975,
+        1255,
+        1455
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua E",
+      "caption": "Roman Antiqua capital E — geometric construction in square a–b–c–d with serif circles alongside finished solid specimen.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0112.g2",
+      "file": "0112.g2.png",
+      "svg_file": "",
+      "bbox": [
+        190,
+        1730,
+        925,
+        495
+      ],
+      "bbox_xyxy": [
+        190,
+        1730,
+        1115,
+        2225
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua F",
+      "caption": "Roman Antiqua capital F — geometric construction derived from E alongside finished solid specimen.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

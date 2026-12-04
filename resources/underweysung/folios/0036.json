@@ -1,0 +1,33 @@
+{
+  "folio": "0036",
+  "book": "buch_01",
+  "signature": "[C iiij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0036.g1",
+      "file": "0036.g1.png",
+      "svg_file": "",
+      "bbox": [
+        515,
+        840,
+        1015,
+        1452
+      ],
+      "bbox_xyxy": [
+        515,
+        840,
+        1530,
+        2292
+      ],
+      "type": "diagram",
+      "label": "Fig. 35",
+      "caption": "Fig. 35 — Conic section construction of the parabola (Die lini parabola) via cone a.b.c.d.e (kegell), parallel section f.g.h (Der schnitt parabola), and circular plan (Der grund zum kegell).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+:folio: 0111
+:signature: [K iij v]
+:book: buch_03
+:language: de
+
+.. picture:: 0111.g1.png
+   :alt: Roman Antiqua capital C — two finished solid black specimen letters
+
+DAs .d. mach also teyl sein fierung .a. b. c. d. mit einer aufrechten .g. h. vnd einer zwerch lini .e. f. in vier kleine fierung / vñ wo sie an einander durch schneydē / da setz ein .i. Darnach zeuch den ersten breyten strich des bustaben von der lini .a. b. herab biß auf die lini .c. d. vnd so weyt hinder der lini .a. c. als des bustaben zug breyt ist / vnd schweyf den strich oben vnd vnden auß biß in die eck a. c. wie foren in dem .b. beschriben ist / des gebrauch dich bey allen geraden strichen der nachfolgeten bustaben. Darnach zeuch von dem aufrechten strich des bustaben die zwen dünnen zwerchstrich darfon der rund zug des bustaben soll herumb gezogen werden / vnder der lini .a. b. vnd ob .c. d. biß an die aufrecht .g. h. Darnach reyß mit einem cirkel .g. f. h. zůsamen. Darnach setz die grösseren breyten des bustaben zug auf der lini .e. f. mit einem .k. für das .f. Darnach thů den cirkel von des zugs breyten enger zů / vnd setz den einen fueß in den puncten .k. vñ den anderen in die lini .e. f. in einen puncten da hin setz ein .l. darin laß den cirkel stil sten vñ mit dem anderen fues reyß auß dem puncten .k. inwendig rund herum biß oben vnd vnden an die dünnen zwen strich des bustaben / vñ laß den oberen winckel scharpf aber den vnderen höle mit einem cirkeldrum auß von der größ / damit der bustab foren / oben vñ vnden außgeschweyft ist.
+
+Dem .d. mach sein krumen zug noch anderst dann vor / nemlich das er der federen nach gezogē werd oben breyter dann vnden / darzů zeuch ein diameter .c. b. vñ reyß den eusseren runden zug wie vor / aber zů dem inneren setz ein puncten .m. so weyt vnder dem .i. als breyt des bustaben zug ist auf den Diameter .c. b. vnd reyß mit vnueruckten cirkel die inner lini / aber da der zug düñ soll werden / das must du von der hand zihen vnden vnd oben. Wie das hernach ist aufgerissen.
+
+.. picture:: 0111.g2.png
+   :alt: Roman Antiqua capital D — two geometric constructions above two finished solid black specimens

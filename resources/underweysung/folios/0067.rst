@@ -1,0 +1,12 @@
+:folio: 0067
+:signature: F ij
+:book: buch_02
+:language: de
+
+.. picture:: 0067.g1.png
+   :alt: Fig. 24b — Five-fold pentagonal rosette tiling with narrow rhombic interstices (Dürer's proto-Penrose pentagon packing)
+
+.. picture:: 0067.g2.png
+   :alt: Fig. 24c — Cluster of five six-pentagon rosettes (fünf rosen van den fünfecken) touching at their outer vertices
+
+ITem die sechs eck will ich dreyerley weyß zůsamen setzen. Erstlich steck ich sie in ein ander / das all seyten eck vnd winckel an einander an růren / vnd nichts lers von feldt darzwischen bleybt.

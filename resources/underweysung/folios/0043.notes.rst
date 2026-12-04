@@ -1,0 +1,15 @@
+:folio: 0043
+:signature: D ij
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0043 (Sig. D ij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00043`` (recto, printed signature ``D ij``; 1800×2806 px).
+- **Book & Section**: Book I (``buch_01``), Mechanical Curves & Proportional Linkages: full-page 50-line prose specification of the multi-jointed serpentine-curve drafting apparatus (*jnstrument*) begun on folio ``0042`` — detailing the four graduated disks (*scheiben*) in exact 2:1 area progression (nested rotated squares ``b.c.d.e``, ``a.c.f.d``, ``h.c.g.a``, ``h.k.c.i`` with centers ``a``, ``g``, ``i``, ``l``), the four articulated rods (*stangen*) each four times the diameter of its disk and 1/17 of its length in width, and their nested square scaling (illustrated on folio ``0044`` as Fig. 41).
+- **Figure Inventory**:
+  - None (``graphics: []``). Pure 50-line text page.
+- **Typography & 1525 Orthography**:
+  - Printed signature ``D ij`` at bottom right.
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``rücken erlengen``, ``schyeben``, ``werdē``, ``seyttenn``, ``brauchē``, ``Dañ``, ``můsen``, ``zapfen``, ``gebogē``, ``habē``, ``fürgenůmmen``, ``einannder``, ``vonn``, ``grost``, ``scheibenn``, ``puncktē``, ``zwů``, ``gestrackt``, ``groß`` (line 23, without umlaut alongside ``größ``), ``der die seytten`` (line 30, masculine relative *der* for *die*), ``zweey`` (compositor double *e*), ``ortstrichen``, ``veriungen``, ``scheybē``, ``sibentzehen`` / ``sibentzehē``, ``new worden``, ``breytē``, ``stangē``, ``deütten``, ``schneckenlini``, ``dnrch`` (compositor turned *u* for *durch*), ``bossen``, ``sech`` (*sehe*), ``geng``, ``zůunderst``.

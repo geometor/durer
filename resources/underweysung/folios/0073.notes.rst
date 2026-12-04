@@ -1,0 +1,16 @@
+:folio: 0073
+:signature: [F v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0073 (Sig. [F v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00073`` (recto of unsigned fifth leaf of gathering ``F``; 1800×2835 px).
+- **Book & Section**: Book II (``buch_02``), Area Transformations: Fig. 30 (doubling and tripling a rectangle while preserving its aspect ratio, continuing text from folio ``0072``), followed by constructing a square of 7× the area of unit square ``a.b.c.d`` via a semicircle on an 8-part segment ``d.e`` (Fig. 31), and the opening of the quadrature of a scalene triangle ``a.b.c`` (continued on folio ``0074``).
+- **Figure Inventory**:
+  - ``0073.g1.png`` (**Fig. 30**, ``diagram``, ``invert_png: false``): Two concentric/offset mean-proportional semicircles over 3× and 4× concatenated lengths (``e..f``, ``e..m``) with vertical ordinates ``h`` and ``n`` and nested similar rectangles ``a.b.c.d``, ``l.k.i.d``, ``q.p.o.d`` along diagonal ``d.b.k.p``; printed numeral ``30`` above (with an early manuscript numeral struck through to its left).
+  - ``0073.g2.png`` (**Fig. 31**, ``diagram``, ``invert_png: false``): Semicircle on 8-unit baseline ``d.e`` (subdivisions numbered ``1``–``8``, center ``f``) containing unit square ``a.b.c.d`` and enlarged 7× square erected on ordinate ``c.b.g``; printed numeral ``31`` at upper left.
+- **Typography & 1525 Orthography**:
+  - Two woodcut decorative initials: ``V`` followed by capital ``N`` (``VNd``) and ``W`` followed by capital ``I`` (``WIll``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``forgemelteu`` (turned ``n`` printed as ``u``), ``fierūg``, ``einand’``, ``punctē``, ``teylle``, ``schleüst``, ``rechtz``, ``seytē``, ``vñ``, ``Nůn``, ``thů``.

@@ -1,0 +1,16 @@
+:folio: 0138
+:signature: N
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0138 (Sig. N)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00138`` (recto of ``N``, printed signature ``N`` at lower right; corresponds to SLUB N1525 p. 149; 1800×2837 px). Faint bleed-through from the truncated cube net on the verso (``0139``) is visible behind the diagram.
+- **Book & Section**: Book IV (``buch_04``), Archimedean (Semi-Regular) Polyhedral Nets: First semi-regular solid — **Truncated Tetrahedron** (``[3.6.6]``, Fig. 35), followed by the descriptive text introducing the second semi-regular solid — **Truncated Cube** (``[3.8.8]``, whose net appears on folio ``0139`` as Fig. 36).
+- **Figure Inventory**:
+  - ``0138.g1.png`` (**Fig. 35**, ``diagram``, ``invert_png: false``): Planar fold-out net of the truncated tetrahedron consisting of 4 regular hexagons and 4 equilateral triangles, with printed numeral ``35`` at upper left.
+- **Typography & 1525 Orthography**:
+  - Two large decorative woodcut initials ``D`` (distinct ornamental blocks) each followed by capital ``A`` (``DAs Erst``, ``DAs Ander``).
+  - **Famous 1525 textual lapse**: The prose states ``vier sechs ecketter vnd drey dryangletter ebner felder`` (*three* triangular faces instead of four), whereas Dürer's own Euler counts (``zwelf eck / vnnd achtzehen scharpfer seyten``, :math:`V=12, E=18 \implies F=8`) and his woodcut Fig. 35 correctly depict **four** hexagons and **four** triangles.
+  - Authentic 1525 forms preserved verbatim: ``dʒ`` (*das* abbreviation), ``sechs ecketter``, ``dryangletter``, ``geleych``, ``zamen``, ``achtzehen``, ``vngeregulirt``, ``achtecketter``, ``driangliche``, ``zůsamen``, ``zweyntzig``, ``dreysig`` (single long-s, closely spaced before ``scharpfer``).

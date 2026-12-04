@@ -1,0 +1,9 @@
+:folio: 0139
+:signature: [N v]
+:book: buch_04
+:language: de
+
+.. picture:: 0139.g1.png
+   :alt: Fig. 36 — Fold-out planar net of the Archimedean truncated cube [3.8.8] composed of six regular octagons and eight equilateral triangles
+
+DAs Dryt vngeregulirt corpus / hat sechs viereckete / vnd acht dryangliche felder / so man diß corpus als es offen ist zůsamē leget / gewint es zwelf eck / vñ vier vñ zweyntzig scharpfer seyten.

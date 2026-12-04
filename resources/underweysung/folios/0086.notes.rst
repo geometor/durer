@@ -1,0 +1,17 @@
+:folio: 0086
+:signature: [G v v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0086 (Sig. [G v v])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00086`` (verso of ``[G v]``, unnumbered; 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), Column Capitals, Base & Pedestal Sheet (Fig. 6) and **Column Entasis** (*ein bauch machen*):
+  - Upper architectural diagram sheet (Fig. 6) illustrating the six column capitals, abacus plans, base, and pedestal prescribed on folios ``0082``–``0085``.
+  - Lower text paragraph introducing two geometric constructions for column entasis (*bauch*): (1) a single circular arc through three points (referencing Book I, Fig. 24), and (2) quartered-ordinate stepped curves on the upper 2/3 and lower 1/3 of the shaft (continued on folio ``0087``, illustrated on folio ``0088`` as Fig. 7).
+- **Figure Inventory**:
+  - ``0086.g1.png`` (**Fig. 6**, ``diagram``, ``invert_png: false``): Composite proportional drawing sheet numbered ``6`` at top center: two rows of three column capital elevations with graduated scales (including Ionic-style volute scrolls), octagonal star-abacus plan, column base elevation, square diagonal-circle abacus plan, pedestal (*bossament*) elevation graduated ``1``–``7``, circular base plan, square pedestal plan, and concave-sided abacus plan.
+- **Typography & 1525 Orthography**:
+  - Woodcut initial ``W`` + capital ``E`` (``WEr``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``thon``, ``driteyl`` / ``dryteyl``, ``vndē``, ``dikesten``, ``dnrch`` (turned ``u`` → ``n`` for *durch*), ``wol gefurmten``, ``linienn``, ``gleychenn``.

@@ -1,0 +1,17 @@
+:folio: 0053
+:signature: E
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0053 (Sig. E)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00053`` (Sig. ``E``, leaf 25 recto — penciled ``25`` in upper-right corner; 1800×2807 px).
+- **Book & Section**: Opening of Book II (``buch_02``): *Hernach folget das ander büchlein von den ebnen felderen.* Introductory definitions of plane figures (*planos oder ebnen*), citing Euclid (*durch den Euclidem*) on the impossibility of enclosing a plane with two straight lines, contrasted with plane figures bounded by curved lines (vesica/lens, crescent/lune, circular segment, and closed oval).
+- **Figure Inventory**:
+  - ``0053.g1.png`` (**Fig. 1**, ``diagram``, ``invert_png: false``): Two parallel straight lines ``a–b`` and ``c–d`` (*barlini*) and two converging straight lines ``e–f`` and ``g–h`` meeting at a point (*spitz*), headed by numeral ``1``.
+  - ``0053.g2.png`` (**Fig. 2**, ``diagram``, ``invert_png: false``): Four curvilinear closed plane figures under numeral ``2``: opposing circular arcs ``a`` and ``b`` (vesica/lens), arc ``d`` over straight chord ``c`` (circular segment), crescent/lune (*gestalt des newen Monscheins*), and closed oval (*ablang* loop without corners).
+- **Typography, Terminology & 1525 Orthography**:
+  - Large display heading in two centered lines, followed by a large decorative woodcut initial ``N`` (``NAch``) and a second woodcut initial ``A`` (``ABer``); printed gathering signature ``E`` below right of Fig. 2.
+  - Key 1525 geometric vocabulary: ``planos oder ebnen``, ``Corpus`` / ``Corpora``, ``barlini`` (*Parallellinien*), ``gentze`` (*Gänze* / complete enclosure), ``an eck`` (*ohne Eck*), ``ablang`` (oblong/oval).
+  - Authentic 1525 orthography preserved verbatim: ``forē``, ``komen``, ``geendert`` (*geendet*), ``abgesöndert``, ``schleüst``, ``zeücht``, ``geradē``, ``gesetzen`` (*gesetzten*), ``schlyssen`` / ``schlissen``, ``paralel``, ``ofne``, ``ofen``, ``hynden``, ``aufgeryssen``, ``vñ``, ``zwů``, ``hölenn``, ``ziehenn``, ``gegenn``, ``eynbogen``, ``wirdet``, ``Monscheins``, ``hynwiderum``.

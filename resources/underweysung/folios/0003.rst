@@ -1,0 +1,7 @@
+:folio: 0003
+:language: de
+:role: blank
+
+.. note:: Archival binding/flyleaf (BSB bsb00084858 scan 0003).
+
+   Blank front flyleaf recto (faint pencil date ``1525`` in lower-right corner).

@@ -1,0 +1,16 @@
+:folio: 0113
+:signature: [K iiij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0113 (Sig. [K iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00113`` (verso of leaf ``K iiij``, unsigned; 1800×2850 px).
+- **Book & Section**: Book III (``buch_03``), Roman Antiqua capital **G** (two geometric construction methods with finished specimens) followed by the construction text for capital **H** (whose woodcuts appear at the top of folio ``0114``).
+- **Figure Inventory**:
+  - ``0113.g1.png`` (**Roman Antiqua G**, ``plate``, ``invert_png: true``): Two woodcut construction diagrams inside squares ``a, b, c, d`` (left: derived from ``C`` with ``e, f, g, h, i, k``; right: diagonal ``c, b`` pen-ductus method with ``e, f, g, h, i, l, m, n, z``) directly above two finished solid black ``G`` specimens.
+- **Typography & 1525 Orthography**:
+  - Two woodcut decorative initials ``J``/``I`` (``JTem``).
+  - Compositor quirks preserved verbatim: ``Diametr .c. b.`` (line 13, missing ``e``), ``grösserenn`` (line 17, double ``n``), ``fierug`` (line 18, missing ``n``), ``Wi.`` (line 23, for ``Wie``), and ``vnden`` referring to the ``H`` woodcut displaced to the top of ``0114``. Also in paragraph 2 line 7, point ``m`` is introduced implicitly before being referenced as ``.l. m.`` on line 8.
+  - Authentic 1525 forms preserved verbatim: ``rundirung``, ``forgeteylte``, ``cirkeldrum``, ``ortlini``, ``auf gerissen``, ``beden`` (*beiden*), ``felt`` (*fällt*), ``yetlicher``.

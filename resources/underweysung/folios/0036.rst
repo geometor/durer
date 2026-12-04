@@ -1,0 +1,9 @@
+:folio: 0036
+:signature: [C iiij v]
+:book: buch_01
+:language: de
+
+wie das vor im grund der eyer lini Elipsis angezeigt ist / Dann setz ich den zirckel / mit dem ein fuß im grund ins Centrum .a. vnd den andern fuß auff die gerad lini .1. vnd reiß gegen dem .d. rund hinauß / biß wider zů der lini .1. Das thů ich auf allen gezifferirtten linien / biß das ich gar zů / g.h. kumb / so sicht man von stund an vor augen / des parabels schnyt / im nyder getruckten grund / So das als vertig ist / so reiß ich die lini des parabels oder brenn lini / auß disem grund also / ich reiß ein zwerch lini / stel darauf aufrecht / die höch des parabels / im kegel .f.g.h. darnach nym ich auß dem grund die breyten .g.h. vnnd stell sie auf die zwerch lini / also das die aufrecht .f. in der mitt stee / vnd zeichen dise zween punckten mit g.h. Darnach far ich mit eylf linien durch all punckten der aufrechten .f. so weit ich der bedarfst / vnnd drag auß dem grund alle breytten durch die zal / von allen geraden linien / die durch den zirckelris abgeschnytten sind / zů der aufrechten .f. vnnd puncktir sie zů beyden seytten / das die aufrecht .f. allweg in der mitt bleib / Alßdann zeüch ich die brennlini parabola / von punckt zů punckt / wie ich das hiebey hab aufgeryssen.
+
+.. picture:: 0036.g1.png
+   :alt: Fig. 35 — Conic section construction of the parabola (brennlini parabola) via orthographic projection of cone a.b.c.d.e (kegell), section line f.g.h parallel to cone side a.b (Der schnitt parabola), circular base plan (Der grund zum kegell), and plotted parabolic curve (Die lini parabola)

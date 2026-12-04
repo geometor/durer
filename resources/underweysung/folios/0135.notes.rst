@@ -1,0 +1,19 @@
+:folio: 0135
+:signature: [M iiij v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0135 (Sig. [M iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00135`` (verso of leaf ``M iiij``, unsigned; 1800×2867 px).
+- **Book & Section**: Book IV (``buch_04``), three-part diagram of the third Platonic solid (**Regular Icosahedron**, **Fig. 31**, introduced on folio ``0134``), followed by the verbal introduction to the fourth Platonic solid (**Cube / Regular Hexahedron**, *wie ein vierecketer würffel*).
+- **Important Archival Collation Note (Missing Conjugate Bifolium ``M ij / [M v]`` in BSB Exemplar)**:
+  - In a complete 1525 copy, leaf ``[M v]`` immediately follows this verso and bears **Fig. 32** (Cube / Hexahedron net and projections + Dodecahedron text) on ``[M v]`` recto and **Fig. 33** (Regular Dodecahedron net and projections + 16-gore Sphere text) on ``[M v v]`` verso.
+  - Because the middle bifolium ``M ij / [M v]`` of 6-leaf gathering ``M`` is wanting in ``bsb00084858`` (its first conjugate ``M ij`` is also absent between folios ``0131`` and ``0132``), the scan sequence jumps directly from this verso (``[M iiij v]``) to leaf ``[M vj]`` (folio ``0136``), displaying **Fig. 34** (the 16-gore unfolded Sphere).
+- **Figure Inventory**:
+  - ``0135.g1.png`` (**Fig. 31**, ``diagram``, ``invert_png: false``): Regular Icosahedron three-part woodcut diagram with printed numeral ``31``: 20-triangle unfolded strip net (*gantz offen*) on left; circumscribed orthographic elevation (*aufgezogen*, ``a, f, b, e, c, d, 6, 5, 2, 4, 3, 1``) at upper right; circumscribed orthographic ground plan (*in grund gelegt*, ``e, 5, 4, f, d, a, 1, 6, 3, b, 2, c``) at lower right.
+- **Typography & 1525 Orthography**:
+  - Lower paragraph opens with the 2-line calligraphic woodcut initial ``D`` + ``As`` (``DAs viert corpus``).
+  - Authentic 1525 forms preserved verbatim: ``vierecketer``, ``würffel``, ``dz``, ``gefierter``, ``recht wincklicher``, ``ebner``, ``dryecketer``, ``zwelff`` (double ``f``, vs. ``zwelf`` on folio ``0134``), ``scharpfer``, ``zůgethan``.
+  - Clear plastic page-holder clip along the left inner gutter (``x < 150``) cleanly excluded from ``0135.g1.png``.

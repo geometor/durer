@@ -1,0 +1,20 @@
+:folio: 0155
+:signature: [O iij v]
+:book: buch_04
+:language: de
+
+.. picture:: 0155.g1.png
+   :alt: Fig. 51b (unnumbered) — Cannonball weight-scaling diagram: four stacked squares labeled 1, 2, 3, and 4 enclosing inscribed circles representing 1-, 2-, 3-, and 4-pound cast cannonballs inside scaled cubes
+
+SO jch daforen manicherley corpora wie man die mach anzeigt hab / wil jch auch leren so man
+soliche gemecht ansicht wie man die in ein gemel můg pringē / zů solichem wil jch das schlechtest
+corpus fürnemen / als den würffel / darpey anzeygē das man mit allen cöperen also handelen
+mag / auch von liecht vñ schatten etwas zůuersten geben / vñ eins mit dem anderen zů gebrauchen.
+
+Dann was gesehen soll werden das muß for sein / vnd wirt mit dem aug gesehen / darzů gehört auch
+ein liecht / dann die finsternuß lest nichts sehen / auch muß ein mittel sein zwischen dem aug vnnd dem
+das man sihet / wie hernach folgt.
+
+Ein yetlichs liecht reycht durch gerad linien so weyt sein streym lauffen / so aber ein vndurchsichtig
+ding für das liecht gestelt wirt / so stossen sich die streym daran ab / vnnd felt ein schatten so weyt die
+streym linien des liechts verhalten werden. Das will jch im auffreyssē anzeygen.

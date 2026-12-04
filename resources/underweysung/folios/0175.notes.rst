@@ -1,0 +1,8 @@
+:folio: 0175
+
+Folio 0175 — Archival Back Matter (cover)
+===========================================
+
+- **Witness**: BSB München ``bsb00084858``, scan ``0175``.
+- **Role**: ``cover`` (excluded from compiled edition body).
+- **Observation**: Back marbled-paper board cover with cloth spine (BSB bsb00084858 scan 0175).

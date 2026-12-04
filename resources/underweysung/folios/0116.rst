@@ -1,0 +1,15 @@
+:folio: 0116
+:signature: [K vj]
+:book: buch_03
+:language: de
+
+Die ander meynung / teyl die seyten der fierung .a. b. in sechs gleiche feld / vñ schneyd die eusseren zwey feld auf beden seyten mit zweyen puncten .f. g. ab von dannen / zeuch den inneren breyten zug mit dem spitz zů dem puncten .e. wie vor / vnd von dañ zeuch den dünnen zug wider vbersich / also das zwischen f. g. ein ler feld beleib / so leynt sich der bustab weyter auß. Darnach laß die zwen seyten strich den forderen dünnen vnd hinderen breyten oben sten wie vor / aber vnden ruck sie bede in die zwey eck .c. d. Darnach mach die außschweyffung wie du in dem oberen .m. bericht bist / aber die außschweyffung vberdrit vnden die fierung pey dem .d.
+
+Oder mach das .m. oben von scharpfen ecken / so leinen sich die seyten strich neher zůsamen / oder schneyd die strich oben stumpf ab / welichs dir dañ am basten gefelt das brauch. Wie du das hernach aufgerissen sihest.
+
+.. picture:: 0116.g1.png
+   :alt: Roman Antiqua capital M — two geometric constructions above three finished solid black variants
+
+JTem das .n. mach in sein fierung / also zům ersten / zeuch die zwen dünnen aufrechten züg das sie oben vnd vnden die fierung rüren / vnd das jre außschweyffung an dem forderen zug vnden vnd an dem hinderen oben die eck .c. d. reychen. Darnach zeuch mit einem breytē zug die zwen dünnen züg vber ort zůsamen auß dem winckel .a. biß in den puncten .e. darmit der dünn zug hinden gemerckt ist / da laß ein scharpf eck bleyben / aber oben schweyf den breyten zug vor dem eck .a. hinauß eyn fünfteyl von der lenge .a. b. dise außschweyffung soll ein funfzehē teyl von der lenge .a. b. vndersich gekrümpt werden. mit zweyerley cirkellinien gemacht / oben mit einer kleinen / vnden mit einer grösseren / zů des kleneren cirkeles Diameter / nym von der leng .a. b. eyn fünfteyl / vñ setz das centrum ausser halb der fierung / also das dise das ende der außschweyffung / vñ das eck .a. peyde reyche. Darnach thů den cirkel ein wenig weyter auf / vnd verruck das centrum biß das die cirkellini rüre das ende der außschweyffung / vnd den preyten ortstrich des pustaben mitten zwischen der seyten .a. c. vnd des forderen dünnen zuges.
+
+Oder mach das .n. das sein öbre fordre außschweyffung jnnerhalb der fierung beleyb / oder mach ein scharpf eck darauß. Wie das hernach ist aufgerissen.

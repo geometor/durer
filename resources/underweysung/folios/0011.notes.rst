@@ -1,0 +1,18 @@
+:folio: 0011
+:signature: A iiij
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0011 (Sig. A iiij)
+========================================================
+
+- **BSB scan**: ``bsb00084858_00011`` (recto of ``A iiij``, pencil pagination ``4`` at upper right; 1800×2870 px).
+- **Book & Section**: Book I (``buch_01``), Completion of the Two-Turn Archimedean Spiral (*Die Schnecken lini*, Fig. 7) and its clean finished curve with leftward horizontal tangents (*Schnecken lini ledig*, Fig. 7b).
+- **Figure Inventory**:
+  - ``0011.g1.png`` (**Fig. 7**, ``diagram``, ``invert_png: false``): Full construction diagram of the two-turn Archimedean spiral inside a circle divided into 12 equal arcs (``1``–``12`` counterclockwise, ``b`` above ``12``), center ``a``, graduated vertical straightedge ``a``–``b`` marked ``1``–``23``, spiral vertices labeled ``1``–``23``, and numeral ``7`` at lower left. Re-cropped cleanly to ``[425, 954, 1145, 1742]`` (720×788 px) so the top of letter ``b`` is unclipped.
+  - ``0011.g2.png`` (**Fig. 7b**, ``diagram``, ``invert_png: false``): Finished Archimedean spiral (*Schnecken lini ledig*) with construction circle and numerals removed, showing two horizontal tangent rays drawn leftward from outer point ``12`` (``b``) and inner point ``12``.
+- **Mathematical & Terminological Notes**:
+  - Explicit polar pointwise table ``1→13, 2→14, ..., 11→23`` establishing uniform radial increment per revolution ($r(\theta) = k\theta$), contrasted directly via the pair of horizontal tangents against the compass-built semicircle spiral of Fig. 6.
+- **Typography & 1525 Orthography**:
+  - Signature ``A iiij`` printed at lower right. Side headings ``Die Schnecken lini /`` and ``Schnecken lini ledig /`` printed in the left margin opposite the two woodblocks.
+  - Authentic 1525 forms preserved verbatim: ``zů ring herumb``, ``puncktē``, ``jrre``, ``zwyfach``, ``nun`` (*nur*), ``stett``, ``vmlauffeten``, ``richtscheytz``, ``ordenlich fürge``, ``kumbt``, ``vilfeltig``, ``vngeendert``, ``vñ``, ``dannen thůn``, ``ledig steen``, ``auffgeryssen``, ``zwů gestrackt linien``, ``gleichenn wincklen``, ``vnnder``, ``vnderschydt``.

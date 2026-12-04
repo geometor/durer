@@ -1,0 +1,18 @@
+:folio: 0117
+:signature: [K vj v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0117 (Sig. [K vj v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00117`` (verso of unsigned final leaf ``[K vj]`` of gathering K; 1800×2870 px).
+- **Book & Section**: Book III (``buch_03``), woodcuts for Roman Antiqua capital **N** (continuing folio ``0116``), complete text and woodcuts for capital **O**, and the opening three lines of capital **P** (continuing onto folio ``0118``, sig. ``L``).
+- **Figure Inventory**:
+  - ``0117.g1.png`` (**Roman Antiqua N**, ``plate``, ``invert_png: true``): Construction diagram of ``N`` in square ``a, b, c, d`` with bottom-right vertex ``e`` and extended curved serif outside ``a``, paired with three finished solid black ``N`` specimens (extended curved serif top-right; inner serif bottom-left; sharp serifless upper-left apex bottom-right).
+  - ``0117.g2.png`` (**Roman Antiqua O**, ``plate``, ``invert_png: true``): Construction diagram of ``O`` in square ``a, b, c, d`` with oblique diagonal ``c, b`` and twin circle centers ``f, g`` flanking midpoint ``i``, paired with finished solid black specimen ``O``.
+- **Typography & 1525 Orthography**:
+  - Two woodcut decorative initials ``D`` (larger floral ``D`` for ``DAs .o.``; smaller square ``D`` for ``DAs .p.``).
+  - Compositor quirks preserved verbatim: ``puncten .e.`` (line 2, for ``.i.``, immediately referenced as ``neben das .i.`` on line 3 and labeled ``i`` in the woodcut), ``pustabeu`` (line 2, turned ``n`` for ``pustaben``), ``zwey`` / ``en`` split across lines 2–3 without hyphen.
+  - Authentic 1525 forms preserved verbatim: ``preiten`` / ``preyten``, ``grössen``, ``zwen centrum``, ``durcheinander lauffen``, ``gleych mesig``.
+  - Period transparent archival tab/clip appears at far left edge (outside cropped graphics).

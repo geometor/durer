@@ -1,0 +1,15 @@
+:folio: 0097
+:signature: I iij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0097 (Sig. I iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00097`` (recto of ``I iij``, printed signature ``I iij`` at lower right; 1800×2818 px).
+- **Book & Section**: Book III (``buch_03``), Round Market Tower architectural elevation (Fig. 18, illustrating folios ``0095``–``0096``).
+- **Figure Inventory**:
+  - ``0097.g1.png`` (**Fig. 18**, ``plate``, ``invert_png: true``, ``publish_png: true``): Full-page architectural woodcut elevation numbered ``18`` at upper left, showing the monumental 200-foot round tower in vertical section/elevation with an 18-step circular base (``10`` ft) bearing a small halberdier scale figure on the left steps, tapered shaft (``200`` ft), ornamental gallery (``8`` ft), curved masonry spire (``50`` ft), open columned belfry lantern (``10`` ft), cupola (``10`` ft), and weathervane finial (``10`` ft) along a calibrated vertical height bar.
+- **Archival & Copy-Specific Details**:
+  - Printed signature ``I iij`` sits to the right of the lower stair base (cleanly excluded from the cropped plate).
+  - Faint bleed-through from the text of verso ``0098`` visible across the upper blank sky field.

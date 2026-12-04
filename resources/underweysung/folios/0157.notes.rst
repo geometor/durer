@@ -1,0 +1,14 @@
+:folio: 0157
+:signature: [O iiij v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0157 (Sig. [O iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00157`` (verso of fourth leaf of quire ``O``, unnumbered; 1800×2830 px).
+- **Book & Section**: Book IV (``buch_04``), Light and Shadow Projection: full-page woodcut diagram **Fig. 52** illustrating the plan-and-elevation shadow construction described verbatim on folio ``0156``.
+- **Figure Inventory**:
+  - ``0157.g1.png`` (**Fig. 52**, ``diagram``, ``invert_png: false``): Full-page dual orthographic projection woodcut containing printed numeral ``52`` at upper center, upper semicircle ``licht`` / ``o`` (elevation light source) casting rays through ``Cubus aufrecht`` (corners ``1 4``, ``2 3``, ``a d``, ``b c``) onto ground line ``e h`` – ``f g`` at ``i`` and ``k``; lower semicircle ``licht`` / ``p`` (plan light source) casting rays through ``Cubus Im grund`` (corners ``1 a``, ``2 b``, ``4 d``, ``c 3``) inside ground plane ``e f g h`` to intersect vertical drop lines from ``i`` and ``k``, bounding the diagonally hatched cast shadow inscribed ``schatten`` with outer vertices ``l``, ``m``, ``n``.
+- **Crop Verification**:
+  - Existing crop ``0157.g1.png`` verified at ``bbox: [260, 180, 1515, 2365]`` (``bbox_xyxy: [260, 180, 1775, 2545]``, exact 0.00 pixel diff against parent scan); all woodcut borders and marginal labels (``licht o``, ``licht p``, ``f g`` at far right, ``h g`` at bottom) are cleanly preserved without clipping.

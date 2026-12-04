@@ -1,0 +1,17 @@
+:folio: 0151
+:signature: [O v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0151 (Sig. [O v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00151`` (verso of ``O``, unnumbered; corresponds to SLUB N1525 p. 162; 1800×2868 px).
+- **Book & Section**: Book IV (``buch_04``), Delian Cube Duplication (*Duplicatio Cubi*):
+  - Top: Completion of the descending halving step (*im ab steygen*) of the 2:1 geometric-progression wedge, illustrated by Fig. 48.
+  - Bottom: Generalization of the wedge progression to arbitrary volume ratios (e.g., 1:3, *der erst helt eyns / der ander drey*), illustrated on folio ``0152`` as Fig. 49.
+- **Figure Inventory**:
+  - ``0151.g1.png`` (**Fig. 48**, ``diagram``, ``invert_png: false``): Vertical geometric-progression wedge with printed numeral ``48`` at top: vertical axis labeled ``a``, ``n``, ``c``, ``e``, ``g``, ``I``, ``q``, ``b`` and two rays from the lower apex up to ``x`` (left, passing through ``o``, ``h``, ``d``, ``m``) and ``r`` (right, passing through ``p``, ``k``, ``f``, ``l``). Re-cropped right margin cleanly to ``x1=1287`` (24 px padding beyond ``r``).
+- **Typography & 1525 Orthography**:
+  - Ornamental woodcut initial ``D`` followed by capital ``V`` (``DV magst``).
+  - Authentic 1525 forms preserved verbatim: ``get`` (*geht*), ``weyß``, ``ab steygen`` vs. ``aufsteygen``, ``vñ``, ``schlemen``, ``dañ``, ``gleych wincklich``, ``geprauchen``, ``piß``, ``vngleychen``, ``zalen``, ``dryfaltig``, ``wöl``, ``eyns``.

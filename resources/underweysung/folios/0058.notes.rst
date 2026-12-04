@@ -1,0 +1,17 @@
+:folio: 0058
+:signature: [E iij v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0058 (Sig. [E iij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00058`` (verso of ``E iij``, unnumbered; 1800×2772 px).
+- **Book & Section**: Book II (``buch_02``), Regular Polygons in Circles: completion of the inscribed square (Fig. 13), inscribed regular octagon and 16-gon by successive arc bisection (Fig. 14), and Ptolemy's exact compass-and-straightedge construction of the regular pentagon (``f.d``) and decagon (``f.a``) alongside the mechanical heptagon side from midpoint ``e`` of radius ``a.c`` (illustrated on folio ``0059`` as Fig. 15).
+- **Figure Inventory**:
+  - ``0058.g1.png`` (**Fig. 13**, ``diagram``, ``invert_png: false``): Regular square ``b.d.c.e`` inscribed in circle ``a`` with perpendicular diameters ``b.c`` and ``d.e``, printed numeral ``13`` at upper left.
+  - ``0058.g2.png`` (**Fig. 14**, ``diagram``, ``invert_png: false``): Three-part horizontal sequence under single numeral ``14``: (left) bisection construction of quadrant ``b.d`` for ``8`` and ``16``; (center) inscribed regular octagon ``1``–``8`` around ``a``; (right) inscribed regular hexadecagon ``1``–``16`` around ``a``. Left page-margin binder clip excluded.
+- **Typography & 1525 Orthography**:
+  - Two woodcut initials ``N`` followed by capital ``V`` (``NVn``).
+  - Latin term ``Mechanice`` set in Roman (Antiqua) type inside the Fraktur body.
+  - Notable compositor/editorial details preserved verbatim: ``eyne,`` (set without space for *eyn e,* = vertex ``e``), ``obgemachtenn``, ``achten eckes``, ``eim puncktē.g.``, ``reist``, ``nötten``, ``dʒ``, ``wo sy eben`` (likely *oben* or *eben* "precisely"), ``dryt`` (*tritt*), ``ferst`` (*fährst*); Dürer introduces ``e.d.`` and ``puncktē.e.`` before defining midpoint ``e`` of ``a.c.`` two sentences later.

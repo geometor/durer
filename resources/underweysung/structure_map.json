@@ -1,0 +1,1492 @@
+{
+  "edition": "underweysung",
+  "title": "Instruction in Measurement (Underweysung der Messung, 1525)",
+  "author": "Albrecht Dürer",
+  "year": 1525,
+  "language": "de",
+  "witness": "Bayerische Staatsbibliothek München (MDZ) bsb00084858 (Nürnberg, 1525)",
+  "total_scans": 176,
+  "ignored_folios": [
+    "0001",
+    "0002",
+    "0003",
+    "0004",
+    "0170",
+    "0171",
+    "0172",
+    "0173",
+    "0174",
+    "0175",
+    "0176"
+  ],
+  "units": [
+    {
+      "path": "buch_01/sec_01",
+      "book": "buch_01",
+      "section": "sec_01",
+      "order": 1,
+      "canonical_id": "I.Ded",
+      "title_en": "Title & Dedication to Willibald Pirckheimer (1525)",
+      "title_de": "Titel & Widmung an Willibald Pirckheimer (Nürnberg 1525)",
+      "excerpt": "Title page and Albrecht Dürer's 1525 Nuremberg dedication to humanist Willibald Pirckheimer defending measurement as the true foundation of painting and workshop craft.",
+      "folios": [
+        "0005",
+        "0006"
+      ],
+      "symbolic_svgs": []
+    },
+    {
+      "path": "buch_01/sec_02",
+      "book": "buch_01",
+      "section": "sec_02",
+      "order": 2,
+      "canonical_id": "I.1–5",
+      "title_en": "Point, Elementary Lines, Surfaces & Solids (Figs. 1–5)",
+      "title_de": "Punct, Linien, Ebnen vnnd Corpora (Fig. 1–5)",
+      "excerpt": "Dürer's vernacular Euclid: point, straight line, circular line, serpentine curve, parallel curves, five classes of surfaces, and the generation of the cube and sphere.",
+      "folios": [
+        "0007",
+        "0008",
+        "0009"
+      ],
+      "symbolic_svgs": []
+    },
+    {
+      "path": "buch_01/sec_03",
+      "book": "buch_01",
+      "section": "sec_03",
+      "order": 3,
+      "canonical_id": "I.6–33",
+      "title_en": "Planar Spirals, Volutes, Spatial Helices & Graduated Curves (Figs. 6–33)",
+      "title_de": "Schneckenlinien, Schrauffenlinien vnnd geteylte krumme Linien (Fig. 6–33)",
+      "excerpt": "Archimedean spirals, bishop's crozier volutes, two-view conical and cylindrical helices, egg curves, circular arc centers, and asymptotic eternal spirals.",
+      "folios": [
+        "0010",
+        "0011",
+        "0012",
+        "0013",
+        "0014",
+        "0015",
+        "0016",
+        "0017",
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022",
+        "0023",
+        "0024",
+        "0025",
+        "0026",
+        "0027",
+        "0028",
+        "0029",
+        "0030",
+        "0031",
+        "0032",
+        "0033",
+        "0034"
+      ],
+      "symbolic_svgs": [
+        "book1_spiral_volute.svg"
+      ]
+    },
+    {
+      "path": "buch_01/sec_04",
+      "book": "buch_01",
+      "section": "sec_04",
+      "order": 4,
+      "canonical_id": "I.34–42",
+      "title_en": "Two-View Conic Sections, Conchoid & Kinematic Machines (Figs. 34–42)",
+      "title_de": "Kegelschnitte (Elipsis, Parabola, Hiperbole), Muschellini vnnd Spinnenlinie (Fig. 34–42)",
+      "excerpt": "First printed Mongean elevation-and-plan constructions of the ellipse, parabola, burning mirror, and hyperbola alongside Nicomedes's conchoid and articulated linkage machines.",
+      "folios": [
+        "0035",
+        "0036",
+        "0037",
+        "0038",
+        "0039",
+        "0040",
+        "0041",
+        "0042",
+        "0043",
+        "0044",
+        "0045"
+      ],
+      "symbolic_svgs": [
+        "book1_cone_ellipse_projection.svg"
+      ]
+    },
+    {
+      "path": "buch_01/sec_05",
+      "book": "buch_01",
+      "section": "sec_05",
+      "order": 5,
+      "canonical_id": "I.43–51",
+      "title_en": "Proportional Line Progressions, Circular Ordinates & Book I Epilogue (Figs. 43–51)",
+      "title_de": "Proportionale Linienerlängung, Zirkelordinaten vnnd Beschluß des ersten Buchs (Fig. 43–51)",
+      "excerpt": "Arithmetic and geometric progressions, convex and concave quarter-circle ordinates, powers of 2 and 3, third-proportional triangles, and Dürer's epilogue to Book I.",
+      "folios": [
+        "0046",
+        "0047",
+        "0048",
+        "0049",
+        "0050",
+        "0051",
+        "0052"
+      ],
+      "symbolic_svgs": []
+    },
+    {
+      "path": "buch_02/sec_01",
+      "book": "buch_02",
+      "section": "sec_01",
+      "order": 1,
+      "canonical_id": "II.1–8",
+      "title_en": "Plane Enclosure, Angles, Triangles & Quadrilaterals (Figs. 1–8)",
+      "title_de": "Von den ebnen Felderen, Winckeln, Dryangeln vnnd Vierungen (Fig. 1–8)",
+      "excerpt": "Opening of Book II on plane boundary closure, lune and circular figures, rectilinear and curved angles, twelve species of triangles, and twenty quadrilaterals.",
+      "folios": [
+        "0053",
+        "0054",
+        "0055",
+        "0056"
+      ],
+      "symbolic_svgs": []
+    },
+    {
+      "path": "buch_02/sec_02",
+      "book": "buch_02",
+      "section": "sec_02",
+      "order": 2,
+      "canonical_id": "II.9–20",
+      "title_en": "Demonstrative vs. Mechanice Regular Polygons & the Rusty Compass (Figs. 9–20)",
+      "title_de": "Regulirte Vielecke demonstrative vnnd mechanice (Fig. 9–20)",
+      "excerpt": "Constructions of regular 3- through 16-gons contrasting Ptolemy's exact golden-ratio pentagon with Dürer's fixed-aperture rusty-compass pentagon and workshop heptagon.",
+      "folios": [
+        "0057",
+        "0058",
+        "0059",
+        "0060",
+        "0061"
+      ],
+      "symbolic_svgs": [
+        "book2_durer_vs_euclid_pentagon.svg",
+        "book2_heptagon_and_quadrature.svg"
+      ]
+    },
+    {
+      "path": "buch_02/sec_03",
+      "book": "buch_02",
+      "section": "sec_03",
+      "order": 3,
+      "canonical_id": "II.21–25",
+      "title_en": "Circle Packings, Gothic Rosettes & Planar Tilings (Figs. 21–25)",
+      "title_de": "Zirkelpackungen, gotisches Maßwerk vnnd ebne Pflasterungen (Fig. 21–25)",
+      "excerpt": "Square and hexagonal circle packings, Gothic star rosettes, and regular, rhombic, and proto-Penrose pentagonal planar tilings that inspired Kepler's Harmonices Mundi.",
+      "folios": [
+        "0062",
+        "0063",
+        "0064",
+        "0065",
+        "0066",
+        "0067",
+        "0068"
+      ],
+      "symbolic_svgs": []
+    },
+    {
+      "path": "buch_02/sec_04",
+      "book": "buch_02",
+      "section": "sec_04",
+      "order": 4,
+      "canonical_id": "II.26–36",
+      "title_en": "Euclidean Area Transformations, Squaring Polygons & Circle Quadrature (Figs. 26–36)",
+      "title_de": "Vergleychung der Ebnen, Quadratura Circuli vnnd Beschluß des anderen Buchs (Fig. 26–36)",
+      "excerpt": "Mean-proportional squaring of rectangles, triangles, and regular polygons, homothetic area scaling, Dürer's 8:10 diagonal circle quadrature, and Book II's closing vesica.",
+      "folios": [
+        "0069",
+        "0070",
+        "0071",
+        "0072",
+        "0073",
+        "0074",
+        "0075",
+        "0076"
+      ],
+      "symbolic_svgs": []
+    },
+    {
+      "path": "buch_03/sec_01",
+      "book": "buch_03",
+      "section": "sec_01",
+      "order": 1,
+      "canonical_id": "III.1–19",
+      "title_en": "Architectural Columns, Pedestals, Triumphal Monuments & Tower Surveying (Figs. 1–19)",
+      "title_de": "Seulen, Possamenten, Gedächtnissäulen vnnd Thurnmessung (Fig. 1–19)",
+      "excerpt": "Opening of Book III on prismatic and entasis columns, spiral shafts, pedestals, the Peasants' War and Drunkard's monuments, the 200-foot market tower, and triangulation.",
+      "folios": [
+        "0077",
+        "0078",
+        "0079",
+        "0080",
+        "0081",
+        "0082",
+        "0083",
+        "0084",
+        "0085",
+        "0086",
+        "0087",
+        "0088",
+        "0089",
+        "0090",
+        "0091",
+        "0092",
+        "0093",
+        "0094",
+        "0095",
+        "0096",
+        "0097",
+        "0098",
+        "0099"
+      ],
+      "symbolic_svgs": []
+    },
+    {
+      "path": "buch_03/sec_02",
+      "book": "buch_03",
+      "section": "sec_02",
+      "order": 2,
+      "canonical_id": "III.20–27",
+      "title_en": "Nuremberg Sundials (49° Pole) & Optical Tower Inscription Scaling (Figs. 20–27)",
+      "title_de": "Sonnenuhren (Horalogia) vnnd Schrift an hohen Thürnen (Fig. 20–27)",
+      "excerpt": "Equinoctial, horizontal, mural, and chamfered polyhedral sundials calibrated to Nuremberg's 49° latitude (including cancel-slip states of Fig. 26) and equal-visual-angle letter scaling.",
+      "folios": [
+        "0100",
+        "0101",
+        "0102",
+        "0103",
+        "0104",
+        "0105",
+        "0106",
+        "0107"
+      ],
+      "symbolic_svgs": []
+    },
+    {
+      "path": "buch_03/sec_03",
+      "book": "buch_03",
+      "section": "sec_03",
+      "order": 3,
+      "canonical_id": "III.Antiqua",
+      "title_en": "Roman Antiqua Capital Alphabet (A–Z) & Specimen Plates",
+      "title_de": "Lateinisch ABC (Antiqua) in der Fierung vnnd Musterblätter",
+      "excerpt": "Complete compass-and-straightedge construction of all twenty-three Roman capital letters A through Z in 1:10 and 1:9 squares with 1:3 stroke contrast and full specimen woodcut plates.",
+      "folios": [
+        "0108",
+        "0109",
+        "0110",
+        "0111",
+        "0112",
+        "0113",
+        "0114",
+        "0115",
+        "0116",
+        "0117",
+        "0118",
+        "0119",
+        "0120",
+        "0121",
+        "0122",
+        "0123",
+        "0124",
+        "0125",
+        "0126",
+        "0127",
+        "0128"
+      ],
+      "symbolic_svgs": [
+        "book3_roman_letter_a.svg",
+        "book3_roman_letters_oq.svg"
+      ]
+    },
+    {
+      "path": "buch_03/sec_04",
+      "book": "buch_03",
+      "section": "sec_04",
+      "order": 4,
+      "canonical_id": "III.Textura",
+      "title_en": "Modular Gothic Textura Minuscules, Specimen Plate & Book III Colophon",
+      "title_de": "Alte vnnd freye Textur-Buchstaben vnnd Beschluß des dritten Buchs",
+      "excerpt": "Unit-square combinatorial construction of Gothic Textura minuscules (i through s), the freer 3.5-square hand, the full Versalien and minuscule specimen plate, and Book III's colophon.",
+      "folios": [
+        "0129",
+        "0130",
+        "0131",
+        "0132"
+      ],
+      "symbolic_svgs": [
+        "book3_textura_minuscules.svg"
+      ]
+    },
+    {
+      "path": "buch_04/sec_01",
+      "book": "buch_04",
+      "section": "sec_01",
+      "order": 1,
+      "canonical_id": "IV.29–43",
+      "title_en": "First Printed Planar Fold-Out Nets for Platonic & Archimedean Solids (Figs. 29–43)",
+      "title_de": "Aufgeschnittene regulirte vnnd vngeregulirte Corpora (Fig. 29–43)",
+      "excerpt": "Opening of Book IV presenting planar fold-out paper nets for the regular Platonic solids, the 16-gore sphere, and seven Archimedean and non-Platonic polyhedra.",
+      "folios": [
+        "0133",
+        "0134",
+        "0135",
+        "0136",
+        "0137",
+        "0138",
+        "0139",
+        "0140",
+        "0141",
+        "0142",
+        "0143",
+        "0144",
+        "0145",
+        "0146"
+      ],
+      "symbolic_svgs": [
+        "book4_platonic_nets.svg",
+        "book4_cuboctahedron_icosahedron_nets.svg",
+        "book4_dodecahedron_net.svg"
+      ]
+    },
+    {
+      "path": "buch_04/sec_02",
+      "book": "buch_04",
+      "section": "sec_02",
+      "order": 2,
+      "canonical_id": "IV.44–51",
+      "title_en": "The Delian Altar: Doubling the Cube & Cannonball Scaling (Figs. 44–51b)",
+      "title_de": "Duplicatio Cubi (Delisches Problem) vnnd Büchsenkugel-Maßstab (Fig. 44–51b)",
+      "excerpt": "Neusis cube doubling, tripling, and quadrupling via Sporus, Plato's mechanical square, and Hero of Alexandria's Euclidean proof, culminating in the 1-to-100-pound cannonball gauge.",
+      "folios": [
+        "0147",
+        "0148",
+        "0149",
+        "0150",
+        "0151",
+        "0152",
+        "0153",
+        "0154",
+        "0155"
+      ],
+      "symbolic_svgs": []
+    },
+    {
+      "path": "buch_04/sec_03",
+      "book": "buch_04",
+      "section": "sec_03",
+      "order": 3,
+      "canonical_id": "IV.52–62",
+      "title_en": "Cube Sciagraphy, Central Projection Perspective Apparatuses & Colophon (Figs. 52–62)",
+      "title_de": "Liecht vnnd Schatten, Perspektivische Instrumente vnnd Kolophon (Fig. 52–62)",
+      "excerpt": "Orthographic shadow projection of a cube, two-view central perspective rays, the glass-pane portrait frame, the three-thread lute drawing machine (1525 AD), and Dürer's colophon.",
+      "folios": [
+        "0156",
+        "0157",
+        "0158",
+        "0159",
+        "0160",
+        "0161",
+        "0162",
+        "0163",
+        "0164",
+        "0165",
+        "0166",
+        "0167",
+        "0168"
+      ],
+      "symbolic_svgs": [
+        "book4_perspective_cube_apparatus.svg"
+      ]
+    },
+    {
+      "path": "buch_04/sec_04",
+      "book": "buch_04",
+      "section": "sec_04",
+      "order": 4,
+      "canonical_id": "IV.Errata",
+      "title_en": "Author's Errata (Corrigenda) & Imperial Privilege Notice",
+      "title_de": "Druckfehlerverzeichnis (Corrigenda) vnnd Keyserliche Freyheit",
+      "excerpt": "Albrecht Dürer's closing errata leaf listing thirteen typographical and diagram corrections across signatures B through P and announcing the forthcoming treatise on human proportion.",
+      "folios": [
+        "0169"
+      ],
+      "symbolic_svgs": []
+    }
+  ],
+  "collections": [
+    {
+      "path": "index.rst",
+      "meta": {
+        "navigation": "header",
+        "order": "1",
+        "type": "book",
+        "nav_title": "Instruction in Measurement",
+        "breadcrumb_title": "Instruction in Measurement",
+        "layout": "book",
+        "title": "Instruction in Measurement",
+        "book_title": "Instruction in Measurement",
+        "book_subtitle": "Underweysung der Messung (Nuremberg, 1525 / Paris, 1532) — Albrecht Dürer",
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "tracks": "English: index | German: title-de | Summary: summary",
+        "excerpt": "Albrecht Dürer's foundational treatise on compass and straightedge construction, spirals, conics, planar polyhedral nets, typography, and perspective.",
+        "kicker": "Nuremberg Edition · 1525 · 4 Books · 176 Archival Folios · 4 Tracks",
+        "description": "Instruction in Measurement (Underweysung der Messung, mit dem Zirckel und Richtscheyt) — Complete 1525 Nuremberg witness (BSB bsb00084858) assembled from semantically parsed folios.",
+        "card_image": "_static/figures/book4_dodecahedron_net.svg"
+      },
+      "anchors": [
+        "underweysung-der-messung",
+        "durer-index"
+      ],
+      "title": "Instruction in Measurement",
+      "rubric": "*Underweysung der Messung, mit dem Zirckel und Richtscheyt* (Nuremberg, 1525)",
+      "title_page_lines": [
+        "**Albrecht Dürer** (1471–1528)",
+        "*Nuremberg Painter, Printmaker & Mathematician*",
+        "",
+        "*Primary Witness*: Nuremberg (1525, printed by Hieronymus Andreae; BSB München ``bsb00084858``, 176 scans)",
+        "*Latin Edition*: Paris (1532, trans. Joachim Camerarius, Christian Wechel)",
+        "*Second Edition*: Nuremberg (1538, posthumous enlarged edition)"
+      ],
+      "epigraph": {
+        "quote": "“To my especially dear Lord and friend, Lord Willibald Pirckheimer, I, Albrecht Dürer, offer my willing service. ... For from measurement one may undertake to make all manner of forms and things.”",
+        "attribution": "**Albrecht Dürer**, Dedication to :person:`Willibald Pirckheimer <pirckheimer>`, Nuremberg, 1525"
+      },
+      "collection_heading": "The Four Books",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "Scholarly Apparatus\n-------------------\n\n* :doc:`Concordance </concordance/index>`\n* :doc:`Bibliography </bibliography/index>`\n* :doc:`People <people/index>`\n* :doc:`Glossary <glossary>`",
+        ".. toctree::\n   :hidden:\n\n   concordance\n   people/index\n   glossary\n   summary\n   title-de"
+      ]
+    },
+    {
+      "path": "buch_01/index.rst",
+      "meta": {
+        "layout": "book",
+        "order": "1",
+        "type": "book",
+        "canonical_id": "Book I",
+        "nav_title": "Book I",
+        "breadcrumb_title": "Book I",
+        "book_subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "Dedication to Willibald Pirckheimer, foundational geometric definitions, Archimedean spirals, volutes, two-view conic sections, and proportional line progressions.",
+        "featured_image": "/_static/figures/book1_spiral_volute.svg"
+      },
+      "anchors": [
+        "buch-01",
+        "buch_01",
+        "unit-1-lines-spirals-conics",
+        "unit-1-lines-spirals-conics-en",
+        "unit-1-lines-spirals-conics-de",
+        "unit-1-lines-spirals-conics-summary",
+        "unit-1-lines-spirals-conics-notes"
+      ],
+      "title": "Book I: Lines, Spirals & Conic Sections",
+      "rubric": "*Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*",
+      "intro": ".. picture:: /_static/figures/book1_spiral_volute.svg",
+      "collection_heading": "Sections",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "buch_02/index.rst",
+      "meta": {
+        "layout": "book",
+        "order": "2",
+        "type": "book",
+        "canonical_id": "Book II",
+        "nav_title": "Book II",
+        "breadcrumb_title": "Book II",
+        "book_subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "Plane figures, angles, regular polygons (exact and rusty-compass workshop methods), Gothic rosettes, pentagonal planar tilings, and area quadrature.",
+        "featured_image": "/_static/figures/book2_durer_vs_euclid_pentagon.svg"
+      },
+      "anchors": [
+        "buch-02",
+        "buch_02",
+        "unit-2-polygons-tilings-quadrature",
+        "unit-2-polygons-tilings-quadrature-en",
+        "unit-2-polygons-tilings-quadrature-de",
+        "unit-2-polygons-tilings-quadrature-summary",
+        "unit-2-polygons-tilings-quadrature-notes"
+      ],
+      "title": "Book II: Plane Figures, Regular Polygons & Tilings",
+      "rubric": "*Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*",
+      "intro": ".. picture:: /_static/figures/book2_durer_vs_euclid_pentagon.svg",
+      "collection_heading": "Sections",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "buch_03/index.rst",
+      "meta": {
+        "layout": "book",
+        "order": "3",
+        "type": "book",
+        "canonical_id": "Book III",
+        "nav_title": "Book III",
+        "breadcrumb_title": "Book III",
+        "book_subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "Architectural columns, triumphal monuments, Nuremberg 49° sundials, optical tower lettering, Roman Antiqua capitals A–Z, and modular Gothic Textura.",
+        "featured_image": "/_static/figures/book3_roman_letter_a.svg"
+      },
+      "anchors": [
+        "buch-03",
+        "buch_03",
+        "unit-3-architecture-gnomonics-typography",
+        "unit-3-architecture-gnomonics-typography-en",
+        "unit-3-architecture-gnomonics-typography-de",
+        "unit-3-architecture-gnomonics-typography-summary",
+        "unit-3-architecture-gnomonics-typography-notes"
+      ],
+      "title": "Book III: Architecture, Gnomonics & Typography",
+      "rubric": "*Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*",
+      "intro": ".. picture:: /_static/figures/book3_roman_letter_a.svg",
+      "collection_heading": "Sections",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "buch_04/index.rst",
+      "meta": {
+        "layout": "book",
+        "order": "4",
+        "type": "book",
+        "canonical_id": "Book IV",
+        "nav_title": "Book IV",
+        "breadcrumb_title": "Book IV",
+        "book_subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "First printed planar fold-out polyhedral nets, the Delian cube duplication and cannonball gauge, cube sciagraphy, perspective drawing machines, and Author's Errata.",
+        "featured_image": "/_static/figures/book4_dodecahedron_net.svg"
+      },
+      "anchors": [
+        "buch-04",
+        "buch_04",
+        "unit-4-polyhedral-nets-perspective",
+        "unit-4-polyhedral-nets-perspective-en",
+        "unit-4-polyhedral-nets-perspective-de",
+        "unit-4-polyhedral-nets-perspective-summary",
+        "unit-4-polyhedral-nets-perspective-notes"
+      ],
+      "title": "Book IV: Polyhedral Nets, Delian Cube & Perspective",
+      "rubric": "*Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*",
+      "intro": ".. picture:: /_static/figures/book4_dodecahedron_net.svg",
+      "collection_heading": "Sections",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    }
+  ],
+  "folios": {
+    "0001": {
+      "status": "ignored",
+      "kind": "cover"
+    },
+    "0002": {
+      "status": "ignored",
+      "kind": "cover"
+    },
+    "0003": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0004": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0005": {
+      "status": "mapped",
+      "unit": "buch_01/sec_01",
+      "kind": "body"
+    },
+    "0006": {
+      "status": "mapped",
+      "unit": "buch_01/sec_01",
+      "kind": "body"
+    },
+    "0007": {
+      "status": "mapped",
+      "unit": "buch_01/sec_02",
+      "kind": "body"
+    },
+    "0008": {
+      "status": "mapped",
+      "unit": "buch_01/sec_02",
+      "kind": "body"
+    },
+    "0009": {
+      "status": "mapped",
+      "unit": "buch_01/sec_02",
+      "kind": "body"
+    },
+    "0010": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0011": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0012": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0013": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0014": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0015": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0016": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0017": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0018": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0019": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0020": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0021": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0022": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0023": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0024": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0025": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0026": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0027": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0028": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0029": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0030": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0031": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0032": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0033": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0034": {
+      "status": "mapped",
+      "unit": "buch_01/sec_03",
+      "kind": "body"
+    },
+    "0035": {
+      "status": "mapped",
+      "unit": "buch_01/sec_04",
+      "kind": "body"
+    },
+    "0036": {
+      "status": "mapped",
+      "unit": "buch_01/sec_04",
+      "kind": "body"
+    },
+    "0037": {
+      "status": "mapped",
+      "unit": "buch_01/sec_04",
+      "kind": "body"
+    },
+    "0038": {
+      "status": "mapped",
+      "unit": "buch_01/sec_04",
+      "kind": "body"
+    },
+    "0039": {
+      "status": "mapped",
+      "unit": "buch_01/sec_04",
+      "kind": "body"
+    },
+    "0040": {
+      "status": "mapped",
+      "unit": "buch_01/sec_04",
+      "kind": "body"
+    },
+    "0041": {
+      "status": "mapped",
+      "unit": "buch_01/sec_04",
+      "kind": "body"
+    },
+    "0042": {
+      "status": "mapped",
+      "unit": "buch_01/sec_04",
+      "kind": "body"
+    },
+    "0043": {
+      "status": "mapped",
+      "unit": "buch_01/sec_04",
+      "kind": "body"
+    },
+    "0044": {
+      "status": "mapped",
+      "unit": "buch_01/sec_04",
+      "kind": "body"
+    },
+    "0045": {
+      "status": "mapped",
+      "unit": "buch_01/sec_04",
+      "kind": "body"
+    },
+    "0046": {
+      "status": "mapped",
+      "unit": "buch_01/sec_05",
+      "kind": "body"
+    },
+    "0047": {
+      "status": "mapped",
+      "unit": "buch_01/sec_05",
+      "kind": "body"
+    },
+    "0048": {
+      "status": "mapped",
+      "unit": "buch_01/sec_05",
+      "kind": "body"
+    },
+    "0049": {
+      "status": "mapped",
+      "unit": "buch_01/sec_05",
+      "kind": "body"
+    },
+    "0050": {
+      "status": "mapped",
+      "unit": "buch_01/sec_05",
+      "kind": "body"
+    },
+    "0051": {
+      "status": "mapped",
+      "unit": "buch_01/sec_05",
+      "kind": "body"
+    },
+    "0052": {
+      "status": "mapped",
+      "unit": "buch_01/sec_05",
+      "kind": "body"
+    },
+    "0053": {
+      "status": "mapped",
+      "unit": "buch_02/sec_01",
+      "kind": "body"
+    },
+    "0054": {
+      "status": "mapped",
+      "unit": "buch_02/sec_01",
+      "kind": "body"
+    },
+    "0055": {
+      "status": "mapped",
+      "unit": "buch_02/sec_01",
+      "kind": "body"
+    },
+    "0056": {
+      "status": "mapped",
+      "unit": "buch_02/sec_01",
+      "kind": "body"
+    },
+    "0057": {
+      "status": "mapped",
+      "unit": "buch_02/sec_02",
+      "kind": "body"
+    },
+    "0058": {
+      "status": "mapped",
+      "unit": "buch_02/sec_02",
+      "kind": "body"
+    },
+    "0059": {
+      "status": "mapped",
+      "unit": "buch_02/sec_02",
+      "kind": "body"
+    },
+    "0060": {
+      "status": "mapped",
+      "unit": "buch_02/sec_02",
+      "kind": "body"
+    },
+    "0061": {
+      "status": "mapped",
+      "unit": "buch_02/sec_02",
+      "kind": "body"
+    },
+    "0062": {
+      "status": "mapped",
+      "unit": "buch_02/sec_03",
+      "kind": "body"
+    },
+    "0063": {
+      "status": "mapped",
+      "unit": "buch_02/sec_03",
+      "kind": "body"
+    },
+    "0064": {
+      "status": "mapped",
+      "unit": "buch_02/sec_03",
+      "kind": "body"
+    },
+    "0065": {
+      "status": "mapped",
+      "unit": "buch_02/sec_03",
+      "kind": "body"
+    },
+    "0066": {
+      "status": "mapped",
+      "unit": "buch_02/sec_03",
+      "kind": "body"
+    },
+    "0067": {
+      "status": "mapped",
+      "unit": "buch_02/sec_03",
+      "kind": "body"
+    },
+    "0068": {
+      "status": "mapped",
+      "unit": "buch_02/sec_03",
+      "kind": "body"
+    },
+    "0069": {
+      "status": "mapped",
+      "unit": "buch_02/sec_04",
+      "kind": "body"
+    },
+    "0070": {
+      "status": "mapped",
+      "unit": "buch_02/sec_04",
+      "kind": "body"
+    },
+    "0071": {
+      "status": "mapped",
+      "unit": "buch_02/sec_04",
+      "kind": "body"
+    },
+    "0072": {
+      "status": "mapped",
+      "unit": "buch_02/sec_04",
+      "kind": "body"
+    },
+    "0073": {
+      "status": "mapped",
+      "unit": "buch_02/sec_04",
+      "kind": "body"
+    },
+    "0074": {
+      "status": "mapped",
+      "unit": "buch_02/sec_04",
+      "kind": "body"
+    },
+    "0075": {
+      "status": "mapped",
+      "unit": "buch_02/sec_04",
+      "kind": "body"
+    },
+    "0076": {
+      "status": "mapped",
+      "unit": "buch_02/sec_04",
+      "kind": "body"
+    },
+    "0077": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0078": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0079": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0080": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0081": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "plate"
+    },
+    "0082": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0083": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0084": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0085": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0086": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0087": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0088": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "plate"
+    },
+    "0089": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0090": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "plate"
+    },
+    "0091": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0092": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0093": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0094": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "plate"
+    },
+    "0095": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0096": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0097": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "plate"
+    },
+    "0098": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "body"
+    },
+    "0099": {
+      "status": "mapped",
+      "unit": "buch_03/sec_01",
+      "kind": "plate"
+    },
+    "0100": {
+      "status": "mapped",
+      "unit": "buch_03/sec_02",
+      "kind": "body"
+    },
+    "0101": {
+      "status": "mapped",
+      "unit": "buch_03/sec_02",
+      "kind": "body"
+    },
+    "0102": {
+      "status": "mapped",
+      "unit": "buch_03/sec_02",
+      "kind": "body"
+    },
+    "0103": {
+      "status": "mapped",
+      "unit": "buch_03/sec_02",
+      "kind": "body"
+    },
+    "0104": {
+      "status": "mapped",
+      "unit": "buch_03/sec_02",
+      "kind": "plate"
+    },
+    "0105": {
+      "status": "mapped",
+      "unit": "buch_03/sec_02",
+      "kind": "body"
+    },
+    "0106": {
+      "status": "mapped",
+      "unit": "buch_03/sec_02",
+      "kind": "body"
+    },
+    "0107": {
+      "status": "mapped",
+      "unit": "buch_03/sec_02",
+      "kind": "body"
+    },
+    "0108": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0109": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0110": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0111": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0112": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0113": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0114": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0115": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0116": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0117": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0118": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0119": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0120": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0121": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0122": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0123": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0124": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "body"
+    },
+    "0125": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "plate"
+    },
+    "0126": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "plate"
+    },
+    "0127": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "plate"
+    },
+    "0128": {
+      "status": "mapped",
+      "unit": "buch_03/sec_03",
+      "kind": "plate"
+    },
+    "0129": {
+      "status": "mapped",
+      "unit": "buch_03/sec_04",
+      "kind": "body"
+    },
+    "0130": {
+      "status": "mapped",
+      "unit": "buch_03/sec_04",
+      "kind": "body"
+    },
+    "0131": {
+      "status": "mapped",
+      "unit": "buch_03/sec_04",
+      "kind": "body"
+    },
+    "0132": {
+      "status": "mapped",
+      "unit": "buch_03/sec_04",
+      "kind": "body"
+    },
+    "0133": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "body"
+    },
+    "0134": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "body"
+    },
+    "0135": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "body"
+    },
+    "0136": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "plate"
+    },
+    "0137": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "body"
+    },
+    "0138": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "body"
+    },
+    "0139": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "body"
+    },
+    "0140": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "body"
+    },
+    "0141": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "body"
+    },
+    "0142": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "plate"
+    },
+    "0143": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "body"
+    },
+    "0144": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "plate"
+    },
+    "0145": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "body"
+    },
+    "0146": {
+      "status": "mapped",
+      "unit": "buch_04/sec_01",
+      "kind": "body"
+    },
+    "0147": {
+      "status": "mapped",
+      "unit": "buch_04/sec_02",
+      "kind": "body"
+    },
+    "0148": {
+      "status": "mapped",
+      "unit": "buch_04/sec_02",
+      "kind": "body"
+    },
+    "0149": {
+      "status": "mapped",
+      "unit": "buch_04/sec_02",
+      "kind": "body"
+    },
+    "0150": {
+      "status": "mapped",
+      "unit": "buch_04/sec_02",
+      "kind": "body"
+    },
+    "0151": {
+      "status": "mapped",
+      "unit": "buch_04/sec_02",
+      "kind": "body"
+    },
+    "0152": {
+      "status": "mapped",
+      "unit": "buch_04/sec_02",
+      "kind": "body"
+    },
+    "0153": {
+      "status": "mapped",
+      "unit": "buch_04/sec_02",
+      "kind": "body"
+    },
+    "0154": {
+      "status": "mapped",
+      "unit": "buch_04/sec_02",
+      "kind": "body"
+    },
+    "0155": {
+      "status": "mapped",
+      "unit": "buch_04/sec_02",
+      "kind": "body"
+    },
+    "0156": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "body"
+    },
+    "0157": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "plate"
+    },
+    "0158": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "body"
+    },
+    "0159": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "body"
+    },
+    "0160": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "body"
+    },
+    "0161": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "plate"
+    },
+    "0162": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "plate"
+    },
+    "0163": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "body"
+    },
+    "0164": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "body"
+    },
+    "0165": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "body"
+    },
+    "0166": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "body"
+    },
+    "0167": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "body"
+    },
+    "0168": {
+      "status": "mapped",
+      "unit": "buch_04/sec_03",
+      "kind": "body"
+    },
+    "0169": {
+      "status": "mapped",
+      "unit": "buch_04/sec_04",
+      "kind": "body"
+    },
+    "0170": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0171": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0172": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0173": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0174": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0175": {
+      "status": "ignored",
+      "kind": "cover"
+    },
+    "0176": {
+      "status": "ignored",
+      "kind": "blank"
+    }
+  }
+}

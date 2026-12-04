@@ -1,0 +1,28 @@
+:folio: 0149
+:signature: [N vj v]
+:book: buch_04
+:language: de
+
+winckelen auß dem .l. vbersich an die cirkellini / da setz ein .n. so ist .n.l. die leng der seyten des vierfachen
+cubi. Wie jch das hernach hab aufgerissen.
+
+.. picture:: 0149.g1.png
+   :alt: Fig. 46 — Four-part construction for quadrupling the cube via Sporus's graduated-ruler neusis: four unit cubes a.b.c.d.e, semicircle g.a.f with chord f.d.I and sliding secant g.k.l.m (k.l = l.m), mean-proportional semicircle a.n.e yielding l.n, and quadrupled-cube face square l.n
+
+VNd so du nůn die vier cubos durch den for angezeygtē weg gemacht hast / so magst du ein anderen
+grösseren cubum der dir für gegeben wirt / nach dem ersten gleycher weyst vilfeltigen
+zwifach drey oder vierfach machen jn halten.
+
+Thů jm also.
+
+Mach ein rechten winckelhacken des eck sey .e. die aufrecht lini .f. vnd die lini .i. vber zwerch / vñ setz den
+einfachen / zwey / drey / vnd vierfachen cubum im aufreyssen all an ein stat / also das von allen vier cubis
+ein yetlichen eck imß winckel .e. vñ zwo seyten auf den zweyen linien .f.i. beleiben / vñ bezeychen von
+den vier cubis einß yetlichs eck auf der lini .i. nach jrem inhalt .e1.e2.e3.e4. vnd zeuch einen Diameter
+oder ortstrich .e.h. durch alle vier eck der vier cubus. Darnach reyß der vier cubus seyten die mit .e1.e2.
+e3.e4. bezeychnet sind parallel vber die lini .e.h. gerad vbersich so weyt du der bedarfst.
+
+So dir nůn ein grössere lenge der seyten eines cubi für geben ist die du nach dem anderen wilt vilfeltigen /
+so leg die selb für gegeben lenge aufrecht auf die lini .i. des einfachen cubi / vnd das sie vnden rür
+die zwerch .e.i. vnd wo dann dise fürgegebne leng oben endet / da setz ein .a. Darnach zeuch ein schlemme
+lini auß dem .e. durch das .a. vnd durch all aufrecht lini .2.3.4. vnd diser schlemmen lini ende sey.

@@ -1,0 +1,18 @@
+:folio: 0123
+:signature: [L iij v]
+:book: buch_03
+:language: de
+
+.. picture:: 0123.g1.png
+   :alt: Roman Antiqua capital Y — geometric construction in square a–b–c–d alongside finished solid specimen
+
+MAch das .z. also in sein fierung / setz auf beden linien vnder vnd neben dem eck .a. zwen puncten .e. f. eyn zehen teyl weyt von der leng .a. b. also setz noch zwen gleych messig ander punctē. g. h. für vnd ob dem eck .d. vnd zeuch gerad .e. f. vnd .g. h. zůsamen. Darnach zeuch den ersten dünnen zug vnder .a. b. von dem .f. hindersich biß in den winckel .b. von dannen zeuch den preyten zug vber ort biß in das .c. Darnach zeuch den dünnen zug auß dem .c. biß zům .g. Darnach schweyf die zwen spitz .e. h. von der hand auß.
+
+Oder mach das .z. also schneyd die fierung .a. b. c. d. mit einer aufrechten lini .e. f. ab / vnd zeuch den pustaben .z. wider darein wie for / aber also / das die zwen zwerch strich oben foren vnd vnden hinden mit den aufrechten .a. c. vnd .e. f. abgeschnitten werden. Wie das hernach ist aufgerissen.
+
+.. picture:: 0123.g2.png
+   :alt: Roman Antiqua capital Z — two geometric constructions above two finished solid black specimens
+
+JTem all diß forgemacht pustaben mag man von neun preyten hoch machen / wie dann die forgemachten zehen preyten hoch sind / vñ werden eben in jrer maß von neun teylen in jr fierung .a. b. c. d. eyn geteylt / wie die forderen durch zehen. Das dest baß zůuersten / hab jch hernach solichen pustaben aufgerissen.
+
+Man macht auch dise pustaben fünf höhe / so man sie klein von der hand schreybet.

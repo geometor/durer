@@ -1,0 +1,18 @@
+:folio: 0114
+:signature: [K v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0114 (Sig. [K v])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00114`` (recto of unsigned leaf ``[K v]``; 1800×2837 px).
+- **Book & Section**: Book III (``buch_03``), woodcuts for Roman Antiqua capital **H** (continuing folio ``0113``), complete text and woodcuts for capital **I**, and complete construction text for capital **K** (whose woodcuts follow at the top of folio ``0115``).
+- **Figure Inventory**:
+  - ``0114.g1.png`` (**Roman Antiqua H**, ``plate``, ``invert_png: true``): Construction diagram of ``H`` in square ``a, b, c, d`` with midline ``e, f`` and eight serif circles, paired with finished solid black specimen ``H``. (Crop adjusted to ``[245, 370, 1245, 816]`` to preserve full left labels ``a, e``, right serif of ``H``, and avoid slicing into the ``I`` text line below.)
+  - ``0114.g2.png`` (**Roman Antiqua I**, ``plate``, ``invert_png: true``): Construction diagram of centered vertical stem ``I`` in square ``a, b, c, d`` with four serif circles, paired with finished solid black specimen ``I``.
+- **Typography & 1525 Orthography**:
+  - Two woodcut decorative initials ``D`` (``DAs``, ``DEß``).
+  - Compositor quirks preserved verbatim: ``zwerhen`` (lines 6–7, for ``zwerchen``), ``Diamter`` (line 8, missing ``e``), ``mustdu`` (line 15, fused).
+  - Authentic 1525 forms preserved verbatim: ``gleych mesig``, ``preyten`` / ``preit`` / ``breyten``, ``d’ leng`` / ``d’ fierung`` / ``d’ dün zug`` (*der*), ``plintrissen`` / ``plintstrich`` (*Blindrisse / Blindstrich* = drypoint/construction guide lines), ``zipfels``, ``öber``, ``vber ort``.
+  - Period transparent archival tab/clip appears at right edge near middle (outside cropped graphics).

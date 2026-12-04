@@ -1,0 +1,16 @@
+:folio: 0046
+:signature: [D iij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0046 (Sig. [D iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00046`` (verso of ``D iij``, unnumbered; 1800×2776 px).
+- **Book & Section**: Book I (``buch_01``), Proportional Straight Lines: first two methods for proportional elongation of line segments — arithmetic progression via equal base divisions (Fig. 43) and geometric progression via doubling base intervals (Fig. 44).
+- **Figure Inventory**:
+  - ``0046.g1.png`` (**Fig. 43**, ``diagram``, ``invert_png: false``): Right triangle ``a.b.c`` with base ``b.c`` divided into 5 equal parts (``4, 3, 2, 1``), stepped vertical/horizontal lines meeting diagonal ``a.c``, and extracted vertical segments ``a``–``b``, ``4, 3, 2, 1`` on the right; printed numeral ``43`` at top center.
+  - ``0046.g2.png`` (**Fig. 44**, ``diagram``, ``invert_png: false``): Right triangle over baseline ``a``–``b`` with doubling intervals ``1, 2, 3, 4``, vertical lines capped at ``c, d, e, f`` along diagonal ``f.b``, and extracted vertical segments ``4 f, 3 e, 2 d, 1 c`` on the right; printed numeral ``44`` at top center.
+- **Typography & 1525 Orthography**:
+  - Ornamental woodcut initial ``E`` (3-line drop cap) followed by capital ``Y`` (``EYner``).
+  - Authentic 1525 forms and author/compositor letter-label quirks preserved verbatim: ``erlengē``, ``zwue``, ``zůsamē``, ``abgeschnyten``, ``ebnē``, ``schlechtest``, ``aufgeryssen``, ``nahent``, ``erweitrung``, ``than`` (*tun*), ``puncktē / c /`` and ``ortlini / f / g /`` (1525 text reads ``c`` and ``f/g`` where the woodcut Fig. 44 labels the right base vertex ``b``), ``fert``, ``dañ``, ``nachfolget``.

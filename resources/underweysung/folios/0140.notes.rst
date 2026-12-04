@@ -1,0 +1,15 @@
+:folio: 0140
+:signature: N ij
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0140 (Sig. N ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00140`` (recto of ``N ij``, printed signature ``N ij`` below the text block; corresponds to SLUB N1525 p. 151; 1800×2837 px).
+- **Book & Section**: Book IV (``buch_04``), Archimedean Polyhedral Nets: Fig. 37 (**Cuboctahedron**, ``[3.4.3.4]``, described on folio ``0139``), followed by the descriptive text introducing the fourth semi-regular solid — **Truncated Octahedron** (``[4.6.6]``, 8 regular hexagons + 6 squares, :math:`V=24, E=36, F=14`, illustrated on folio ``0141`` as Fig. 38).
+- **Figure Inventory**:
+  - ``0140.g1.png`` (**Fig. 37**, ``diagram``, ``invert_png: false``): Planar fold-out net of the cuboctahedron (central square with four alternating triangle-square-triangle pinwheel arms and a sixth square hinged at the bottom left), with printed numeral ``37`` at top center.
+- **Typography & 1525 Orthography**:
+  - Woodcut ornamental initial ``D`` followed by ``As`` (``DAs Viert``; minor type spacing inside ``Vi ert``).
+  - Authentic 1525 forms preserved verbatim: ``sechs ecketter``, ``vier ecketter``, ``zůsamen`` (broken ``zůsa- / men`` across lines), ``vñ`` (*vnd* abbreviation in ``vier vñ zweyntzig``), ``dreysig``.

@@ -1,0 +1,33 @@
+{
+  "folio": "0092",
+  "book": "buch_03",
+  "signature": "[H v v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0092.g1",
+      "file": "0092.g1.png",
+      "svg_file": "",
+      "bbox": [
+        345,
+        595,
+        1440,
+        1205
+      ],
+      "bbox_xyxy": [
+        345,
+        595,
+        1785,
+        1800
+      ],
+      "type": "diagram",
+      "label": "Fig. 14",
+      "caption": "Fig. 14 — Alternative column pedestal elevation with molded base and cornice profiles constructed along 45-degree diagonal lines, with proportional scales (1, 2, 3 at top; 1, 2, 4, 3 at base).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

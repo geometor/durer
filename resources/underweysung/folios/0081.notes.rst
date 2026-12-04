@@ -1,0 +1,14 @@
+:folio: 0081
+:signature: G iij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0081 (Sig. G iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00081`` (recto of third leaf of gathering ``G``; 1800×2868 px).
+- **Book & Section**: Book III (``buch_03``), Gothic Cornice Profiles & Pier Ground Plans: Full-page architectural construction plate illustrating the text on folio ``0080`` (*etlich grund zů den pfeileren* and *etliche vberschiessete gesims*).
+- **Figure Inventory**:
+  - ``0081.g1.png`` (**Pier Plans & Cornice Profiles**, unnumbered, ``diagram``, ``invert_png: false``): Composite pure-line architectural sheet containing five nested stepped cornice/plinth elevation profiles at upper left and six compass-drawn Gothic pier cross-sections (cusped trefoil triangle, scalloped diamond, ribbed circle, smooth trefoil, grand quatrefoil with compass centers marked, and concave star-cusped pier).
+- **Typography & 1525 Orthography**:
+  - No body text; only printed gathering signature ``G iij`` at lower right.

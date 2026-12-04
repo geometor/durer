@@ -1,0 +1,16 @@
+:folio: 0083
+:signature: G iiij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0083 (Sig. G iiij)
+========================================================
+
+- **BSB scan**: ``bsb00084858_00083`` (recto of fourth leaf of gathering ``G``; 1800×2868 px).
+- **Book & Section**: Book III (``buch_03``), Column Capitals (*captel*) & Abacus Edge Moldings (*blatten*):
+  - Continuation from folio ``0082`` of the concave-sided abacus construction (``a.b.c.d.e``) and six varied edge profiles (*fasen*, *wellen*, *holkelen*, *schlangen lini*).
+  - Important methodological reflection on Vitruvius (*der hoch berumbt Vitruuius vñ ander gesucht haben vñ gůt ding gefunden / aber darmit ist nit auf gehaben / das nit anders / das auch gůt sey gefunden můg werden*) defending open-ended invention in non-provable aesthetic proportions.
+  - Geometric prescription for the first four of six column capitals divided into six vertical units (continued on folio ``0084``; illustrated on folio ``0086`` as Fig. 6).
+- **Figure Inventory**: None (full-page 40-line prose folio; printed signature ``G iiij`` at lower right).
+- **Typography & 1525 Orthography**:
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``bustaben`` (*buchstaben*), ``eiu`` and ``Eiu`` (turned ``n`` → ``u`` for *ein* / *Ein*), ``bie dickē`` (``b`` for ``d`` in *die dickē*), ``dret`` (*tritt*), ``d’ massen``, ``rösche wellen``, ``berumbt Vitruuius``, ``bewissen``, ``firt felt``, ``auspogē cirkeltrū``, ``vberllauffen`` (double ``ll``).

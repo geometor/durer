@@ -1,0 +1,33 @@
+{
+  "folio": "0047",
+  "book": "buch_01",
+  "signature": "[D iiij]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0047.g1",
+      "file": "0047.g1.png",
+      "svg_file": "",
+      "bbox": [
+        251,
+        803,
+        906,
+        866
+      ],
+      "bbox_xyxy": [
+        251,
+        803,
+        1157,
+        1669
+      ],
+      "type": "diagram",
+      "label": "Fig. 45",
+      "caption": "Fig. 45 — Convex quarter-circle arc (b.c, center a) producing proportional vertical segments d, e, f, g in both standard and 90-degree rotated orientations with extracted segment families below.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

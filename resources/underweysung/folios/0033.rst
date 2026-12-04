@@ -1,0 +1,11 @@
+:folio: 0033
+:signature: C iij
+:book: buch_01
+:language: de
+
+thuren dach / oben in den 14 grad / Jch hab auch der mauren dicken hie bey angezeigt mit der jnnern lini / da bey du merckest wie vil die mauer oben düner soll seyn dañ vnden / diß gibt sich in der maß selbst / Solchs hab ich hie vnden aufgeryssen.
+
+.. picture:: 0033.g1.png
+   :alt: Fig. 32 — Curved tower-roof profile (thuren dach) with 19-division arc construction and tapering inner wall thickness
+
+VOn nötten ist den Steynmetzen zů wissen / wie sie ein halben zirckelryß oder bogen lini in die leng söllen ziehen / das sie der ersten in der höch vnd sonst in allen dingen gemeß bleyben von der gewelb wegen die sie schliessen / diß wöll wir also machen / Mach ein vberlengte vierrung / noch so lang als hoch / oben .a.b. vnden .c.d. Darnach teil die lini / c / d / mit eym puncktenn e / in der mitt von eynander / vnd nym ein zirckel / setz jn mit dem ein fuß in den punckten / e / vñ reiß mit dem andern fuß auß dem punckten c ein runden ryß vbersich herum / byß in den punckten d / so rürt diser bogen die ober lini .a.b. Darnach teyl die lini /.d/ mit eylf punckten in 12 gleiche felt / vnd far auß allen punckten mit geradē barlinien vbersich in den bogē / Darnach mach neben dise vberlengte firung zů gleicher höch vñ stellung / ein andre noch meer vberlengte fierung deins gefallens / die sey oben .f.g. vnden .h i / vnnd teyl sie mit eylf aufrechter barlinien in 12 gleiche felder wie die erst / Darnach zeüch auß allen punckten / des ersten bogens die durch die eylf aufrechten linien darinn worden sind / vber zwerch gerad barlinien / durch die aufrechten linien in der lengern fierung / wo sich dañ die creutz linien schliessen / da hyn zeüch die lengern bogen lini / vnd heb beym / h / an vnd zeüch sie von punckt zů punckt / byß du kumst in den punckten i wie ich dann das vnden hab aufgeryssen.

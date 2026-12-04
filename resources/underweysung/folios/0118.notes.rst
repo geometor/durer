@@ -1,0 +1,17 @@
+:folio: 0118
+:signature: L
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0118 (Sig. L)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00118`` (recto of first leaf of gathering ``L``, printed signature ``L`` at lower right; 1800×2837 px).
+- **Book & Section**: Book III (``buch_03``), continuation and woodcut of Roman Antiqua capital **P** (begun at the foot of folio ``0117``), followed by complete construction text for capital **Q** (long sweeping tail and shorter curved tail; woodcuts follow at the top of folio ``0119``).
+- **Figure Inventory**:
+  - ``0118.g1.png`` (**Roman Antiqua P**, ``plate``, ``invert_png: true``): Construction diagram of ``P`` in square ``a, b, c, d`` with midlines ``e, f`` and ``g, h``, vertical ``i, k``, and bowl centers ``l, m, n, o, p`` illustrating both the rounded and pointed lower bowl variants, paired with finished solid black specimen ``P``.
+- **Typography & 1525 Orthography**:
+  - Woodcut decorative initial ``D`` (``DAs .q.``).
+  - Compositor quirks preserved verbatim: ``schueyden`` (line 7, turned ``n`` for ``schneyden``), ``wirtda`` (line 7, missing word space), ``auf`` / ``recht`` (lines 8–9, broken without hyphen), ``rrechte`` (line 23, doubled initial ``r``), ``doppell`` (line 32, doubled final ``l``).
+  - Authentic 1525 forms preserved verbatim: ``albeg`` (*allweg*), ``preytem``, ``vnnd``, ``hacken`` (*Haken* = bowl), ``alfabet``, ``schwantz``, ``an hebt``, ``krüme`` (*Krümme*), ``schlems`` (*schräg/schief*), ``auf die letze`` (*zuletzt*), ``herum̄`` (*herumb*), ``groste``.
+  - Period transparent archival tab/clip appears at right edge near middle (outside cropped graphic).

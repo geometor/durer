@@ -1,0 +1,11 @@
+:folio: 0080
+:signature: [G ij v]
+:book: buch_03
+:language: de
+
+SO jch foren mit den seülen hab angefangē / will jch ein wenig weiter dar von schreyben. Gar manicherley weyß můgē die seülen gemacht werden / vñ nach dem sie tragen sollen / so vil můsen sie stercker sein. Etlich machenn den seülen fůß vnnd haubter / aber einteyls machen nur pfeyler die auß dem grund stechen / vñ in der höch teylt man jre teyl auß zů den pögen der gewelb / oder man lest den pfeiler für streychen / vñ wesunder zird der bögen dorein laufen / wie sich dañ das begibt dʒ etwan ein stab in ein holkeln / vnd ein widerwerdigs durch das ander schleüft / wer dem recht thůt / sicht es frembd vñ wercklich / wie das die kunstreychen bauleut wol wissen / in soliche pfeiler mag auch manicherley verkerung der holkelenn stebe fasenn ecke vnnd winckel gebraucht werdenn. Aber dise ding můsen im grund ordenlich auf gerissen vnd darnach aufgezogen werden. Es můgen vier pfeyler gegen einander gesetzt werden einer größ / vnd ein ytlicher sein sunder zyrd im grundt haben / so die aufgezogen vñ auf der pfeyler teyl ein gewelb geschlossen wirdt / sicht das gar wunderlich / wer aber mer lieb zů gleychen dingen hat der gebrauch sich der seins gefallens. Nach dem aber vil sind die grosse lieb haben zů seltzamen reychungen in den gwelben zůschliessen / von wolstandes wegen / so will jch vnden eine aufreissenn / ob die ymant gefelt der mag sich jer gebrauchen. Auch will jch etlich grund zů den pfeileren machen vnd aufreysen.
+
+Des gleychenn etliche vberschiessete gesims die man vnden zů den pfeyllern braucht / hoch oder nider ob dem estrich. In dem hab ein yedlicher selb auf die rech maß acht / dann soltenn alle ding nach der leng aufgeschrieben werden / wurd diß bůchlein gar zů lang. Vnd weliche grund mit einfachen ryssen zogeu sind / die sollen doch vnden in jren anfengen in rechter maß beleybet vnd verleystet werden / wie das die aufgerisnen gesims hernach anzeygen / man mag auch die pfeyler von allerley ecken machen vnd zird dareyn bringen wie man will.
+
+.. picture:: 0080.g1.png
+   :alt: Fig. 4 — Square ground plan of an intersecting Gothic star-rib vault connecting four piers

@@ -1,0 +1,17 @@
+:folio: 0107
+:signature: [K v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0107 (Sig. [K v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00107`` (verso of leaf ``K``, unsigned; 1800×2850 px).
+- **Book & Section**: Book III (``buch_03``), optical scaling of inscriptions and architectural sculpture on high towers and columns (*Schrift an hohen Thürnen*), transitional leaf immediately preceding the Roman Antiqua capital alphabet on ``K ij`` (``0108``).
+- **Figure Inventory**:
+  - ``0107.g1.png`` (**Tower Inscription Optical Scaling**, ``diagram``, ``invert_png: false``): Full-width woodcut diagram of a Gothic-arched tower wall ``a–b`` with 9-line progressively enlarged Roman capital inscription (*DAS · W · / GOTES / BLEIBT / EWIGLICH / DIS · WORT / IST · CRISTVS / ALLER · CRIST / GLAVBIGEN / HEIL*), sight rays from viewer eye point ``c`` through equally divided circular arc ``b–e`` (numbered ``1``–``17``) and parallel scaling line ``f–g``. Note that dotted capitals ``İ`` appear in ``BLEİBT``, ``EWİGLİCH``, ``DİS``, ``İST``, ``CRİSTVS``, ``CRİST``, and the woodcut cutter carved ``b`` twice at the bottom left/middle (for ``b`` and ``e``) plus ``g`` and ``c``.
+- **Typography & 1525 Orthography**:
+  - Woodcut decorative initial ``E`` (``ES``).
+  - Authentic 1525 forms preserved verbatim: ``thürn`` / ``thuren`` / ``thurn`` / ``thüren`` / ``thurē`` / ``thurns`` (six spelling variants on one page), ``bustaben`` / ``pustabē``, ``dañ``, ``vñ``, ``dz``, ``parlinien`` / ``parlini``, ``cirkeldrum`` / ``cirkeldrums``, ``dryangels``, ``gleychmesig``, ``zůbrauchen``, ``hindersetzē``, ``nennē``, ``anderē``, ``zirē``, ``wirdt`` / ``wird``.
+  - Cross-reference in text to Book I Fig. 16 (``der .16. figur des lini büchleins``).
+  - Transparent library clip visible on left margin of the BSB scan.

@@ -1,0 +1,57 @@
+{
+  "folio": "0079",
+  "book": "buch_03",
+  "signature": "G ij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0079.g1",
+      "file": "0079.g1.png",
+      "svg_file": "",
+      "bbox": [
+        120,
+        377,
+        1296,
+        1152
+      ],
+      "bbox_xyxy": [
+        120,
+        377,
+        1416,
+        1529
+      ],
+      "type": "diagram",
+      "label": "Fig. 2",
+      "caption": "Fig. 2 — Six pointed cones and pyramids (Piramides) erected over circular, triangular, square, pentagonal, hexagonal, and 12-division polygonal bases (a, d, e, f, g, h).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0079.g2",
+      "file": "0079.g2.png",
+      "svg_file": "",
+      "bbox": [
+        745,
+        1535,
+        618,
+        772
+      ],
+      "bbox_xyxy": [
+        745,
+        1535,
+        1363,
+        2307
+      ],
+      "type": "diagram",
+      "label": "Fig. 3",
+      "caption": "Fig. 3 — Three classes of cones/pyramids: right-centered apex over base midpoint, right-angled apex over base edge, and oblique overhanging apex projecting past the base.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

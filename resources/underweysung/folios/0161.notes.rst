@@ -1,0 +1,14 @@
+:folio: 0161
+:signature: [P ij v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0161 (Sig. [P ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00161`` (verso of ``P ij``, unnumbered; 1800×2698 px).
+- **Book & Section**: Book IV (``buch_04``), Perspective Ray Construction: left page of the two-page spread **Fig. 56** (continuing across the inner gutter onto folio ``0162``, sig. ``P iij``), illustrating the dual-viewpoint ray projection described on folios ``0159``–``0160``.
+- **Figure Inventory**:
+  - ``0161.g1.png`` (**Fig. 56 (left half)**, ``diagram``, ``invert_png: false``): Full-page perspective ray diagram printed with numeral ``56`` at upper right; shows elevation light ``liecht o`` and plan light ``liecht p`` at left, ``Cubus aufrecht`` (``1 4``, ``2 3``, ``a d``, ``b c``) above ground line ``h e – i – k – f g``, ``Cubus Im grund`` (``1 a``, ``2 b``, ``4 d``, ``c 3``) with hatched ``schatten`` (``l m n``) inside plane ``e f g h``, and the vertical transparent picture-plane line (*superficies*) near the right margin marked with upper and lower eye symbols where visual rays cross en route to the dual viewpoints on folio ``0162``.
+- **Crop Verification**:
+  - Existing crop ``0161.g1.png`` verified at ``bbox: [208, 153, 1540, 2315]`` (``bbox_xyxy: [208, 153, 1748, 2468]``, exact 0.00 pixel diff); encloses numeral ``56``, the complete left vertical axis, bottom ground edge ``h g``, and all rays extending cleanly to the right gutter edge without dark binding shadow.

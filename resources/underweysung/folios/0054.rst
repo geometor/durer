@@ -1,0 +1,21 @@
+:folio: 0054
+:signature: [E v]
+:book: buch_02
+:language: de
+
+ABer ee das ich die figuren an heb zůmachen / will ich vor ein wenig von den wincklen reden / Erstlich soll man mercken / das ein winckel vnd ein eck glech linien haben / Aber die vnderschid des winckels vnd eckes / im werck ist diser / Wenn du aussen auf die scherpf sichst / so heist es eyn eck / sichstu aber jnnen in die tyfe / so heist es ein winckel / das hab ich vnden aufgeryssen / zum eck außwēdig gesetzt ein .a. vnd in winckel ein .b.
+
+.. picture:: 0054.g1.png
+   :alt: Fig. 3 — Right angle distinguishing exterior corner (a eck) from interior angle (b winckell)
+
+MAn soll auch mercken das dreyerley winckel vñ eck sind / ein rechter ein weyter vnd ein enger / die werden leichtlich also gemacht / Erstlich zů dem rechten winckel / reiß zwů gerad lini / ongeferlich creutzweiß vber eynander / vnnd in dem puncktenn da sie an eynander abschneidenn / setz ein .a. vnnd nym ein zirckel / setz jn mit dem ein fuß in das .a. vnd mit dem andern reiß durch drey örter der gestrackten liniē / Vnd wo sie abgeschnyden werden / da setz .b.c.d. vnd zeüch .b.c. vnd .c.d. mit geraden linien zůsamen / so ist .b.c.d. ein rechter winckelhacken / Darnach zeüch die lini .c.d. lenger hynauß / biß an das end .e. vnd neig die aufrecht lini mit dem end .b. gegē dem .d. so begeben sich zweyerley winckel / ein enger zwischen .b.d. vnnd ein weytter zwischen .b.e. dann was eim teyl genūmen / wirdet dem andern zůgelegt / diß hab ich vnden aufgeryssen.
+
+.. picture:: 0054.g2.png
+   :alt: Fig. 4 — Thales-semicircle construction of right angle b.c.d centered at a, and supplementary acute (b.c.d) and obtuse (b.c.e) angles on straight line e.c.d
+
+MAn soll auch wissen / wenn zwo gerad linien / durch einander creutzweiß gleich gezogen werden so geben sie vier recht winckel / werden sie aber vngleich durch einander gezogen / so werden zweyerley winckel / allweg die gegen eynander vber steen die sind gleich an einander / sie sind weit oder eng wie das vnden aufgeryssen ist.
+
+.. picture:: 0054.g3.png
+   :alt: Fig. 5 — Perpendicular intersecting lines (gleich wincklich) and oblique intersecting lines forming equal opposite vertical angles (eng, weit)
+
+DIse dreyerley winckel mügen auch mit krumen linien gezogen werden / außgebogen als wen zwen zirckel durch einander gend / oder eingebogen hol / als wenn zwen kegel aussen in einem punckt an ein ander anrůren / so machē sie zwen solch winckel / es ist auch die endrung in kleinen vnnd grossen zirckelryssen / die man im winckel zůsamen zeücht / Es werden auch winckel gezogen mit zirckelryssen in ein ander / die ein form gewinen wie die eber zeen / die mügen mit gleichen zirckelli-

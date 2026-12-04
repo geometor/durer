@@ -1,0 +1,15 @@
+:folio: 0063
+:signature: [E vj]
+:book: buch_02
+:language: de
+
+puncten.10.vñ reyß mit dem andern fuß auß dem Centrum.a.im forgemelten blat / den anderen ryß / also thů jm durch alle sechs spitzige bletter / vnnd such diser ryß centra / in den puncten der bustaben der spitzigen bletteren. Es sind auch zweyerley steren zůreysen / auß eim fünfeck / vnd sibeneck / thů jm also / reyß ein cirkellinien vmb ein fünf / vnd auch vmb ein sibenn eck. Darnach setz ein cirkel mit dem einen fuß in der puncten einen / der im cirkelryß stett / vnnd thů den anderen fuß / so weyt auf / das er die zwen negsten puncten in den seyten růr / vnd reyß rund von eim zům anderen / also far zů rings herumb / das thů im fünf vñ siben teylen. so sichstu wʒ disse ryß für zwen sterē machē. Wie ich sölichs alles hernach aufgerissen hab / auß solichem würst du geursacht vil anders mer zů ziehen. Es ist auch vill seltzams maßwerchs / Durch die drümer des cirkels zů reyssen.
+
+.. picture:: 0063.g1.png
+   :alt: Fig. 21a — 3×3 square-lattice circle packing (nine tangent circles in nine squares)
+
+.. picture:: 0063.g2.png
+   :alt: Fig. 21b — Hexagonal/rhombic circle packing inside a 24-triangle rectangle 1.2.3.4 with centers a through r (7 whole and 10 half circles)
+
+.. picture:: 0063.g3.png
+   :alt: Fig. 21 — Twelve overlapping circles passing through center a (1–12) with four concentric inner circles a, b, c, d, e

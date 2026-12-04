@@ -1,0 +1,18 @@
+:folio: 0024
+:signature: [B iiij v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0024 (Sig. [B iiij v])
+============================================================
+
+- **BSB scan**: ``bsb00084858_00024`` (verso of ``B iiij``, unnumbered; 1800×2799 px).
+- **Book & Section**: Book I (``buch_01``), 6-Spoke × 8-Division Spiral (Fig. 20, illustrating folio ``0023`` Paragraph 2), followed by Two Methods for Trisecting a Line Segment (*in drey gleiche theyl zů teylen*) and Perpendicular Bisection of a Straight Segment and Convex/Concave Circular Arcs (*zirckeltrum* / *holl zirckeltrum*, illustrated on folio ``0025`` as Fig. 21).
+- **Figure Inventory**:
+  - ``0024.g1.png`` (**Fig. 20**, ``diagram``, ``invert_png: false``): Paired woodcuts — at left, 6-spoke wheel (``1``–``6`` clockwise around center ``a``) with vertical radius ``6``–``a`` divided into 8 parts (``1``–``7``) tracing a $1\frac{1}{3}$-turn spiral; at right, the finished spiral (*ledig*) with two leftward horizontal tangents and numbered vertices; numeral ``20`` below center.
+- **Mathematical & Terminological Notes**:
+  - Presents two classic Thales/similarity trisections of an arbitrary segment ``a.b``: (1) central projection from vertex ``g`` through a parallel 3-unit segment ``e.f``; (2) leaning ``a.b`` obliquely between 4 equidistant parallel lines ``1, 2, 3, 4``.
+  - Also presents Euclid's *Elements* I.10 / III.30 perpendicular bisection (*vesica piscis*) extended to convex and concave circular arcs (*holl zirckeltrum*).
+- **Typography & 1525 Orthography**:
+  - Large calligraphic woodcut initial ``E`` (``ES ist von nötten``).
+  - Authentic 1525 forms preserved verbatim: ``nötten``, ``fürgebē``, ``mynder``, ``aufrechten``, ``vñ``, ``paralel``, ``zween``, ``dē``, ``anrůrt``, ``zwů``, ``itz``, ``gleyche``, ``obeynander``, ``fürgenūme``, ``lein``, ``aufgeriessen`` / ``auffgeriessen``, ``lerē``, ``bedarfst``, ``still sten``, ``thůe``, ``zůgleicher``, ``holl zirckeltrum``, ``hieunden``, ``durchschneydt``.

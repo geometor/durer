@@ -1,0 +1,19 @@
+:folio: 0005
+:signature: [A i r]
+:book: frontmatter
+:language: de
+
+.. picture:: 0005.g1.png
+   :alt: Title page of Albrecht Dürer's Underweysung der messung (Nuremberg, 1525) with calligraphic woodcut initial V and Imperial privilege
+
+| VNderweysung der messung / mit dem zirckel vñ richt
+| scheyt / in Linien ebnen vnnd gantzen corporen /
+| durch Albrecht Důrer zů samen gezogē /
+| vnd zů nutz allē kunstlieb habenden
+| mit zů gehörigen figuren / in
+| truck gebracht / im jar.
+| M. D. X X v.
+
+| Mit begnadung Kayserlicher im end eyngeleibter Frey=
+| heyt damit sich ein yglicher vor scha
+| den zů hůten wyß ꝛc.

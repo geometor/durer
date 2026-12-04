@@ -1,0 +1,15 @@
+:folio: 0080
+:signature: [G ij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0080 (Sig. [G ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00080`` (verso of ``G ij``, unnumbered; 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), Gothic Piers, Rib Vaulting & Plinth Cornices: Discussion of piers (*pfeyler*) vs. columns with bases and capitals (*fůß vnnd haubter*), intersecting vault ribs (*pögen der gewelb*), hollow/fillet moldings (*holkelenn stebe fasenn*), ground plan of a star-rib vault (Fig. 4), and introduction to the stepped cornice profiles (*vberschiessete gesims*) and pier plans illustrated on folio ``0081``.
+- **Figure Inventory**:
+  - ``0080.g1.png`` (**Fig. 4**, ``diagram``, ``invert_png: false``): Square ground plan of an asymmetric rotated Gothic star-rib vault (*gewelb*) uniting four corner piers; printed numeral ``4`` at top center.
+- **Typography & 1525 Orthography**:
+  - Woodcut initial ``S`` + capital ``O`` (``SO``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``angefangē``, ``můgē``, ``můsen``, ``machenn``, ``pögen``, ``wesunder`` (*besunder*), ``dorein``, ``dʒ``, ``holkelenn``, ``fasenn``, ``werdenn``, ``gwelben``, ``jer`` (*jrer*), ``rech maß`` (missing ``t`` for *recht maß*), ``zogeu`` (turned ``n`` → ``u`` for *zogen*), ``beleybet``, ``verleystet``.

@@ -1,0 +1,14 @@
+:folio: 0048
+:signature: [D iiij v]
+:book: buch_01
+:language: de
+
+.. picture:: 0048.g1.png
+   :alt: Fig. 46 — Concave quarter-circle arc (hol zirckeltrum) inside rectangle a.b.c.d producing proportional ordinates e, f, g, h in upright and 90-degree rotated positions with extracted vertical segment families below
+
+EIn andere meinung linien gegen einander zů erlengē schier durch den vorigē weg / mach oder reiß ein vierteyl eins zirckels .b.c. des Centrum sey .a. vnd teyl das mit / 4 / punckten in 5 gleyche felt / vnd far auß disen 4 punckten mit geraden linien / gerad vndersich / auf ein zwerch lini / so finst du wie sich die linien gegen einander halten / vnd finst auch darauß / jr breitte vnd dicke / etwas darauß zů machen / wie ich dasnachfolget hab aufgeryssen.
+
+.. picture:: 0048.g2.png
+   :alt: Fig. 47 — Concave quarter-circle arc b.c centered at a divided into 5 equal arc intervals (1, 2, 3, 4) dropping vertical segments to the baseline, shown with extracted segments 1–4 on the right
+
+ABer in summa / all aufrecht linien die ordenlich in gleicher oder vngleicher weitten neben einander / auf ein zwerch lini gestelt werdē / die sind dreyerley weiß ab zůschneiden / mit einer holē / vnd außgebogē zirckellini / oder mit einer ortlini lang oder kurtz / gibt ein ytlichs sein sonder art / Vnd wie woll es vor als gemacht ist / so verstee es doch ytzt noch klerer / Reiß ein zwerch lini .a.b. vnd stell vier aufrecht linien darauf mit zyfern / 1 / 2 / 3 / 4 / bezeichet / vnnd zeüch bey dem end / a / ein rechte lini vbersich / Darnach nym ein zirckel / setz jn mit dem einn fuß auf dise aufrechte lini / vnd den andern fuß setz vnden auf die lini .a. vnd reyß durch all vier linien hynauß / so werdenn sie durch dise art in rechter ordnung abgeschnyden / So du aber die linien kürtzer gegen ein ander wildt abschneiden / so thůe den zirckel weytter auf / vnd setz jn in der aufrechten lini .a. höher dann vor / vnnd den andern fuß setz wider vnden in die lini / a. in die vorig stat / vnnd reiß durch die andern linien hynauß / so werden sie kürtzer abgeschniden dañ vor / Diß ist nun mit dem

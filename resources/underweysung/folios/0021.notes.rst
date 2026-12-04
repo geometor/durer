@@ -1,0 +1,17 @@
+:folio: 0021
+:signature: B iij
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0021 (Sig. B iij)
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00021`` (recto of ``B iij``, pencil pagination ``9`` at upper right; 1800×2859 px).
+- **Book & Section**: Book I (``buch_01``), Full-Page Orthographic Projection of the Cylindrical Helix / Screw Line (*schrauffen lini*, Fig. 17), illustrating the construction detailed on folio ``0020``.
+- **Figure Inventory**:
+  - ``0021.g1.png`` (**Fig. 17**, ``diagram``, ``invert_png: false``): Full-page descriptive-geometry woodcut showing the 12-division circular plan (``1``–``12``, center ``a``, 6 intersecting diameters) below horizontal ground line ``c``–``d`` (meeting vertical axis at ``b``), uniformly graduated vertical elevation axis ``b``–``a`` (``1``–``17`` up to ``a``), orthogonal grid projecting the cylindrical helix as a 1.5-period sine curve, and numeral ``17`` at upper left.
+- **Mathematical & Terminological Notes**:
+  - First printed orthographic projection of a cylindrical circular helix (sine wave) derived systematically from a circular plan and linear height scale.
+- **Typography & 1525 Orthography**:
+  - Signature ``B iij`` printed at lower right beside the circular plan. Three-line right-margin caption ``Diß ist der vorbe / schryben schneck / vnd seyn grund.``
+  - Authentic 1525 forms preserved verbatim: ``vorbeschryben``, ``schneck``, ``seyn grund``.

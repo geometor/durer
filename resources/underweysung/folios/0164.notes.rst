@@ -1,0 +1,19 @@
+:folio: 0164
+:signature: Q
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0164 (Sig. Q)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00164`` (printed signature ``Q`` at foot below ``b b``; recto of first leaf of quire ``Q`` photographed with its pasted-on horizontal paper fold-out extension opened flat; 1800×1767 px).
+- **Collation Note (BSB Lacuna)**:
+  - Preceding leaf ``[P iiij]`` (recto & verso, containing Figs. 58–60) is missing from the Munich BSB exemplar ``bsb00084858``; numbering resumes here with printed numeral ``61`` and signature ``Q``.
+- **Book & Section**: Book IV (``buch_04``), Direct Perspective Shadow Construction: constructing the cast shadow ``b.l.m.n.d`` directly within the already foreshortened perspective view by dropping vertical ``o–p`` (``a a`` to ``b b``) and intersecting light rays (*radios*) from ``o`` through upper cube vertices ``2. 3. 4.`` with ground rays from ``p`` through base vertices ``b. c. d.``, illustrated by **Fig. 61** (with the famous fold-out slip showing a standing observer's eye ray establishing the vanishing point/horizon) and followed on verso ``0165`` by the finished shaded version **Fig. 62**.
+- **Figure Inventory**:
+  - ``0164.g1.png`` (**Fig. 61**, ``diagram``, ``invert_png: false``): Combined perspective shadow diagram (printed numeral ``61``, vertical line ``a a`` – ``o`` – ``p`` – ``f`` – ``b b``, ground plane ``g h e f``, cube ``1 2 3 4`` / ``a b c d``, shadow vertices ``l m n``) seamlessly extended onto the right-hand fold-out paper slip bearing a woodcut standing Renaissance observer pointing along the horizontal sight-line toward the picture plane.
+- **Crop Verification**:
+  - Cleanly re-cropped from ``0164.png`` to ``bbox: [99, 670, 1686, 563]`` (``bbox_xyxy: [99, 670, 1785, 1233]``); the prior crop started at ``y=684`` right on the top pixels of ``a a`` (0 px padding). Shifting top to ``y=670`` adds 14 px clean white margin above ``a a`` while cleanly stopping between ``b b`` (``y=1227``) and printed signature ``Q`` (``y=1237``) and preserving the entire fold-out slip to ``x=1785``.
+- **Typography & 1525 Orthography**:
+  - Woodcut initial ``S`` + capital ``O`` (``SO nůn``); printed signature ``Q`` at foot.
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``abgestolnen``, ``dañ``, ``planum``, ``seytē``, ``punctnn. o.`` (compositor typo for *puncten*), ``da pey``, ``ferr`` (r-rotunda), ``den puncten.o.`` (authorial/compositor slip for ``.p.`` in *setz jch den puncten.o. auf der lini die vom.o. herab gezogen ist*), ``dester höher``, ``neher``, ``dest ferrer``, ``angefert`` (*ungefähr*), ``punctē``, ``liechtz.o.p.``, ``radios``, ``fürab streychen``, ``seim abstelen``, ``forderen``, ``Vnnd``, ``klerlich``, ``zůgehörung``, ``forig``, ``pleyben sol``, ``geschraffirt``, ``dest pas zůuersten``.

@@ -1,0 +1,57 @@
+{
+  "folio": "0051",
+  "book": "buch_01",
+  "signature": "[D vj]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0051.g1",
+      "file": "0051.g1.png",
+      "svg_file": "",
+      "bbox": [
+        432,
+        730,
+        611,
+        458
+      ],
+      "bbox_xyxy": [
+        432,
+        730,
+        1043,
+        1188
+      ],
+      "type": "diagram",
+      "label": "Fig. 50",
+      "caption": "Fig. 50 — Geometric construction of a third proportional line segment c.d (die minst) to two given segments a.b (die lengst) and b.c (die kürtzē) via parallel lines.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0051.g2",
+      "file": "0051.g2.png",
+      "svg_file": "",
+      "bbox": [
+        442,
+        1474,
+        454,
+        815
+      ],
+      "bbox_xyxy": [
+        442,
+        1474,
+        896,
+        2289
+      ],
+      "type": "diagram",
+      "label": "Fig. 51",
+      "caption": "Fig. 51 (unnumbered) — Division of curved arc a.b by three concentric circular arcs centered at b passing through chord trisection points a, 1, and 2.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

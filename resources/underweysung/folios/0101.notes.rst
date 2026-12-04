@@ -1,0 +1,17 @@
+:folio: 0101
+:signature: [I v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0101 (Sig. [I v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00101`` (recto of unsigned leaf ``[I v]``, 1800×2818 px).
+- **Book & Section**: Book III (``buch_03``), Nuremberg 49° Gnomonic Quadrant (Fig. 21) and Equinoctial / South-Facing Sundial Construction (Fig. 22), with gnomon (*stil*) length rules for equinoctial, oriental, and occidental dials.
+- **Figure Inventory**:
+  - ``0101.g1.png`` (**Fig. 21**, ``diagram``, ``invert_png: false``): 90-degree gnomonic quadrant numbered ``21`` above the arc, labeled ``a``, ``b``, ``c``, ``d``, ``e``, ``f``, ``Zenit``, ``in plano``, ``Axis mundi``, ``murale``, ``Equinotial``, and graduated every 5° from ``5`` to ``90``.
+  - ``0101.g2.png`` (**Fig. 22**, ``diagram``, ``invert_png: false``): Equinoctial/meridian sundial hour-line projection numbered ``22`` at upper left, showing orthogonal axes ``g``–``h`` and ``k``–``l`` meeting at ``m``, parallel tangents ``p``–``q`` and ``r``–``s``, 24-division circle projecting hour rays ``7``–``12``–``5`` (``vntergang`` / ``Aufgang``), and a miniature reference quadrant (``Zenit``, ``orizon``, ``Axis``, ``equinotial``, ``mytag``) at left.
+- **Archival & Copy-Specific Details**:
+  - Two calligraphic woodcut initials: ``N`` (``NVn fahe an ...``) and ``A`` (``ALso dienet ...``).
+  - Faint pencil ``+`` mark in the right margin beside the ``N`` paragraph.
+  - Line 5 of the middle paragraph prints ``vn .k.l.`` without nasal bar on ``vn``; preserved verbatim.

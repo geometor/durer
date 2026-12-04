@@ -1,0 +1,11 @@
+:folio: 0132
+:signature: M iij
+:book: buch_03
+:language: de
+
+.. picture:: 0132.g1.png
+   :alt: Gothic Textura Specimen Plate — full-page woodcut alphabet of 23 ornate Gothic Textura initial capitals (Versalien A–Z, with Q following Z and a closing floral rosette) above 26 freer-style Gothic Textura minuscules (a–z including both long ſ and short s)
+
+Hie endet sich das Dryt büchlein.
+
+M iij

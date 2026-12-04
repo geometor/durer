@@ -1,0 +1,14 @@
+:folio: 0156
+:signature: [O iiij]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0156 (Sig. [O iiij])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00156`` (recto of fourth leaf of 4-leaf quire ``O``, unnumbered; 1800×2837 px).
+- **Book & Section**: Book IV (``buch_04``), Light and Shadow Projection (Descriptive Geometry): construction of a dual orthographic projection (plan *nider gedruckter grund* ``e.f.g.h.`` and elevation *aufgezogner grund* on ground line ``e.h.–f.g.``) for a cube (lower vertices ``a.b.c.d.``, upper vertices ``1.2.3.4.``) illuminated by a single point light source split into elevation point ``o`` and plan point ``p`` to determine the exact cast shadow polygon ``b2–l–m–n–d4``, introducing **Fig. 52** on folio ``0157``.
+- **Figure Inventory**:
+  - None (full prose page).
+- **Typography & 1525 Orthography**:
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``darum̄``, ``d.4.`` (dot between ``d`` and ``4`` in paragraph 1 vs ``d4.`` in paragraphs 5 and 8), ``gedrugt``, ``steinmetz``, ``dʒ`` (*das* abbreviation), ``finst`` (*findest*), ``kumbt``, ``ee gedachten``, ``seytē``, ``liechtz``, ``ferr`` (with r-rotunda), ``pede`` (*beide*), ``aufgezognē``, ``punctē``, ``werdē``, ``lietz`` (compositor typo omitting ``ch`` for *liechtz*), ``preyte``, ``pezeychen``, ``vnnd``, ``zamen``, ``plano``, ``suma`` (*summa*).

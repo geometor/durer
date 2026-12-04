@@ -1,0 +1,18 @@
+:folio: 0030
+:signature: [C v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0030 (Sig. [C v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00030`` (verso of ``C``, unnumbered; 1800×2798 px).
+- **Book & Section**: Book I (``buch_01``), Twin Stepped Arch/Conchoid Curves (Fig. 28, completing folio ``0029`` Paragraph 3) and Introduction of the Non-Uniformly Shortened Ruler Variant (continuing onto folio ``0031`` as Figs. 29–30).
+- **Figure Inventory**:
+  - ``0030.g1.png`` (**Fig. 28**, ``diagram``, ``invert_png: false``): Vertical diagram at right showing two rising stepped curves — outer curve (full straightedge length ``e–f``) and inner curve (shorter straightedge ``e–g``) — rising from horizontal baseline ``c, 1..4, b, 6..9, d`` along 20-division vertical axis ``b–a`` (``1``–``19``) with radial step arcs meeting at ``1``–``19`` up to apex ``a``, unit subdivision key ``1 2 3 4 / 1 2 3`` at lower left, bar ``e–g–f`` subdivided ``1, 2, 3, 4`` at lower right, and numeral ``28`` at upper left.
+- **Mathematical & Terminological Notes**:
+  - Iteratively constructs a Gothic-rib / conchoid-like rising curve by intersecting circles of constant radius $r = \frac{4}{3}$ centered at the previous curve point with a circle of constant chord length $L = |bd|$ centered at each successive point $k$ along axis ``a.b``.
+  - Paragraph 2 begins a variation in which the ruler ``e.f`` is non-uniformly subdivided into 17 progressively expanding parts (via an obtuse tilted triangle ``a.b.c`` analogous to *in der achten figur*, Fig. 8) and shortened by one division at each step.
+- **Typography & 1525 Orthography**:
+  - Full-width header across top; Paragraph 1 wraps cleanly to the left of Fig. 28; Paragraph 2 opens with large calligraphic woodcut initial ``D`` (``DIse vorgemachte``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``zwů``, ``vorbeschrybnen``, ``vorigē``, ``anrůr``, ``daselb``, ``vñ``, ``pnnckten`` (turned ``u`` for *punckten* — occurs twice, in both Paragraph 1 and Paragraph 2!), ``eynn``, ``dañ``, ``vordacht``, ``krumē``, ``vō``, ``zwifach aufzogē``, ``kumen``, ``zůsamenn``, ``nachfolget``, ``auffgeriessen``, ``sölche``, ``gradirt``, ``verzeichet`` (missing ``n``), ``ytlichen``, ``abgeschnytten``, ``größ``, ``ergrössern``, ``werdē``, ``stechē``, ``můstu``.

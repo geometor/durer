@@ -1,0 +1,57 @@
+{
+  "folio": "0105",
+  "book": "buch_03",
+  "signature": "K",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0105.g1",
+      "file": "0105.g1.png",
+      "svg_file": "",
+      "bbox": [
+        320,
+        375,
+        830,
+        380
+      ],
+      "bbox_xyxy": [
+        320,
+        375,
+        1150,
+        755
+      ],
+      "type": "diagram",
+      "label": "Fig. 26 (cancel slip)",
+      "caption": "Fig. 26 (pasted-in correction flap closed) — Equinoctial polar sundial under the earth facing north, with printed style instructions (.a.b. ist die leng des stils).",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0105.g2",
+      "file": "0105.g2.png",
+      "svg_file": "",
+      "bbox": [
+        110,
+        915,
+        1290,
+        1180
+      ],
+      "bbox_xyxy": [
+        110,
+        915,
+        1400,
+        2095
+      ],
+      "type": "diagram",
+      "label": "Fig. 27",
+      "caption": "Fig. 27 — Graphical construction for sundials on arbitrarily declining or inclining walls (aa, bb, cenit, basis).",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

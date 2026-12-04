@@ -1,0 +1,15 @@
+:folio: 0068
+:signature: [F ij v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0068 (Sig. [F ij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00068`` (verso of leaf ``F ij``, unnumbered; 1800×2849 px).
+- **Book & Section**: Book II (``buch_02``), Planar Polygon Tilings: completion of the three regular-hexagon tilings (Fig. 25: honeycomb, trihexagonal/kagome, and staggered 2-edge/2-vertex packings), followed by Dürer's constructions of two regular-heptagon tilings (with triangles, squares, and 4-pointed star interstices, illustrated on folio ``0069``) and his geometric observation that chaining regular heptagons (or pentagons) edge-to-edge with two exterior vertices and one interior vertex bends into a circle that fails to close (*gend sie in eim cirkel heruñ / schliessen aber nit*).
+- **Figure Inventory**:
+  - ``0068.g1.png`` (**Fig. 25**, ``diagram``, ``invert_png: false``): Three framed regular-hexagon tilings arranged around printed numeral ``25``: (top left) edge-to-edge honeycomb; (top right) vertex-to-vertex trihexagonal tiling leaving equilateral-triangle interstices; (bottom center) staggered hexagon tiling where each hexagon meets neighbors on two sides and two vertices. Left page-margin binder clip excluded.
+- **Typography & 1525 Orthography**:
+  - Woodcut initial ``D`` followed by capital ``I`` (``DIe``).
+  - Authentic 1525 forms preserved verbatim: ``Zům drytten``, ``nachfolget``, ``dʒ``, ``vierecket stern`` / ``dise steren``, ``die die eck růren``, ``Endres creütz van``, ``so jch sölich zeylen``, ``beleyben fierung``, ``forigē``, ``hab gerissen``, ``alß``, ``für schiessen``, ``gend``, ``eim cirkel heruñ`` (*herumm/herumb*), ``thůnd``.

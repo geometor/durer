@@ -1,0 +1,7 @@
+:folio: 0175
+:language: de
+:role: cover
+
+.. note:: Archival back matter (BSB bsb00084858 scan 0175).
+
+   Back marbled-paper board cover with cloth spine (BSB bsb00084858 scan 0175).

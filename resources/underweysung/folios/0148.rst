@@ -1,0 +1,30 @@
+:folio: 0148
+:signature: [N vj]
+:book: buch_04
+:language: de
+
+puncten .f. vñ laß daran beleyben. Aber mit dem anderen teyl beweg es / vnd such mit an der aufrechten
+lini .a.d. das mittel zwischen .e.g. vnd des cirkelryß .e.a.g. vnd wo dann an dem richtscheyt so es
+recht leit ein lini gezogen wirt die durch schneydet die lini .e.g. da hin setz ein .h. vñ wo die weyter durch
+schneydet die aufrecht lini .a.d. da hin setz ein .i. vnd wo dise lini darnach den cirkel rüret da hin setz ein
+k. also gewinen .h.i. vñ .i.k. zwo geleych lengen / dardurch wirt .i.d. die erst lenge / durch welich zůfinden
+ist die ander lini der seyten lenge des dryfachen cubi.
+
+Nachfolget so nym die lini .i.d. zů einer zwerch lini vnd erlenger sie mit der seyten des einfachen cubi
+.a.b. vnnd setz ein cirkel mitten auf die zůsamen gestossen lini .a.b. vñ .i.d. vnd reyß ein halben cirkel
+a.d. Darnach setz ein aufrechte lini .b.l. zů gleychen wincklen / dise lini .b.l. ist die seyten des dryfachen
+cubi gegen dem einfachen cubo .a.b. Wie das hernach ist aufgerissen.
+
+.. picture:: 0148.g1.png
+   :alt: Fig. 45 — Four-part construction for tripling the cube via Sporus's graduated-ruler neusis: three unit cubes a.b.c.d, semicircle f.a.e with chord e.b.g and sliding secant f.h.i.k (h.i = i.k), mean-proportional semicircle a.l.d yielding b.l, and tripled-cube face square l.b
+
+DArnach setz vier leng des eynfachen cubi .a.b. an einander / dʒ wirt .a.b.c.d.e. dise lini .a.e. setz
+aufrecht auf ein zwerch lini .g.f. Darnach reyß ein lini auß dē .f. vñ schneyd den vnderen fierteyl
+von .a.e. mit ab / vnd wo dise lini den cirkel ob dem .g. an rürt / da setz ein .i. Darnach nym
+das gradirt richtscheyt / vnd leg das mit seinem mittel puncten auf die lini .a.e. vnd das ein ende an
+den puncten .g. vnd such das mittel zwischen .f.i. vnd der cirkellini an der aufrechten .a.e. wo den .f.i.
+durch schnitten wirt / da setz ein .k. vnd wo .a.e. da setz ein .l. vnd wo deñ die cirkellini zwischen .a.f. gerüt
+wirt / da setz ein .m. so werden .k.l. vñ .l.m. von gleychē lengen darauß fint sich / dʒ .l.e. die erst leng ist
+auß welicher man die seitē deß vierfachē cubi findet / dʒ such wie for gemelt / setz die leng .l.e. vñ die leng
+der seyten des einfachen cubi .a.b. an einander / vnd setz ein cirkel mit dem einen fues mitten zwischen
+a.e. vnnd reyß mit dem anderen fues ein cirkellini .a.e. Darnach reyß ein aufrechte lini zů gleychen

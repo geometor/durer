@@ -1,0 +1,13 @@
+:folio: 0134
+:signature: M iiij
+:book: buch_04
+:language: de
+
+eckete eck / vnnd zwelf scharffer seyten. Wie jch das hernach gantz offen / darnach zůgethan nider in grund gelegt / vnd darnach aufgezogen / alles hab aufgerissen.
+
+.. picture:: 0134.g1.png
+   :alt: Fig. 30 — Regular Octahedron (diamant punct): unfolded 8-triangle polyhedral net (left), printed numeral 30 (center), orthographic elevation inscribed in circumcircle a.e.b.d.c.f (upper right), and orthographic plan inscribed in circumcircle d.e.a.f.c.b (lower right)
+
+DAs dryt corpus hat zweyntzig driangliche gleyche felder von gleychē wincklen / vñ zwelf gleycher fünfecketer eck vnd dreyssig scharpfer gleycher seyten. Wie jch das hernach gantz / offen darnach zůgethan nider in grund gelegt / vnd darnach wider aufgezogen hab aufgerissen.
+
+M iiij

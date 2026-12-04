@@ -1,0 +1,57 @@
+{
+  "folio": "0159",
+  "book": "buch_04",
+  "signature": "[P v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0159.g1",
+      "file": "0159.g1.png",
+      "svg_file": "",
+      "bbox": [
+        564,
+        454,
+        954,
+        431
+      ],
+      "bbox_xyxy": [
+        564,
+        454,
+        1518,
+        885
+      ],
+      "type": "diagram",
+      "label": "Fig. 54",
+      "caption": "Fig. 54 — Perspective picture-plane sections between visual rays a.b and a.c showing that the farther square d.e is larger than the nearer square f.g.",
+      "white_point": 250,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0159.g2",
+      "file": "0159.g2.png",
+      "svg_file": "",
+      "bbox": [
+        472,
+        1108,
+        933,
+        418
+      ],
+      "bbox_xyxy": [
+        472,
+        1108,
+        1405,
+        1526
+      ],
+      "type": "diagram",
+      "label": "Fig. 55",
+      "caption": "Fig. 55 — Visual-angle equivalence between rays a.b and a.c: vertical, slanted, and curved lines spanning both rays appear equal in size to eye a.",
+      "white_point": 250,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

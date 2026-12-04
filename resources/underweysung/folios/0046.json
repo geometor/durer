@@ -1,0 +1,57 @@
+{
+  "folio": "0046",
+  "book": "buch_01",
+  "signature": "[D iij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0046.g1",
+      "file": "0046.g1.png",
+      "svg_file": "",
+      "bbox": [
+        555,
+        640,
+        852,
+        573
+      ],
+      "bbox_xyxy": [
+        555,
+        640,
+        1407,
+        1213
+      ],
+      "type": "diagram",
+      "label": "Fig. 43",
+      "caption": "Fig. 43 — Arithmetic progression of proportional vertical lines cut by diagonal a.c of right triangle a.b.c across five equal divisions, with extracted segments on the right.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0046.g2",
+      "file": "0046.g2.png",
+      "svg_file": "",
+      "bbox": [
+        491,
+        1690,
+        1040,
+        601
+      ],
+      "bbox_xyxy": [
+        491,
+        1690,
+        1531,
+        2291
+      ],
+      "type": "diagram",
+      "label": "Fig. 44",
+      "caption": "Fig. 44 — Geometric doubling progression of proportional vertical lines (1 c, 2 d, 3 e, 4 f) cut by diagonal f.b over doubled base intervals along a.b, with extracted segments on the right.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

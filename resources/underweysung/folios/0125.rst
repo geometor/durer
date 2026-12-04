@@ -1,0 +1,7 @@
+:folio: 0125
+:signature: [L iiij v]
+:book: buch_03
+:language: de
+
+.. picture:: 0125.g1.png
+   :alt: Roman Antiqua Specimen Plate E–L — full-page woodcut gallery of capitals E, F, G, H, I, K, and L with geometric square constructions and finished solid letter variants

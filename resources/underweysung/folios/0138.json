@@ -1,0 +1,33 @@
+{
+  "folio": "0138",
+  "book": "buch_04",
+  "signature": "N",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0138.g1",
+      "file": "0138.g1.png",
+      "svg_file": "",
+      "bbox": [
+        330,
+        534,
+        763,
+        1171
+      ],
+      "bbox_xyxy": [
+        330,
+        534,
+        1093,
+        1705
+      ],
+      "type": "diagram",
+      "label": "Fig. 35",
+      "caption": "Fig. 35 — Fold-out planar net of the Archimedean truncated tetrahedron ([3.6.6], 4 hexagons and 4 triangles), printed numeral 35 at upper left.",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

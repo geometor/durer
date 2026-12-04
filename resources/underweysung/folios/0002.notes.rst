@@ -1,0 +1,11 @@
+:folio: 0002
+:language: de
+
+Philological Audit — Folio 0002 (Front Pastedown)
+=================================================
+
+- **BSB Scan**: ``0002`` (``bsb00084858_00002``), dimensions ``1800 x 2702 px``.
+- **Signature**: None (inside front cover pastedown).
+- **Book / Section**: Front binding pastedown (``role: cover``, ``skip: true``).
+- **Figures**: None.
+- **Provenance inscriptions**: Upper-left pencil/ink shelfmarks ``Math. P. 12 z 2°`` (crossed out) and ``Rar. 610`` (Bayerische Staatsbibliothek München rare-book call number); upper-center cursive author note ``Dürer``.

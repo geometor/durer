@@ -1,0 +1,38 @@
+:folio: 0154
+:signature: O iij
+:book: buch_04
+:language: de
+
+lini .d.z. hat zů der lini .d.h. also helt sich auch die lini .g.z. zů der lini .g.b. der geleychē auch die lini .a.b.
+zů der lini .a.h. dem nach durch die vierten proposition des sechsten buchs Euclidis die lini .a.b. helt sich
+zů der lini .a.h. wie die lini .a.h. zů der lini .g.z. vnd also auch die lini .g.z. zů der lini .g.b. vñ also ist offenwar
+gemacht / das zwischen den zweyen linien .a.b. vnnd .b.g. sind gefunden zwo medie proportionals
+da sind die zwo lini / a.h. vnd / g.z. Wie das hernach ist aufgerissen.
+
+Item der vnderschid zwischen dem quadrangel vnd dem quadrat ist der / das das quadrat hat vier
+recht winckel. Aber der quadrangel hal zwo lang vnd zwo kurtz seyten / vnnd doch vier recht winckel /
+wie foren gemelt.
+
+.. picture:: 0154.g1.png
+   :alt: Fig. 51 — Hero of Alexandria's neusis construction for two mean proportionals: rectangle a.b.g.d with center e, diagonal a.g, perpendicular e.t, and rotating straightedge h.b.z positioned so that e.h = e.z
+
+SO du nůn durch die for beschriben angezeygt bewisen ler den für gegebnen cubum wilt zwifalten /
+dann so solst du die seyten des fürgegebnen cubi zwifach erlengen / vnd zwischen dissem
+doppel / vnnd der selben eynfachen seyten des cubi / durch die for beschribnenn ler an einander
+setzē / dardurch wirdest du finden zwo gerecht mittellini / die man neñet medias proporcionales
+vñ so du ein cubū auß der minderen oder kürtzeren gefunden linien aufrichtest / so helt sich der selb zwifach
+gegen dem ersten cubo.
+
+Also magst du auch den für gegebnen cubum dryfachen / dann so oft du zwischen des für gebnen cubi
+seyten / vnnd der dryfachen erlengeten seyten zwo mittellini erfindest / so du dann wider einen cubum
+auß der minderen machest / der selb cubus helt sich dryfach gegen dem ersten fürgegebnen / also
+mag ein cubus so oft gefilfeltigt werden / so oft man jm die einen seyten erlengert.
+
+Aber ein exempel zů dem gewicht wil jch herzů setzen / also.
+
+So du ein püxen kugel von einem pfund schwer hast / magst du die stettiglich durch den for angezeygten
+weg vmb ein pfunt erschweren / dann die proporcion gibt auch in gleychem metall das gewicht /
+gleych / so du dann die kugel in einen cubum reyssest / vnd darnach den cubum zwifach / dryfach / vierfach
+ergrösserst / vnd dañ die kugelen wider in sie alle reysest / so helt sich auch das gewicht so darnach
+gossen wirt / zwifach / dryfach / vierfach gegen einander. Wie jch das hernach hab aufgerissen / das
+magst du piß auf hundert pfunt füren.

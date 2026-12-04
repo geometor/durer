@@ -1,0 +1,19 @@
+:folio: 0029
+:signature: C
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0029 (Sig. C)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00029`` (recto of signature ``C``, pencil pagination ``13`` at upper right; 1800×2870 px).
+- **Book & Section**: Book I (``buch_01``), Asymptotic Pencil of Rays Between Parallels (Fig. 26), the Eternal Logarithmic Spiral (*ewige lini*, Fig. 27), and Opening of the First Asymptotic / Conchoid-Type Curve Construction (continuing onto folio ``0030`` as Fig. 28).
+- **Figure Inventory**:
+  - ``0029.g1.png`` (**Fig. 26**, ``diagram``, ``invert_png: false``): Parallel horizontal lines ``a``–``b`` and ``c``–``d`` with points ``1``–``7`` marked along ``a``–``b`` and rays converging from ``c`` to ``1``–``7``, numeral ``26`` at left.
+  - ``0029.g2.png`` (**Fig. 27**, ``diagram``, ``invert_png: false``): Geometric/logarithmic "eternal spiral" (*ewige lini*) starting from tick mark ``a``, contracting toward the center by halving the turn spacing on each revolution inward and expanding outward; numeral ``27`` at upper left.
+- **Mathematical & Terminological Notes**:
+  - Fig. 27 and its accompanying text represent one of the earliest printed conceptual definitions of a doubly-infinite logarithmic spiral (*ewige lini*): incapable of complete manual execution because of infinite largeness and smallness (*der vnentlichen grösse vnd kleine halben*), grasped solely by the intellect (*das fast allein der verstād*).
+  - Paragraph 3 initiates a mechanical/compass curve with a fixed straightedge ``e/f`` of length ``b/d`` and step increment $1 + \frac{1}{3}$ unit along a 20-part vertical axis ``a/b`` (generating a conchoid/arch-like curve plotted on folio ``0030``).
+- **Typography & 1525 Orthography**:
+  - Opening of gathering ``C`` (signature ``C`` printed at lower right). Two large calligraphic woodcut initials: ``E`` (``ES mag ein ewige lini``) and ``H`` (``HYenach will ich``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``vnentliche``, ``stettiglich``, ``neher``, ``vñ``, ``stetz``, ``nymer meer``, ``eynwartz``, ``keym``, ``kombt``, ``fast`` (*fasst*), ``verstād``, ``dañ müglich``, ``anzeigē``, ``Centrū``, ``lanfft`` (turned ``u`` for *laufft*), ``zwischē``, ``halbteil`` / ``halbteyl``, ``gleichē``, ``vnnd lenger ye weyter`` (missing ``ye`` before *lenger*), ``kumbt``, ``zůuerstehen``, ``auffgeriessen``, ``HYenach``, ``lerē machē``, ``beügt``, ``dritteyl``, ``erlenger``, ``fürgenomen``, ``stett``, ``miß``.

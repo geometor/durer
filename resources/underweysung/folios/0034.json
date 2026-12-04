@@ -1,0 +1,33 @@
+{
+  "folio": "0034",
+  "book": "buch_01",
+  "signature": "[C iij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0034.g1",
+      "file": "0034.g1.png",
+      "svg_file": "",
+      "bbox": [
+        488,
+        410,
+        1107,
+        368
+      ],
+      "bbox_xyxy": [
+        488,
+        410,
+        1595,
+        778
+      ],
+      "type": "diagram",
+      "label": "Fig. 33",
+      "caption": "Fig. 33 — Stonemasons' affine elongation of semicircular arch a.b.c.d (12 strips, midpoint e/6) into semi-elliptical arch f.g.h.i via horizontal ordinate parallels.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

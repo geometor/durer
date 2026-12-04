@@ -1,0 +1,17 @@
+:folio: 0092
+:signature: [H v v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0092 (Sig. [H v v])
+=========================================================
+
+- **BSB scan**: ``bsb00084858_00092`` (verso of ``[H v]``, 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), Alternative Molded Pedestal (Fig. 14) and Opening of the Victory Monument (*gedechtnus oder seulen* erected on a captured battlefield from conquered enemy arms, calligraphic woodcut initial ``E``).
+- **Figure Inventory**:
+  - ``0092.g1.png`` (**Fig. 14**, ``diagram``, ``invert_png: false``): Architectural elevation numbered ``14`` at left showing the unstepped molded pedestal with diagonal construction lines for upper cornice (ratios ``1``, ``2``, ``3``) and lower base moldings (ratios ``1``, ``2``, ``4``, ``3``) over three wide lower plinth tiers.
+- **Collation Gap (BSB Exemplar)**:
+  - Faint later pencil annotation in lower-right margin reading ``fol. sequ. deest`` (*following leaf missing*): leaf ``[H vj]`` (final leaf of gathering ``H``) is flagged as missing (verify on folio ``0093``).
+- **Archival & Copy-Specific Details**:
+  - Calligraphic woodcut initial ``E`` opens the lower Victory Monument section (``ES begybt sich oft ...``).
+  - Dark ink drop / smudge obscures a few characters across lines 5–7 of the lower paragraph (``stein[w]erg``, ``[sc]huch``, ``[sc]huch`` — clearly recoverable from context and visible letter strokes).

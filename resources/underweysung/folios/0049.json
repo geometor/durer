@@ -1,0 +1,33 @@
+{
+  "folio": "0049",
+  "book": "buch_01",
+  "signature": "[D v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0049.g1",
+      "file": "0049.g1.png",
+      "svg_file": "",
+      "bbox": [
+        92,
+        1222,
+        1218,
+        995
+      ],
+      "bbox_xyxy": [
+        92,
+        1222,
+        1310,
+        2217
+      ],
+      "type": "diagram",
+      "label": "Fig. 48",
+      "caption": "Fig. 48 — Four-part demonstration of cutting upright lines 1–4 by concave arcs, convex arcs, :ref:`Euclid III.11 <euclid:iii.11>` internally tangent circles (centers a, b, tangency point 3), and radiating straight rays from a.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+:folio: 0127
+:signature: [L v v]
+:book: buch_03
+:language: de
+
+.. picture:: 0127.g1.png
+   :alt: Roman Antiqua Specimen Plate Q–V — full-page woodcut gallery of capitals Q, R, S, T, and V with geometric square constructions and finished solid letter variants

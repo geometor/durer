@@ -1,0 +1,17 @@
+:folio: 0119
+:signature: [L v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0119 (Sig. [L v])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00119`` (verso of leaf ``L``, unsigned; 1800×2868 px).
+- **Book & Section**: Book III (``buch_03``), woodcuts for Roman Antiqua capital **Q** (continuing text from folio ``0118``) followed by complete text and woodcuts for capital **R** (two variants: closed compass bowl and open pen-ductus bowl with concave leg).
+- **Figure Inventory**:
+  - ``0119.g1.png`` (**Roman Antiqua Q**, ``plate``, ``invert_png: true``): Double-tail construction diagram of ``Q`` in square ``a, b, c, d`` with diagonals ``a–d`` and ``c–b``, centers ``f, i, g``, and both long and short sweeping tails (point ``h``), above two finished solid black ``Q`` specimens. (An early owner's pen doodle resembling a pointed ``M`` / double chevron appears in the blank area to the right of ``b``.)
+  - ``0119.g2.png`` (**Roman Antiqua R**, ``plate``, ``invert_png: true``): Construction diagram of ``R`` in square ``a, b, c, d`` with midlines ``e, f``, ``g, h``, ``q, r``, verticals ``i, k``, bowl points ``l, m, n, s``, and curved leg extending to ``d``, paired with two finished solid black ``R`` specimens.
+- **Typography & 1525 Orthography**:
+  - Woodcut decorative initial ``F`` (``FVrter``).
+  - Authentic 1525 forms preserved verbatim: ``geleych``, ``schier gemeß`` (*fast gemäß*), ``einwertz`` (*einwärts*), ``Da`` / ``rumb`` (broken across lines 4–5 without hyphen), ``wolgestalt``, ``piß`` (*bis*), ``auffrechten`` (double ``f``), ``ort zug``, ``eyngebogner`` (*eingebogener*).
+  - Period transparent archival tab/clip appears at far left edge (outside cropped graphics).

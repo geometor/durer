@@ -1,0 +1,14 @@
+:folio: 0051
+:signature: [D vj]
+:book: buch_01
+:language: de
+
+vnd zeüch dann von der geneigten lini auß dem punckten / c / in den punckten / b / auf die zwerchen eynn gerade lini / dise ortlini macht ein dryangel / a / b / c / Aber die vorgemelt kürtzer lini / b / c / laß follent gerad hynauß streichen / so weit du der dürfen wirdest / Darnach zeüch ein gemesse barlini gegen der ortlini / b / c / auß dem puncktē / c / der zwerch lini / wo dañ dise ortlini die fürstreichēt leinent lini / b / c durchschneid da setz ein / d / so wirdet die lini / c / d / ein vergleichliche lini gegen den zweyen fürgebnen linien / a / b / c vnd doch die mynst / vnd helt sich eben gegen der mittlern wie sich die mittler gegen der grössern helt / Dañ die zwů barlini / c / d / vnd / b / c / teylen vergleichlich dise linien / dyß ist fast ein nützlich ding zů wissen vnd zůuil dingen breuchlich.
+
+.. picture:: 0051.g1.png
+   :alt: Fig. 50 — Geometric construction of a third proportional line segment (c.d, labeled die minst) to two given segments a.b (die lengst) and b.c (die kürtzē) using parallel lines b.c and c.d forming similar triangles
+
+NOch ist durch ein gerade ein krum lini durch krume liniē zůteylen also / Reiß ein zirckeltrum a / b / vnd reiß darnach / a / b / gerad zůsamen / vnd teyl dise lini mit zweyen punckten / 1 / 2 / in / 3 / teyl / vnd setz ein zirckel mit dem ein fuß in das / b / vnnd mit dem andern reiß oben rund durch das .a. Darnach laß den zirckel mit dem ein fuß / in dem punckten .b. still steen / vnd thů den zirckel enger zů / vnnd reiß auß dem pnnckten .1. ein zirckeltrum / durch das zirckeltrum .a.b. also thů jm auch auß dem punckten .2. so bleibt das / b. das Centrum zů allen dreyen ryssen / wie ich das vnden habaufgeryssen / dise teyllung ist zůuil dingen nütz.
+
+.. picture:: 0051.g2.png
+   :alt: Fig. 51 (unnumbered) — Division of curved arc a.b into three sections via concentric circular arcs centered at b passing through chord trisection points 1 and 2 along straight chord a.b

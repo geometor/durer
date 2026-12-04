@@ -1,0 +1,33 @@
+{
+  "folio": "0107",
+  "book": "buch_03",
+  "signature": "[K v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0107.g1",
+      "file": "0107.g1.png",
+      "svg_file": "",
+      "bbox": [
+        445,
+        990,
+        1175,
+        1280
+      ],
+      "bbox_xyxy": [
+        445,
+        990,
+        1620,
+        2270
+      ],
+      "type": "diagram",
+      "label": "Tower Inscription Optical Scaling",
+      "caption": "Optical scaling of monumental tower inscriptions via visual rays from eye point c through divided arc b–e and parallel f–g (inscription: DAS W GOTES BLEIBT EWIGLICH DIS WORT IST CRISTVS ALLER CRIST GLAVBIGEN HEIL).",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

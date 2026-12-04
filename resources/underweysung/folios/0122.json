@@ -1,0 +1,57 @@
+{
+  "folio": "0122",
+  "book": "buch_03",
+  "signature": "L iij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0122.g1",
+      "file": "0122.g1.png",
+      "svg_file": "",
+      "bbox": [
+        225,
+        405,
+        1065,
+        477
+      ],
+      "bbox_xyxy": [
+        225,
+        405,
+        1290,
+        882
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua V",
+      "caption": "Roman Antiqua capital V — geometric construction in square a–b–c–d with vertex e and top points f, g alongside finished solid specimen.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0122.g2",
+      "file": "0122.g2.png",
+      "svg_file": "",
+      "bbox": [
+        80,
+        1360,
+        1280,
+        511
+      ],
+      "bbox_xyxy": [
+        80,
+        1360,
+        1360,
+        1871
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua X",
+      "caption": "Roman Antiqua capital X — geometric construction in square a–b–c–d with verticals e–f and g–h and eight serif circles alongside two finished solid black variants.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "folio": "0144",
+  "book": "buch_04",
+  "signature": "N iiij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0144.g1",
+      "file": "0144.g1.png",
+      "svg_file": "",
+      "bbox": [
+        105,
+        355,
+        1486,
+        1855
+      ],
+      "bbox_xyxy": [
+        105,
+        355,
+        1591,
+        2210
+      ],
+      "type": "diagram",
+      "label": "Fig. 41",
+      "caption": "Fig. 41 — Full-page fold-out planar net of the Archimedean truncated cuboctahedron ([4.6.8], 6 regular octagons, 8 regular hexagons, and 12 squares), printed numeral 41 at upper left.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

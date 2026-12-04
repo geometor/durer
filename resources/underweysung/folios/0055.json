@@ -1,0 +1,57 @@
+{
+  "folio": "0055",
+  "book": "buch_02",
+  "signature": "E ij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0055.g1",
+      "file": "0055.g1.png",
+      "svg_file": "",
+      "bbox": [
+        238,
+        507,
+        881,
+        445
+      ],
+      "bbox_xyxy": [
+        238,
+        507,
+        1119,
+        952
+      ],
+      "type": "diagram",
+      "label": "Fig. 6",
+      "caption": "Fig. 6 — Ten angles formed from straight and circularly curved lines (concave and convex), arranged in two rows with numeral 6.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0055.g2",
+      "file": "0055.g2.png",
+      "svg_file": "",
+      "bbox": [
+        260,
+        1312,
+        842,
+        856
+      ],
+      "bbox_xyxy": [
+        260,
+        1312,
+        1102,
+        2168
+      ],
+      "type": "diagram",
+      "label": "Fig. 7",
+      "caption": "Fig. 7 — Classification of triangles in four rows (straight-sided, concave-curved, convex-curved, and serpentine-sided): equilateral, isosceles, and scalene.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

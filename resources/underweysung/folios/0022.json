@@ -1,0 +1,33 @@
+{
+  "folio": "0022",
+  "book": "buch_01",
+  "signature": "[B iij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0022.g1",
+      "file": "0022.g1.png",
+      "svg_file": "",
+      "bbox": [
+        795,
+        1412,
+        405,
+        1013
+      ],
+      "bbox_xyxy": [
+        795,
+        1412,
+        1200,
+        2425
+      ],
+      "type": "diagram",
+      "label": "Fig. 18",
+      "caption": "Fig. 18 — Quadrant-projected cosine spiral: upper 12-part quadrant a–b–c projected onto c–b and transferred radially onto lower 12-spoke semicircle a–c–b.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

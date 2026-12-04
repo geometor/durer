@@ -1,0 +1,57 @@
+{
+  "folio": "0029",
+  "book": "buch_01",
+  "signature": "C",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0029.g1",
+      "file": "0029.g1.png",
+      "svg_file": "",
+      "bbox": [
+        100,
+        565,
+        1230,
+        283
+      ],
+      "bbox_xyxy": [
+        100,
+        565,
+        1330,
+        848
+      ],
+      "type": "diagram",
+      "label": "Fig. 26",
+      "caption": "Fig. 26 — Parallel lines a–b and c–d with rays from c to points 1–7 illustrating infinite asymptotic convergence of acute angles.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0029.g2",
+      "file": "0029.g2.png",
+      "svg_file": "",
+      "bbox": [
+        360,
+        1305,
+        750,
+        593
+      ],
+      "bbox_xyxy": [
+        360,
+        1305,
+        1110,
+        1898
+      ],
+      "type": "diagram",
+      "label": "Fig. 27",
+      "caption": "Fig. 27 — The eternal spiral (ewige lini / logarithmic spiral) starting at tick a, contracting by half per inward turn and expanding without end outward.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

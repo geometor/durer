@@ -1,0 +1,14 @@
+:folio: 0099
+:signature: I iiij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0099 (Sig. I iiij)
+========================================================
+
+- **BSB scan**: ``bsb00084858_00099`` (recto of ``I iiij``, lightly inked printed signature ``I iiij`` at lower right; 1800×2816 px).
+- **Book & Section**: Book III (``buch_03``), Optical Tower Height Measurement (Fig. 19, illustrating the hinged try-square surveying method described on ``0098``).
+- **Figure Inventory**:
+  - ``0099.g1.png`` (**Fig. 19**, ``diagram``, ``invert_png: false``): Full-page geometric surveying construction numbered ``19`` at top center, depicting a stepped cylindrical tower with onion-dome cupola and finial (top ``b``, base ``c``), sighting station ``a`` with hinged try-square (*winckelmes*) and pivoted straightedge (*richtscheytlein*) forming vertical right triangle ``a``–``b``–``c``, reflected downward onto congruent horizontal right triangle ``a``–``c``–``d`` so that measurable horizontal distance ``c``–``d`` equals the tower's height ``b``–``c``.
+- **Archival & Copy-Specific Details**:
+  - Lightly inked printed signature ``I iiij`` visible in lower-right margin; moderate bleed-through of verso ``0100`` text across upper and lower blank regions.

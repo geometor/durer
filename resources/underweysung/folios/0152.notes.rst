@@ -1,0 +1,17 @@
+:folio: 0152
+:signature: O ij
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0152 (Sig. O ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00152`` (recto of ``O ij``, printed signature ``O ij`` at lower right; corresponds to SLUB N1525 p. 163; 1800×2837 px).
+- **Book & Section**: Book IV (``buch_04``), Delian Cube Duplication (*Duplicatio Cubi*):
+  - Top: Fig. 49, illustrating the 1:3 geometric-progression cube wedge introduced at the bottom of folio ``0151``.
+  - Bottom: Second classical cube-duplication method — **Plato's Mechanical Square (*Instrumentum Platonis*)** for constructing two mean proportionals ``b.c`` and ``b.d`` between given segments ``b.g`` and ``b.e`` via right triangles ``g.c.d`` and ``c.d.e`` (explicitly citing **Euclid, Elements VI.8**), using a slotted carpenter's square ``r.p.q`` with sliding parallel straightedge ``t.s`` (continued on folio ``0153`` with Fig. 50).
+- **Figure Inventory**:
+  - ``0152.g1.png`` (**Fig. 49**, ``diagram``, ``invert_png: false``): Vertical geometric-progression wedge for a 1:3 volume ratio, containing four stepped cube-face squares labeled bottom-to-top ``1/3``, ``1``, ``3``, ``9``, with printed numeral ``49`` at center right.
+- **Typography & 1525 Orthography**:
+  - Large ornamental woodcut initial ``N`` followed by ``Och`` (``NOch ist``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``vilfeltigen``, ``si``, ``winckelhacken``, ``bedürffen``, ``piß``, ``driangel`` vs. ``dryangel``, ``vnnd``, ``mittellini``, ``daruub`` (compositor typo/turned letter for *darumb*), ``zw`` (*zů*), ``.d.b. zů .c.b.`` (compositor slip for ``.d.b. zů .b.e.``), ``egemelten``, ``winckelmeß`` / ``winckelmes`` / ``winkelmeß``, ``sam`` (*for example / namely*), ``albeg``, ``dennacht`` (*dennoch*), ``allzeyt``.

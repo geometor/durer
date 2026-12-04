@@ -1,0 +1,57 @@
+{
+  "folio": "0059",
+  "book": "buch_02",
+  "signature": "[E iiij]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0059.g1",
+      "file": "0059.g1.png",
+      "svg_file": "",
+      "bbox": [
+        174,
+        409,
+        1144,
+        436
+      ],
+      "bbox_xyxy": [
+        174,
+        409,
+        1318,
+        845
+      ],
+      "type": "diagram",
+      "label": "Fig. 15",
+      "caption": "Fig. 15 — Three-part diagram: Ptolemy's pentagon (5), decagon (10), and mechanical heptagon (7) construction (left), regular pentagon 1–5 (center), and regular decagon 1–10 (right).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0059.g2",
+      "file": "0059.g2.png",
+      "svg_file": "",
+      "bbox": [
+        430,
+        1300,
+        590,
+        468
+      ],
+      "bbox_xyxy": [
+        430,
+        1300,
+        1020,
+        1768
+      ],
+      "type": "diagram",
+      "label": "Fig. 16",
+      "caption": "Fig. 16 — Dürer's fixed-compass regular pentagon construction on base a.b using three equal circles centered at a, b, and d.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

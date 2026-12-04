@@ -1,0 +1,13 @@
+:folio: 0074
+:signature: [F v v]
+:book: buch_02
+:language: de
+
+mitt von einander / vnd zeüch durch .f.e.g. ein gerade lini / so lang .a.c. ist. Darnach zeüch auß .a.c. zwo aufrecht linien vbersich / vnd wo sie die ober zwerch lini anrůren / do setz ob dem .a. ein .i. vnd ob dem .c. ein .h. so helt dise lange fierung .i.h.c.a. so vil innen als die dryangel .a.b.c. so du aber dise lange fierūg zů einer rechten wilt machen / so thů das durch den cirkelryß / wie foren gemelt ist.
+
+Ein wenig ein andre meinung / das ober zůmachen also / mach ein vngleychen dryangel .a.b.c. vnnd schleüß jn in ein ablange fierūg .a.b.d.e. also dʒ des dryangels lengeste seyten .a.b. auch ein lange seytē sey an der vmb zognen fierung / vnd das die seyten der fierung .e.d. oben den weiten winckel .c. des dryangels anrůr / also wirdt der dryangel .a.b.c. in der fierung .a.b.d.e. gantz beschlossen / vnd helt eben den halbteyl der fierung innen. Nůn schneyd dise fierung .a.b.d.e. mit einer aufrechten lini .f.g. in zwey gleyche teyl / so helt die fierung .a.g.f.e. eben so vill innen / als der dryangel .a.b.c. Darnach mach durch die forigen anzeygung auß diser fierung ein rechte / dise meynung hab jch hernach aufgerissen.
+
+.. picture:: 0074.g1.png
+   :alt: Fig. 32 — Two constructions transforming a scalene triangle into equal-area rectangles and squares
+
+MErck hie wie man ein fierung sol machenn die als vil innen halt als ein sechs eck / thů jm also / mach ein recht sechs eck .a.b.c.d.e.f. in ein zirkellini. Darnach zeüch drey ortstrich .a.d.b.e. vnd .c.f. disse drey linien schliesen ein Centrum .g. vnnd machen sechs rechter dryangel. Darnach zeüch ein gestrackte zwerch lini / vnnd setz darauf auß den sechs eck drey dryangel / die mit jren ecken an einander an růren / vnnd vberzeüch oben jre spitz mit einer geraden lini / so werden fůnf rechter dryan=

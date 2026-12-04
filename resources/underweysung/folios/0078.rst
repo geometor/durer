@@ -1,0 +1,11 @@
+:folio: 0078
+:signature: [G v]
+:book: buch_03
+:language: de
+
+.. picture:: 0078.g1.png
+   :alt: Fig. 1 — Six upright cylindrical, prismatic, and helically twisted columns projected above their geometric ground plans
+
+Ein ander meynung spitzig Cörper zůmachen.
+
+ICh far aber auß allen forgemelten gründen vbersich / so hoch jch wil in ein spitz / so werden kegel darauß / vnd dryecket / vier / fůnf / oder sechs ecket / die mag man schlecht oder gewunden machen / vnd daryn so vil eck brauchen als man will / zů gleych wie for mit den seülen angezeyt ist / soliche ding haben die alten Piramides genant / solichs hab jch hernach aufgerissen.

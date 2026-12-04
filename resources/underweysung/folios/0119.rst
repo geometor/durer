@@ -1,0 +1,14 @@
+:folio: 0119
+:signature: [L v]
+:book: buch_03
+:language: de
+
+.. picture:: 0119.g1.png
+   :alt: Roman Antiqua capital Q — double-tail geometric construction above two finished solid black variants
+
+FVrter das .r. mach also in sein fierung geleych wie das .p. zům ersten beschribē ist. Darnach zeuch ein aufrechte lini .q. r. mittē durch die fierung / wo sie dañ den eusseren runden zug durch schneydet da setz ein .s. von dem selben punctē zeuch ein preyten zug herab gegen dem winckel. d. schier gemeß dem zug den foren der bustab .k. hat doch soll er ein wenig einwertz gekrümpt sein. Da rumb must du disen zug von der hand ziehen / vnd sein außschweyffung wolgestalt piß in den winckel. d. füren.
+
+Oder mach dz .r. also / das sein krumer zug der feder nach oben preyt sey vñ vnden schmal / darzů soll der cirkel auf einem Diameter versetzt werden / vñ der krum zug soll den auffrechten nit anrüren / wie im .p. beschriben ist / auch soll der ort zug der von dem krumen get ein wenig eyngebogner gezogē werden. Wie ich das hernach hab aufgerissen.
+
+.. picture:: 0119.g2.png
+   :alt: Roman Antiqua capital R — geometric construction alongside two finished solid black variants

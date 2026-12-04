@@ -1,0 +1,16 @@
+:folio: 0112
+:signature: K iiij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0112 (Sig. K iiij)
+========================================================
+
+- **BSB scan**: ``bsb00084858_00112`` (recto of leaf ``K iiij``, printed signature ``K iiij`` at lower right below ``F``; 1800×2875 px).
+- **Book & Section**: Book III (``buch_03``), Roman Antiqua capitals **E** and **F** (complete geometric constructions and finished solid specimens).
+- **Figure Inventory**:
+  - ``0112.g1.png`` (**Roman Antiqua E**, ``plate``, ``invert_png: true``): Construction diagram of ``E`` in square ``a, b, c, d`` bisected by ``e, f`` showing five serif/fillet circles (1/10 and 1/6 proportions), paired with finished solid black specimen ``E``. (Crop extended rightward to ``x2=1255`` to preserve full solid ``E``.)
+  - ``0112.g2.png`` (**Roman Antiqua F**, ``plate``, ``invert_png: true``): Construction diagram of ``F`` in square ``a, b, c, d`` with midline ``e, f`` omitting the lower arm of ``E`` and adding symmetrical foot serifs, paired with finished solid black specimen ``F`` (excluding printed signature ``K iiij`` at bottom right).
+- **Typography & 1525 Orthography**:
+  - Two woodcut decorative initials: ``D`` (``DAs``) and ``J``/``I`` (``JTem``).
+  - Authentic 1525 forms preserved verbatim: ``ent`` (*Ende*), ``dryteyls`` / ``dritteyl``, ``einē zehē teyl`` / ``zehēteyl``, ``auß nemung``, ``mitleren`` / ``mitler``, ``fürdret`` (*vortritt*), ``cirkelriß`` / ``cirkelryß``, ``gros`` (*Größe*), ``auß geschweyfft``, ``beleyben``, ``dz``, ``vñ``, ``dañ``, ``zů``.

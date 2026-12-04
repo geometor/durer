@@ -1,0 +1,15 @@
+:folio: 0047
+:signature: [D iiij]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0047 (Sig. [D iiij])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00047`` (recto, unprinted 4th leaf of quire D; 1800×2807 px).
+- **Book & Section**: Book I (``buch_01``), Proportional Straight Lines: third and fourth methods for scaling families of line segments — cutting ordinates against a convex quarter-circle arc (*zirckeltrum*, Fig. 45) and against a concave quarter-circle arc (*hol zirckeltrum*, illustrated on verso folio ``0048`` as Fig. 46).
+- **Figure Inventory**:
+  - ``0047.g1.png`` (**Fig. 45**, ``diagram``, ``invert_png: false``): Convex quarter-circle ``b.c`` centered at ``a`` with five equal base divisions (``b, 4, 3, 2, 1``) projecting ordinates ``g, f, e, d`` both upright (left) and rotated 90° (right), with extracted vertical line sequences below; printed numeral ``45`` at top center.
+- **Typography & 1525 Orthography**:
+  - Two 3-line ornamental woodcut initials: ``N`` followed by capital ``V`` (``NVn``) and ``N`` followed by capital ``A`` (``NAchfolget``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``zirckeltrum``, ``ordnelich`` (for *ordenlich*), ``erlengern``, ``anrůren``, ``went`` (*wend*), ``bustaben``, ``linienn``, ``yde``, ``hol zirckeltrum``, ``ersůcht``, ``den anden`` (compositor missing *r* for *andern*), ``abgeschnytten``, ``sichstu``, ``gefiert``, ``aufgeryssen``.

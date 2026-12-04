@@ -1,0 +1,33 @@
+{
+  "folio": "0149",
+  "book": "buch_04",
+  "signature": "[N vj v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0149.g1",
+      "file": "0149.g1.png",
+      "svg_file": "",
+      "bbox": [
+        446,
+        473,
+        1129,
+        1195
+      ],
+      "bbox_xyxy": [
+        446,
+        473,
+        1575,
+        1668
+      ],
+      "type": "diagram",
+      "label": "Fig. 46",
+      "caption": "Fig. 46 — Four-part construction for quadrupling the cube via Sporus's graduated-ruler neusis (four unit cubes a.b.c.d.e, neusis semicircle g.a.f with g.k.l.m, mean-proportional semicircle a.n.e yielding l.n, and quadrupled-cube face square l.n), printed numeral 46 at upper left.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

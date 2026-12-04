@@ -1,0 +1,57 @@
+{
+  "folio": "0121",
+  "book": "buch_03",
+  "signature": "[L ij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0121.g1",
+      "file": "0121.g1.png",
+      "svg_file": "",
+      "bbox": [
+        560,
+        425,
+        935,
+        435
+      ],
+      "bbox_xyxy": [
+        560,
+        425,
+        1495,
+        860
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua S (specimens)",
+      "caption": "Roman Antiqua capital S — two finished solid black specimen letters.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0121.g2",
+      "file": "0121.g2.png",
+      "svg_file": "",
+      "bbox": [
+        405,
+        1490,
+        1275,
+        515
+      ],
+      "bbox_xyxy": [
+        405,
+        1490,
+        1680,
+        2005
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua T",
+      "caption": "Roman Antiqua capital T — geometric construction in square a–b–c–d with large and small serif circles alongside two finished solid black variants.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

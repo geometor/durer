@@ -1,0 +1,15 @@
+:folio: 0037
+:signature: [C v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0037 (Sig. [C v])
+=======================================================
+
+- **BSB scan**: ``bsb00084858_00037`` (recto, unprinted 5th leaf of quire C; 1800×2809 px).
+- **Book & Section**: Book I (``buch_01``), Conic Sections & Catoptrics: construction of a parabolic burning mirror (*anzünd spiegel*) from an equilateral cone and demonstration of the optical law of reflection (equal angles of incidence and reflection, virtual image depth, and focal convergence of solar rays), referring forward (*vnden aufgeryssen*) to Fig. 36 printed on verso folio ``0038``.
+- **Figure Inventory**:
+  - None (``graphics: []``). The lower half of the recto is intentionally blank, as Fig. 36 was placed on the verso ``0038``.
+- **Typography & 1525 Orthography**:
+  - Large calligraphic woodcut initial ``S`` (5-line drop cap) followed by capital ``O`` (``SO du``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``brenlini``, ``anzünd spiegel``, ``seym``, ``holen spiegel``, ``radi der sunnen``, ``zůuersteen``, ``erscheynt``, ``dinnen``, ``widerum``, ``zůbesserm``, ``verstee``, ``mändlein``, ``seytē``, ``ehr dañ byß``, ``liechß`` (*liechts*), ``gesichß`` (*gesichts*), ``streim linien``, ``Weñ``, ``pnncktē`` (compositor turned *u* for *puncktē*), ``lichs``, ``vñ``, ``streichetten``, ``tyf``, ``spigel``, ``Mathematici``, ``öbre``, ``aufgeryssen``.

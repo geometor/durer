@@ -14,13 +14,15 @@
      - Bindings
    * - :doc:`Instruction in Measurement </underweysung/index>`
      - 1525
-     - 1156
-     - 15
+     - 176
+     - 18
      - EN · DE · Summary · Notes
      - —
-     - —
-     - 269
+     - 196
+     - 114
 
-**Canonical IDs:** ``I.Ded`` … ``IV.52–63`` (14 units)
+**Folio Breakdown:** 148 body · 8 blank/archive · 3 cover · 17 plate (176 transcribed)
+
+**Canonical IDs:** ``I.Ded`` … ``IV.Errata`` (17 units)
 
 **Apparatus Registry:** :doc:`Sources </sources/index>` (4) · :doc:`Bibliography </bibliography/index>` (12) · :doc:`Concordance </concordance/index>` (8)

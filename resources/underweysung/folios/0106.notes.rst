@@ -1,0 +1,16 @@
+:folio: 0106
+:signature: K
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0106 (Sig. K, cancel slip lifted)
+=======================================================================
+
+- **BSB scan**: ``bsb00084858_00106`` (recto, quire signature ``K`` printed bottom right; 1800×2823 px).
+- **Cancel slip (Überklebung) state**: Second BSB exposure of leaf ``K`` recto with the pasted-in correction slip over Fig. 26 folded open to the right margin (secured by a transparent library clip), exposing the original cancelled woodcut of Fig. 26 and the previously occluded center of line 2 (``des still leng nym auß dem mitlen centro biß an die lini achte vnd viere``; the trailing words ``auf der mitleren lini.`` are slightly covered by the folded flap edge and confirmed from ``0105``).
+- **Book & Section**: Book III (``buch_03``), conclusion of the sundial treatise (*Horologia*, Figs. 26–27).
+- **Figure Inventory**:
+  - ``0106.g1.png`` (**Fig. 26 original state**, ``diagram``, ``invert_png: false``): Original underlying woodcut of Fig. 26 (4-column × 2-row rectangular grid with small central gnomon circle, labeled ``26`` and hour numerals ``7, 8, 4, 5`` above and below).
+  - ``0106.g2.png`` (**Fig. 27**, ``diagram``, ``invert_png: false``): Same lower wall-sundial woodcut as ``0105.g2.png`` on leaf ``K`` recto.
+- **Typography & 1525 Orthography**:
+  - Identical letterpress setting to folio ``0105`` (excluding the two caption lines printed on the folded-back cancel slip); compositor typo ``die weyß`` (*die weyl*) and ``still`` (geminated ``ll`` for *stil*) preserved verbatim.

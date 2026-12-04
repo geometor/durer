@@ -1,0 +1,17 @@
+:folio: 0065
+:signature: F
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0065 (Sig. F)
+===================================================
+
+- **BSB scan**: ``bsb00084858_00065`` (recto of leaf ``F``, printed signature ``F`` at bottom right; 1800×2835 px).
+- **Book & Section**: Book II (``buch_02``), Planar Polygon Tilings: equilateral-triangle tilings from folio ``0064`` (Fig. 22), square tilings in orthogonal, diagonal (*vber ort*), and mason's ashlar running-bond (*wie die steinmetzen jre quader schliessen*) layouts (Fig. 23), and rhombus tilings — St. Andrew's cross (*Endres creütz*), 3D tumbling-block cube illusion (*wie ein gefirter würffel*), and 8-, 6-, and 5-pointed rhombus stars (illustrated at top of folio ``0066``).
+- **Figure Inventory**:
+  - ``0065.g1.png`` (**Fig. 22**, ``diagram``, ``invert_png: false``): Three equilateral-triangle tilings grouped around printed numeral ``22``: (top left) regular triangular grid; (right) radial star tiling of triangles around center ``a`` with inscribed circle; (bottom left) staggered/shifted (*ferzuckt*) triangle tiling.
+  - ``0065.g2.png`` (**Fig. 23**, ``diagram``, ``invert_png: false``): Three square tiling panels in a horizontal row with printed numeral ``23`` between panels 1 and 2: (left) 3×3 orthogonal grid; (center) 45°-rotated diagonal grid; (right) running-bond ashlar grid.
+- **Typography & 1525 Orthography**:
+  - Woodcut initials ``I`` + ``T`` (``ITem``) and ``A`` + ``B`` (``ABer``).
+  - Printed signature ``F`` centered-right below the final line.
+  - Authentic 1525 forms preserved verbatim: ``aleyn``, ``vber ort``, ``zwerchs``, ``stellē``, ``steinmetzen jre quader``, ``habenn``, ``zwyerley`` (without ``e``), ``Endres creütz geschidenn``, ``dorein``, ``sicht``, ``gefirter würffel``, ``massenn``, ``steren``, ``stest`` (*stößt*), ``than`` (*tun*), ``fünffen``.

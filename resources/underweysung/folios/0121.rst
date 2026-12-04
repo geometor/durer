@@ -1,0 +1,16 @@
+:folio: 0121
+:signature: [L ij v]
+:book: buch_03
+:language: de
+
+.. picture:: 0121.g1.png
+   :alt: Roman Antiqua capital S — two finished solid black specimen letters
+
+DAs .t. stell aufrecht mitten in sein fierung / vñ schweyf das vnden auf peden seyten auß / wie da foren dz .i. igemacht ist / darnach setz zwen punctē yetlichen eyn zehenteyl von der leng .a. b. hinder das .a. ein .e. vnd für das .b. ein .f. also lang mach den zwerch strich des pustaben vnder der lini .a. b. aber pede seyten des zwerch zugs söllen außgeschweyft werden / vnd durch ortstrich ab geschnitten / vnd oben sollen die selben scherpf vber die lini .a. b. gezogen werden / vnd oben hindersich hangen / vnd dise abschnid der ortstrich mach ein fünfteyl von der leng .a. b. lang. Darnach mach die außschweyffung durch zweyerley cirkel / in dem engē wincklen brauch dich eines Diameters der zwey dritteyl hab von des pustaben grösten preyten. Aber zů dem weyten winckel mach den Diameter so preyt da ist die seyten der fierung / auf einem teyl neben dem preyten zug des pustaben.
+
+Oder mach das .t. also in sein fierung / mach den puncten .e. wie for hinder das .a. vnnd schneyd den zwerch strich des pustabē mit einem ortstrich ab wie for / vñ das die außschweyffung nůn halb so preyt sey als for / vnd dz oben ein schlecht eck peleyb / des gleychen auf der anderen seyten auch / aber den puncten .f. solst du vmbs halbteyl neher zům .b. setzen. vnd den abschnid mit seiner außschweyffung aufrechter vnd preyter machen dann den forderen / sunst las all ding beleyben wie for. Wie ich das hernach hab aufgerissen.
+
+.. picture:: 0121.g2.png
+   :alt: Roman Antiqua capital T — geometric construction alongside two finished solid black variants
+
+DAs .v. mach also in sein fierung / teyl .c. d. mit einem .e. mitten von einander. Darnach setz ein puncten .f. eyn zehenteyl von der leng .a. b. hinder das .a. also weyt setz auch ein .g. für das .b. Darnach zeuch den preyten zug des pustaben von dem .f. herab mit seinem spitz in das .e. vñ von dann zeuch den dünnen zug vbersich biß an das .g. vnnd schweyf die züg oben auß / wie das .a. foren beschriben vnden außgeschweyft ist. Wie das hernach ist aufgerissen.

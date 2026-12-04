@@ -1,0 +1,17 @@
+:folio: 0082
+:signature: [G iij v]
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0082 (Sig. [G iij v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00082`` (verso of ``G iij``, unnumbered; 1800×2849 px).
+- **Book & Section**: Book III (``buch_03``), **Vitruvius & Inventing New Column Orders**:
+  - Opening homage to Vitruvius (*der alt Römer Vitruuius*) and the Vitruvian triad (*bsteendigkeit / nutzbarkeyt / vnnd zierden der gebeü* = *firmitas, utilitas, venustas*).
+  - Dürer's manifesto of artistic invention for German builders (*der deütschen gemůt ... ein newe fason ... die for nye gesehen wer*).
+  - Full geometric prescription for tapering a column shaft (7.5 diameters high, 1/8 top taper), projecting an 8- or 16-strand helical fluting grid (*schraufen lini*, referencing Book I Fig. 16), and designing a square/octagonal/concave-sided capital abacus (*captel* and *blaten*, continued onto folio ``0083``).
+- **Figure Inventory**: None (full-page dense 40-line prose folio).
+- **Typography & 1525 Orthography**:
+  - Decorative woodcut initial ``S`` + capital ``O`` (``SO``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``bsteendigkeit``, ``seüleu`` (turned ``n`` → ``u``), ``fason``, ``drewercks``, ``důnner``, ``windund`` (for *windung*), ``rösche``, ``Centrū``, ``gestracten`` (for *gestrackten*), ``vierzehē``, ``anfrechten`` (turned ``u`` → ``n`` for *aufrechten*), ``krumenn``, ``od’``, ``auß gladē`` (for *auß geladen*), ``Itē``, line-break split across folio turn ``darinnē wer=``.

@@ -1,0 +1,33 @@
+{
+  "folio": "0032",
+  "book": "buch_01",
+  "signature": "[C ij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0032.g1",
+      "file": "0032.g1.png",
+      "svg_file": "",
+      "bbox": [
+        345,
+        845,
+        1370,
+        1133
+      ],
+      "bbox_xyxy": [
+        345,
+        845,
+        1715,
+        1978
+      ],
+      "type": "diagram",
+      "label": "Fig. 31",
+      "caption": "Fig. 31 — Projective 5:6 right-triangle graduation diagram a.b.c mapping 19 uniform intervals on vertical leg a–b toward vertex c onto inclined shorter spine b–a.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

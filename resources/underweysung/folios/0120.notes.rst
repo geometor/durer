@@ -1,0 +1,16 @@
+:folio: 0120
+:signature: L ij
+:book: buch_03
+:language: de
+
+Philological & Archival Audit — Folio 0120 (Sig. L ij)
+======================================================
+
+- **BSB scan**: ``bsb00084858_00120`` (recto of leaf ``L ij``, printed signature ``L ij`` at lower right; 1800×2837 px).
+- **Book & Section**: Book III (``buch_03``), complete text and two geometric construction diagrams for Roman Antiqua capital **S** (four-circle symmetric construction and diagonal ``c–b`` pen-ductus construction). Finished solid ``S`` specimens follow at the top of folio ``0121``.
+- **Figure Inventory**:
+  - ``0120.g1.png`` (**Roman Antiqua S constructions**, ``plate``, ``invert_png: true``): Two woodcut construction diagrams of ``S`` side by side inside squares ``a, b, c, d`` with midlines ``e, f`` and ``g, h`` (left: four nested circles through ``g, i, n, m, l, k, h``; right: diagonal ``c–b`` through ``m`` with stroke-width points ``p, q`` and auxiliary vertical ``r, s`` intersecting diagonal at ``t``), cropped cleanly above the printed signature ``L ij``.
+- **Typography & 1525 Orthography**:
+  - Woodcut decorative initial ``J``/``I`` (``JTem``).
+  - Compositor quirks preserved verbatim: ``mit Dem`` (line 10, capitalized ``D``), ``Centums`` (line 17, missing ``r`` for ``Centrums``), ``vmb mach`` (line 31, for ``vnd mach``), ``prey`` / ``ten`` (lines 5–6, broken without hyphen), ``vnder`` / ``sich`` (lines 23–24, broken without hyphen).
+  - Authentic 1525 forms preserved verbatim: ``grose preyten``, ``preyte``, ``schnid`` / ``abschnid``, ``ge`` (*gehe*), ``ste`` (*stehe*), ``krüm`` (*Krümme*), ``pede`` / ``peden`` / ``beder``, ``den form``, ``formlich``, ``fürtref`` (*vortreffe*).

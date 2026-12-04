@@ -1,0 +1,15 @@
+:folio: 0062
+:signature: [E v v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0062 (Sig. [E v v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00062`` (verso of unsigned leaf ``[E v]``; 1800×2849 px).
+- **Book & Section**: Book II (``buch_02``), Circle Packings & Rosette Traceries (text-only page; corresponding diagrams follow on folios ``0063``–``0064``): (1) 3×3 square-lattice circle packing with four-cornered concave interstices (*vier ekette hole auß geschnidtne felder*); (2) hexagonal/rhombic packing inside a 24-triangle rectangle yielding 7 whole + 10 half = 12 circles (kissing number 6 around a 7th); (3) 12-circle rosette through a common center ``a`` with 4 concentric inner rings; (4) fixed-compass 6-pointed star rosette; (5) 8-fold Gothic rosette with double-ribbed pointed petals (*spitzigen bletteren*), continuing onto folio ``0063``.
+- **Figure Inventory**:
+  - None (text-only folio; ``graphics: []``).
+- **Typography & 1525 Orthography**:
+  - Pure Fraktur text page without woodcut initials (50 lines; paragraph divisions signaled by full-line endings and capital starters ``Zům``, ``Man``, ``Welicher``, ``Item``).
+  - Authentic 1525 forms, abbreviations, and compositor quirks preserved verbatim: ``van`` (twice for *von*), ``beleyben``, ``albeg`` / ``alweg``, ``ekette``, ``auß geschnidtne`` / ``geschnitne``, ``drieckette``, ``bustaben`` / ``bustabē``, ``růreu`` (turned ``n`` for *růren*), ``sybetten``, ``meinūg``, ``gradir``, ``durchsneydē.``, ``dreyzehettē``, ``vnferzucktem``, ``pnncten.b.`` (turned ``u``), ``di cirkellini``, ``machstu``, ``ferzucken``, ``Daanach`` (compositor typo for *Darnach*), ``a1``/``a2``, ``spitzigen bletteren``.

@@ -1,0 +1,17 @@
+:folio: 0015
+:signature: [A vj]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0015 (Sig. [A vj])
+========================================================
+
+- **BSB scan**: ``bsb00084858_00015`` (recto of unsigned leaf ``[A vj]``, pencil pagination ``6`` at upper right; 1800×2870 px).
+- **Book & Section**: Book I (``buch_01``), Geometric Construction of the Gothic Bishop's Crozier (*Bischofstab*, Fig. 12), introducing the finished crozier and decorative foliage crocket (*laubbossen*) illustrated on folio ``0016``.
+- **Figure Inventory**:
+  - ``0015.g1.png`` (**Fig. 12**, ``diagram``, ``invert_png: false``): Complete geometric construction of the bishop's crozier (*Dise Lini dint zů eynem Bischofstab*): 12-part outer circle around center ``a`` with graduated radius ``b``–``a`` (``1``–``11``), vertical staff extending downward from point ``6``, single-turn inward spiral, pointed-arch foliage crockets with apices ``c`` through ``l`` and midribs to points ``8, 10, 12, 2, 4, 6, 8, 10``, and numeral ``12`` at lower left.
+- **Mathematical & Terminological Notes**:
+  - Demonstrates practical late-Gothic architectural/goldsmith design (*Bischofstab*, *laubbossen*) directly derived from the single-turn Archimedean spiral and compass vesica arches.
+- **Typography & 1525 Orthography**:
+  - Unprinted signature (leaf 6 of gathering A).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``dē puncktē``, ``füß``, ``vondañ``, ``zirckeltrum``, ``zwů``, ``schlyssung``, ``vorgemeltem``, ``schlyssen``, ``.1 / 2. vnd .3 / 5.`` (1525 compositor slip for ``.1 / 3. vnd .3 / 5.``), ``schlüs``, ``geradt rys``, ``trum``, ``zeüch``, ``Solichs``, ``beschriben``, ``nachfolget``, ``zwifeltig``, ``nöttigen``, ``verzeichnus``, ``laubbossen``, ``dint``, ``Bischofstab``.

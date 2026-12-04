@@ -1,0 +1,33 @@
+{
+  "folio": "0124",
+  "book": "buch_03",
+  "signature": "L iiij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0124.g1",
+      "file": "0124.g1.png",
+      "svg_file": "",
+      "bbox": [
+        90,
+        466,
+        1490,
+        1812
+      ],
+      "bbox_xyxy": [
+        90,
+        466,
+        1580,
+        2278
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua Specimen Plate A–D",
+      "caption": "Roman Antiqua Specimen Plate A–D — four-row woodcut gallery presenting geometric square constructions and three finished solid black variants each for capitals A, B, C, and D.",
+      "white_point": 249,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

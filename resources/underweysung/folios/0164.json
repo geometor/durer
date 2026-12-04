@@ -1,0 +1,33 @@
+{
+  "folio": "0164",
+  "book": "buch_04",
+  "signature": "Q",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0164.g1",
+      "file": "0164.g1.png",
+      "svg_file": "",
+      "bbox": [
+        99,
+        670,
+        1686,
+        563
+      ],
+      "bbox_xyxy": [
+        99,
+        670,
+        1785,
+        1233
+      ],
+      "type": "diagram",
+      "label": "Fig. 61",
+      "caption": "Fig. 61 — Direct central-perspective shadow construction on the foreshortened cube (axis a.a–b.b, light o/p, shadow l.m.n) with the pasted-on fold-out extension depicting a standing observer sighting the eye ray.",
+      "white_point": 255,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "folio": "0120",
+  "book": "buch_03",
+  "signature": "L ij",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0120.g1",
+      "file": "0120.g1.png",
+      "svg_file": "",
+      "bbox": [
+        235,
+        1685,
+        1005,
+        481
+      ],
+      "bbox_xyxy": [
+        235,
+        1685,
+        1240,
+        2166
+      ],
+      "type": "plate",
+      "label": "Roman Antiqua S (constructions)",
+      "caption": "Roman Antiqua capital S — two geometric square constructions (four-circle symmetric method and diagonal c–b pen-ductus method).",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

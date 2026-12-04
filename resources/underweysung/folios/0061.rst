@@ -1,0 +1,16 @@
+:folio: 0061
+:signature: [E v]
+:book: buch_02
+:language: de
+
+diameter.a.b.vnd schneid den mit eynem punckten.d.in der mit von einander vnd brauch die leng.c.d zů.13.malen im zirckel herum / ist aber auch mechanice vnd nit demonstratiue.
+
+.. picture:: 0061.g1.png
+   :alt: Fig. 19 — Approximate constructions of the regular 11-gon (left, vertices 1–11) and regular 13-gon (right, vertices 1–13)
+
+EIn ytlich trum eins zirckels das mir für kumbt teyl ich in.3.teyl also / Das zirckeltrum sey.a.b.mit einer geradē lini zůsamē zogē / vñ wie ich vor gelert hab theyl ich die gerad lini.a.b.mit zweyen punckten.c.d.in drey gleiche felt. Darnach setz ich ein zirckel mit dem ein fuß in den punckten.a.vñ mit dem andern reiß ich auß dem punckten.c.ein ryß durch die zirckellini / wo die durchschnyttenn wirdt / da setz ich ein.e.Darnach setz ich den zirckel mit dem ein fuß in den punckten.b.vnd mit dem andern reiß ich auß dem puckten.d.durch die zirckellini / wo sie durchschnitten wirdet / da setz ich ein.f.Darnach zeüch ich zwů aufrecht lini auß.c.d. biß an die zirckellini da setz ich g.h / so werden die drey leng im zirckeltrum.a.e.g.h.vnd.f.b.gleich an einander / vnd bleiben zwey eng teil.e.g.vnd.h.f.vber / darnach nym ich ein zirckel / setz jn mit dem ein fuß in den punckten.a.vñ den andern in den punckten.g.vnnd von dann reiß ich biß auf die gerad lini.a.b.da setz ich ein.i.darnach setz ich den zirckel mit dem ein fuß in den punckten.b. vnnd reiß mit dem andern auß dem punckten.h. auf die lini.a.b.da setz ich ein.k.Darnach teil ich.c.i.vñ k.d.wie ich vor gelert hab / mit zweyen punckten in 3.teil / vnd setz den zirckel mit dem einen fuß in den punckten.a. vnd den andern in den negsten punckten / bey dem.i.vnd reiß biß an die zirckellini / da setz ich ein.l.Darnach setz ich den zirckel mit dem einen fuß in das.b / vnd den andern in den negsten punckten bey dem.k. vnd reiß von dann an die zirckellini da setz ich ein.m.also wirdet die zirckellini.a.b.mit den zweyen puncktē.l.m.in 3.teyl geteylt / wie ich dʒ vnden hab aufgeryssen / wer es will geneuer haben / der such es demonstratiue.
+
+.. picture:: 0061.g2.png
+   :alt: Fig. 20 — Dürer's mechanical trisection of circular arc a.b into three equal arcs via points l and m
+
+SO man zirkellini in den estrichē / oder in ein want zůsetzen brauchē will / mag man sy zweyerley art an ein ander rucken. Zum ersten / durch recht winckliche quadraten. Zum andern / durch rauten fierung.

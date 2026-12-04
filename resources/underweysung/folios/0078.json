@@ -1,0 +1,33 @@
+{
+  "folio": "0078",
+  "book": "buch_03",
+  "signature": "[G v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0078.g1",
+      "file": "0078.g1.png",
+      "svg_file": "",
+      "bbox": [
+        382,
+        387,
+        1297,
+        1607
+      ],
+      "bbox_xyxy": [
+        382,
+        387,
+        1679,
+        1994
+      ],
+      "type": "diagram",
+      "label": "Fig. 1",
+      "caption": "Fig. 1 — Six upright cylindrical, prismatic, and helically twisted columns projected from circular, triangular, square, pentagonal, hexagonal, and 12-division polygonal ground plans (a, d, e, f, g, h).",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

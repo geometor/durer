@@ -1,0 +1,9 @@
+:folio: 0021
+:signature: B iij
+:book: buch_01
+:language: de
+
+Diß ist der vorbeschryben schneck vnd seyn grund.
+
+.. picture:: 0021.g1.png
+   :alt: Fig. 17 — Full orthographic plan-and-elevation projection of the cylindrical helix (schrauffen lini): 12-division circular plan (center a) projected vertically across horizontal baseline c–d onto uniformly graduated elevation axis b–a (1–17 to apex a), plotting a 1.5-turn sinusoidal elevation with numeral 17

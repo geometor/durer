@@ -1,0 +1,33 @@
+{
+  "folio": "0080",
+  "book": "buch_03",
+  "signature": "[G ij v]",
+  "role": "content",
+  "verified_vision": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0080.g1",
+      "file": "0080.g1.png",
+      "svg_file": "",
+      "bbox": [
+        703,
+        1223,
+        711,
+        732
+      ],
+      "bbox_xyxy": [
+        703,
+        1223,
+        1414,
+        1955
+      ],
+      "type": "diagram",
+      "label": "Fig. 4",
+      "caption": "Fig. 4 — Square ground plan of an intersecting Gothic star-rib vault (gewelb) connecting four corner piers via nested rotated polygonal rib geometry.",
+      "white_point": 235,
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

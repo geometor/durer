@@ -1,0 +1,16 @@
+:folio: 0134
+:signature: M iiij
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0134 (Sig. M iiij)
+========================================================
+
+- **BSB scan**: ``bsb00084858_00134`` (recto of leaf ``M iiij``, signed ``M iiij`` beneath bottom paragraph; 1800×2837 px).
+- **Book & Section**: Book IV (``buch_04``), completion of the second Platonic solid (**Regular Octahedron**, *wie ein diamant punct*, continued from ``vier=`` on folio ``0133``) with **Fig. 30**, followed by the verbal introduction to the third Platonic solid (**Regular Icosahedron**, *Das dryt corpus*, whose diagram **Fig. 31** follows on folio ``0135``).
+- **Figure Inventory**:
+  - ``0134.g1.png`` (**Fig. 30**, ``diagram``, ``invert_png: false``): Regular Octahedron three-part woodcut diagram with printed numeral ``30``: unfolded 8-triangle net (*gantz offen*) on left; circumscribed orthographic elevation (*aufgezogen*, ``a, e, b, d, c, f``) at upper right; circumscribed orthographic ground plan (*nider in grund gelegt*, ``d, e, a, f, c, b``) at lower right.
+- **Typography & 1525 Orthography**:
+  - Lower paragraph opens with the same 2-line calligraphic woodcut initial ``D`` + ``As`` (``DAs dryt corpus``).
+  - Authentic 1525 forms preserved verbatim: ``vnnd``, ``zwelf``, ``scharffer`` (para 1, double ``f`` without ``p``) vs. ``scharpfer`` (para 2), ``zůgethan``, ``zweyntzig``, ``driangliche``, ``gleychē``, ``vñ``, ``fünfecketer``, ``dreyssig``, and the virgule inside ``gantz / offen`` (para 2).
+  - Clear plastic page-holder clip at right outer edge (``x > 1650``) cleanly excluded from ``0134.g1.png``.

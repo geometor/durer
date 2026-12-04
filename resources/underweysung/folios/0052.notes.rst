@@ -1,0 +1,15 @@
+:folio: 0052
+:signature: [D vj v]
+:book: buch_01
+:language: de
+
+Philological & Archival Audit — Folio 0052 (Sig. [D vj v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00052`` (verso of unprinted ``[D vj]``, final leaf of quire D and closing page of Book I; 1800×2772 px).
+- **Book & Section**: Book I (``buch_01``), Epilogue / Closing Paragraph of Book I (preceding the opening of Book II on folio ``0053``, Sig. ``E``): four-line closing exhortation urging readers to invent further curves and apply them with the hand (*mit der hand angreift*).
+- **Figure Inventory**:
+  - None (``graphics: []``). Remainder of verso is blank below the 4-line colophon/epilogue.
+- **Typography & 1525 Orthography**:
+  - Ornamental calligraphic woodcut initial ``V`` (3-line drop cap) followed by capital ``N`` + ``d`` (``VNd``).
+  - Authentic 1525 forms preserved verbatim: ``forn``, ``etlich``, ``aufgeryssen``, ``an zal`` (*ohne Zahl*), ``notturft``, ``wunderliche``, ``fördern``, ``nach sinnet``, ``angreift``, ``seyn nutz``, ``vñ``, ``weytter gefürt``.

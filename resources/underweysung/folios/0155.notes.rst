@@ -1,0 +1,17 @@
+:folio: 0155
+:signature: [O iij v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0155 (Sig. [O iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00155`` (verso of ``O iij``, unnumbered; corresponds to SLUB N1525 p. 166; 1800×2869 px).
+- **Book & Section**: Book IV (``buch_04``), Transition from Delian Cube Duplication (*Duplicatio Cubi*) to **Perspective & Sciagraphy** (*Perspectiva* & *Liecht und Schatten*):
+  - Top: Unnumbered woodcut diagram (**Fig. 51b**) illustrating the cannonball weight-scaling example from the foot of folio ``0154`` (four inscribed circles inside cubes scaling 1, 2, 3, and 4 pounds in volume/weight).
+  - Bottom: Opening theoretical statement of Dürer's **Perspective and Shadow Projection** treatise — introducing how solid bodies (*gemecht*) are projected into a painting (*in ein gemel*), taking the cube (*würffel*) as the simplest model (*das schlechtest corpus*), enumerating the physical prerequisites of vision (object, eye, light, and intervening medium), and formulating rectilinear propagation of light rays (*streym*) and shadow casting by opaque obstacles (*vndurchsichtig ding*).
+- **Figure Inventory**:
+  - ``0155.g1.png`` (**Fig. 51b (unnumbered)**, ``diagram``, ``invert_png: false``): Four vertically stacked squares enclosing inscribed circles labeled ``1``, ``2`` (early ``z``-shaped ``2``), ``3``, and ``4`` at their centers. Re-cropped cleanly to ``(832, 384, 1297, 1858)`` for uniform 24 px padding on all four sides.
+- **Typography & 1525 Orthography**:
+  - Ornamental woodcut initial ``S`` followed by ``O`` (``SO jch``).
+  - Authentic 1525 forms and compositor quirks preserved verbatim: ``daforen``, ``manicherley``, ``anzeigt`` vs. ``anzeygē`` vs. ``anzeygen``, ``gemecht``, ``gemel`` (*Gemälde*), ``můg``, ``pringē``, ``schlechtest`` (*simplest*), ``darpey``, ``cöperen`` (compositor omission of ``r`` for *cörperen*), ``handelen``, ``liecht``, ``vñ``, ``zůuersten`` (*zu verstehen*), ``finsternuß``, ``lest``, ``vnnd``, ``sihet``, ``yetlichs``, ``reycht``, ``streym`` (*Strahlen* = rays), ``vndurchsichtig``, ``felt``, ``will``, ``auffreyssē``.

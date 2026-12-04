@@ -1,0 +1,9 @@
+:folio: 0038
+:signature: [C v v]
+:book: buch_01
+:language: de
+
+.. picture:: 0038.g1.png
+   :alt: Fig. 36 — Optical law of reflection with light c, plane mirror a.e.b, virtual image f, and standing observer d (mändlein), combined with equilateral-cone parabola section and parabolic burning mirror (parabola / Brenspiegel) showing focal concentration of parallel rays
+
+NVn will ich fürbaß aufreissen die gabel lini Hiperbole / diß wirdet ebenn die vorig meynung sein / ich reiß wider den kegel .a.b.c.d.e / Darnach reiß ich in disen kegel / ein aufrechte barlini / gegen der aufrechten .a. die sey oben .f. vnden g h damit abgeschnytten wirdt die seyten / d / disen schnyt der gabellini hiperbole / f / g / h / teyl ich mit eylf punckten in 12 felt . vnd far auß allen puncktē / von / f / g / h vnd zyfern / mit barlini vber zwerch so weit ich der bedarf / vnd reiß auf der seytten ein aufrechte lini / f / durch all dise zwerch linien / Darnach mach ich den runden grund / vnder dem kegel des Cētrum .a. vnnd zirckelryß .b.c.d.e. / vnnd laß den schnyt des kegels / f / g / h / durch disen grund schneyden / vnd setz die bustaben .g.f.h. darzů / wie sich das auß dem kegel in grund wirft / Darnach nym ich eynn zirckel / wie ich vorn angezeigt / vnd nym mit die breyte des halben kegels / auf einer ytlichen zwerch lini / der lini .f.g.h / vnd trag die herab in grund / vnd setz den zirckel mit dem ein fuß ins Centrum .a. vñ reiß mit dem andern fuß gegen dem / d / all zirckelryß / die dañ ab geschnyden werden mit der lini / g / f / h / vñ setz jr zal darzů / Darnach nym ich die breiten auß dem grund auf allen geraden linien / die zů beyden

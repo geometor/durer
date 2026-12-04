@@ -1,0 +1,16 @@
+:folio: 0070
+:signature: [F iij v]
+:book: buch_02
+:language: de
+
+Philological & Archival Audit — Folio 0070 (Sig. [F iij v])
+===========================================================
+
+- **BSB scan**: ``bsb00084858_00070`` (verso of ``F iij``, unnumbered; 1800×2849 px).
+- **Book & Section**: Book II (``buch_02``), regular octagonal tessellations (Fig. 27) and interpenetrating rotated regular polygons (*durch einander stechen*, 3-gon through 8-gon).
+- **Figure Inventory**:
+  - ``0070.g1.png`` (**Fig. 27**, ``diagram``, ``invert_png: false``): Three regular octagonal planar tessellations with printed numeral ``27`` at top center: (1) top-left octagons touching on two sides leaving interstitial triangles, (2) top-right octagons touching on four sides leaving diamond-oriented squares (*vber ort*), and (3) bottom-center octagons touching on four oblique sides leaving upright squares (*gerad aufrecht creützweyß*).
+  - ``0070.g2.png`` (**Six Interpenetrating Polygons 3–8**, ``diagram``, ``invert_png: false``): Two rows of three superposed rotated pairs of regular polygons numbered internally ``3``, ``4``, ``5``, ``6``, ``7``, ``8`` (hexagram, octagram, decagram, dodecagram, tetradecagram, hexadecagram).
+- **Typography & 1525 Orthography**:
+  - Continues sentence from folio ``0069`` (``...vber bleyben / das man etwas geschicktes dareyn teyl vnd mach.``).
+  - Authentic 1525 forms preserved verbatim: ``forgemachtenn``, ``ꝛc.`` (Tironian *et cetera*), ``folgeten``, ``fiiguren`` (1525 compositor double-``i``), ``geschicktestē``, ``kumpt`` (lacks terminal period), ``cirkelryß``, ``vilecketen yrren``.

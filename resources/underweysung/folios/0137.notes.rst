@@ -1,0 +1,16 @@
+:folio: 0137
+:signature: [M vj v]
+:book: buch_04
+:language: de
+
+Philological & Archival Audit — Folio 0137 (Sig. [M vj v])
+==========================================================
+
+- **BSB scan**: ``bsb00084858_00137`` (final verso of gathering ``M``, unnumbered, immediately preceding ``N`` on folio ``0138``; corresponds to SLUB N1525 p. 148; 1800×2867 px). Faint bleed-through from the icosahedron fold-out net on the recto (``0136``) is visible behind the two sphere diagrams.
+- **Book & Section**: Book IV (``buch_04``), Regular & Semi-Regular Polyhedra: orthographic two-view projection (elevation and polar plan) of the circumscribing sphere (*hole kugel* / *spera*), concluding discussion of the five Platonic solids (including compound interpenetration and stellation/pyramidal augmentation on each face), foundational definitions of polyhedral edges (*scharpfe seytē*) vs. smooth spheres/ovoids, and Dürer's celebrated workshop instructions for scoring and folding polyhedral nets from laminated double paper (*zwifach gepabt papier*).
+- **Figure Inventory**:
+  - ``0137.g1.png`` (**Fig. 34, upper — elevation**, ``diagram``, ``invert_png: false``): Orthographic equatorial elevation of a sphere partitioned into 12 meridian lunes and 6 latitude zones, labeled ``a`` (north pole), ``b`` (right), ``c`` (south pole), ``d`` (left), with axial center marks.
+  - ``0137.g2.png`` (**Fig. 34, lower — polar plan**, ``diagram``, ``invert_png: false``): Corresponding orthographic polar projection looking down the polar axis, divided into 12 radial sectors and concentric latitude circles, labeled ``d`` (left), ``b`` (right), axial center marks, and ``3`` at bottom. Re-cropped top margin to ``y0=912`` for clean 24 px padding.
+- **Typography & 1525 Orthography**:
+  - Large decorative woodcut initial ``D`` followed by capital ``I`` (``DIse``).
+  - Authentic 1525 forms and printer abbreviations preserved verbatim: ``rüren`` / ``anrüren``, ``jch``, ``for`` (*vor*), ``aufgerissē``, ``groß`` (*Größe*), ``ertig`` (*artig*), ``cörper`` / ``cörperen``, ``vngeregulirten``, ``spera``, ``yedlich`` vs. ``yetlicher``, ``heyst``, ``seytē``, ``zůsamen``, ``hübscher``, ``zůmachen``, ``vngleyche``, ``aufgethan``, ``müg``, ``zwifach gepabt papier``, ``vñ``, ``pogen``, ``vbrigē``, ``dañ``, ``geren``, ``piegen``, ``nachfolgeten``, ``nütz``.
