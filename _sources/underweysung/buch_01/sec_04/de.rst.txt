@@ -3,48 +3,99 @@
 :breadcrumb_title: I.34–42
 :order: 4
 :type: section
-:folio: N1525 p. 034–044
+:language: de
+:excerpt: First printed Mongean elevation-and-plan constructions of the ellipse, parabola, burning mirror, and hyperbola alongside Nicomedes's conchoid and articulated linkage machines.
+:folios: 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045
+:folio: 0035–0045
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:featured_image: /_static/figures/book1_cone_ellipse_projection.svg
 
 .. _buch_01-sec_04-de:
 
-.. folio:: N1525 p. 034–042
+Kegelschnitte (Elipsis, Parabola, Hiperbole), Muschellini vnnd Spinnenlinie (Fig. 34–42)
+========================================================================================
 
-Die drey Kegelschnitte: Elipsis, Parabola, Hiperbole & Muschellini (Fig. 34–40)
-===============================================================================
+seytten / Also thů ich jm durch die gantzen zal / so dann dise punckten zů rings herum gemacht sind / alß dañ zeüch ich die eyer lini Elipsis von punckt zů punckt / wie ich sölchs hie bey hab aufgeryssen.
 
-*(Camerarius 1532: Sectiones coni — Ellipsis, Parabola, Hyperbola; Linea conchois.)*
+.. figure:: 0035.g1.png
+   :class: archival-plate
+   :alt: Fig. 34 — Conic section construction of the ellipse (eyer lini Elipsis) via orthographic projection of cone a.b.c.d.e (kegell), oblique section f.g (der schnit der elipsis) divided into 12 parts, circular base plan (der grund zum kegell), and plotted ellipse curve (Die lini elipsis)
 
-Die alten haben angetzeigt / das man dreyerley schnydt durch ein kegel mag thuᵒn / die da
-vnderschydlich von einander sind vnnd die mit dem fuß des kegels nit ein gleyche zirckellini
-haben ... Den ersten schnyt heysen die gelerten *Elipsis* / der schneidet den kegel schleyms ab /
-vnnd nymbt dem fuß des kegels nichtz weg ... Der ander schnyt ist jm aufreissen / ein barlini /
-mit der seyttenn des kegels ``.a.b.`` oder vmb kert / wie man will / den die gelerten *Parabola*
-nennen / Der dritt schnyt ist im aufreissen / eynn aufrechte barlini / mit der lini die da auß
-dem Centrum des kegels fuß vbersich getzogenn wirdet / in des kegels spitz ``.a.`` Den nennen sie
-*Hiperbole* / diser dreyer schnydt namen weis jch auf deutzsch nit zuᵒsagenn / wir wöllenn jn
-aber namen geben / dabey man sie kennen müg:
+   Fig. 34 — Conic section construction of the ellipse (Die lini elipsis) from cone a.b.c.d.e (kegell), oblique section f.g (der schnit der elipsis) divided into 12 parts, and circular plan (der grund zum kegell).
 
-- Die *Elipsis* will jch ein :term:`eyer lini <eierlini>` nennen / darumb das sie schyer einem ey
-  gleich ist.
-- Die *Parabola* sey genennt eyn :term:`brenn lini <brennspiegellini>` / darumb so man auß jr ein
-  spiegel macht so zündt sie an.
-- Aber die *Hiperbole* will jch einn :term:`gabellini <gabellini>` nennen.
+Die Parabola ist gleicher weiß zů machē / als die Elipsis / Jch reiß erstlich den kegel .a.b.c.d.e. vñ dariñ die aufrecht lini .a. vnd schneid das parabel / von oben herab biß durch des kegels fuß / also das diser schnyt / ein barlini sey gegen des kegels seyten .a.b. vnd diser schnyt sey oben f. vndē g.h. Darnach teil ich .f.g.h. mit eylf punckten in 12 / gleiche felt / vnd reiß zwerch linien durch all punckten in .f.g.h. vnd die so auf der seyten sten gegen .a.d. die selben zwerch linien zeüch ich von der aufrechten .a an des kegels lini oder seytē .a.d. Aber die an der andern seiten sten die zeüch ich von der aufrechtē a. an die seyten lini des kegels .a.b. darnach mach ich dē grund des kegels vnder dem kegel / des Centrū a. vnd zirckellini .b.c.d.e. ist. Darnach laß ich auß allen punckten der zifer vnd .f.g.h. gerad linien / auß dem kegel herab fallē / durch den rundē grund / vñ bezeichen sie dariñ mit jren ziffern / zů gleicher weis wie das vor im grund der eyer lini Elipsis angezeigt ist / Dann setz ich den zirckel / mit dem ein fuß im grund ins Centrum .a. vnd den andern fuß auff die gerad lini .1. vnd reiß gegen dem .d. rund hinauß / biß wider zů der lini .1. Das thů ich auf allen gezifferirtten linien / biß das ich gar zů / g.h. kumb / so sicht man von stund an vor augen / des parabels schnyt / im nyder getruckten grund / So das als vertig ist / so reiß ich die lini des parabels oder brenn lini / auß disem grund also / ich reiß ein zwerch lini / stel darauf aufrecht / die höch des parabels / im kegel .f.g.h. darnach nym ich auß dem grund die breyten .g.h. vnnd stell sie auf die zwerch lini / also das die aufrecht .f. in der mitt stee / vnd zeichen dise zween punckten mit g.h. Darnach far ich mit eylf linien durch all punckten der aufrechten .f. so weit ich der bedarfst / vnnd drag auß dem grund alle breytten durch die zal / von allen geraden linien / die durch den zirckelris abgeschnytten sind / zů der aufrechten .f. vnnd puncktir sie zů beyden seytten /
+das die aufrecht .f. allweg in der mitt bleib / Alßdann zeüch ich die brennlini parabola / von punckt zů punckt / wie ich das hiebey hab aufgeryssen.
 
-Nun so jch auf reissenn will die eyer lini *Elipsis* / muß jch zuᵒuor den kegel aufreissen / vnnd
-den schnyt darinn antzeigenn / des gleichen den grund darunder machen dem thuᵒ jch also / Des
-kegels spitz sey oben :g:`a` vnd der fuß vnden :g:`b`–:g:`c` (``.b.c.d.e.``) nun reiß jch auß dem
-:g:`a` ein aufrechte lini herab / vnd der schlem schnyt durch den kegel sey oben :g:`f` vnden
-:g:`g` disen schnyt :g:`f`–:g:`g` teil jch mit 11 punckten in 12 teyl / vnd heb die zal vnder dem
-:g:`f` an. vnder disem kegel reiß jch seyn grund (:g:`O_plan`) ... Darnach mach jch auß disem
-grund die blosse lini *Elipsis* also / jch reiß die leng des schnydes :g:`f`–:g:`g` aufrecht /
-wie sie dann mit jren eilff punckten in 12 gleiche felt geteilt ist / vnnd reiß durch all
-punckten eylff zwerch barlinien / Darnach nym jch die breiten auß dem grund / auf der geraden
-lini ``.1.`` so weit sie der zirckel abschneydt / vnd drag sie züdem schnyd :g:`f`–:g:`g` setz
-sie auf die lini ``.1.`` vnd puncktir die breyten / zuᵒ beiden seytten / Also thuᵒ jch jm durch
-die gantzen zal / so dann dise punckten zuᵒ rings herum gemacht sind / alß dann zeüch jch die
-eyer lini *Elepsis* von Punckt zü punckt.
+.. figure:: 0036.g1.png
+   :class: archival-plate
+   :alt: Fig. 35 — Conic section construction of the parabola (brennlini parabola) via orthographic projection of cone a.b.c.d.e (kegell), section line f.g.h parallel to cone side a.b (Der schnitt parabola), circular base plan (Der grund zum kegell), and plotted parabolic curve (Die lini parabola)
 
-.. picture:: /_static/figures/book1_cone_ellipse_projection.svg
-   :caption: Dürers Zweitafelprojektion des Kegelschnitts (Erstes Buch, Fig. 34, S. 035): Aufriß (:g:`a`, :g:`b`, :g:`c`) mit Schnitt :g:`f`–:g:`g`, Grundriß (:g:`O_plan`) und wahre Gestalt der *Elipsis*.
+   Fig. 35 — Conic section construction of the parabola (Die lini parabola) via cone a.b.c.d.e (kegell), parallel section f.g.h (Der schnitt parabola), and circular plan (Der grund zum kegell).
+
+SO du aber auß dem Parabel oder brenlini / hie vorn gemelt eyn anzünd spiegel machen wilt / so mach den kegel / darauß du das parabel schneiden wilt / mit seym spitz nit höher dann so breyt vnden sein fuß ist / oder das der kegel ein rechter dryangel sey / So du dann ein parabel darein schneidest / vnd nymst die selb lini / vnd machst ein holen spiegel darauß / so schneydt jn vorn ein wenig ab / so brent er starck in dem punckten die zůsamen fallen / so die radi der sunnen darein geworffen werden / die sich wider herauß brechen / das zůuersteen mustu vor mercken / das ein ytlich ding das sich in einem spiegel erscheynt / wie es hynein felt / also bricht es sich wider herauß / vnnd wirdet doch das dinnen gesehen an der gegenwertigen stat / des das heraussen ist / darumb wirdt das linck recht vnnd widerum / das will ich zůbesserm verstand vnden aufreissen / Also ich reiß ein zwerch lini .a.b. darbey verstee ein planen spiegel / oder ein wasser darein du sichest / Nun stell ich ein liecht .c. in der höch auf ein seyten / vnd stell ein mändlein dargegen auf die ander seytē / das in den spiegel oder ins wasser sehe / des aug sey .d. so findt sich das licht .c. dem aug nit ehr dañ byß die winckel des liechß radi .c. vnd des gesichß .d. streim linien gleich werden / das begibt sich also / Weñ du auß dem pnncktē .e. darin sich die widerbrechung begibt / ein aufrechte lini vbersich zeüchst / vnd ein zirckel mit dem ein fuß in disen punckten .e. setzt / vnd mit dem andern fuß von der lini .a.b. vbersich herum reist / vnd findest durch die maß das die radi des lichs .c. vñ des gesichß streim lini .d. gleych weyt von der aufrechten lini sind / so ist es der recht punckt darinn das licht funden wirdet / Weñ dañ dein gesicht vndersich durch den spiegel streicht / vnd auß dem öbern liecht .c. ein aufrechte lini herab felt so find sichs bey der durch streichetten lini .d. wie tyf sich das liecht im spiegel oder wasser erscheynt / Zů gleicher weiß nach seiner art / stossen sich die
+radi der sunnen / im spigel der auß der lini des parabels gemacht ist hergegen / vnnd fallen all herauß in einen punckten / vnd brennen starck / vnd was die vrsach sey / das haben die Mathematici angezeigt / wer da will mags lesen / Dise mein öbre meynung sichst du vnden aufgeryssen.
+
+.. figure:: 0038.g1.png
+   :class: archival-plate
+   :alt: Fig. 36 — Optical law of reflection with light c, plane mirror a.e.b, virtual image f, and standing observer d (mändlein), combined with equilateral-cone parabola section and parabolic burning mirror (parabola / Brenspiegel) showing focal concentration of parallel rays
+
+   Fig. 36 — Optical reflection diagram (light c, mirror a.e.b, observer d, virtual image f), equilateral-cone parabolic section, and parabolic burning mirror (parabola / Brenspiegel).
+
+NVn will ich fürbaß aufreissen die gabel lini Hiperbole / diß wirdet ebenn die vorig meynung sein / ich reiß wider den kegel .a.b.c.d.e / Darnach reiß ich in disen kegel / ein aufrechte barlini / gegen der aufrechten .a. die sey oben .f. vnden g h damit abgeschnytten wirdt die seyten / d / disen schnyt der gabellini hiperbole / f / g / h / teyl ich mit eylf punckten in 12 felt . vnd far auß allen puncktē / von / f / g / h vnd zyfern / mit barlini vber zwerch so weit ich der bedarf / vnd reiß auf der seytten ein aufrechte lini / f / durch all dise zwerch linien / Darnach mach ich den runden grund / vnder dem kegel des Cētrum .a. vnnd zirckelryß .b.c.d.e. / vnnd laß den schnyt des kegels / f / g / h / durch disen grund schneyden / vnd setz die bustaben .g.f.h. darzů / wie sich das auß dem kegel in grund wirft / Darnach nym ich eynn zirckel / wie ich vorn angezeigt / vnd nym mit die breyte des halben kegels / auf einer ytlichen zwerch lini / der lini .f.g.h / vnd trag die herab in grund / vnd setz den zirckel mit dem ein fuß ins Centrum .a. vñ reiß mit dem andern fuß gegen dem / d / all zirckelryß / die dañ ab geschnyden werden mit der lini / g / f / h / vñ setz jr zal darzů / Darnach nym ich die breiten auß dem grund auf allen geraden linien / die zů beyden seyten abgeschnyden sind worden / vnd drag sie zů der aufrechten lini / f / vnd kum mit zal auf zal / vnd puncktir die breyten zů beyden seyten der aufrechten / f / neben dem kegel von der zal .1. herab byß auf / g / h / Darnach zeüch die gabellini Hiperbole / vonn punckt zů punckt / wie ich das hie vnden hab aufgeryssen / so eygentlich / ob schon keyn schryft dabey wer / vermeint ich / diß solt alles durch sehen käntlich seyn.
+
+.. figure:: 0039.g1.png
+   :class: archival-plate
+   :alt: Fig. 37 — Conic section construction of the hyperbola (gabellini Hiperbole) via cone a.b.c.d.e (kegell), vertical section f.g.h (Der schnit hiperbole) divided into 12 parts, circular base plan (Der grund zum kegell), and plotted hyperbolic curve (Die lini hiperbole)
+
+   Fig. 37 — Conic section construction of the hyperbola (Die lini hiperbole) from cone a.b.c.d.e (kegell), vertical section f.g.h (Der schnit hiperbole), and circular base plan (Der grund zum kegell).
+
+ABer will ich ein lini zyehen / die in mancherley sachen zů brauchenn ist / die mach ich also / Jch reiß eyn lini vberzwerch / der anfang sey .a. vnd end .b. vnd heb nach dem .a. an zů zelen / vñ setz auf diser lini .16. punckten in gleicher weiten nach eynander / doch das zwischen dem end .b.
+
+vnd dē punckten 16 ein trum vngeferlich vber bleib / Darnach setz ich ein aufrechte lini / auf die zwerch lini .a.b. in den pnnckten .13. so lang die zwerch lini .a.16. ist / vnd puncktir sie auch mit disen zalen / vnd zel von vndē ich vbersich / Darnach nym ein richtscheydt / vñ stich darauf die leng .a / b. vnd setz das mit dem ein end / auf die zwerch lini .a.b. in den punckten .1. vnd leg es in der aufrechten in den punckten .1. vnnd wo das ander end des richtscheiß hyn trift / da setz ich auch ein puncktenn .1. Darnach leg ich das richtscheid mit dem ein end auf der zwerch lini .a.b. in den punckten .2. vnd erhebs an der aufrechten lini in den punckten .2. wo dann das ander end des richtscheiß hintrift / dahyn setz ich auch ein punckten 2. Also thů ich im durch die gantzē zal der zwerch vnd aufrechten lini / biß das ich im durchschliefen zů 16 zaln kom / Darnach zeüch ich dise muschellini vonn punckt zů punckt / wie ich dann hie vnden hab aufgeryssen / dise lini ist in mancherley weis zů verkeren.
+
+.. figure:: 0040.g1.png
+   :class: archival-plate
+   :alt: Fig. 38 — Dürer's shell curve (Ein muschellini / conchoid) constructed by sliding ruler of length a.b across 16 horizontal divisions along a.b and 16 vertical divisions erected at point 13
+
+   Fig. 38 — Dürer's shell curve (Ein muschellini / conchoid) generated from 16 pairs of equal-index points along baseline a.b and the vertical axis at 13.
+
+ZV diser egemachten lini mag man ein werckzeüg zů richten / damit man sie machen kan leichtiglich / nemlich also / Mach ein vierecket holtz so lang du seyn bedarfst vberzwerch / des anfang sey vorn .a. hinden .b. darein stoß oben ein tiefe niet / das etwas darinn hyn vnd her gefürt můg werden / vnd theyl das holtz / mit punckt vnd zalen in so vil teyl du wilt / vnd heb die zal bey dem .a. an / Darnach mach in der mitt an ytlicher seyten diser zwerch laden / zwey aufrechte dünne richtscheytlein / so lang das zwerch holtz oder ladē ist / vnd das sie eng bey einander sten / vnd puncktir sie gleich mit der zal / als das zwerch hoß oder die ladē puncktirt ist / vñ heb die zal vnden an / Darnach mach ein feins lentzlein / so lang oder kurtz du das habē wilt / vñ mach jm zůhynderst ein vmblaufes redlein / das in die mitt / der niet / in der zwerch laden .a.b. gerecht sey / darines hin vnd her geen můg / Darnach scheüb das lentzlein zwischen die zwey richtscheitlein hinauß gegen dem teyl .b. vñ setz das hynden oder vnden mit dem redlein in die mitt des zwerch holtz / gegē dem .a. in den erstē punckten .1. vñ leg das lentzlein zwischē den holtzern auch nider in den vnderstē puncktē .1. vnd wañ du dañ mit dem redlein vnden gegen dem richtscheyt ferst / vñ so weyt du hinein ferst / so weyt far allweg mit dem lentzlein zwischē dein richtscheitlein vbersich / biß das du vnden mit dem redlein durch die zwey richtscheytlein vnd gar ans end kumst / wirdet dir das lentzlein vorn mit der spitz dise lini furen / wie sie werdenn soll / Dise mein meinung hab ich nachfolget aufgeryssen.
+
+.. figure:: 0041.g1.png
+   :class: archival-plate
+   :alt: Fig. 39 — Mechanical wooden drafting apparatus (werckzeüg) for tracing Dürer's shell curve (Muschellini): slotted horizontal base bar a–b graduated 1–31, vertical twin-guide post graduated 1–32 at division 16, and sliding spear-tipped rod (lentzlein) rolling on a wheel (redlein)
+
+   Fig. 39 — Mechanical conchoid-drawing instrument (werckzeüg) with slotted base bar a–b (1–31), twin vertical guide (1–32), rolling wheel (redlein), and spear-tipped pointer rod (lentzlein).
+
+ABer ein andre lini / die sey genant ein spiñen lini / darum dʒ sie im aufreissen / dardurch mans macht scheir einer spinnen enlich ist / die mach ich durch ein zwifache bewegung also / Jch reis eyn aufrechte lini .a.b. daran setz ich ein andre lini der end sey .c. vñ die lini .a.b. laß ich im end a stet bleiben / Aber das end .b. für ich in zirckels weis herumb / wie ich dañ der end im vmblauf vberal mit b. verzeichent hab / Darnach soll im end .b. die ander daran gestossen lini .c. mit jrem hyndern ende im punckten .b. auch stett bleiben / aber das förder end .c. soll in zirckels weiß herum gefürt werden / So dañ die erst lini vmgefürt / vnd die ander anstosset auch sonderlich herum gefürt wirdet / so zeichent das end c. ein sonderliche lini / damit aber dise lini gewyß gefürt werd / so setz ich eyn zirckel mit dem ein fuß in dē puncktē .a. vñ reiß mit dem andern fuß eyn zirckellini vnder dem / b / die gradir ich auch in theyl mit ziffern / dardurch die lini .a.b. von punckt zů punckt gewyß gee / Des gleichē thů ich jm auch im puncktē .b. vnnd so offt ich mit der lini .a.b .eyn grad gee / so oft gee ich auch ein grad im zirckel .b. mit der lini .c. so zeichnet das end .c. die punckten zwischen den jr lini zůsamen soll gezogen werden / die ich vberall mit .c verzeichent hab / wie das nachfolgett aufgeryssen ist.
+
+.. figure:: 0042.g1.png
+   :class: archival-plate
+   :alt: Fig. 40 — Dürer's spider line (spiñen lini / epicycloid) generated by dual circular motion of linked arms a.b and b.c across 12 equal angular divisions around center a and secondary circle b, tracing locus points c 1 through c 12
+
+   Fig. 40 — Dürer's spider line (spiñen lini / epicycloid) traced by compound circular rotation of linked segments a.b and b.c across 12 angular steps.
+
+NAchfolget will ich ein Jnstrument machen / damit man an vil end / hoch / nyder / zůn seytten / fürsich oder hyndersich / eyn schlangen lini deüten vñ reissen mag / Solchs jnstrument wirdt an stangen gebogen gewendt vnd vmbgeryben / vnnd in glidern der stangen söllen scheiben seyn / Jn der Centrum söllen die bůg sein darin es vmb geet / ein teil mag fürsich das ander hyndersich oder wo man hyn will gebogen werden / oder alle mit eynander fürsich oder hyndersich / vñ in welchen stangen man will / söllen sie also gemacht werden / das man sie von grad zů grad auß eynander můg rücken erlengen / oder in eynander schyeben vnd verkürtzen / Vnd ein ytliche stang soll gemacht werdē das sie / von grad zů grad gewent oder vmgeriben můg werden auf welche seyttenn man will / Man mag auch der scheiben vnd stangen vil oder wenig machen / darnach man dis jnstrument brauchē wil Vnd die vnderst stangen soll aufrecht gestelt werden / mit dem vndersten teyl fest / vnd auf kein seytten gebogen / Dañ alle ding můsen an diser stangen vmbgeen / aber in jrem vmbgang mag sie durch all grad in dem zapfen vmbgeryben werden / wie man will / Aber das zůuersteen / will ichs also fürgeben / ich mach vier stangen / die haben oben vier scheiben alß glider in der Centrum die stangen gebogē werden / vnnd die scheiben sollen in jrem zirckelrys mit graden durch ziffer gezeichnet seyn / Vnnd die letzt kleinest scheibe / soll nach jrer maß ein lange nadel die auß jrem Centrum geet habē / die vmblauf / dardurch der fürgenůmmen lini gang anzeigt wirdet / Dise nadel soll auch gemacht werden / das mans auß eynander oder in einannder schyeben / auf das man sie vonn grad zů grad lenger vnnd kürtzer machen můg / Solch obgemelt jnstrument mag man mancherley weyß verenderen / Darnach es der gebrauch erfordert / man mag es auch groß oder klein machen / Aber von nötten ist zůmercken / das die stangen vnd scheiben / nach rechter maß grösser vnd kleiner gemacht werden / dann die hynderst soll die grost seyn / die
+forderst die kleinst / also das diß alles in der gestalt / sterck vnnd gewicht wolgeschickt sey / das zů machen find also / Zum ersten mach die scheibenn durch jr größ in solcher ordnung / als groß du die scheiben haben wilt / reiß ein rechte firung .b.c.d.e. vnd setz ein punckten .a. in die mitt / vnd nym eyn zirckel setz jn mit dem ein fuß in den puncktē .a. vñ reiß mit dem andern fuß / ein zirckellini die die fier seiten der vierung an růr / diß ist die größ der ersten scheiben / Darnach reiß zwů gestrackt lini .a.c. vnnd .a.d. vnd setz noch ein sölchen halbteil außerhalb .c.d. daran / des eck sey .f. so findt sich die ander vierung .a.c.f.d. Darnach setz ein zirckel mit dem einen fuß / mitten auf die lini .c.d. in ein punckten .g. vñ reiß mit dem andern fuß ein zirckellini / die die seyten der kleinern firung .a.c.f.d. an růr / diß ist die groß der anderen scheiben / darnach setz ein punckten .h. mitten auf die lini .b.c. vnd reiß ein gerade lini .a.h. so wirdet ein firung .h.c.g.a. darnach teil .a.c. mit eim punckten .i. in der mitt von eynander / vnd nym ein zirckel setz jn mit dem ein fuß in den punckten .i. vnd reiß mit dem andern fuß ein zirckellini / die die seytten der firung .h.c.g.a. an růr / das ist die größ der drytten scheiben / Darnach reiß ein gestrackte lini .i.h. vnd setz ausserhalb .h.c. noch ein solchen halben teyl daran / das selb eck sey .k. so wirdet ein fierung .h.k.c.i. Darnach teyl die lini .h.c / mit einem punckt / l / in der mitt von eynander in disen puncktē / l / setz ein zirckel mit dem ein fuß / vnd mit dem andern fuß / reiß ein zirckellini der die seytten der firung .h.k.c.i. an růr / diß ist die größ der kleinsten scheiben / solchs stet in rechter ordnung / dañ die erst scheib ist zwey mal so groß als die ander / die ander ist zwey mal so groß als die dryt / vnd die dryt ist zweey mal so groß alß die vierdt / Nun söllen die stangen ein ytliche viermal so lang sein / als hoch die scheib ist / die man mit jrem Centrum darauf setzt
+/ Darauß tregt sich zů das alle leng diser vier stangen / můgen auß eyttel ortstrichen / oder diameter der firungen / die sich auß einander veriungen genůmen werdē / wie das auß der scheybē firungen genug angezeigt ist / Jtem der stangen breyten můsen auch auß firungen genůmen werden das merck also / Die erst gröst stangē mach breyt ein sibentzehen teyl von jrer leng / daruon schneid oben mit einer zwerch lini ein firung ab / Darnach reiß auß dem mittel punckten diser firung zwů gerad lini in die zwey seyten eck der firung / vnd setz noch ein solchen halbteil daran / so wirdet ein firung halb so groß als die erst / Darnach zeüch die breiten der andern stangen auß diser new worden firung / so wirdet sie auch ein sibentzehē teil breyt von jr leng / Darnach thů jm zů gleicher weiß mit der dryten vñ vierten firung / oder ob du der meer wilt machen / die auß einander veriungt werden / vnd zeüch allweg der stangen breite darauß / so gewint ein ytliche nach jrer maß ein rechte breytē / also das eine eben ein form hab wie die ander / Also schieben winden vnd reiben sich die stangē / nach verruckung der firungen / für vnd für vbersich / vnd jre end deütten ein feine schneckenlini / Vnd ob man in dise größ der stangen etwas zirlichs will ein reissen / das find man durch dise obberürte meinung gleich ein zůteilen / dañ dnrch diß werdē die bossen der grossen vñ klein ding gleich an einander / Vnd welcher diß jnstrument macht der sech gar eben auf / das die geng so man sie vmbfürt nit an einander jrren / Auch heft die stangen in der scheyben Centrum / eine auf der rechten seyten / vnnd die ander auf der lincken / an eynander / also durch auß / vnd die stangen söllen zůunderst vmb gewent werden in jren graden / vnnd in der mit der
+
+.. figure:: 0044.g1.png
+   :class: archival-plate
+   :alt: Fig. 41a — Sequence of four halving squares (b.c.d.e, a.c.f.d, h.c.g.a, h.k.c.i) and their inscribed circles (centers a, g, i, l) giving the 2:1 area progression of the four graduated disks (scheiben)
+
+   Fig. 41a — Four nested halving squares (b.c.d.e, a.c.f.d, h.c.g.a, h.k.c.i) and inscribed circles (centers a, g, i, l) proportioning the four graduated disks.
+
+stangen werden sie auß vñ ein gezogē damit sie kürtzer vñ lēger gemacht werden solche ding strecken sich gar weyt / dañ sie sind in treflichen dingē zůbrauchen / im geben vnd nemen / vñ allerley hand werckē / vñ wie diß jnstrument gemacht soll werden / also hab ichs nachfolget aufgeryssen / Nun ist die brauchung diß jnstruments mancherley zůnemen / nach eins ytlichen wolgefallen / vnd er sein bedarf.
+
+.. figure:: 0044.g2.png
+   :class: archival-plate
+   :alt: Fig. 41 — Proportional scaling of the four articulated bars (stangen) radiating in 45-degree rotated half-square progression (a, b, c, d) alongside four vertical bar-length gauge lines (a, b, c, d)
+
+   Fig. 41 — Proportional scaling of the four articulated bars (stangen) in 1:sqrt(2) progression from nested squares with four vertical length-gauge lines a, b, c, d.
+
+.. figure:: 0045.g1.png
+   :class: archival-plate
+   :alt: Fig. 42 — Dürer's four-disk articulated serpentine-curve drafting instrument (schlangen lini jnstrument) with graduated dial disks (1–12), telescoping fluted shafts, rotational graduated base sleeve (1–7), and telescoping pointer needle
+
+   Fig. 42 — Assembled four-disk articulated serpentine-curve drafting instrument with graduated 1–12 dial disks, telescoping rods, rotating base collar, and pointer needle.
+
+DJe geraden linien / halten sich in der leng / gar mancherley sort in jren geschlechten gegen eynander / der selben vnderschid will ich eins teyls anzeigen / darum das sie zůuil dingen nütz sind dañ man kan mancherley werck darauß machen / dieweil es nit schlechtlich bey den linien bleiben wirdet / sonder die můgen vmbzogenn werden vnnd ebne feldt oder gantze Corpora machen / wie dann das die werck auß nottorft erheischen / darauß vil breuchliche vnnd nütze ding zůerfinden sind /

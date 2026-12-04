@@ -1,0 +1,349 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../../../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>geometor.durer.assemble — Albrecht Dürer • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/durer/modules/api/geometor/durer/assemble/" />
+  <meta name="description" content="Deterministic source-first Book Codex assembler for Albrecht Dürer’s Underweysung der Messung (1525)." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="geometor.durer.assemble — Albrecht Dürer • GEOMETOR" />
+  <meta property="og:description" content="Deterministic source-first Book Codex assembler for Albrecht Dürer’s Underweysung der Messung (1525)." />
+  <meta property="og:url" content="https://geometor.github.io/durer/modules/api/geometor/durer/assemble/" />
+  <meta property="og:image" content="https://geometor.github.io/durer/_static/social/banner.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Albrecht Dürer — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="geometor.durer.assemble — Albrecht Dürer • GEOMETOR" />
+  <meta name="twitter:description" content="Deterministic source-first Book Codex assembler for Albrecht Dürer’s Underweysung der Messung (1525)." />
+  <meta name="twitter:image" content="https://geometor.github.io/durer/_static/social/banner.png" />
+  <meta name="twitter:image:alt" content="Albrecht Dürer — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../../../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../../../../_static/favicon.ico" />
+</head>
+
+<body class="book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../../../../index.html" title="Home">
+        <img src="../../../../../_static/logo.png" class="logo" alt="GEOMETOR durer"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">durer</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../../../../underweysung/index.html"  >Instruction in Measurement</a>
+        </li>
+        <li>
+          <a href="../../../../../underweysung/people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../../../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../../../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../../../../concordance/index.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../../../../underweysung/concordance.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../../../../underweysung/glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../../../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../../../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../../../../index.html">Modules</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">geometor.durer.assemble</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../__main__/index.html" title="geometor.durer.__main__">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../cli/index.html" title="geometor.durer.cli"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content" role="main">
+        <section class="level-1" id="module-geometor.durer.assemble">
+        <span id="geometor-durer-assemble"></span><h1>geometor.durer.assemble<a class="headerlink" href="#module-geometor.durer.assemble" title="Link to this heading">¶</a></h1>
+        <p>Deterministic source-first Book Codex assembler for Albrecht Dürer’s <em>Underweysung der Messung</em> (1525).</p>
+        <p>Compiles 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/underweysung/</span></code> strictly from <code class="docutils literal notranslate"><span class="pre">resources/underweysung/</span></code> on every
+        <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> invocation:</p>
+        <ul class="simple">
+        <li><p>All 5 declarative <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container pages (Book Root + Books I–IV) from
+        <code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;collections&quot;]</span></code> via <code class="docutils literal notranslate"><span class="pre">photon_platform.publish.folio_assemble</span></code></p></li>
+        <li><p>Scholarly apparatus files (<code class="docutils literal notranslate"><span class="pre">concordance.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">glossary.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">title-de.rst</span></code>, and
+        <code class="docutils literal notranslate"><span class="pre">people/*.rst</span></code>) copied verbatim from <code class="docutils literal notranslate"><span class="pre">resources/underweysung/apparatus/</span></code></p></li>
+        <li><p>Book Root summary (<code class="docutils literal notranslate"><span class="pre">docsrc/underweysung/summary.rst</span></code>) and all 4 Book container summaries
+        (<code class="docutils literal notranslate"><span class="pre">docsrc/underweysung/buch_0{1..4}/summary.rst</span></code>) wrapped with Book Codex metadata</p></li>
+        <li><p>All 17 treatise units across 4 synchronized tracks:</p>
+        <ul>
+        <li><p><code class="docutils literal notranslate"><span class="pre">index.rst</span></code>: Direct English translation wrapped from <code class="docutils literal notranslate"><span class="pre">resources/underweysung/en/&lt;unit&gt;.rst</span></code></p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">de.rst</span></code>: Verbatim 1525 Nuremberg Early New High German compiled directly from
+        <code class="docutils literal notranslate"><span class="pre">resources/underweysung/folios/&lt;NNNN&gt;.rst</span></code> with cross-folio hyphenation healing (both
+        <code class="docutils literal notranslate"><span class="pre">-</span></code> and Fraktur <code class="docutils literal notranslate"><span class="pre">=</span></code>), BSB collation-gap guards, printer signature stripping, and
+        <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">figure::</span></code> conversion with <code class="docutils literal notranslate"><span class="pre">:class:</span> <span class="pre">archival-plate</span></code> and captions from <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.json</span></code></p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">summary.rst</span></code>: Analytical synopsis wrapped from <code class="docutils literal notranslate"><span class="pre">resources/underweysung/summaries/&lt;unit&gt;.rst</span></code></p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>: Critical notes wrapped from <code class="docutils literal notranslate"><span class="pre">resources/underweysung/notes/&lt;unit&gt;.rst</span></code> plus
+        an auditable <strong>Archival Folio Provenance</strong> table linking every folio to BSB München
+        <code class="docutils literal notranslate"><span class="pre">bsb00084858</span></code> and GitHub repository source files</p></li>
+        </ul>
+        </li>
+        <li><p>All 196 cropped woodcut graphics (39 plates + 157 geometric diagrams) deterministically
+        inverted to crisp dark-mode white-on-black <code class="docutils literal notranslate"><span class="pre">archival-plate</span></code> PNGs directly into each unit
+        directory while preserving raw un-inverted scan crops untouched under <code class="docutils literal notranslate"><span class="pre">resources/underweysung/folios/</span></code></p></li>
+        <li><p>Live verified edition statistics emitted to <code class="docutils literal notranslate"><span class="pre">docsrc/sources/_stats.rst.inc</span></code>.</p></li>
+        </ul>
+        <section class="level-2" id="attributes">
+        <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.durer.assemble.EDITION_SLUG" title="geometor.durer.assemble.EDITION_SLUG"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EDITION_SLUG</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.durer.assemble.BOOK_DOCSRC" title="geometor.durer.assemble.BOOK_DOCSRC"><code class="xref py py-obj docutils literal notranslate"><span class="pre">BOOK_DOCSRC</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.durer.assemble.GITHUB_BLOB_BASE" title="geometor.durer.assemble.GITHUB_BLOB_BASE"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GITHUB_BLOB_BASE</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.durer.assemble.BSB_VIEWER_BASE" title="geometor.durer.assemble.BSB_VIEWER_BASE"><code class="xref py py-obj docutils literal notranslate"><span class="pre">BSB_VIEWER_BASE</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.durer.assemble.UNIT_TRACKS" title="geometor.durer.assemble.UNIT_TRACKS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">UNIT_TRACKS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.durer.assemble.PROVENANCE_HEADING" title="geometor.durer.assemble.PROVENANCE_HEADING"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PROVENANCE_HEADING</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="functions">
+        <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.durer.assemble.compile_unit_de_rst" title="geometor.durer.assemble.compile_unit_de_rst"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compile_unit_de_rst</span></code></a>(unit, folios_dir) → tuple[str, list[str]]</p></td>
+        <td><p>Deterministically compile <code class="docutils literal notranslate"><span class="pre">de.rst</span></code> for a single unit directly from <code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.rst</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.durer.assemble.audit_underweysung_structure" title="geometor.durer.assemble.audit_underweysung_structure"><code class="xref py py-obj docutils literal notranslate"><span class="pre">audit_underweysung_structure</span></code></a>(ed_dir[, smap]) → dict[str, Any]</p></td>
+        <td><p>Audit 176-scan coverage, folio files, and graphic crops for <code class="docutils literal notranslate"><span class="pre">resources/underweysung/</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.durer.assemble.assemble_edition" title="geometor.durer.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write, check, notes_only]) → dict[str, Any]</p></td>
+        <td><p>Deterministically assemble <code class="docutils literal notranslate"><span class="pre">docsrc/underweysung/</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/underweysung/</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.durer.assemble.main" title="geometor.durer.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
+        <td><p>CLI entrypoint for <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">geometor.durer.assemble</span></code>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="module-contents">
+        <h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.durer.assemble.EDITION_SLUG">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">EDITION_SLUG</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'underweysung'</span></span><a class="headerlink" href="#geometor.durer.assemble.EDITION_SLUG" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.durer.assemble.BOOK_DOCSRC">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">BOOK_DOCSRC</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'underweysung'</span></span><a class="headerlink" href="#geometor.durer.assemble.BOOK_DOCSRC" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.durer.assemble.GITHUB_BLOB_BASE">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">GITHUB_BLOB_BASE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'https://github.com/geometor/durer/blob/main/resources/underweysung/folios'</span></span><a class="headerlink" href="#geometor.durer.assemble.GITHUB_BLOB_BASE" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.durer.assemble.BSB_VIEWER_BASE">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">BSB_VIEWER_BASE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'https://www.digitale-sammlungen.de/en/view/bsb00084858'</span></span><a class="headerlink" href="#geometor.durer.assemble.BSB_VIEWER_BASE" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.durer.assemble.UNIT_TRACKS">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">UNIT_TRACKS</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'English:</span> <span class="pre">index</span> <span class="pre">|</span> <span class="pre">German:</span> <span class="pre">de</span> <span class="pre">|</span> <span class="pre">Summary:</span> <span class="pre">summary</span> <span class="pre">|</span> <span class="pre">Notes:</span> <span class="pre">notes'</span></span><a class="headerlink" href="#geometor.durer.assemble.UNIT_TRACKS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.durer.assemble.PROVENANCE_HEADING">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">PROVENANCE_HEADING</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Archival</span> <span class="pre">Folio</span> <span class="pre">Provenance'</span></span><a class="headerlink" href="#geometor.durer.assemble.PROVENANCE_HEADING" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.durer.assemble.compile_unit_de_rst">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">compile_unit_de_rst</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">unit</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.durer.assemble.compile_unit_de_rst" title="Link to this definition">¶</a></dt>
+        <dd><p>Deterministically compile <code class="docutils literal notranslate"><span class="pre">de.rst</span></code> for a single unit directly from <code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.rst</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Returns<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><code class="docutils literal notranslate"><span class="pre">(rendered_rst,</span> <span class="pre">referenced_graphic_filenames)</span></code> in canonical folio order.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.durer.assemble.audit_underweysung_structure">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">audit_underweysung_structure</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ed_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">smap</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.durer.assemble.audit_underweysung_structure" title="Link to this definition">¶</a></dt>
+        <dd><p>Audit 176-scan coverage, folio files, and graphic crops for <code class="docutils literal notranslate"><span class="pre">resources/underweysung/</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.durer.assemble.assemble_edition">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">notes_only</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.durer.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
+        <dd><p>Deterministically assemble <code class="docutils literal notranslate"><span class="pre">docsrc/underweysung/</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/underweysung/</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>repo_root</strong> – Repository root directory (defaults to package ancestor).</p></li>
+        <li><p><strong>write</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code> (and <code class="docutils literal notranslate"><span class="pre">check</span></code> is <code class="docutils literal notranslate"><span class="pre">False</span></code>), write synchronized files to disk.</p></li>
+        <li><p><strong>check</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, run in non-mutating verification mode and report any diffs.</p></li>
+        <li><p><strong>notes_only</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, regenerate/verify only unit <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> files.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Structured JSON-safe summary dictionary conforming to <code class="docutils literal notranslate"><span class="pre">photon_platform.publish</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.durer.assemble.main">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">main</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">argv</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#geometor.durer.assemble.main" title="Link to this definition">¶</a></dt>
+        <dd><p>CLI entrypoint for <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">geometor.durer.assemble</span></code>.</p>
+        </dd></dl>
+
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../__main__/index.html" title="geometor.durer.__main__">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <a class="book-toc-link" href="../../../../index.html">Modules</a>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../cli/index.html" title="geometor.durer.cli"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../../../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../../../log/26.112-initial-codex/index.html">26.112 — Initial Bilingual Codex & Exact Symbolic Engine (v0.1.0)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../../../../types/book.html">book</a></li>
+        <li><a href="../../../../../types/book_title.html">book_title</a></li>
+        <li><a href="../../../../../types/log.html">log</a></li>
+        <li><a href="../../../../../types/notes.html">notes</a></li>
+        <li><a href="../../../../../types/person.html">person</a></li>
+        <li><a href="../../../../../types/reference.html">reference</a></li>
+        <li><a href="../../../../../types/section.html">section</a></li>
+        <li><a href="../../../../../types/source_record.html">source_record</a></li>
+        <li><a href="../../../../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../../../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../../../../changelog.html"  >Changelog</a></li>
+        <li><a href="https://github.com/geometor/durer" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/durer/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 1525 Nuremberg (Editio Princeps) • 1532 Camerarius • Digital Edition GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

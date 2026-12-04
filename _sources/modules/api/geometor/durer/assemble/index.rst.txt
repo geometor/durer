@@ -1,0 +1,117 @@
+geometor.durer.assemble
+=======================
+
+.. py:module:: geometor.durer.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Albrecht Dürer's *Underweysung der Messung* (1525).
+
+   Compiles 100% of ``docsrc/underweysung/`` strictly from ``resources/underweysung/`` on every
+   ``publish assemble`` invocation:
+
+   - All 5 declarative ``.. collection::`` container pages (Book Root + Books I–IV) from
+     ``structure_map.json["collections"]`` via ``photon_platform.publish.folio_assemble``
+   - Scholarly apparatus files (``concordance.rst``, ``glossary.rst``, ``title-de.rst``, and
+     ``people/*.rst``) copied verbatim from ``resources/underweysung/apparatus/``
+   - Book Root summary (``docsrc/underweysung/summary.rst``) and all 4 Book container summaries
+     (``docsrc/underweysung/buch_0{1..4}/summary.rst``) wrapped with Book Codex metadata
+   - All 17 treatise units across 4 synchronized tracks:
+
+     - ``index.rst``: Direct English translation wrapped from ``resources/underweysung/en/<unit>.rst``
+     - ``de.rst``: Verbatim 1525 Nuremberg Early New High German compiled directly from
+       ``resources/underweysung/folios/<NNNN>.rst`` with cross-folio hyphenation healing (both
+       ``-`` and Fraktur ``=``), BSB collation-gap guards, printer signature stripping, and
+       ``.. figure::`` conversion with ``:class: archival-plate`` and captions from ``<NNNN>.json``
+     - ``summary.rst``: Analytical synopsis wrapped from ``resources/underweysung/summaries/<unit>.rst``
+     - ``notes.rst``: Critical notes wrapped from ``resources/underweysung/notes/<unit>.rst`` plus
+       an auditable **Archival Folio Provenance** table linking every folio to BSB München
+       ``bsb00084858`` and GitHub repository source files
+
+   - All 196 cropped woodcut graphics (39 plates + 157 geometric diagrams) deterministically
+     inverted to crisp dark-mode white-on-black ``archival-plate`` PNGs directly into each unit
+     directory while preserving raw un-inverted scan crops untouched under ``resources/underweysung/folios/``
+   - Live verified edition statistics emitted to ``docsrc/sources/_stats.rst.inc``.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.durer.assemble.EDITION_SLUG
+   geometor.durer.assemble.BOOK_DOCSRC
+   geometor.durer.assemble.GITHUB_BLOB_BASE
+   geometor.durer.assemble.BSB_VIEWER_BASE
+   geometor.durer.assemble.UNIT_TRACKS
+   geometor.durer.assemble.PROVENANCE_HEADING
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.durer.assemble.compile_unit_de_rst
+   geometor.durer.assemble.audit_underweysung_structure
+   geometor.durer.assemble.assemble_edition
+   geometor.durer.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'underweysung'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'underweysung'
+
+
+.. py:data:: GITHUB_BLOB_BASE
+   :value: 'https://github.com/geometor/durer/blob/main/resources/underweysung/folios'
+
+
+.. py:data:: BSB_VIEWER_BASE
+   :value: 'https://www.digitale-sammlungen.de/en/view/bsb00084858'
+
+
+.. py:data:: UNIT_TRACKS
+   :value: 'English: index | German: de | Summary: summary | Notes: notes'
+
+
+.. py:data:: PROVENANCE_HEADING
+   :value: 'Archival Folio Provenance'
+
+
+.. py:function:: compile_unit_de_rst(unit: dict[str, Any], folios_dir: pathlib.Path) -> tuple[str, list[str]]
+
+   Deterministically compile ``de.rst`` for a single unit directly from ``folios/<NNNN>.rst``.
+
+   :returns: ``(rendered_rst, referenced_graphic_filenames)`` in canonical folio order.
+
+
+.. py:function:: audit_underweysung_structure(ed_dir: pathlib.Path, smap: dict[str, Any] | None = None) -> dict[str, Any]
+
+   Audit 176-scan coverage, folio files, and graphic crops for ``resources/underweysung/``.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False, notes_only: bool = False) -> dict[str, Any]
+
+   Deterministically assemble ``docsrc/underweysung/`` from ``resources/underweysung/``.
+
+   :param repo_root: Repository root directory (defaults to package ancestor).
+   :param write: If ``True`` (and ``check`` is ``False``), write synchronized files to disk.
+   :param check: If ``True``, run in non-mutating verification mode and report any diffs.
+   :param notes_only: If ``True``, regenerate/verify only unit ``notes.rst`` files.
+
+   :returns: Structured JSON-safe summary dictionary conforming to ``photon_platform.publish``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.durer.assemble``.
+
+
