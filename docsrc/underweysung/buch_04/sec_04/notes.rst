@@ -1,4 +1,5 @@
 :layout: book
+:title: Notes — Errata & Imperial Privilege
 :canonical_id: IV.Errata (Notes)
 :breadcrumb_title: Notes
 :order: 4
@@ -10,8 +11,10 @@
 
 .. _buch_04-sec_04-notes:
 
-Notes — Author's Errata (Corrigenda) & Imperial Privilege Notice
-================================================================
+Notes — Errata & Imperial Privilege
+===================================
+
+.. rubric:: Author's Thirteen Corrigenda & Imperial Printing Privilege Notice
 
 Bibliographical Concordance of Dürer's Thirteen Errata (Folio ``0169``)
 -----------------------------------------------------------------------
@@ -100,20 +103,6 @@ The final sentence of folio ``0169``—*"Keyserliche freyheit wirt in dem nechst
 
 At the lower right of scan ``0169``, the Munich witness bears the faded rectangular institutional stamp ``BIBLIOTHECA REGIA MONACENSIS``, attesting to its historical provenance in the Royal Bavarian Court Library (*Bayerische Staatsbibliothek*, ``bsb00084858``).
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Albrecht Dürer, *Underweysung der Messung, mit dem Zirckel vnd Richtscheyt* (Nürnberg: Hieronymus Andreae, 1525; Bayerische Staatsbibliothek München, MDZ ``bsb00084858``, 176 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 14 26 48
-
-   * - Folio
-     - Signature
-     - Woodcut Graphics
-     - Archival Witness & Repository Sources
-   * - `0169 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=169>`__
-     - ``[Q iiij r]``
-     - —
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=169>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0169.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0169.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0169.notes.rst>`__
+   **Archival Provenance:** Folio ``0169`` · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/durer/tree/main/resources/underweysung/folios>`_ · `Edit this unit <https://github.com/geometor/durer/tree/main/docsrc/underweysung/buch_04/sec_04>`_.

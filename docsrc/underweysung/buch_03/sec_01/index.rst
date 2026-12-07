@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 1–19
 :canonical_id: III.1–19
 :breadcrumb_title: III.1–19
 :order: 1
@@ -13,8 +14,8 @@
 .. _buch_03-sec_01:
 .. _buch_03-sec_01-en:
 
-Architectural Columns, Pedestals, Triumphal Monuments & Tower Surveying (Figs. 1–19)
-====================================================================================
+Figures 1–19
+============
 
 The Third Little Book, on Corporeal Things
 ------------------------------------------

@@ -1,5 +1,5 @@
-Gnomonic Trigonometry of the Nuremberg :math:`49^\circ` Analemma
------------------------------------------------------------------
+Gnomonic Trigonometry of the Nuremberg 49° Analemma
+---------------------------------------------------
 
 To equip stonemasons, painters, and joiners to lay out accurate twelve-hour sundials without spherical trigonometry, Dürer opens Section 2 (folio ``0100``, Fig. 20) by recapitulating the classical compass-and-straightedge construction of a perpendicular from an external point ``c`` onto a line ``a.b.`` (:ref:`Euclid I.12 <euclid:i.12>`). He then constructs a :math:`90^\circ` master quadrant (Fig. 21, folio ``0101``) subdivided strictly through workshop-friendly integer factors,
 

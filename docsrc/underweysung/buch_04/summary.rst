@@ -1,6 +1,7 @@
 :layout: book
 :orphan:
 :type: summary
+:title: Summary — Book IV
 :canonical_id: Book IV (Summary)
 :breadcrumb_title: Summary
 :order: 4
@@ -9,8 +10,10 @@
 
 .. _buch_04-summary:
 
-Summary — Book IV: Polyhedral Nets, Delian Cube & Perspective
-=============================================================
+Summary — Book IV
+=================
+
+.. rubric:: Polyhedral Nets, Doubling the Cube, Sciagraphy, Perspective Apparatuses & Errata
 
 Book IV (*Das Viert büchlein*) culminates :person:`Albrecht Dürer's <durer>` 1525 *Underweysung der Messung* (:cite:`durer:1525`) by ascending from planar constructions into three-dimensional solid geometry, cubic scaling, descriptive sciagraphy, central-projection perspective, and mechanical atelier drawing apparatuses across four sections (folios ``0133``–``0169``):
 

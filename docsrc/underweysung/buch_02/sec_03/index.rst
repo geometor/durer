@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 21–25
 :canonical_id: II.21–25
 :breadcrumb_title: II.21–25
 :order: 3
@@ -13,8 +14,8 @@
 .. _buch_02-sec_03:
 .. _buch_02-sec_03-en:
 
-Circle Packings, Gothic Rosettes & Planar Tilings (Figs. 21–25)
-===============================================================
+Figures 21–25
+=============
 
 Circle Packings and Gothic Compass Rosettes
 -------------------------------------------

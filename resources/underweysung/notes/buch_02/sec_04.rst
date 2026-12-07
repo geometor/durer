@@ -68,8 +68,8 @@ workshop procedures:
   arbitrary similar figures erected on the sides of a right triangle (:ref:`Euclid VI.31
   <euclid:vi.31>`, equilateral triangles on ``a.b.c``).
 
-Circle Quadrature & :math:`\pi_{\text{Dürer}} = \frac{25}{8}` (Fig. 34)
------------------------------------------------------------------------
+Circle Quadrature and the 8:10 Diagonal Rule (Fig. 34)
+------------------------------------------------------
 
 For a square of side :math:`a` and area :math:`a^2`, the diagonal (:term:`Ortstrich <ortstrich>`)
 has exact length :math:`a\sqrt{2}`. Dürer's *mechanice* rule on folio ``0075`` sets the circle

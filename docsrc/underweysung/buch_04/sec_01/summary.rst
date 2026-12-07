@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 29–43
 :canonical_id: IV.29–43 (Summary)
 :breadcrumb_title: Summary
 :order: 1
@@ -10,8 +11,10 @@
 
 .. _buch_04-sec_01-summary:
 
-Summary — First Printed Planar Fold-Out Nets for Platonic & Archimedean Solids (Figs. 29–43)
-============================================================================================
+Summary — Figures 29–43
+=======================
+
+.. rubric:: Planar Fold-Out Nets for Platonic & Archimedean Solids
 
 - **Threefold Classification of Solids & Platonic Nets (Folios ``0133``–``0135``, Figs. 29–31; Symbolic Figs. 32–33)**: Opens Book IV by classifying solids into uniform prisms/columns, tapering cones/pyramids, and :person:`Euclid's <euclid>` five :term:`corpora regularia <corpora-regularia>` inscribable in a sphere (:ref:`Euclid Book XIII <euclid:book-xiii>`, :cite:`euclid:elements`). Publishes unfolded planar nets paired with circumscribed :term:`ground plan <nidergedruckter-grund>` and :term:`elevation <aufgezogner-grund>` projections for the Tetrahedron (Fig. 29), Octahedron (Fig. 30), and Icosahedron (Fig. 31), followed by the prose for the Cube (whose woodcut Fig. 32 and the Dodecahedron Fig. 33 stood on leaf ``[M v]``, wanting in BSB ``bsb00084858`` and supplied here as exact symbolic SVGs).
 - **Circumscribing Sphere, Polyhedral Operations & Folding Protocol (Folios ``0136``–``0137``, Fig. 34)**: Presents the unfolded sixteen-gore meridian sphere net alongside its orthographic side elevation and polar plan, explains compound dual interpenetration and pyramidal face augmentation (stellation), defines sharp edges (*scharpfe seyten*) versus smooth curved bodies, and provides the landmark workshop protocol for scoring and folding nets from laminated double-ply paper (*zwifach gepabt papier*).

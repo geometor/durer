@@ -12,7 +12,7 @@ from PIL import Image
 from geometor.durer.assemble import (
     BSB_VIEWER_BASE,
     EDITION_SLUG,
-    PROVENANCE_HEADING,
+    PROVENANCE_MARKER,
     assemble_edition,
     audit_underweysung_structure,
     compile_unit_de_rst,
@@ -237,10 +237,15 @@ def test_compiled_codex_forbids_py_file_and_inline_folio_directives() -> None:
             assert ":tracks:" in txt
 
         notes_txt = (u_dir / "notes.rst").read_text(encoding="utf-8")
-        assert PROVENANCE_HEADING in notes_txt
-        assert BSB_VIEWER_BASE in notes_txt
-        for fid in unit["folios"]:
-            assert f"`{fid} <{BSB_VIEWER_BASE}" in notes_txt
+        assert PROVENANCE_MARKER in notes_txt
+        assert "**Archival Provenance:**" in notes_txt
+        assert "Inspect witness scans & transcriptions on GitHub" in notes_txt
+        assert f"docsrc/{EDITION_SLUG}/{unit['path']}" in notes_txt
+        assert f"``{unit['folios'][0]}``" in notes_txt
+        assert f"``{unit['folios'][-1]}``" in notes_txt
+
+    # Confirm docsrc/sources/_stats.rst.inc is never re-emitted
+    assert not (REPO_ROOT / "docsrc" / "sources" / "_stats.rst.inc").exists()
 
     # Spot-check dark-mode inversion parity (pure-dark ground in docsrc vs bright paper in resources)
     sample_dst = DOCSRC_CODEX / "buch_01" / "sec_01" / "0005.g1.png"
@@ -248,3 +253,178 @@ def test_compiled_codex_forbids_py_file_and_inline_folio_directives() -> None:
     assert sample_dst.is_file()
     assert _border_luma_median(sample_dst) < 30.0
     assert _border_luma_median(sample_src) > 120.0
+
+
+def _extract_meta_and_h1(rst_path: Path) -> tuple[dict[str, str], str]:
+    """Return ``(frontmatter_dict, top_h1_title)`` for a compiled codex RST file."""
+    lines = rst_path.read_text(encoding="utf-8").splitlines()
+    meta: dict[str, str] = {}
+    for ln in lines:
+        s = ln.strip()
+        if not s:
+            if meta:
+                break
+            continue
+        if s.startswith(":") and ":" in s[1:]:
+            k, v = s[1:].split(":", 1)
+            meta[k.strip()] = v.strip()
+        else:
+            break
+
+    h1 = ""
+    for i, ln in enumerate(lines[:-1]):
+        s = ln.strip()
+        nxt = lines[i + 1].strip()
+        if s and not s.startswith((":", "..")) and nxt and len(nxt) >= 3 and set(nxt) == {"="}:
+            h1 = s
+            break
+    return meta, h1
+
+
+def test_primary_source_title_and_track_language_parity() -> None:
+    """Enforce 1525 primary-source title parity, track-language purity, rubrics, and heading hygiene."""
+    smap = json.loads((RESOURCES_DIR / "structure_map.json").read_text(encoding="utf-8"))
+
+    # 1. Book Root & German Title Page
+    root_meta, root_h1 = _extract_meta_and_h1(DOCSRC_CODEX / "index.rst")
+    assert root_h1 == "Instruction in Measurement"
+    assert root_meta.get("title") == root_h1
+    assert root_meta.get("book_title") == root_h1
+
+    title_de_txt = (DOCSRC_CODEX / "title-de.rst").read_text(encoding="utf-8")
+    tde_meta, tde_h1 = _extract_meta_and_h1(DOCSRC_CODEX / "title-de.rst")
+    assert tde_h1 == "Underweysung der Messung"
+    assert tde_meta.get("language") == "de"
+    assert tde_meta.get("title") == "Underweysung der Messung"
+    for authentic_book_hdr in (
+        "Das erst büchlein",
+        "Das ander büchlein von den ebnen felderen",
+        "Das dryt büchlein, von den Corperlichen dingen",
+        "Das Viert büchlein",
+    ):
+        assert authentic_book_hdr in title_de_txt
+
+    root_sum_meta, root_sum_h1 = _extract_meta_and_h1(DOCSRC_CODEX / "summary.rst")
+    assert root_sum_h1 == "Summary — Instruction in Measurement"
+    assert root_sum_meta.get("title") == root_sum_h1
+    assert ".. rubric::" in (DOCSRC_CODEX / "summary.rst").read_text(encoding="utf-8")
+
+    # 2. Book Containers (buch_01..buch_04): clean Book I..IV H1, zero modern subtitles bolted onto H1
+    expected_books = {
+        "buch_01": "Book I",
+        "buch_02": "Book II",
+        "buch_03": "Book III",
+        "buch_04": "Book IV",
+    }
+    for slug, expected_title in expected_books.items():
+        b_meta, b_h1 = _extract_meta_and_h1(DOCSRC_CODEX / slug / "index.rst")
+        assert b_h1 == expected_title, f"Unexpected container H1 in {slug}: {b_h1!r}"
+        assert b_meta.get("title") == expected_title
+        assert b_meta.get("breadcrumb_title") == expected_title
+        assert b_meta.get("excerpt"), f"Missing card excerpt in {slug}/index.rst"
+        assert ":" not in b_h1
+
+        bs_txt = (DOCSRC_CODEX / slug / "summary.rst").read_text(encoding="utf-8")
+        bs_meta, bs_h1 = _extract_meta_and_h1(DOCSRC_CODEX / slug / "summary.rst")
+        assert bs_h1 == f"Summary — {expected_title}"
+        assert bs_meta.get("title") == bs_h1
+        assert ".. rubric::" in bs_txt
+
+    # 3. All 17 Leaf Units: authentic figure-range / 1525 structural titles, zero invented subtitles
+    forbidden_title_tokens = (
+        "(1525)",
+        "(Nürnberg 1525)",
+        "(Deutsch",
+        ":math:",
+        "Conic",
+        "Spiral",
+        "Volute",
+        "Helix",
+        "Polygon",
+        "Rosette",
+        "Tiling",
+        "Quadrature",
+        "Architecture",
+        "Gnomonics",
+        "Sundial",
+        "Antiqua",
+        "Polyhedral",
+        "Platonic",
+        "Archimedean",
+        "Delian",
+        "Cannonball",
+        "Sciagraphy",
+        "Perspective",
+        "Kinematic",
+        "Colophon",
+        "Corrigenda",
+        "Kegelschnitte",
+        "Schneckenlinien",
+        "Sonnenuhren",
+        "Duplicatio",
+        "Druckfehlerverzeichnis",
+    )
+    english_leak_tokens = (
+        "Figures",
+        "Title",
+        "Dedication",
+        "Latin",
+        "Alphabet",
+        "Errata",
+        "Imperial",
+        "Privilege",
+    )
+
+    for unit in smap["units"]:
+        u_dir = DOCSRC_CODEX / unit["path"]
+        en_meta, en_h1 = _extract_meta_and_h1(u_dir / "index.rst")
+        de_meta, de_h1 = _extract_meta_and_h1(u_dir / "de.rst")
+        sum_meta, sum_h1 = _extract_meta_and_h1(u_dir / "summary.rst")
+        not_meta, not_h1 = _extract_meta_and_h1(u_dir / "notes.rst")
+
+        assert en_h1 == unit["title_en"]
+        assert en_meta.get("title") == unit["title_en"]
+        assert en_meta.get("excerpt"), f"Missing :excerpt: in {unit['path']}/index.rst"
+
+        assert de_h1 == unit["title_de"]
+        assert de_meta.get("title") == unit["title_de"]
+        assert de_meta.get("language") == "de"
+        assert "excerpt" not in de_meta, f"English :excerpt: leaked onto {unit['path']}/de.rst"
+
+        assert sum_h1 == f"Summary — {unit['title_en']}"
+        assert sum_meta.get("title") == sum_h1
+        assert not_h1 == f"Notes — {unit['title_en']}"
+        assert not_meta.get("title") == not_h1
+
+        rubric = str(unit.get("rubric") or "").strip()
+        assert rubric, f"Missing topic rubric in structure_map for {unit['path']}"
+        assert f".. rubric:: {rubric}" in (u_dir / "summary.rst").read_text(encoding="utf-8")
+        assert f".. rubric:: {rubric}" in (u_dir / "notes.rst").read_text(encoding="utf-8")
+
+        for field_val in (
+            en_h1,
+            de_h1,
+            en_meta.get("breadcrumb_title", ""),
+            de_meta.get("breadcrumb_title", ""),
+        ):
+            for bad in forbidden_title_tokens:
+                assert bad not in field_val, f"Forbidden token {bad!r} in {unit['path']}: {field_val!r}"
+        for eng in english_leak_tokens:
+            assert eng not in de_h1, f"English token {eng!r} leaked onto {unit['path']}/de.rst: {de_h1!r}"
+
+    # 4. Universal heading hygiene across compiled codex (underline lengths, zero :math:, zero ALL-CAPS)
+    for rst_path in sorted(DOCSRC_CODEX.rglob("*.rst")):
+        lines = rst_path.read_text(encoding="utf-8").splitlines()
+        for i, ln in enumerate(lines[:-1]):
+            s = ln.strip()
+            nxt = lines[i + 1].strip()
+            if (
+                s
+                and not s.startswith((":", "..", "|", "*", "-", " "))
+                and nxt
+                and len(nxt) >= 3
+                and set(nxt) <= {"=", "-", "~", "^"}
+            ):
+                assert len(nxt) >= len(s), f"Short heading underline in {rst_path}:{i + 1}: {s!r}"
+                assert ":math:" not in s, f":math: role in heading in {rst_path}:{i + 1}: {s!r}"
+                assert not (s.isupper() and len(s) > 4), f"ALL-CAPS heading in {rst_path}:{i + 1}: {s!r}"

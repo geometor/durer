@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 44–51
 :canonical_id: IV.44–51
 :breadcrumb_title: IV.44–51
 :order: 2
@@ -13,8 +14,8 @@
 .. _buch_04-sec_02:
 .. _buch_04-sec_02-en:
 
-The Delian Altar: Doubling the Cube & Cannonball Scaling (Figs. 44–51b)
-=======================================================================
+Figures 44–51
+=============
 
 When once upon a time the city of Athens was grievously afflicted with the plague of pestilence, the citizens asked counsel of the idol Apollo how they might be delivered from the sickness. He answered them that if they doubled his altar, they would be freed. Accordingly they had a stone made that was just as large as the altar and laid it upon the same. Yet when the plague would not cease, they asked the idol once more how this could be, seeing that they had fulfilled his command. He answered them that they had not acted as he had bidden them, but rather had made the altar far larger than once again as great. Now when their master builders could not discover how to manage the matter, they sought the counsel of the learned, and especially of the philosopher :person:`Plato <plato>`, who taught them how to find between two unequal given lines two other lines standing in continual proportion to them; for by this means they might double, triple, and continually multiply and enlarge the cube—that is, a four-cornered solid body like a die—and all other things. Since this is a most useful art serving all craftsmen, and is kept in great secrecy and concealment by the learned, I wish to bring it into the light of day and teach how to perform it; for from this art one can cast cannons (*Büchsen*) and bells that enlarge and double as one pleases while always keeping their true proportion and their weight. Likewise one can thereby enlarge casks, chests, measures, wheels, chambers, statues, and whatever else one wishes to have. Therefore let every craftsman pay heed to it, seeing that until this day, as I believe, it has never been described in the German tongue.
 

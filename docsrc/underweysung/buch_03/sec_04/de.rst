@@ -1,18 +1,18 @@
 :layout: book
+:title: Die Textur
 :canonical_id: III.Textura
 :breadcrumb_title: III.Textura
 :order: 4
 :type: section
 :language: de
-:excerpt: Unit-square combinatorial construction of Gothic Textura minuscules (i through s), the freer 3.5-square hand, the full Versalien and minuscule specimen plate, and Book III's colophon.
 :folios: 0129, 0130, 0131, 0132
 :folio: 0129–0132
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_03-sec_04-de:
 
-Alte vnnd freye Textur-Buchstaben vnnd Beschluß des dritten Buchs
-=================================================================
+Die Textur
+==========
 
 DIe alten textur hat man etwan in solicher mas geschriben / wie wol man sie yetzt einer anderen art macht / das jch dann auch schreyben will. Vnd wiewol man das alpfabet am .a. an hebt zůschreyben / so will jch doch auß vrsach hie zům ersten das .i. für mich nemen zůmachen darumb das schier alle pustaben darauß gemacht mögen werden / doch muß man jm etwan zů geben oder nemen.
 

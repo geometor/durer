@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 6–33
 :canonical_id: I.6–33
 :breadcrumb_title: I.6–33
 :order: 3
@@ -13,8 +14,8 @@
 .. _buch_01-sec_03:
 .. _buch_01-sec_03-en:
 
-Planar Spirals, Volutes, Spatial Helices & Graduated Curves (Figs. 6–33)
-========================================================================
+Figures 6–33
+============
 
 Now that it has been shown what a line, a breadth or surface, and a *Corpus*—that is, a solid
 body—are, one must also know that such things, whether large or small, can be measured by art;

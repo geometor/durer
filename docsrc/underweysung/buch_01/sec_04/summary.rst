@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 34–42
 :canonical_id: I.34–42 (Summary)
 :breadcrumb_title: Summary
 :order: 4
@@ -10,8 +11,10 @@
 
 .. _buch_01-sec_04-summary:
 
-Summary — Two-View Conic Sections, Conchoid & Kinematic Machines (Figs. 34–42)
-==============================================================================
+Summary — Figures 34–42
+=======================
+
+.. rubric:: Conic Sections by Descriptive Projection, Conchoid & Kinematic Curves
 
 - **Invention of Two-View Descriptive Geometry for Conic Sections (Folios 0034–0039,
   Figs. 34–37)**:

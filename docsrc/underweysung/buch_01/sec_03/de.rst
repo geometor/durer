@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 6–33
 :canonical_id: I.6–33
 :breadcrumb_title: I.6–33
 :order: 3
 :type: section
 :language: de
-:excerpt: Archimedean spirals, bishop's crozier volutes, two-view conical and cylindrical helices, egg curves, circular arc centers, and asymptotic eternal spirals.
 :folios: 0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034
 :folio: 0010–0034
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_01-sec_03-de:
 
-Schneckenlinien, Schrauffenlinien vnnd geteylte krumme Linien (Fig. 6–33)
-=========================================================================
+Figuren 6–33
+============
 
 WO nun angezeagt ist / was ein lini / eyn breyte oder ebne / vnd eyn Corpus / das ist eyn leib sey so muß man auch wyssen / Das solche ding / sie seyen groß oder kleyn / durch kunst gemessen můgen werden / dann das maß ereicht das fern vnd nahent / Nun will ich erstlich wider vornen anheben / vnnd will etlich gemessen linien zyhen / die dann in etlichen wercken dinstlich zů brauchen sind / Es ist wyßlich / das auß einer lini allein villerley gestalt gezogen / vnnd im auffreissen / angezeigt můgen werden / Aber erstlich will ich ein schnecken lini / mit dem zirkel zyhen / auff einer ebne / dann es wirdet sich der planus oder ebne / stettigs müssen brauchen lassen / es sey vmb der lini oder Corpus willen / Dise schneckenlini reiß ich also / ich mach ein auffrechte lini die sey oben .a. vnden .b. die theyl ich mit dreyen punckten .c.d.e / in vier gleiche felt / Darnach teyl ich .d.e. mit einē punckten .f. in zwey gleiche felt / Darnach setz ich auff die recht seytten der lini ein .g. auff die linck ein .h. darnach nym ich ein zirckel / vnd setz jn mit dem einen fuß in den punckten .d. vnnd mit dem andern in den punckten .a. vnd reiß auff die seyten .h. byß vnden in den punckten .b. Darnach nym ich den zirckel vnd setz jn mit dem ein fuß in den punckten .f. vnd mit dem andern fuß auff den punckten .c. vnnd reiß gegen der seyten .g. byß vnden in den punckten .b. Aber nym ich den zirckel / setz jn mit dem ein fuß in den puncktē d. vnd reiß gegen der seyten .h. mit dem andern fuß auß dem punckten .c. byß in den punckten .e. Darnach setz ich den zirckel mit dem einen fuß in den punckten .f. vnd den andern in den punckten .d. vnnd reiß von dann auff die seyten .g. byß in den puncktē .e. Darnach setz ich den zirckel auff die lini .a.b. mit dem einen fuß / mitten zwischen .d.f. vnd den andern fuß setz ich in den punckten .d. vnd reiß von dann auff die seytten .h. byß in den punckten .f. Also ist dise lini vertig / vnd ist zůuil dingen gebreuchlich vnd vnder andern / ist sie
 zů einem hornaffen / an ein capitel nützlich / Vnd das destbaß zůuersteen / hab ich zwů gerad zwerchlini hie vnden auffgeryssen / auß den zweyen puncktē .a.c. vnd von der schnecken lini hyndersich gezogen.

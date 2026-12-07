@@ -3,7 +3,7 @@
 :order: 3
 :nav_title: Book III
 :breadcrumb_title: Book III
-:title: Book III: Architecture, Gnomonics & Typography
+:title: Book III
 :book_subtitle: Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer
 :author: Albrecht Dürer
 :year: 1525
@@ -20,10 +20,10 @@
 .. _unit-3-architecture-gnomonics-typography-summary:
 .. _unit-3-architecture-gnomonics-typography-notes:
 
-Book III: Architecture, Gnomonics & Typography
-==============================================
+Book III
+========
 
-.. rubric:: *Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*
+.. rubric:: *Das dryt büchlein, von den Corperlichen dingen* (Nuremberg, 1525)
 
 .. picture:: /_static/figures/book3_roman_letter_a.svg
 

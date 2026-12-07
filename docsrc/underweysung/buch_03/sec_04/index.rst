@@ -1,4 +1,5 @@
 :layout: book
+:title: Textura Alphabet
 :canonical_id: III.Textura
 :breadcrumb_title: III.Textura
 :order: 4
@@ -13,8 +14,8 @@
 .. _buch_03-sec_04:
 .. _buch_03-sec_04-en:
 
-Modular Gothic Textura Minuscules, Specimen Plate & Book III Colophon
-=====================================================================
+Textura Alphabet
+================
 
 The Old *Textura* Minuscules
 ----------------------------

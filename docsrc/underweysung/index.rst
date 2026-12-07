@@ -33,7 +33,7 @@ Instruction in Measurement
 
 .. epigraph::
 
-   “To my especially dear Lord and friend, Lord Willibald Pirckheimer, I, Albrecht Dürer, offer my willing service. ... For from measurement one may undertake to make all manner of forms and things.”
+   “To my especially dear lord and friend, Herr Willibald Pirckheimer, I, Albrecht Dürer, wish health and blessedness. ... Since, however, measurement is the true foundation of all painting, I have resolved to set forth a beginning for all youths eager for art.”
 
    — **Albrecht Dürer**, Dedication to :person:`Willibald Pirckheimer <pirckheimer>`, Nuremberg, 1525
 

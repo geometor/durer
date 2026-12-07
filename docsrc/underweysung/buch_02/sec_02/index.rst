@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 9–20
 :canonical_id: II.9–20
 :breadcrumb_title: II.9–20
 :order: 2
@@ -13,8 +14,8 @@
 .. _buch_02-sec_02:
 .. _buch_02-sec_02-en:
 
-Demonstrative vs. Mechanice Regular Polygons & the Rusty Compass (Figs. 9–20)
-=============================================================================
+Figures 9–20
+============
 
 Hexagon, Equilateral Triangle, Heptagon, and Tetradecagon
 ---------------------------------------------------------

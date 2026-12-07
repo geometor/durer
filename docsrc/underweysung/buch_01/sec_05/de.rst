@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 43–51
 :canonical_id: I.43–51
 :breadcrumb_title: I.43–51
 :order: 5
 :type: section
 :language: de
-:excerpt: Arithmetic and geometric progressions, convex and concave quarter-circle ordinates, powers of 2 and 3, third-proportional triangles, and Dürer's epilogue to Book I.
 :folios: 0046, 0047, 0048, 0049, 0050, 0051, 0052
 :folio: 0046–0052
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_01-sec_05-de:
 
-Proportionale Linienerlängung, Zirkelordinaten vnnd Beschluß des ersten Buchs (Fig. 43–51)
-==========================================================================================
+Figuren 43–51
+=============
 
 Erstlich will ich etlich lini im abschneiden ordenlich gegen einander erlengē / das verstee also . stoß zwue gerad lini .a.b. vñ .b.c. zůsamē / also das das .b. ein rechter winckel sey / vñ zeüch ein gerade lini vber ort .a / c / Darnach teil .b.c. mit .4 / punckten in .5 / gleiche felt / vnnd reiß auß disen punckten / 1 / 2 / 3 / 4 / gerad aufrecht barlinien vbersich byß an die ort lini .a.c. so werden dise linien all vier abgeschnyten / gantz vergleichlichen gegen einander / darauß man ebnē oder Corpora ziehen mag / Dise meinung ist die schlechtest doch nützlich im gebrauch / darumb hab ich die vnden aufgeryssen.
 

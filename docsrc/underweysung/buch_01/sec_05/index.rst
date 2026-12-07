@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 43–51
 :canonical_id: I.43–51
 :breadcrumb_title: I.43–51
 :order: 5
@@ -13,8 +14,8 @@
 .. _buch_01-sec_05:
 .. _buch_01-sec_05-en:
 
-Proportional Line Progressions, Circular Ordinates & Book I Epilogue (Figs. 43–51)
-==================================================================================
+Figures 43–51
+=============
 
 Straight lines stand in length against one another in manifold sorts and families; part of these
 distinctions I will show, because they are useful for many things, since one can make manifold

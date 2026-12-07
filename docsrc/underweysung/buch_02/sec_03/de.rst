@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 21–25
 :canonical_id: II.21–25
 :breadcrumb_title: II.21–25
 :order: 3
 :type: section
 :language: de
-:excerpt: Square and hexagonal circle packings, Gothic star rosettes, and regular, rhombic, and proto-Penrose pentagonal planar tilings that inspired Kepler's Harmonices Mundi.
 :folios: 0062, 0063, 0064, 0065, 0066, 0067, 0068
 :folio: 0062–0068
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_02-sec_03-de:
 
-Zirkelpackungen, gotisches Maßwerk vnnd ebne Pflasterungen (Fig. 21–25)
-=======================================================================
+Figuren 21–25
+=============
 
 Zům ersten / mach ein rechte firung / van gleychen seyten vnd wincklen / vnd teyll die mit vier bar liniē / aufrecht vnd vberzwerch / in.9.kleyn firung / vnd setz in ytliche ein mittel puncten / vnnd nim ein cirkel setz jn mit dem ein fuß in die selben puncten nach ein ander / vñ thů den andern fuß so weit auf / das er in einer ytlichen firung die vier seiten an růr / vnd reyß rund ryß hinein / so růrt ein cirkellini vier ander an. Auch beleyben albeg vier ekette hole auß geschnidtne felder zwischen vier cirkellinien.
 

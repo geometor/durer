@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 1–19
 :canonical_id: III.1–19
 :breadcrumb_title: III.1–19
 :order: 1
 :type: section
 :language: de
-:excerpt: Opening of Book III on prismatic and entasis columns, spiral shafts, pedestals, the Peasants' War and Drunkard's monuments, the 200-foot market tower, and triangulation.
 :folios: 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099
 :folio: 0077–0099
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_03-sec_01-de:
 
-Seulen, Possamenten, Gedächtnissäulen vnnd Thurnmessung (Fig. 1–19)
-===================================================================
+Figuren 1–19
+============
 
 Das dryt bůchlein / von den Corperlichen dingen.
 

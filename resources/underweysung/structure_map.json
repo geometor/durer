@@ -1,6 +1,6 @@
 {
   "edition": "underweysung",
-  "title": "Instruction in Measurement (Underweysung der Messung, 1525)",
+  "title": "Instruction in Measurement",
   "author": "Albrecht Dürer",
   "year": 1525,
   "language": "de",
@@ -26,8 +26,9 @@
       "section": "sec_01",
       "order": 1,
       "canonical_id": "I.Ded",
-      "title_en": "Title & Dedication to Willibald Pirckheimer (1525)",
-      "title_de": "Titel & Widmung an Willibald Pirckheimer (Nürnberg 1525)",
+      "title_en": "Title & Dedication",
+      "title_de": "Titel & Widmung",
+      "rubric": "Title Page & Dedication to Willibald Pirckheimer",
       "excerpt": "Title page and Albrecht Dürer's 1525 Nuremberg dedication to humanist Willibald Pirckheimer defending measurement as the true foundation of painting and workshop craft.",
       "folios": [
         "0005",
@@ -41,8 +42,9 @@
       "section": "sec_02",
       "order": 2,
       "canonical_id": "I.1–5",
-      "title_en": "Point, Elementary Lines, Surfaces & Solids (Figs. 1–5)",
-      "title_de": "Punct, Linien, Ebnen vnnd Corpora (Fig. 1–5)",
+      "title_en": "Figures 1–5",
+      "title_de": "Figuren 1–5",
+      "rubric": "Point, Elementary Lines, Surfaces & Solids",
       "excerpt": "Dürer's vernacular Euclid: point, straight line, circular line, serpentine curve, parallel curves, five classes of surfaces, and the generation of the cube and sphere.",
       "folios": [
         "0007",
@@ -57,8 +59,9 @@
       "section": "sec_03",
       "order": 3,
       "canonical_id": "I.6–33",
-      "title_en": "Planar Spirals, Volutes, Spatial Helices & Graduated Curves (Figs. 6–33)",
-      "title_de": "Schneckenlinien, Schrauffenlinien vnnd geteylte krumme Linien (Fig. 6–33)",
+      "title_en": "Figures 6–33",
+      "title_de": "Figuren 6–33",
+      "rubric": "Planar Spirals, Volutes, Spatial Helices & Graduated Curves",
       "excerpt": "Archimedean spirals, bishop's crozier volutes, two-view conical and cylindrical helices, egg curves, circular arc centers, and asymptotic eternal spirals.",
       "folios": [
         "0010",
@@ -97,8 +100,9 @@
       "section": "sec_04",
       "order": 4,
       "canonical_id": "I.34–42",
-      "title_en": "Two-View Conic Sections, Conchoid & Kinematic Machines (Figs. 34–42)",
-      "title_de": "Kegelschnitte (Elipsis, Parabola, Hiperbole), Muschellini vnnd Spinnenlinie (Fig. 34–42)",
+      "title_en": "Figures 34–42",
+      "title_de": "Figuren 34–42",
+      "rubric": "Conic Sections by Descriptive Projection, Conchoid & Kinematic Curves",
       "excerpt": "First printed Mongean elevation-and-plan constructions of the ellipse, parabola, burning mirror, and hyperbola alongside Nicomedes's conchoid and articulated linkage machines.",
       "folios": [
         "0035",
@@ -123,8 +127,9 @@
       "section": "sec_05",
       "order": 5,
       "canonical_id": "I.43–51",
-      "title_en": "Proportional Line Progressions, Circular Ordinates & Book I Epilogue (Figs. 43–51)",
-      "title_de": "Proportionale Linienerlängung, Zirkelordinaten vnnd Beschluß des ersten Buchs (Fig. 43–51)",
+      "title_en": "Figures 43–51",
+      "title_de": "Figuren 43–51",
+      "rubric": "Proportional Line Progressions, Circular Ordinates & Book I Epilogue",
       "excerpt": "Arithmetic and geometric progressions, convex and concave quarter-circle ordinates, powers of 2 and 3, third-proportional triangles, and Dürer's epilogue to Book I.",
       "folios": [
         "0046",
@@ -143,8 +148,9 @@
       "section": "sec_01",
       "order": 1,
       "canonical_id": "II.1–8",
-      "title_en": "Plane Enclosure, Angles, Triangles & Quadrilaterals (Figs. 1–8)",
-      "title_de": "Von den ebnen Felderen, Winckeln, Dryangeln vnnd Vierungen (Fig. 1–8)",
+      "title_en": "Figures 1–8",
+      "title_de": "Figuren 1–8",
+      "rubric": "Plane Enclosure, Angles, Triangles & Quadrilaterals",
       "excerpt": "Opening of Book II on plane boundary closure, lune and circular figures, rectilinear and curved angles, twelve species of triangles, and twenty quadrilaterals.",
       "folios": [
         "0053",
@@ -160,8 +166,9 @@
       "section": "sec_02",
       "order": 2,
       "canonical_id": "II.9–20",
-      "title_en": "Demonstrative vs. Mechanice Regular Polygons & the Rusty Compass (Figs. 9–20)",
-      "title_de": "Regulirte Vielecke demonstrative vnnd mechanice (Fig. 9–20)",
+      "title_en": "Figures 9–20",
+      "title_de": "Figuren 9–20",
+      "rubric": "Regular Polygons (Demonstrative & Mechanice) and the Fixed-Aperture Compass",
       "excerpt": "Constructions of regular 3- through 16-gons contrasting Ptolemy's exact golden-ratio pentagon with Dürer's fixed-aperture rusty-compass pentagon and workshop heptagon.",
       "folios": [
         "0057",
@@ -181,8 +188,9 @@
       "section": "sec_03",
       "order": 3,
       "canonical_id": "II.21–25",
-      "title_en": "Circle Packings, Gothic Rosettes & Planar Tilings (Figs. 21–25)",
-      "title_de": "Zirkelpackungen, gotisches Maßwerk vnnd ebne Pflasterungen (Fig. 21–25)",
+      "title_en": "Figures 21–25",
+      "title_de": "Figuren 21–25",
+      "rubric": "Circle Packings, Gothic Rosettes & Planar Tilings",
       "excerpt": "Square and hexagonal circle packings, Gothic star rosettes, and regular, rhombic, and proto-Penrose pentagonal planar tilings that inspired Kepler's Harmonices Mundi.",
       "folios": [
         "0062",
@@ -201,8 +209,9 @@
       "section": "sec_04",
       "order": 4,
       "canonical_id": "II.26–36",
-      "title_en": "Euclidean Area Transformations, Squaring Polygons & Circle Quadrature (Figs. 26–36)",
-      "title_de": "Vergleychung der Ebnen, Quadratura Circuli vnnd Beschluß des anderen Buchs (Fig. 26–36)",
+      "title_en": "Figures 26–36",
+      "title_de": "Figuren 26–36",
+      "rubric": "Area Transformations, Squaring Polygons & Circle Quadrature",
       "excerpt": "Mean-proportional squaring of rectangles, triangles, and regular polygons, homothetic area scaling, Dürer's 8:10 diagonal circle quadrature, and Book II's closing vesica.",
       "folios": [
         "0069",
@@ -222,8 +231,9 @@
       "section": "sec_01",
       "order": 1,
       "canonical_id": "III.1–19",
-      "title_en": "Architectural Columns, Pedestals, Triumphal Monuments & Tower Surveying (Figs. 1–19)",
-      "title_de": "Seulen, Possamenten, Gedächtnissäulen vnnd Thurnmessung (Fig. 1–19)",
+      "title_en": "Figures 1–19",
+      "title_de": "Figuren 1–19",
+      "rubric": "Architectural Columns, Pedestals, Triumphal Monuments & Tower Surveying",
       "excerpt": "Opening of Book III on prismatic and entasis columns, spiral shafts, pedestals, the Peasants' War and Drunkard's monuments, the 200-foot market tower, and triangulation.",
       "folios": [
         "0077",
@@ -258,8 +268,9 @@
       "section": "sec_02",
       "order": 2,
       "canonical_id": "III.20–27",
-      "title_en": "Nuremberg Sundials (49° Pole) & Optical Tower Inscription Scaling (Figs. 20–27)",
-      "title_de": "Sonnenuhren (Horalogia) vnnd Schrift an hohen Thürnen (Fig. 20–27)",
+      "title_en": "Figures 20–27",
+      "title_de": "Figuren 20–27",
+      "rubric": "Nuremberg Sundials (49° Pole) & Optical Tower Inscription Scaling",
       "excerpt": "Equinoctial, horizontal, mural, and chamfered polyhedral sundials calibrated to Nuremberg's 49° latitude (including cancel-slip states of Fig. 26) and equal-visual-angle letter scaling.",
       "folios": [
         "0100",
@@ -278,9 +289,10 @@
       "book": "buch_03",
       "section": "sec_03",
       "order": 3,
-      "canonical_id": "III.Antiqua",
-      "title_en": "Roman Antiqua Capital Alphabet (A–Z) & Specimen Plates",
-      "title_de": "Lateinisch ABC (Antiqua) in der Fierung vnnd Musterblätter",
+      "canonical_id": "III.ABC",
+      "title_en": "Latin Alphabet (A–Z)",
+      "title_de": "Lateinisch ABC (A–Z)",
+      "rubric": "Typography: Roman Antiqua Capital Alphabet (A–Z) & Specimen Plates",
       "excerpt": "Complete compass-and-straightedge construction of all twenty-three Roman capital letters A through Z in 1:10 and 1:9 squares with 1:3 stroke contrast and full specimen woodcut plates.",
       "folios": [
         "0108",
@@ -316,8 +328,9 @@
       "section": "sec_04",
       "order": 4,
       "canonical_id": "III.Textura",
-      "title_en": "Modular Gothic Textura Minuscules, Specimen Plate & Book III Colophon",
-      "title_de": "Alte vnnd freye Textur-Buchstaben vnnd Beschluß des dritten Buchs",
+      "title_en": "Textura Alphabet",
+      "title_de": "Die Textur",
+      "rubric": "Typography: Modular Gothic Textura Minuscules, Specimen Plate & Book III Colophon",
       "excerpt": "Unit-square combinatorial construction of Gothic Textura minuscules (i through s), the freer 3.5-square hand, the full Versalien and minuscule specimen plate, and Book III's colophon.",
       "folios": [
         "0129",
@@ -335,8 +348,9 @@
       "section": "sec_01",
       "order": 1,
       "canonical_id": "IV.29–43",
-      "title_en": "First Printed Planar Fold-Out Nets for Platonic & Archimedean Solids (Figs. 29–43)",
-      "title_de": "Aufgeschnittene regulirte vnnd vngeregulirte Corpora (Fig. 29–43)",
+      "title_en": "Figures 29–43",
+      "title_de": "Figuren 29–43",
+      "rubric": "Planar Fold-Out Nets for Platonic & Archimedean Solids",
       "excerpt": "Opening of Book IV presenting planar fold-out paper nets for the regular Platonic solids, the 16-gore sphere, and seven Archimedean and non-Platonic polyhedra.",
       "folios": [
         "0133",
@@ -366,8 +380,9 @@
       "section": "sec_02",
       "order": 2,
       "canonical_id": "IV.44–51",
-      "title_en": "The Delian Altar: Doubling the Cube & Cannonball Scaling (Figs. 44–51b)",
-      "title_de": "Duplicatio Cubi (Delisches Problem) vnnd Büchsenkugel-Maßstab (Fig. 44–51b)",
+      "title_en": "Figures 44–51",
+      "title_de": "Figuren 44–51",
+      "rubric": "The Delian Problem: Doubling the Cube & Cannonball Scaling",
       "excerpt": "Neusis cube doubling, tripling, and quadrupling via Sporus, Plato's mechanical square, and Hero of Alexandria's Euclidean proof, culminating in the 1-to-100-pound cannonball gauge.",
       "folios": [
         "0147",
@@ -388,8 +403,9 @@
       "section": "sec_03",
       "order": 3,
       "canonical_id": "IV.52–62",
-      "title_en": "Cube Sciagraphy, Central Projection Perspective Apparatuses & Colophon (Figs. 52–62)",
-      "title_de": "Liecht vnnd Schatten, Perspektivische Instrumente vnnd Kolophon (Fig. 52–62)",
+      "title_en": "Figures 52–62",
+      "title_de": "Figuren 52–62",
+      "rubric": "Cube Sciagraphy, Central-Projection Perspective Apparatuses & Colophon",
       "excerpt": "Orthographic shadow projection of a cube, two-view central perspective rays, the glass-pane portrait frame, the three-thread lute drawing machine (1525 AD), and Dürer's colophon.",
       "folios": [
         "0156",
@@ -416,8 +432,9 @@
       "section": "sec_04",
       "order": 4,
       "canonical_id": "IV.Errata",
-      "title_en": "Author's Errata (Corrigenda) & Imperial Privilege Notice",
-      "title_de": "Druckfehlerverzeichnis (Corrigenda) vnnd Keyserliche Freyheit",
+      "title_en": "Errata & Imperial Privilege",
+      "title_de": "Berichtigungen & Keyserliche Freyheit",
+      "rubric": "Author's Thirteen Corrigenda & Imperial Printing Privilege Notice",
       "excerpt": "Albrecht Dürer's closing errata leaf listing thirteen typographical and diagram corrections across signatures B through P and announcing the forthcoming treatise on human proportion.",
       "folios": [
         "0169"
@@ -452,6 +469,7 @@
       ],
       "title": "Instruction in Measurement",
       "rubric": "*Underweysung der Messung, mit dem Zirckel und Richtscheyt* (Nuremberg, 1525)",
+      "summary_rubric": "Four-Book Structural Synopsis (Nuremberg, 1525)",
       "title_page_lines": [
         "**Albrecht Dürer** (1471–1528)",
         "*Nuremberg Painter, Printmaker & Mathematician*",
@@ -461,7 +479,7 @@
         "*Second Edition*: Nuremberg (1538, posthumous enlarged edition)"
       ],
       "epigraph": {
-        "quote": "“To my especially dear Lord and friend, Lord Willibald Pirckheimer, I, Albrecht Dürer, offer my willing service. ... For from measurement one may undertake to make all manner of forms and things.”",
+        "quote": "“To my especially dear lord and friend, Herr Willibald Pirckheimer, I, Albrecht Dürer, wish health and blessedness. ... Since, however, measurement is the true foundation of all painting, I have resolved to set forth a beginning for all youths eager for art.”",
         "attribution": "**Albrecht Dürer**, Dedication to :person:`Willibald Pirckheimer <pirckheimer>`, Nuremberg, 1525"
       },
       "collection_heading": "The Four Books",
@@ -498,8 +516,9 @@
         "unit-1-lines-spirals-conics-summary",
         "unit-1-lines-spirals-conics-notes"
       ],
-      "title": "Book I: Lines, Spirals & Conic Sections",
-      "rubric": "*Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*",
+      "title": "Book I",
+      "rubric": "*Das erst büchlein* · Instruction in Measurement (Nuremberg, 1525)",
+      "summary_rubric": "Dedication, Elementary Lines, Spirals, Conic Sections & Proportional Progressions",
       "intro": ".. picture:: /_static/figures/book1_spiral_volute.svg",
       "collection_heading": "Sections",
       "collection": {
@@ -534,8 +553,9 @@
         "unit-2-polygons-tilings-quadrature-summary",
         "unit-2-polygons-tilings-quadrature-notes"
       ],
-      "title": "Book II: Plane Figures, Regular Polygons & Tilings",
-      "rubric": "*Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*",
+      "title": "Book II",
+      "rubric": "*Hernach folget das ander büchlein von den ebnen felderen* (Nuremberg, 1525)",
+      "summary_rubric": "Plane Figures, Regular Polygons, Circle Packings, Tilings & Circle Quadrature",
       "intro": ".. picture:: /_static/figures/book2_durer_vs_euclid_pentagon.svg",
       "collection_heading": "Sections",
       "collection": {
@@ -570,8 +590,9 @@
         "unit-3-architecture-gnomonics-typography-summary",
         "unit-3-architecture-gnomonics-typography-notes"
       ],
-      "title": "Book III: Architecture, Gnomonics & Typography",
-      "rubric": "*Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*",
+      "title": "Book III",
+      "rubric": "*Das dryt büchlein, von den Corperlichen dingen* (Nuremberg, 1525)",
+      "summary_rubric": "Architectural Columns, Monuments, Nuremberg Sundials & Geometric Typography",
       "intro": ".. picture:: /_static/figures/book3_roman_letter_a.svg",
       "collection_heading": "Sections",
       "collection": {
@@ -606,8 +627,9 @@
         "unit-4-polyhedral-nets-perspective-summary",
         "unit-4-polyhedral-nets-perspective-notes"
       ],
-      "title": "Book IV: Polyhedral Nets, Delian Cube & Perspective",
-      "rubric": "*Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*",
+      "title": "Book IV",
+      "rubric": "*Das Viert büchlein* (Nuremberg, 1525)",
+      "summary_rubric": "Polyhedral Nets, Doubling the Cube, Sciagraphy, Perspective Apparatuses & Errata",
       "intro": ".. picture:: /_static/figures/book4_dodecahedron_net.svg",
       "collection_heading": "Sections",
       "collection": {

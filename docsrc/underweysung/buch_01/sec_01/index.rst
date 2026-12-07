@@ -1,4 +1,5 @@
 :layout: book
+:title: Title & Dedication
 :canonical_id: I.Ded
 :breadcrumb_title: I.Ded
 :order: 1
@@ -13,8 +14,8 @@
 .. _buch_01-sec_01:
 .. _buch_01-sec_01-en:
 
-Title & Dedication to Willibald Pirckheimer (1525)
-==================================================
+Title & Dedication
+==================
 
 .. figure:: 0005.g1.png
    :class: archival-plate

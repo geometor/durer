@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 21–25
 :canonical_id: II.21–25 (Summary)
 :breadcrumb_title: Summary
 :order: 3
@@ -10,8 +11,10 @@
 
 .. _buch_02-sec_03-summary:
 
-Summary — Circle Packings, Gothic Rosettes & Planar Tilings (Figs. 21–25)
-=========================================================================
+Summary — Figures 21–25
+=======================
+
+.. rubric:: Circle Packings, Gothic Rosettes & Planar Tilings
 
 This section (*Folios 0062–0068 · Sig. [E v v] – [F ij v] · Figs. 21–25*) surveys ornamental circle
 packings, Gothic compass traceries, and systematic planar tessellations (*Ebne Pflasterung*) for

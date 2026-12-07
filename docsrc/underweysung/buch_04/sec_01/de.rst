@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 29–43
 :canonical_id: IV.29–43
 :breadcrumb_title: IV.29–43
 :order: 1
 :type: section
 :language: de
-:excerpt: Opening of Book IV presenting planar fold-out paper nets for the regular Platonic solids, the 16-gore sphere, and seven Archimedean and non-Platonic polyhedra.
 :folios: 0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142, 0143, 0144, 0145, 0146
 :folio: 0133–0146
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_04-sec_01-de:
 
-Aufgeschnittene regulirte vnnd vngeregulirte Corpora (Fig. 29–43)
-=================================================================
+Figuren 29–43
+=============
 
 Das Viert büchlein.
 

@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Textura Alphabet
 :canonical_id: III.Textura (Summary)
 :breadcrumb_title: Summary
 :order: 4
@@ -10,8 +11,10 @@
 
 .. _buch_03-sec_04-summary:
 
-Summary — Modular Gothic Textura Minuscules, Specimen Plate & Book III Colophon
-===============================================================================
+Summary — Textura Alphabet
+==========================
+
+.. rubric:: Typography: Modular Gothic Textura Minuscules, Specimen Plate & Book III Colophon
 
 - **Combinatorial Derivation from the Modular ``i``-Stem (folios ``0129``–``0131``)**: Deliberately begins the *alte Textur* lowercase alphabet with ``i`` rather than ``a``, building the foundational stroke from three stacked unit squares (*rechte Fierungen*) capped top and bottom by :math:`45^\circ`-rotated unit squares (*Ort-Fierungen*) positioned at outer/inner trisection points, then generating every letter of the alphabet (``i, n, m, r, u, v, w, b, q, x, c, e, t, l, ſ, f, h, k, d, o, p, a, z, g, y, s``) by modular stacking, inversion (``b`` → ``q``), and :math:`45^\circ` diagonal mitering (*Ortstrich*).
 - **Exact Counter Inequality of Old *Textura* (folio ``0129``)**: Explicitly observes that setting two ``i``-stems corner-to-corner to form ``n`` or ``m`` produces an interior white counter narrower than one stem width—geometrically :math:`\sqrt{2} - 1 \approx 0.4142 < 1`, reflecting a :math:`\sqrt{2}` stem pitch.
