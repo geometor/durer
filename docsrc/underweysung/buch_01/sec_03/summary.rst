@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 6–33
 :canonical_id: I.6–33 (Summary)
 :breadcrumb_title: Summary
 :order: 3
@@ -10,8 +11,10 @@
 
 .. _buch_01-sec_03-summary:
 
-Summary — Planar Spirals, Volutes, Spatial Helices & Graduated Curves (Figs. 6–33)
-==================================================================================
+Summary — Figures 6–33
+======================
+
+.. rubric:: Planar Spirals, Volutes, Spatial Helices & Graduated Curves
 
 - **Planar Spirals, Projective Graduation & Gothic Ornament (Folios 0010–0016, Figs. 6–14)**:
 

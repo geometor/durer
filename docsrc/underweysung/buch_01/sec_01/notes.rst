@@ -1,4 +1,5 @@
 :layout: book
+:title: Notes — Title & Dedication
 :canonical_id: I.Ded (Notes)
 :breadcrumb_title: Notes
 :order: 1
@@ -10,8 +11,10 @@
 
 .. _buch_01-sec_01-notes:
 
-Notes — Title & Dedication to Willibald Pirckheimer (1525)
-==========================================================
+Notes — Title & Dedication
+==========================
+
+.. rubric:: Title Page & Dedication to Willibald Pirckheimer
 
 Humanism, Patronage, and the Vernacular Program
 -----------------------------------------------
@@ -57,24 +60,6 @@ Paris (*Institutionum Geometricarum Libri Quatuor*, :cite:`durer:1532:camerarius
 constructions accessible across Europe, while Andreae issued an enlarged posthumous German second
 edition in 1538 (:cite:`durer:1538`).
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Albrecht Dürer, *Underweysung der Messung, mit dem Zirckel vnd Richtscheyt* (Nürnberg: Hieronymus Andreae, 1525; Bayerische Staatsbibliothek München, MDZ ``bsb00084858``, 176 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 14 26 48
-
-   * - Folio
-     - Signature
-     - Woodcut Graphics
-     - Archival Witness & Repository Sources
-   * - `0005 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=5>`__
-     - ``[A i r]``
-     - ``0005.g1.png`` (Title Page (1525))
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=5>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0005.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0005.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0005.notes.rst>`__
-   * - `0006 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=6>`__
-     - ``[A i v]``
-     - —
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=6>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0006.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0006.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0006.notes.rst>`__
+   **Archival Provenance:** Folios ``0005``–``0006`` · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/durer/tree/main/resources/underweysung/folios>`_ · `Edit this unit <https://github.com/geometor/durer/tree/main/docsrc/underweysung/buch_01/sec_01>`_.

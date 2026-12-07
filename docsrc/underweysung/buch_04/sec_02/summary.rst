@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 44–51
 :canonical_id: IV.44–51 (Summary)
 :breadcrumb_title: Summary
 :order: 2
@@ -10,8 +11,10 @@
 
 .. _buch_04-sec_02-summary:
 
-Summary — The Delian Altar: Doubling the Cube & Cannonball Scaling (Figs. 44–51b)
-=================================================================================
+Summary — Figures 44–51
+=======================
+
+.. rubric:: The Delian Problem: Doubling the Cube & Cannonball Scaling
 
 - **The Delian Altar Narrative & Vernacular Disclosure (Folio ``0146``)**: Introduces the classical Athenian plague and Apollo's oracle commanding the doubling of his cubic altar into German print for the first time, explaining :person:`Plato's <plato>` reduction of solid scaling to inserting two mean proportionals (:math:`g : c = c : d = d : e \implies c^3 = g^2 e`) and announcing its practical utility for craftsmen casting cannons (*Büchsen*), bells, casks, chests, wheels, and statues.
 - **Graduated-Ruler *Neusis* & Proportional Scaling Charts (Folios ``0146``–``0152``, Figs. 44–49)**: Constructs the edge of the doubled (:math:`\sqrt[3]{2}`, Fig. 44), tripled (:math:`\sqrt[3]{3}`, Fig. 45), and quadrupled (:math:`\sqrt[3]{4}`, Fig. 46) cube using :person:`Sporus's <sporus>` symmetrically graduated movable :term:`straightedge <richtscheyt>` and a mean-proportional semicircle, then synthesizes a diagonal scaling chart (Fig. 47) and iterative geometric-progression wedges for repeated 2:1 doubling/halving (Fig. 48) and 1:3 volume ratios (Fig. 49).

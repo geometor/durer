@@ -1,6 +1,7 @@
 :layout: book
-:canonical_id: III.Antiqua
-:breadcrumb_title: III.Antiqua
+:title: Latin Alphabet (A–Z)
+:canonical_id: III.ABC
+:breadcrumb_title: III.ABC
 :order: 3
 :type: section
 :excerpt: Complete compass-and-straightedge construction of all twenty-three Roman capital letters A through Z in 1:10 and 1:9 squares with 1:3 stroke contrast and full specimen woodcut plates.
@@ -13,8 +14,8 @@
 .. _buch_03-sec_03:
 .. _buch_03-sec_03-en:
 
-Roman Antiqua Capital Alphabet (A–Z) & Specimen Plates
-======================================================
+Latin Alphabet (A–Z)
+====================
 
 The Latin Alphabet (*Antiqua*) in the Square
 --------------------------------------------

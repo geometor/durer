@@ -1,4 +1,5 @@
 :layout: book
+:title: Notes — Figures 9–20
 :canonical_id: II.9–20 (Notes)
 :breadcrumb_title: Notes
 :order: 2
@@ -10,8 +11,10 @@
 
 .. _buch_02-sec_02-notes:
 
-Notes — Demonstrative vs. Mechanice Regular Polygons & the Rusty Compass (Figs. 9–20)
-=====================================================================================
+Notes — Figures 9–20
+====================
+
+.. rubric:: Regular Polygons (Demonstrative & Mechanice) and the Fixed-Aperture Compass
 
 Epistemological Classification: *Demonstrative* vs. *Mechanice*
 ---------------------------------------------------------------
@@ -157,36 +160,6 @@ Two of Dürer's thirteen printed errata on folio ``0169`` directly address Sig. 
    and ``fignr`` (*figur*); folio ``0058`` runs together ``eyne,`` (*eyn e,*); and folio ``0061``
    omits ``n`` in ``puckten.d.``.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Albrecht Dürer, *Underweysung der Messung, mit dem Zirckel vnd Richtscheyt* (Nürnberg: Hieronymus Andreae, 1525; Bayerische Staatsbibliothek München, MDZ ``bsb00084858``, 176 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 14 26 48
-
-   * - Folio
-     - Signature
-     - Woodcut Graphics
-     - Archival Witness & Repository Sources
-   * - `0057 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=57>`__
-     - ``E iij``
-     - ``0057.g1.png`` (Fig. 9); ``0057.g2.png`` (Fig. 10); ``0057.g3.png`` (Fig. 11); ``0057.g4.png`` (Fig. 12)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=57>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0057.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0057.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0057.notes.rst>`__
-   * - `0058 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=58>`__
-     - ``[E iij v]``
-     - ``0058.g1.png`` (Fig. 13); ``0058.g2.png`` (Fig. 14)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=58>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0058.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0058.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0058.notes.rst>`__
-   * - `0059 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=59>`__
-     - ``[E iiij]``
-     - ``0059.g1.png`` (Fig. 15); ``0059.g2.png`` (Fig. 16)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=59>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0059.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0059.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0059.notes.rst>`__
-   * - `0060 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=60>`__
-     - ``[E iiij v]``
-     - ``0060.g1.png`` (Fig. 17); ``0060.g2.png`` (Fig. 18)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=60>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0060.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0060.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0060.notes.rst>`__
-   * - `0061 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=61>`__
-     - ``[E v]``
-     - ``0061.g1.png`` (Fig. 19); ``0061.g2.png`` (Fig. 20)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=61>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0061.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0061.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0061.notes.rst>`__
+   **Archival Provenance:** Folios ``0057``–``0061`` · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/durer/tree/main/resources/underweysung/folios>`_ · `Edit this unit <https://github.com/geometor/durer/tree/main/docsrc/underweysung/buch_02/sec_02>`_.

@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 1–5
 :canonical_id: I.1–5
 :breadcrumb_title: I.1–5
 :order: 2
 :type: section
 :language: de
-:excerpt: Dürer's vernacular Euclid: point, straight line, circular line, serpentine curve, parallel curves, five classes of surfaces, and the generation of the cube and sphere.
 :folios: 0007, 0008, 0009
 :folio: 0007–0009
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_01-sec_02-de:
 
-Punct, Linien, Ebnen vnnd Corpora (Fig. 1–5)
-============================================
+Figuren 1–5
+===========
 
 Der aller scharff sinnigst Euclides / hat den grundt der Geometria zůsamē gesetzt wer den selben woll versteht / der darff diser hernach geschrieben ding gar nit / dann sie sind alleyn den iungen vnd denen so sonst niemandt haben der sie trewlich vnderweyst geschryben.
 

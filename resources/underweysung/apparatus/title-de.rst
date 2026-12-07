@@ -1,6 +1,8 @@
 :type: book_title
 :layout: book
+:language: de
 :title: Underweysung der Messung
+:breadcrumb_title: Underweysung der Messung
 :book_title: Underweysung der Messung
 :book_subtitle: Mit dem Zirckel und Richtscheyt (Nürnberg, 1525)
 :author: Albrecht Dürer
@@ -8,7 +10,7 @@
 :persons_label: Personenregister
 :bibliography_label: Bibliographie
 :glossary_label: Glossar
-:tracks: English: index | German: title-de
+:tracks: English: index | German: title-de | Summary: summary
 
 .. _underweysung-der-messung-title-de:
 
@@ -16,7 +18,7 @@
 Underweysung der Messung
 ========================
 
-.. rubric:: Mit dem Zirckel und Richtscheyt, in Linien, ebnen vnnd gantzen corporen (Nürnberg, 1525)
+.. rubric:: Mit dem Zirckel vnd Richtscheyt, in Linien, Ebnen vnnd gantzen Corporen (Nürnberg, 1525)
 
 .. container:: title-page
 
@@ -29,9 +31,9 @@ Underweysung der Messung
 
 .. epigraph::
 
-   *Dem meinen insonders lieben Herren vnd freünd / Herren Wilibalden Pirckheymer entbeüt ich
-   Albrecht Dürer mein willig dienst. ... Dann aus der messung mag man allerley gestalt vnnd
-   ding für sich nemen zu machen.*
+   *MEynem in sonders lieben herren vnd freündt / herrn Wilbolden Pirckheymer / wünsch ich
+   Albrecht Důrer / heyl vnd seligkeyt. ... Die weyl aber die der recht grundt ist aller mallerey /
+   hab ich mir fürgenomen allen kůnstbegyrigen jungen / eyn anfang zůstellen.*
 
    — **Albrecht Dürer**, Widmung an :person:`Willibald Pirckheimer <pirckheimer>`, Nürnberg, 1525
 
@@ -40,23 +42,23 @@ Underweysung der Messung
 Inhaltsverzeichnis
 ------------------
 
-Erstes Büchlein
-~~~~~~~~~~~~~~~
+Das erst büchlein
+~~~~~~~~~~~~~~~~~
 
 :doc:`buch_01/index`
 
-Zweites Büchlein
-~~~~~~~~~~~~~~~~
+Das ander büchlein von den ebnen felderen
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 :doc:`buch_02/index`
 
-Drittes Büchlein
-~~~~~~~~~~~~~~~~
+Das dryt büchlein, von den Corperlichen dingen
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 :doc:`buch_03/index`
 
-Viertes Büchlein
-~~~~~~~~~~~~~~~~
+Das Viert büchlein
+~~~~~~~~~~~~~~~~~~
 
 :doc:`buch_04/index`
 

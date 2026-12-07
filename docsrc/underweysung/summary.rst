@@ -1,6 +1,7 @@
 :layout: book
 :orphan:
 :type: summary
+:title: Summary — Instruction in Measurement
 :canonical_id: Underweysung (Summary)
 :breadcrumb_title: Summary
 :order: 1
@@ -9,8 +10,10 @@
 
 .. _underweysung-summary:
 
-Instruction in Measurement — Summary
+Summary — Instruction in Measurement
 ====================================
+
+.. rubric:: Four-Book Structural Synopsis (Nuremberg, 1525)
 
 *Underweysung der Messung, mit dem Zirckel und Richtscheyt, in Linien Ebnen unnd gantzen Corporen*
 (Nuremberg, 1525; :cite:`durer:1525`) is :person:`Albrecht Dürer's <durer>` foundational treatise

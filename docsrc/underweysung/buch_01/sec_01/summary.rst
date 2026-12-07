@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Title & Dedication
 :canonical_id: I.Ded (Summary)
 :breadcrumb_title: Summary
 :order: 1
@@ -10,8 +11,10 @@
 
 .. _buch_01-sec_01-summary:
 
-Summary — Title & Dedication to Willibald Pirckheimer (1525)
-============================================================
+Summary — Title & Dedication
+============================
+
+.. rubric:: Title Page & Dedication to Willibald Pirckheimer
 
 - **1525 Nuremberg Title Page & Imperial Privilege (Folio 0005)**:
   Presents the inverted-pyramid Fraktur title block (*Underweysung der Messung, mit dem Zirckel

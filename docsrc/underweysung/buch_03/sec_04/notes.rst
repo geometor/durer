@@ -1,4 +1,5 @@
 :layout: book
+:title: Notes — Textura Alphabet
 :canonical_id: III.Textura (Notes)
 :breadcrumb_title: Notes
 :order: 4
@@ -10,8 +11,10 @@
 
 .. _buch_03-sec_04-notes:
 
-Notes — Modular Gothic Textura Minuscules, Specimen Plate & Book III Colophon
-=============================================================================
+Notes — Textura Alphabet
+========================
+
+.. rubric:: Typography: Modular Gothic Textura Minuscules, Specimen Plate & Book III Colophon
 
 Combinatorial Proof of Dürer's *Alte Textur* Counter Inequality
 ---------------------------------------------------------------
@@ -50,32 +53,6 @@ Munich BSB ``bsb00084858`` Collation Gap: Missing Leaf ``M ij``
 
 In a complete copy of the 1525 Nuremberg *editio princeps* (:cite:`durer:1525`), leaf ``M ij`` (recto and verso) stands immediately between folio ``0131`` (``[M v]``) and folio ``0132`` (``M iij``), displaying the two full-page woodcut plates of the **old *Textura* minuscules** announced at the foot of folio ``0131`` (*"weyß mit den linien / vnd schwartz in rechter ordnung"*: white outline with modular grid squares and solid black specimens). In the digitized Munich exemplar ``bsb00084858``, **leaf ``M ij`` is wanting**, so scan ``0132`` passes directly to signed leaf ``M iij`` carrying the freer *Textura* & *Versalien* specimen plate (``0132.g1.png``) and Book III's colophon (*Hie endet sich das Dryt büchlein.*). Our exact symbolic diagram ``book3_textura_minuscules.svg`` reconstructs the missing *alte Textur* modular grid geometry directly from Dürer's surviving textual specifications on folio ``0129``.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Albrecht Dürer, *Underweysung der Messung, mit dem Zirckel vnd Richtscheyt* (Nürnberg: Hieronymus Andreae, 1525; Bayerische Staatsbibliothek München, MDZ ``bsb00084858``, 176 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 14 26 48
-
-   * - Folio
-     - Signature
-     - Woodcut Graphics
-     - Archival Witness & Repository Sources
-   * - `0129 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=129>`__
-     - ``[L vj v]``
-     - —
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=129>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0129.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0129.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0129.notes.rst>`__
-   * - `0130 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=130>`__
-     - ``M``
-     - —
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=130>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0130.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0130.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0130.notes.rst>`__
-   * - `0131 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=131>`__
-     - ``[M v]``
-     - —
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=131>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0131.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0131.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0131.notes.rst>`__
-   * - `0132 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=132>`__
-     - ``M iij``
-     - ``0132.g1.png`` (Gothic Textura Specimen Plate)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=132>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0132.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0132.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0132.notes.rst>`__
+   **Archival Provenance:** Folios ``0129``–``0132`` · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/durer/tree/main/resources/underweysung/folios>`_ · `Edit this unit <https://github.com/geometor/durer/tree/main/docsrc/underweysung/buch_03/sec_04>`_.

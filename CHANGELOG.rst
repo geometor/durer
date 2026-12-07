@@ -2,6 +2,14 @@
 Changelog
 =========
 
+0.2.1
+-----
+*2026-12-06*
+
+- **Publication-Grade Title & Track-Language Parity**: Verified all 4 book containers, ``title-de.rst``, and 17 treatise units directly against the 300-DPI 1525 Nuremberg BSB scans (``0005``–``0169``), restoring Dürer's exact Early New High German book headings (``Das erst büchlein``, ``Das ander büchlein von den ebnen felderen``, ``Das dryt büchlein, von den Corperlichen dingen``, ``Das Viert büchlein``), replacing invented topical subtitles with clean structural figure-range headings (``Figuren 1–5`` / ``Figures 1–5``, ``Lateinisch ABC (A–Z)`` / ``Latin Alphabet (A–Z)``, ``Die Textur`` / ``Textura Alphabet``), stripping English ``:excerpt:`` leakage from ``de.rst``, removing ``:math:`` from H2 headings in ``notes/``, and moving all scannable topics into ``:excerpt:`` cards and ``.. rubric::`` headers inside ``summary.rst`` and ``notes.rst``.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/durer/assemble.py`` to use shared ``render_provenance_colophon``, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, and added ``test_primary_source_title_and_track_language_parity`` in ``tests/test_assemble.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``, 17 units), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (724/724 badges resolved), ``pytest`` (13 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.0
 -----
 *2026-12-04*

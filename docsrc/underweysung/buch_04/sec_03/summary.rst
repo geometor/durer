@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 52–62
 :canonical_id: IV.52–62 (Summary)
 :breadcrumb_title: Summary
 :order: 3
@@ -10,8 +11,10 @@
 
 .. _buch_04-sec_03-summary:
 
-Summary — Cube Sciagraphy, Central Projection Perspective Apparatuses & Colophon (Figs. 52–62)
-==============================================================================================
+Summary — Figures 52–62
+=======================
+
+.. rubric:: Cube Sciagraphy, Central-Projection Perspective Apparatuses & Colophon
 
 - **Optical Foundations & Two-View Cube Sciagraphy (Folios ``0155``–``0157``, Fig. 52)**: Establishes the physical prerequisites of vision (object, :term:`eye <augpunct>`, light, medium) and rectilinear ray propagation, then couples a :term:`ground plan <nidergedruckter-grund>` (light ``p``) and raised :term:`elevation <aufgezogner-grund>` (light ``o``) to project the exact five-vertex cast shadow ``b2–l–m–n–d4`` of a cube, emphasizing that both views and both light points represent one single spatial configuration split for workshop clarity.
 - **Visual Distance, Transparent Section & Central Projection (Folios ``0158``–``0165``, Figs. 53–57, 61–62)**: Analyzes optimal viewing distance and visual-angle equivalence (Figs. 53–55), defines perspective as a planar :term:`transparent section <durchsichtige-abschneydung>` (*superficies*) cutting the cone of visual rays (:person:`Alberti <alberti>` :cite:`alberti:1435`), constructs the two-page dual-view ray spread (Fig. 56), transfers vertical and horizontal coordinates with two compasses onto a cross-hair reticle (*kreutz lini*) to plot the full hidden-line wireframe (Fig. 57), and projects the cube's shadow directly inside the foreshortened perspective view (Figs. 61–62; leaf ``[P iiij]`` with Figs. 58–60 is wanting in BSB ``bsb00084858``).

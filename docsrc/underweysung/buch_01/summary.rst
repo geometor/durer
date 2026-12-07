@@ -1,6 +1,7 @@
 :layout: book
 :orphan:
 :type: summary
+:title: Summary — Book I
 :canonical_id: Book I (Summary)
 :breadcrumb_title: Summary
 :order: 1
@@ -9,8 +10,10 @@
 
 .. _buch_01-summary:
 
-Summary — Book I: Lines, Spirals & Conic Sections
-=================================================
+Summary — Book I
+================
+
+.. rubric:: Dedication, Elementary Lines, Spirals, Conic Sections & Proportional Progressions
 
 **Book I** (*Folios 0005–0052, Figs. 1–51*) establishes the philosophical manifesto, vernacular
 Euclidean ontology, and constructive theory of curves and proportional line families of

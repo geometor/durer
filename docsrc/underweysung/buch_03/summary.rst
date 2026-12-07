@@ -1,6 +1,7 @@
 :layout: book
 :orphan:
 :type: summary
+:title: Summary — Book III
 :canonical_id: Book III (Summary)
 :breadcrumb_title: Summary
 :order: 3
@@ -9,8 +10,10 @@
 
 .. _buch_03-summary:
 
-Summary — Book III: Architecture, Gnomonics & Typography
-========================================================
+Summary — Book III
+==================
+
+.. rubric:: Architectural Columns, Monuments, Nuremberg Sundials & Geometric Typography
 
 Book III (*Das dryt büchlein / von den Corperlichen dingen*, folios ``0077``–``0132``, signatures ``G``–``M iij``) bridges the planar geometry of Books I–II and the polyhedral stereometry and perspective of Book IV by applying compass-and-straightedge projection to four domains of Renaissance workshop practice:
 

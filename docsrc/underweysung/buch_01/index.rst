@@ -3,7 +3,7 @@
 :order: 1
 :nav_title: Book I
 :breadcrumb_title: Book I
-:title: Book I: Lines, Spirals & Conic Sections
+:title: Book I
 :book_subtitle: Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer
 :author: Albrecht Dürer
 :year: 1525
@@ -20,10 +20,10 @@
 .. _unit-1-lines-spirals-conics-summary:
 .. _unit-1-lines-spirals-conics-notes:
 
-Book I: Lines, Spirals & Conic Sections
-=======================================
+Book I
+======
 
-.. rubric:: *Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*
+.. rubric:: *Das erst büchlein* · Instruction in Measurement (Nuremberg, 1525)
 
 .. picture:: /_static/figures/book1_spiral_volute.svg
 

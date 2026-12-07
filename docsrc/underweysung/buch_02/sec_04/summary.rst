@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 26–36
 :canonical_id: II.26–36 (Summary)
 :breadcrumb_title: Summary
 :order: 4
@@ -10,8 +11,10 @@
 
 .. _buch_02-sec_04-summary:
 
-Summary — Euclidean Area Transformations, Squaring Polygons & Circle Quadrature (Figs. 26–36)
-=============================================================================================
+Summary — Figures 26–36
+=======================
+
+.. rubric:: Area Transformations, Squaring Polygons & Circle Quadrature
 
 The closing section of Book II (*Folios 0069–0076 · Sig. F iij – [F vj v] · Figs. 26–36*) finishes
 planar tessellations before turning to exact Euclidean area equivalence, homothetic scaling,

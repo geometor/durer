@@ -80,8 +80,8 @@ intersection of the extended sight ray and the perpendicular dropped from ``c``.
 proof of parabolic focal convergence he defers explicitly to *"the mathematicians"* (*die
 Mathematici*—Anthemius of Tralles, Diocles, and Alhazen / Witelo).
 
-Conchoid (*Muschellini*), Epicyclic *Spinnenlini*, and :math:`1:\sqrt{2}` Spatial Linkage
------------------------------------------------------------------------------------------
+Conchoid (*Muschellini*), Epicyclic *Spinnenlini*, and the 1:√2 Spatial Linkage
+-------------------------------------------------------------------------------
 
 Folios ``0039``–``0045`` showcase three kinematic curves and instruments (:cite:`staigmuller:1891`):
 

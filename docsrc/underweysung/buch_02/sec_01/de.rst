@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 1–8
 :canonical_id: II.1–8
 :breadcrumb_title: II.1–8
 :order: 1
 :type: section
 :language: de
-:excerpt: Opening of Book II on plane boundary closure, lune and circular figures, rectilinear and curved angles, twelve species of triangles, and twenty quadrilaterals.
 :folios: 0053, 0054, 0055, 0056
 :folio: 0053–0056
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_02-sec_01-de:
 
-Von den ebnen Felderen, Winckeln, Dryangeln vnnd Vierungen (Fig. 1–8)
-=====================================================================
+Figuren 1–8
+===========
 
 Hernach folget das ander büchlein von den ebnen felderen.
 

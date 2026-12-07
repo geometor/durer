@@ -1,18 +1,18 @@
 :layout: book
-:canonical_id: III.Antiqua
-:breadcrumb_title: III.Antiqua
+:title: Lateinisch ABC (A–Z)
+:canonical_id: III.ABC
+:breadcrumb_title: III.ABC
 :order: 3
 :type: section
 :language: de
-:excerpt: Complete compass-and-straightedge construction of all twenty-three Roman capital letters A through Z in 1:10 and 1:9 squares with 1:3 stroke contrast and full specimen woodcut plates.
 :folios: 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128
 :folio: 0108–0128
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_03-sec_03-de:
 
-Lateinisch ABC (Antiqua) in der Fierung vnnd Musterblätter
-==========================================================
+Lateinisch ABC (A–Z)
+====================
 
 SO dañ die bauleüt auch maler vnd ander etwan schrift an die hohen gemeüer pflegen zů machen / so thůt not das sie recht bustaben leren machen / Darumb will ich hie ein wenig dafon anzeygen / erstlich ein Lateinisch .a b c. für schreyben / darnach ein textur / die zwo schrift man gewonlich zů solichen dingen braucht.
 

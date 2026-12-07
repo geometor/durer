@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 43–51
 :canonical_id: I.43–51 (Summary)
 :breadcrumb_title: Summary
 :order: 5
@@ -10,8 +11,10 @@
 
 .. _buch_01-sec_05-summary:
 
-Summary — Proportional Line Progressions, Circular Ordinates & Book I Epilogue (Figs. 43–51)
-============================================================================================
+Summary — Figures 43–51
+=======================
+
+.. rubric:: Proportional Line Progressions, Circular Ordinates & Book I Epilogue
 
 - **Arithmetic, Geometric & Circular-Arc Line Families (Folios 0045–0048, Figs. 43–47)**:
 

@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 1–5
 :canonical_id: I.1–5 (Summary)
 :breadcrumb_title: Summary
 :order: 2
@@ -10,8 +11,10 @@
 
 .. _buch_01-sec_02-summary:
 
-Summary — Point, Elementary Lines, Surfaces & Solids (Figs. 1–5)
-================================================================
+Summary — Figures 1–5
+=====================
+
+.. rubric:: Point, Elementary Lines, Surfaces & Solids
 
 - **Euclidean Tribute & Dimensional Ontology (Folio 0007, Figs. 1–2)**:
 

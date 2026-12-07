@@ -1,4 +1,5 @@
 :layout: book
+:title: Errata & Imperial Privilege
 :canonical_id: IV.Errata
 :breadcrumb_title: IV.Errata
 :order: 4
@@ -11,8 +12,8 @@
 .. _buch_04-sec_04:
 .. _buch_04-sec_04-en:
 
-Author's Errata (Corrigenda) & Imperial Privilege Notice
-========================================================
+Errata & Imperial Privilege
+===========================
 
 Although I have applied every possible diligence that these little books might go forth rightly and well corrected, nevertheless—through the pulling out and resetting of the types, as well as through haste—several errors in wording and sense have crept in. Of the most necessary among these I will here point out a part; the rest every discerning reader will well know how to correct himself.
 

@@ -18,13 +18,12 @@ Compiles 100% of ``docsrc/underweysung/`` strictly from ``resources/underweysung
     ``.. figure::`` conversion with ``:class: archival-plate`` and captions from ``<NNNN>.json``
   - ``summary.rst``: Analytical synopsis wrapped from ``resources/underweysung/summaries/<unit>.rst``
   - ``notes.rst``: Critical notes wrapped from ``resources/underweysung/notes/<unit>.rst`` plus
-    an auditable **Archival Folio Provenance** table linking every folio to BSB München
-    ``bsb00084858`` and GitHub repository source files
+    a compact ``.. container:: provenance-colophon`` rendered via
+    ``photon_platform.publish.folio_assemble.render_provenance_colophon``
 
 - All 196 cropped woodcut graphics (39 plates + 157 geometric diagrams) deterministically
   inverted to crisp dark-mode white-on-black ``archival-plate`` PNGs directly into each unit
-  directory while preserving raw un-inverted scan crops untouched under ``resources/underweysung/folios/``
-- Live verified edition statistics emitted to ``docsrc/sources/_stats.rst.inc``.
+  directory while preserving raw un-inverted scan crops untouched under ``resources/underweysung/folios/``.
 """
 
 from __future__ import annotations
@@ -48,7 +47,9 @@ try:
         is_structural_block,
         join_across_folio_boundary,
         migrate_inline_folios_to_frontmatter,
+        parse_folio_rst,
         parse_rst_frontmatter_and_blocks,
+        render_provenance_colophon,
         should_merge_folio_boundary,
         sync_collection_containers,
     )
@@ -62,7 +63,9 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         is_structural_block,
         join_across_folio_boundary,
         migrate_inline_folios_to_frontmatter,
+        parse_folio_rst,
         parse_rst_frontmatter_and_blocks,
+        render_provenance_colophon,
         should_merge_folio_boundary,
         sync_collection_containers,
     )
@@ -82,6 +85,7 @@ ROOT_TRACKS = "English: index | German: title-de | Summary: summary"
 BOOK_TRACKS = "English: index | Summary: summary"
 
 PROVENANCE_HEADING = "Archival Folio Provenance"
+PROVENANCE_MARKER = ".. container:: provenance-colophon"
 
 # Folios immediately preceding one of the 7 absent leaves in BSB München bsb00084858
 # (H, H iij, H iiij, [H vj], M ij, [M v], [P iiij]). Never merge prose across these gaps.
@@ -95,7 +99,7 @@ _GRAPHIC_DIRECTIVE_RE = re.compile(r"^\.\.\s+(?:figure|picture)::\s*(\d{4}\.g\d+
 _INLINE_FOLIO_RE = re.compile(r"^\.\.\s+folio::\s*", re.MULTILINE)
 _TOCTREE_SPLIT_RE = re.compile(r"\n+\.\.\s+toctree::\b")
 _PROVENANCE_SPLIT_RE = re.compile(
-    r"\n+(?:Archival Folio Provenance|Folio Audit Trail & Scholarly Provenance)\n-+"
+    r"\n+(?:Archival Folio Provenance\n-+|Folio Audit Trail & Scholarly Provenance\n-+|\.\.\s+container::\s+provenance-colophon\b)"
 )
 _FRAKTUR_EQ_HYPHEN_RE = re.compile(r"=\s*$")
 
@@ -105,6 +109,7 @@ __all__ = [
     "EDITION_SLUG",
     "GITHUB_BLOB_BASE",
     "PROVENANCE_HEADING",
+    "PROVENANCE_MARKER",
     "UNIT_TRACKS",
     "assemble_edition",
     "audit_underweysung_structure",
@@ -194,8 +199,14 @@ def _body_has_top_h1(body: str) -> bool:
     return False
 
 
-def _inject_anchors_and_title(body: str, anchors: list[str], title: str) -> str:
-    """Ensure canonical Sphinx anchors and a top-level ``===`` H1 title precede ``body``."""
+def _inject_anchors_and_title(
+    body: str,
+    anchors: list[str],
+    title: str,
+    *,
+    rubric: str = "",
+) -> str:
+    """Ensure canonical Sphinx anchors, top-level ``===`` H1 title, and optional rubric precede ``body``."""
     lines = body.strip().splitlines()
     existing_leading: list[str] = []
     idx = 0
@@ -229,6 +240,9 @@ def _inject_anchors_and_title(body: str, anchors: list[str], title: str) -> str:
         parts.append("\n".join(all_anchors))
     if not has_h1 and title:
         parts.append(f"{title}\n{'=' * max(3, len(title))}")
+    clean_rubric = rubric.strip()
+    if clean_rubric and not rest_body.lstrip().startswith(".. rubric::"):
+        parts.append(f".. rubric:: {clean_rubric}")
     if rest_body:
         parts.append(rest_body)
     return "\n\n".join(parts).rstrip()
@@ -409,7 +423,7 @@ def compile_unit_de_rst(
     order = int(unit["order"])
     canonical_id = str(unit["canonical_id"])
     title_de = str(unit["title_de"])
-    excerpt = str(unit.get("excerpt") or "")
+    excerpt_de = str(unit.get("excerpt_de") or "")
     folios: list[str] = [str(f) for f in unit["folios"]]
     folios_csv = ", ".join(folios)
     folio_span = f"{folios[0]}–{folios[-1]}" if len(folios) > 1 else folios[0]
@@ -470,14 +484,15 @@ def compile_unit_de_rst(
 
     header_lines = [
         ":layout: book",
+        f":title: {title_de}",
         f":canonical_id: {canonical_id}",
         f":breadcrumb_title: {canonical_id}",
         f":order: {order}",
         ":type: section",
         ":language: de",
     ]
-    if excerpt:
-        header_lines.append(f":excerpt: {excerpt}")
+    if excerpt_de:
+        header_lines.append(f":excerpt: {excerpt_de}")
     header_lines.extend(
         [
             f":folios: {folios_csv}",
@@ -495,74 +510,34 @@ def compile_unit_de_rst(
     return "\n\n".join(out_parts).rstrip() + "\n", referenced_graphics
 
 
-def _render_provenance_table(
+def _render_unit_provenance(
     folios: list[str],
     folios_dir: Path,
-    folio_map_entries: dict[str, Any],
+    *,
+    repo_root: Path,
+    unit_rel_docsrc: str,
 ) -> str:
-    """Render an auditable RST provenance table linking every folio to BSB München and GitHub."""
-    lines = [
-        PROVENANCE_HEADING,
-        "-" * len(PROVENANCE_HEADING),
-        "",
-        (
-            "Primary archival witness: Albrecht Dürer, *Underweysung der Messung, mit dem Zirckel "
-            "vnd Richtscheyt* (Nürnberg: Hieronymus Andreae, 1525; Bayerische Staatsbibliothek "
-            "München, MDZ ``bsb00084858``, 176 archival scans)."
-        ),
-        "",
-        ".. list-table::",
-        "   :header-rows: 1",
-        "   :widths: 12 14 26 48",
-        "",
-        "   * - Folio",
-        "     - Signature",
-        "     - Woodcut Graphics",
-        "     - Archival Witness & Repository Sources",
+    """Render a compact GitHub provenance colophon via ``photon_platform.publish``."""
+    records = [
+        parse_folio_rst(folios_dir / f"{fid}.rst")
+        for fid in folios
+        if (folios_dir / f"{fid}.rst").is_file()
     ]
-
-    for fid in folios:
-        jdata = _load_folio_json(folios_dir, fid)
-        fmap_entry = folio_map_entries.get(fid, {})
-        bsb_url = str(
-            fmap_entry.get("url")
-            or fmap_entry.get("facsimile")
-            or f"{BSB_VIEWER_BASE}?page={int(fid)}"
-        )
-        sig = str(jdata.get("signature") or fmap_entry.get("signature") or "").strip()
-        sig_cell = f"``{sig}``" if sig else "—"
-
-        gfx_items: list[str] = []
-        for g in jdata.get("graphics") or []:
-            gfile = str(g.get("file") or "").strip()
-            glabel = str(g.get("label") or "").strip()
-            if gfile and glabel:
-                gfx_items.append(f"``{gfile}`` ({glabel})")
-            elif gfile:
-                gfx_items.append(f"``{gfile}``")
-        gfx_cell = "; ".join(gfx_items) if gfx_items else "—"
-
-        scan_url = f"{GITHUB_BLOB_BASE}/{fid}.png"
-        rst_url = f"{GITHUB_BLOB_BASE}/{fid}.rst"
-        notes_url = f"{GITHUB_BLOB_BASE}/{fid}.notes.rst"
-        source_links = (
-            f"`BSB Viewer <{bsb_url}>`__ · "
-            f"`Scan (.png) <{scan_url}>`__ · "
-            f"`Transcription (.rst) <{rst_url}>`__ · "
-            f"`Folio Notes (.notes.rst) <{notes_url}>`__"
-        )
-
-        lines.extend(
-            [
-                f"   * - `{fid} <{bsb_url}>`__",
-                f"     - {sig_cell}",
-                f"     - {gfx_cell}",
-                f"     - {source_links}",
-            ]
-        )
-
-    lines.append("")
-    return "\n".join(lines)
+    effective_root = repo_root
+    try:
+        folios_dir.resolve().relative_to(repo_root.resolve())
+    except ValueError:
+        resolved_folios = folios_dir.resolve()
+        if len(resolved_folios.parents) >= 3:
+            effective_root = resolved_folios.parents[2]
+    return render_provenance_colophon(
+        records,
+        repo_root=effective_root,
+        gh_org=GH_ORG,
+        gh_repo=GH_REPO,
+        gh_branch=GH_BRANCH,
+        unit_rel_docsrc=unit_rel_docsrc,
+    )
 
 
 def audit_underweysung_structure(
@@ -660,78 +635,6 @@ def audit_underweysung_structure(
     }
 
 
-def _render_live_stats_rst(
-    root: Path,
-    *,
-    audit: dict[str, Any],
-    units: list[dict[str, Any]],
-    graphics_total: int,
-    bindings_count: int,
-) -> str:
-    """Render live verified ``docsrc/sources/_stats.rst.inc`` metrics table."""
-    docsrc = root / "docsrc"
-    fig_dir = docsrc / "_static" / "figures"
-    vectors_count = sum(1 for _ in fig_dir.glob("*.svg")) if fig_dir.is_dir() else 0
-
-    def _dir_records(rel: str) -> int:
-        d = docsrc / rel
-        if not d.is_dir():
-            return 0
-        return sum(1 for p in d.rglob("*.rst") if p.name != "index.rst")
-
-    first_cid = str(units[0]["canonical_id"]) if units else ""
-    last_cid = str(units[-1]["canonical_id"]) if units else ""
-    app_bits = [
-        f":doc:`{label} </{key}/index>` ({cnt})"
-        for key, label in (
-            ("sources", "Sources"),
-            ("bibliography", "Bibliography"),
-            ("people", "People"),
-            ("concordance", "Concordance"),
-            ("glossary", "Glossary"),
-        )
-        if (cnt := _dir_records(key)) > 0
-    ]
-
-    lines = [
-        ".. Generated automatically by `publish assemble`. Do not edit by hand.",
-        "",
-        ".. list-table:: Edition Assembly Metrics",
-        "   :header-rows: 1",
-        "   :widths: 30 10 10 9 15 9 9 8",
-        "",
-        "   * - Work",
-        "     - Year",
-        "     - Folios",
-        "     - Units",
-        "     - Tracks",
-        "     - Vectors",
-        "     - Plates",
-        "     - Bindings",
-        "   * - :doc:`Instruction in Measurement </underweysung/index>`",
-        "     - 1525",
-        f"     - {audit['total_scans']}",
-        f"     - {len(units)}",
-        "     - EN · DE · Summary · Notes",
-        f"     - {vectors_count or '—'}",
-        f"     - {graphics_total or '—'}",
-        f"     - {bindings_count or '—'}",
-        "",
-        (
-            f"**Folio Breakdown:** {audit['content_folios']} content · "
-            f"{audit['non_content_folios']} non-content ({audit['total_scans']} archival scans, "
-            f"{graphics_total} inverted woodcut plates)"
-        ),
-        "",
-        f"**Canonical IDs:** ``{first_cid}`` … ``{last_cid}`` ({len(units)} units)",
-        "",
-    ]
-    if app_bits:
-        lines.append("**Apparatus Registry:** " + " · ".join(app_bits))
-        lines.append("")
-    return "\n".join(lines)
-
-
 def _sync_container_summaries(
     ed_dir: Path,
     book_docsrc: Path,
@@ -753,6 +656,8 @@ def _sync_container_summaries(
         else:
             container_by_path[cpath.removesuffix("/index.rst")] = cspec
 
+    root_spec = container_by_path.get("", {})
+    root_title = str(root_spec.get("title") or "Instruction in Measurement")
     specs: list[tuple[str, Path, Path, str, str, str, str]] = [
         (
             "",
@@ -760,7 +665,7 @@ def _sync_container_summaries(
             book_docsrc / "summary.rst",
             ROOT_TRACKS,
             "underweysung-summary",
-            "Instruction in Measurement — Summary",
+            f"Summary — {root_title}",
             "Underweysung (Summary)",
         ),
     ]
@@ -790,11 +695,13 @@ def _sync_container_summaries(
         cspec = container_by_path.get(b_slug, {})
         cmeta = cspec.get("meta") if isinstance(cspec.get("meta"), dict) else {}
         excerpt = raw_meta.get("excerpt") or str(cmeta.get("excerpt") or "")
+        sum_rubric = str(cspec.get("summary_rubric") or "").strip()
 
         fm = [
             ":layout: book",
             ":orphan:",
             ":type: summary",
+            f":title: {default_title}",
             f":canonical_id: {canon_id}",
             ":breadcrumb_title: Summary",
         ]
@@ -806,7 +713,12 @@ def _sync_container_summaries(
             fm.append(f":folios: {raw_meta['folios']}")
         fm.append(f":tracks: {tracks_str}")
 
-        body_with_hdr = _inject_anchors_and_title(clean_body, [anchor], default_title)
+        body_with_hdr = _inject_anchors_and_title(
+            clean_body,
+            [anchor],
+            default_title,
+            rubric=sum_rubric,
+        )
         rendered = "\n".join(fm) + "\n\n" + body_with_hdr + "\n"
         rel_posix = dst_path.relative_to(book_docsrc).as_posix()
         expected_files.add(rel_posix)
@@ -928,12 +840,6 @@ def assemble_edition(
     book_docsrc = root / "docsrc" / BOOK_DOCSRC
 
     smap = json.loads((ed_dir / "structure_map.json").read_text(encoding="utf-8"))
-    fmap_path = ed_dir / "folio_map.json"
-    folio_map_entries: dict[str, Any] = (
-        json.loads(fmap_path.read_text(encoding="utf-8")).get("folios", {})
-        if fmap_path.is_file()
-        else {}
-    )
 
     audit = audit_underweysung_structure(ed_dir, smap=smap)
     smap_units: list[dict[str, Any]] = list(smap.get("units") or [])
@@ -986,6 +892,7 @@ def assemble_edition(
         order = int(unit["order"])
         canonical_id = str(unit["canonical_id"])
         title_en = str(unit["title_en"])
+        unit_rubric = str(unit.get("rubric") or "").strip()
         excerpt = str(unit.get("excerpt") or "")
         folios: list[str] = [str(f) for f in unit["folios"]]
         folios_csv = ", ".join(folios)
@@ -1041,6 +948,7 @@ def assemble_edition(
 
             fm_en = [
                 ":layout: book",
+                f":title: {title_en}",
                 f":canonical_id: {canonical_id}",
                 f":breadcrumb_title: {canonical_id}",
                 f":order: {order}",
@@ -1077,14 +985,17 @@ def assemble_edition(
                 sum_src.read_text(encoding="utf-8")
             )
             sum_body = _strip_inline_folios(sum_body_raw)
+            sum_title = f"Summary — {title_en}"
             sum_body = _inject_anchors_and_title(
                 sum_body,
                 [f"{book}-{section}-summary"],
-                f"Summary — {title_en}",
+                sum_title,
+                rubric=unit_rubric,
             )
             sum_excerpt = excerpt or sum_meta.get("excerpt") or ""
             fm_sum = [
                 ":layout: book",
+                f":title: {sum_title}",
                 f":canonical_id: {canonical_id} (Summary)",
                 ":breadcrumb_title: Summary",
                 f":order: {order}",
@@ -1107,22 +1018,30 @@ def assemble_edition(
                 unit_changed.append("summary.rst")
                 diffs.append(rel_sum)
 
-        # Track 4: notes.rst + Archival Folio Provenance table
+        # Track 4: notes.rst + Archival Provenance colophon
         notes_src = _resolve_track_source(notes_dir, unit_path)
         if not notes_src.is_file():
             raise FileNotFoundError(f"Missing unit notes source: {notes_src}")
         not_meta, not_body_raw = _split_source_meta_and_body(notes_src.read_text(encoding="utf-8"))
         not_body = _PROVENANCE_SPLIT_RE.split(not_body_raw)[0].strip()
         not_body = _strip_inline_folios(not_body)
+        not_title = f"Notes — {title_en}"
         not_body = _inject_anchors_and_title(
             not_body,
             [f"{book}-{section}-notes"],
-            f"Notes — {title_en}",
+            not_title,
+            rubric=unit_rubric,
         )
-        prov_table = _render_provenance_table(folios, folios_dir, folio_map_entries)
+        prov_colophon = _render_unit_provenance(
+            folios,
+            folios_dir,
+            repo_root=root,
+            unit_rel_docsrc=f"{BOOK_DOCSRC}/{unit_path}",
+        )
         not_excerpt = excerpt or not_meta.get("excerpt") or ""
         fm_not = [
             ":layout: book",
+            f":title: {not_title}",
             f":canonical_id: {canonical_id} (Notes)",
             ":breadcrumb_title: Notes",
             f":order: {order}",
@@ -1137,7 +1056,7 @@ def assemble_edition(
                 f":tracks: {UNIT_TRACKS}",
             ]
         )
-        rendered_not = "\n".join(fm_not) + "\n\n" + not_body + "\n\n" + prov_table
+        rendered_not = "\n".join(fm_not) + "\n\n" + not_body + "\n\n" + prov_colophon
         rel_not = f"{unit_path}/notes.rst"
         expected_files.add(rel_not)
         bindings_count += len(re.findall(r":(?:g|eq|just):`[^`]+`", rendered_not))
@@ -1172,22 +1091,6 @@ def assemble_edition(
                     if effective_write:
                         existing_path.unlink()
 
-    # 6. Emit live verified source statistics into docsrc/sources/_stats.rst.inc
-    stats_path = root / "docsrc" / "sources" / "_stats.rst.inc"
-    stats_changed = False
-    if not notes_only and stats_path.parent.is_dir():
-        rendered_stats = _render_live_stats_rst(
-            root,
-            audit=audit,
-            units=smap_units,
-            graphics_total=graphics_total,
-            bindings_count=bindings_count,
-        )
-        if effective_write:
-            stats_changed = _write_if_changed(stats_path, rendered_stats, write=True)
-        elif not stats_path.is_file():
-            diffs.append("docsrc/sources/_stats.rst.inc")
-
     diffs.sort()
     audit_ok = bool(audit.get("ok"))
     reported_diffs = [] if effective_write else diffs
@@ -1202,14 +1105,13 @@ def assemble_edition(
         "content_folios_total": audit["content_folios"],
         "units_total": len(units_out),
         "graphics_total": graphics_total,
+        "bindings_total": bindings_count,
         "collections_total": len(coll_results),
         "collections": coll_results,
         "collections_count": len(coll_results),
         "apparatus_files": apparatus_files,
         "container_summaries": container_summaries,
         "units": units_out,
-        "stats_include": "docsrc/sources/_stats.rst.inc",
-        "stats_changed": stats_changed,
         "diffs": reported_diffs,
     }
 

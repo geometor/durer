@@ -1,5 +1,5 @@
-Exact Polar Stations of the 12-Sector Archimedean Spiral over :math:`\mathbb{Q}(\sqrt{3})`
-------------------------------------------------------------------------------------------
+Exact Polar Stations of the 12-Sector Archimedean Spiral over Q(√3)
+-------------------------------------------------------------------
 
 Dürer opens Book I's constructive repertoire with a compass-built semicircle volute (*hornaffen*,
 Fig. 6, Folio ``0010``—note that woodblock reversal swaps lateral labels ``g`` and ``h`` relative
