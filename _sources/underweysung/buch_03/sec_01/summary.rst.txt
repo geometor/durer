@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 1–19
 :canonical_id: III.1–19 (Summary)
 :breadcrumb_title: Summary
 :order: 1
@@ -10,8 +11,10 @@
 
 .. _buch_03-sec_01-summary:
 
-Summary — Architectural Columns, Pedestals, Triumphal Monuments & Tower Surveying (Figs. 1–19)
-==============================================================================================
+Summary — Figures 1–19
+======================
+
+.. rubric:: Architectural Columns, Pedestals, Triumphal Monuments & Tower Surveying
 
 - **Prismatic Solids, Spires & Gothic Vaulting (folios ``0077``–``0081``, Figs. 1–4)**: Generates cylindrical, polygonal, and helically twisted shafts (*Seülen*) alongside right-centered, edge-vertical, and oblique overhanging cones and pyramids (*Pyramides*) from coupled :term:`ground plans <nidergedruckter-grund>` and :term:`elevations <aufgezogner-grund>`, followed by a star-rib vault ground plan, five stepped plinth cornice profiles, and six compass-constructed Gothic pier sections.
 - **Vitruvian Orders, Six Molding Primitives & Proportional Scaling (folios ``0082``–``0086``, Figs. 5–6)**: Praises :person:`Vitruvius <vitruvius>` (:cite:`vitruvius:architectura`) on durability, utility, and ornament while defending open-ended German architectural invention; constructs a :math:`7\frac{1}{2}`-diameter tapered column with a 15-tier double-helical fluting grid, six unadorned geometric capitals with octagonal/square/concave abacus plates, column base, and square pedestal (*Bossament*); codifies the six plane-and-lathe molding primitives (*Fasen, Holkelen, Wellen, Eck, Winckel, Schlangenlini*) and scales nested cornice widths via similar triangles ``a.b.d.e.c``.

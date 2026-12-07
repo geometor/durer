@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 52–62
 :canonical_id: IV.52–62
 :breadcrumb_title: IV.52–62
 :order: 3
 :type: section
 :language: de
-:excerpt: Orthographic shadow projection of a cube, two-view central perspective rays, the glass-pane portrait frame, the three-thread lute drawing machine (1525 AD), and Dürer's colophon.
 :folios: 0156, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168
 :folio: 0156–0168
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_04-sec_03-de:
 
-Liecht vnnd Schatten, Perspektivische Instrumente vnnd Kolophon (Fig. 52–62)
-============================================================================
+Figuren 52–62
+=============
 
 Darumb mach zům ersten ein nider gedruckten grund vierecket vñ gleych wincklich. e. f. g. h. auf disse ebne stell ein würffel das wirt im grund ein gefirt felt / dann die vier oberen eck fallen auf die vier vnderen / darum̄ wirt ein yetlich eck zwifach bezeychnet / die vnderen vier eck sind.a.b.c.d. aber die oberen viere.1.2.3.4. darumb komen. a1.b2.c3.d.4. zůsamen.
 

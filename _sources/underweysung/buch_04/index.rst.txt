@@ -3,7 +3,7 @@
 :order: 4
 :nav_title: Book IV
 :breadcrumb_title: Book IV
-:title: Book IV: Polyhedral Nets, Delian Cube & Perspective
+:title: Book IV
 :book_subtitle: Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer
 :author: Albrecht Dürer
 :year: 1525
@@ -20,10 +20,10 @@
 .. _unit-4-polyhedral-nets-perspective-summary:
 .. _unit-4-polyhedral-nets-perspective-notes:
 
-Book IV: Polyhedral Nets, Delian Cube & Perspective
-===================================================
+Book IV
+=======
 
-.. rubric:: *Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*
+.. rubric:: *Das Viert büchlein* (Nuremberg, 1525)
 
 .. picture:: /_static/figures/book4_dodecahedron_net.svg
 

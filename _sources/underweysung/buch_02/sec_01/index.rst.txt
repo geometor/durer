@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 1–8
 :canonical_id: II.1–8
 :breadcrumb_title: II.1–8
 :order: 1
@@ -13,8 +14,8 @@
 .. _buch_02-sec_01:
 .. _buch_02-sec_01-en:
 
-Plane Enclosure, Angles, Triangles & Quadrilaterals (Figs. 1–8)
-===============================================================
+Figures 1–8
+===========
 
 *Hereafter follows the second little book concerning plane figures.*
 

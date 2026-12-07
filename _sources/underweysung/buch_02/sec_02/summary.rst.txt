@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 9–20
 :canonical_id: II.9–20 (Summary)
 :breadcrumb_title: Summary
 :order: 2
@@ -10,8 +11,10 @@
 
 .. _buch_02-sec_02-summary:
 
-Summary — Demonstrative vs. Mechanice Regular Polygons & the Rusty Compass (Figs. 9–20)
-=======================================================================================
+Summary — Figures 9–20
+======================
+
+.. rubric:: Regular Polygons (Demonstrative & Mechanice) and the Fixed-Aperture Compass
 
 This central polygon treatise of Book II (*Folios 0057–0061 · Sig. E iij – [E v] · Figs. 9–20*)
 presents constructions of regular 3- through 16-gons and circular-arc trisection, explicitly

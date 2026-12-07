@@ -1,18 +1,18 @@
 :layout: book
+:title: Titel & Widmung
 :canonical_id: I.Ded
 :breadcrumb_title: I.Ded
 :order: 1
 :type: section
 :language: de
-:excerpt: Title page and Albrecht Dürer's 1525 Nuremberg dedication to humanist Willibald Pirckheimer defending measurement as the true foundation of painting and workshop craft.
 :folios: 0005, 0006
 :folio: 0005–0006
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_01-sec_01-de:
 
-Titel & Widmung an Willibald Pirckheimer (Nürnberg 1525)
-========================================================
+Titel & Widmung
+===============
 
 .. figure:: 0005.g1.png
    :class: archival-plate

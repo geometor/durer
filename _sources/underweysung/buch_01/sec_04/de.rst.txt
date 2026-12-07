@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 34–42
 :canonical_id: I.34–42
 :breadcrumb_title: I.34–42
 :order: 4
 :type: section
 :language: de
-:excerpt: First printed Mongean elevation-and-plan constructions of the ellipse, parabola, burning mirror, and hyperbola alongside Nicomedes's conchoid and articulated linkage machines.
 :folios: 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045
 :folio: 0035–0045
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_01-sec_04-de:
 
-Kegelschnitte (Elipsis, Parabola, Hiperbole), Muschellini vnnd Spinnenlinie (Fig. 34–42)
-========================================================================================
+Figuren 34–42
+=============
 
 seytten / Also thů ich jm durch die gantzen zal / so dann dise punckten zů rings herum gemacht sind / alß dañ zeüch ich die eyer lini Elipsis von punckt zů punckt / wie ich sölchs hie bey hab aufgeryssen.
 

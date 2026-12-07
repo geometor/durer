@@ -1,4 +1,5 @@
 :layout: book
+:title: Notes — Figures 20–27
 :canonical_id: III.20–27 (Notes)
 :breadcrumb_title: Notes
 :order: 2
@@ -10,11 +11,13 @@
 
 .. _buch_03-sec_02-notes:
 
-Notes — Nuremberg Sundials (49° Pole) & Optical Tower Inscription Scaling (Figs. 20–27)
-=======================================================================================
+Notes — Figures 20–27
+=====================
 
-Gnomonic Trigonometry of the Nuremberg :math:`49^\circ` Analemma
------------------------------------------------------------------
+.. rubric:: Nuremberg Sundials (49° Pole) & Optical Tower Inscription Scaling
+
+Gnomonic Trigonometry of the Nuremberg 49° Analemma
+---------------------------------------------------
 
 To equip stonemasons, painters, and joiners to lay out accurate twelve-hour sundials without spherical trigonometry, Dürer opens Section 2 (folio ``0100``, Fig. 20) by recapitulating the classical compass-and-straightedge construction of a perpendicular from an external point ``c`` onto a line ``a.b.`` (:ref:`Euclid I.12 <euclid:i.12>`). He then constructs a :math:`90^\circ` master quadrant (Fig. 21, folio ``0101``) subdivided strictly through workshop-friendly integer factors,
 
@@ -64,48 +67,6 @@ so that every ascending band of lettering—or every tier of architectural sculp
 
 Finally, Dürer's choice of sample inscription on folio ``0107``—*DAS · W · GOTES BLEIBT EWIGLICH / DIS · WORT IST · CRISTVS ALLER · CRIST GLAVBIGEN HEIL* ("The Word of God endures forever; this Word is Christ, the salvation of all Christian believers", paraphrasing Isaiah 40:8 and 1 Peter 1:25)—quietly embeds Nuremberg's 1525 Evangelical Reformation motto inside a technical diagram of projective optics. On the woodblock ``0107.g1.png``, the cutter carved dotted capitals ``İ`` throughout the motto and inadvertently engraved ``b`` twice at the lower left/bottom (where the text distinguishes ``b`` and ``e``).
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Albrecht Dürer, *Underweysung der Messung, mit dem Zirckel vnd Richtscheyt* (Nürnberg: Hieronymus Andreae, 1525; Bayerische Staatsbibliothek München, MDZ ``bsb00084858``, 176 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 14 26 48
-
-   * - Folio
-     - Signature
-     - Woodcut Graphics
-     - Archival Witness & Repository Sources
-   * - `0100 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=100>`__
-     - ``[I iiij v]``
-     - ``0100.g1.png`` (Fig. 20)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=100>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0100.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0100.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0100.notes.rst>`__
-   * - `0101 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=101>`__
-     - ``[I v]``
-     - ``0101.g1.png`` (Fig. 21); ``0101.g2.png`` (Fig. 22)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=101>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0101.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0101.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0101.notes.rst>`__
-   * - `0102 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=102>`__
-     - ``[I v v]``
-     - ``0102.g1.png`` (Fig. 23)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=102>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0102.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0102.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0102.notes.rst>`__
-   * - `0103 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=103>`__
-     - ``[I vj]``
-     - ``0103.g1.png`` (Fig. 24)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=103>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0103.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0103.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0103.notes.rst>`__
-   * - `0104 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=104>`__
-     - ``[I vj v]``
-     - ``0104.g1.png`` (Fig. 25 (orthographic elevation)); ``0104.g2.png`` (Fig. 25)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=104>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0104.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0104.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0104.notes.rst>`__
-   * - `0105 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=105>`__
-     - ``K``
-     - ``0105.g1.png`` (Fig. 26 (cancel slip)); ``0105.g2.png`` (Fig. 27)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=105>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0105.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0105.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0105.notes.rst>`__
-   * - `0106 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=106>`__
-     - ``K``
-     - ``0106.g1.png`` (Fig. 26 (original state under flap)); ``0106.g2.png`` (Fig. 27)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=106>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0106.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0106.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0106.notes.rst>`__
-   * - `0107 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=107>`__
-     - ``[K v]``
-     - ``0107.g1.png`` (Tower Inscription Optical Scaling)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=107>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0107.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0107.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0107.notes.rst>`__
+   **Archival Provenance:** Folios ``0100``–``0107`` · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/durer/tree/main/resources/underweysung/folios>`_ · `Edit this unit <https://github.com/geometor/durer/tree/main/docsrc/underweysung/buch_03/sec_02>`_.

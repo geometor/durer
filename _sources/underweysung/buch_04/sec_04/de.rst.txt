@@ -1,18 +1,18 @@
 :layout: book
+:title: Berichtigungen & Keyserliche Freyheit
 :canonical_id: IV.Errata
 :breadcrumb_title: IV.Errata
 :order: 4
 :type: section
 :language: de
-:excerpt: Albrecht Dürer's closing errata leaf listing thirteen typographical and diagram corrections across signatures B through P and announcing the forthcoming treatise on human proportion.
 :folios: 0169
 :folio: 0169
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_04-sec_04-de:
 
-Druckfehlerverzeichnis (Corrigenda) vnnd Keyserliche Freyheit
-=============================================================
+Berichtigungen & Keyserliche Freyheit
+=====================================
 
 WIe wol ich müglichen fleyß hab an gekert / das dise büchlein recht vnd wol corregirt auß geen möchten / noch dann haben sich durch die auß ziehung vnd wider eynsetzung der pustaben / auch die eyl etlich yrtum in worten vnd dem verstand zůgetragen / der nötigsten auß den selben will ich eyns teyls hiemit anzeygen / dʒ ander wirt ein yetlicher verstendiger selb wol wissen zů corregiren.
 

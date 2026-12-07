@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 26–36
 :canonical_id: II.26–36
 :breadcrumb_title: II.26–36
 :order: 4
@@ -13,8 +14,8 @@
 .. _buch_02-sec_04:
 .. _buch_02-sec_04-en:
 
-Euclidean Area Transformations, Squaring Polygons & Circle Quadrature (Figs. 26–36)
-===================================================================================
+Figures 26–36
+=============
 
 Heptagonal Rings, Octagonal Tilings, and Interpenetrating Polygons
 ------------------------------------------------------------------

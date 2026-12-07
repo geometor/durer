@@ -1,4 +1,5 @@
 :layout: book
+:title: Notes — Figures 1–5
 :canonical_id: I.1–5 (Notes)
 :breadcrumb_title: Notes
 :order: 2
@@ -10,8 +11,10 @@
 
 .. _buch_01-sec_02-notes:
 
-Notes — Point, Elementary Lines, Surfaces & Solids (Figs. 1–5)
-==============================================================
+Notes — Figures 1–5
+===================
+
+.. rubric:: Point, Elementary Lines, Surfaces & Solids
 
 Vernacular Euclidean Foundations and Dimensional Ontology
 ---------------------------------------------------------
@@ -65,28 +68,6 @@ about fixed diameter ``c.a.b`` generates the sphere. In the 1525 Nuremberg witne
 exhibits the compositor slip ``eeyn`` for *eyn* (double ``e``), preserved diplomatically in the
 German track.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Albrecht Dürer, *Underweysung der Messung, mit dem Zirckel vnd Richtscheyt* (Nürnberg: Hieronymus Andreae, 1525; Bayerische Staatsbibliothek München, MDZ ``bsb00084858``, 176 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 14 26 48
-
-   * - Folio
-     - Signature
-     - Woodcut Graphics
-     - Archival Witness & Repository Sources
-   * - `0007 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=7>`__
-     - ``A ij``
-     - ``0007.g1.png`` (Fig. 1); ``0007.g2.png`` (Fig. 2)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=7>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0007.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0007.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0007.notes.rst>`__
-   * - `0008 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=8>`__
-     - ``[A ij v]``
-     - ``0008.g1.png`` (Fig. 3)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=8>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0008.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0008.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0008.notes.rst>`__
-   * - `0009 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=9>`__
-     - ``A iij``
-     - ``0009.g1.png`` (Fig. 4); ``0009.g2.png`` (Fig. 5)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=9>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0009.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0009.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0009.notes.rst>`__
+   **Archival Provenance:** Folios ``0007``–``0009`` · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/durer/tree/main/resources/underweysung/folios>`_ · `Edit this unit <https://github.com/geometor/durer/tree/main/docsrc/underweysung/buch_01/sec_02>`_.

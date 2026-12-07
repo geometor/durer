@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 9–20
 :canonical_id: II.9–20
 :breadcrumb_title: II.9–20
 :order: 2
 :type: section
 :language: de
-:excerpt: Constructions of regular 3- through 16-gons contrasting Ptolemy's exact golden-ratio pentagon with Dürer's fixed-aperture rusty-compass pentagon and workshop heptagon.
 :folios: 0057, 0058, 0059, 0060, 0061
 :folio: 0057–0061
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_02-sec_02-de:
 
-Regulirte Vielecke demonstrative vnnd mechanice (Fig. 9–20)
-===========================================================
+Figuren 9–20
+============
 
 NVn will ich anzeygē wie man auf einer ebne gleych ecket figurē / gerad od' vngerad / als da sind / drey / fier / fünf / sechs ecket figuren ꝛc. sol machē. Erstlich mach ein sechs ecket figur / darum das die der zirkell vnuerzuckt selbs gibt. Nim ein zirkel / setz jn mit dem ein fus / in ein Centrū.a. vñ reyß mit dē andern fus ein runden riß groß oder kleyn / wie du jn haben wilt / so du dañ den zirkel mit dem ein fuß in den runden riß stelst / vnd drittest mit beden füssen im zirkel ryß herumb / so werden.6.punctē die bezeychē mit zifern.1.2.3.ꝛc. Darnach zeuch die puncten.1.2.vnd.2.3.vnd.3.4. ꝛc. mit geraden linien zůsamen / so wurt ein.6.ecket figur darauß / vnd kan nit feln / dañ auß dem Centrum.a. biß an die zirkel lini ist eim sechs teyl / so ist auch der seyten eine zwischē den zalen anch ein sechs teyl / wie ich dañ das hie vnden hab auf gerissen.
 

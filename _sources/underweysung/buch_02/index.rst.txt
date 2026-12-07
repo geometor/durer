@@ -3,7 +3,7 @@
 :order: 2
 :nav_title: Book II
 :breadcrumb_title: Book II
-:title: Book II: Plane Figures, Regular Polygons & Tilings
+:title: Book II
 :book_subtitle: Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer
 :author: Albrecht Dürer
 :year: 1525
@@ -20,10 +20,10 @@
 .. _unit-2-polygons-tilings-quadrature-summary:
 .. _unit-2-polygons-tilings-quadrature-notes:
 
-Book II: Plane Figures, Regular Polygons & Tilings
-==================================================
+Book II
+=======
 
-.. rubric:: *Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer*
+.. rubric:: *Hernach folget das ander büchlein von den ebnen felderen* (Nuremberg, 1525)
 
 .. picture:: /_static/figures/book2_durer_vs_euclid_pentagon.svg
 

@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Figures 1–8
 :canonical_id: II.1–8 (Summary)
 :breadcrumb_title: Summary
 :order: 1
@@ -10,8 +11,10 @@
 
 .. _buch_02-sec_01-summary:
 
-Summary — Plane Enclosure, Angles, Triangles & Quadrilaterals (Figs. 1–8)
-=========================================================================
+Summary — Figures 1–8
+=====================
+
+.. rubric:: Plane Enclosure, Angles, Triangles & Quadrilaterals
 
 This opening section of Book II (*Folios 0053–0056 · Sig. E – [E ij v] · Figs. 1–8*) establishes
 Dürer's foundations for plane figures (*planos oder ebne Felder*), angles, triangles, and

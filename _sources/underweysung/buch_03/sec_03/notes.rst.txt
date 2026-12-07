@@ -1,5 +1,6 @@
 :layout: book
-:canonical_id: III.Antiqua (Notes)
+:title: Notes — Latin Alphabet (A–Z)
+:canonical_id: III.ABC (Notes)
 :breadcrumb_title: Notes
 :order: 3
 :type: notes
@@ -10,8 +11,10 @@
 
 .. _buch_03-sec_03-notes:
 
-Notes — Roman Antiqua Capital Alphabet (A–Z) & Specimen Plates
-==============================================================
+Notes — Latin Alphabet (A–Z)
+============================
+
+.. rubric:: Typography: Roman Antiqua Capital Alphabet (A–Z) & Specimen Plates
 
 Dürer vs. :person:`Luca Pacioli <pacioli>` on the Roman Alphabet (1509 vs. 1525)
 --------------------------------------------------------------------------------
@@ -64,100 +67,6 @@ Visual audit of BSB ``bsb00084858`` identifies six minor 1525 Nuremberg letterpr
 
 All five consolidated 1:9 specimen plates (**A–D** on ``0124``, **E–L** on ``0125``, **M–P** on ``0126``, **Q–V** on ``0127``, and **X–Z** on ``0128``) survive complete in BSB ``bsb00084858``.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Albrecht Dürer, *Underweysung der Messung, mit dem Zirckel vnd Richtscheyt* (Nürnberg: Hieronymus Andreae, 1525; Bayerische Staatsbibliothek München, MDZ ``bsb00084858``, 176 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 14 26 48
-
-   * - Folio
-     - Signature
-     - Woodcut Graphics
-     - Archival Witness & Repository Sources
-   * - `0108 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=108>`__
-     - ``K ij``
-     - ``0108.g1.png`` (Roman Antiqua A)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=108>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0108.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0108.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0108.notes.rst>`__
-   * - `0109 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=109>`__
-     - ``[K ij v]``
-     - ``0109.g1.png`` (Roman Antiqua B (constructions))
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=109>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0109.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0109.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0109.notes.rst>`__
-   * - `0110 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=110>`__
-     - ``K iij``
-     - ``0110.g1.png`` (Roman Antiqua B (specimens)); ``0110.g2.png`` (Roman Antiqua C (constructions))
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=110>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0110.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0110.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0110.notes.rst>`__
-   * - `0111 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=111>`__
-     - ``[K iij v]``
-     - ``0111.g1.png`` (Roman Antiqua C (specimens)); ``0111.g2.png`` (Roman Antiqua D)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=111>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0111.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0111.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0111.notes.rst>`__
-   * - `0112 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=112>`__
-     - ``K iiij``
-     - ``0112.g1.png`` (Roman Antiqua E); ``0112.g2.png`` (Roman Antiqua F)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=112>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0112.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0112.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0112.notes.rst>`__
-   * - `0113 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=113>`__
-     - ``[K iiij v]``
-     - ``0113.g1.png`` (Roman Antiqua G)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=113>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0113.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0113.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0113.notes.rst>`__
-   * - `0114 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=114>`__
-     - ``[K v]``
-     - ``0114.g1.png`` (Roman Antiqua H); ``0114.g2.png`` (Roman Antiqua I)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=114>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0114.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0114.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0114.notes.rst>`__
-   * - `0115 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=115>`__
-     - ``[K v v]``
-     - ``0115.g1.png`` (Roman Antiqua K); ``0115.g2.png`` (Roman Antiqua L)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=115>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0115.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0115.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0115.notes.rst>`__
-   * - `0116 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=116>`__
-     - ``[K vj]``
-     - ``0116.g1.png`` (Roman Antiqua M)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=116>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0116.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0116.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0116.notes.rst>`__
-   * - `0117 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=117>`__
-     - ``[K vj v]``
-     - ``0117.g1.png`` (Roman Antiqua N); ``0117.g2.png`` (Roman Antiqua O)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=117>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0117.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0117.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0117.notes.rst>`__
-   * - `0118 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=118>`__
-     - ``L``
-     - ``0118.g1.png`` (Roman Antiqua P)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=118>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0118.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0118.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0118.notes.rst>`__
-   * - `0119 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=119>`__
-     - ``[L v]``
-     - ``0119.g1.png`` (Roman Antiqua Q); ``0119.g2.png`` (Roman Antiqua R)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=119>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0119.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0119.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0119.notes.rst>`__
-   * - `0120 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=120>`__
-     - ``L ij``
-     - ``0120.g1.png`` (Roman Antiqua S (constructions))
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=120>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0120.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0120.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0120.notes.rst>`__
-   * - `0121 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=121>`__
-     - ``[L ij v]``
-     - ``0121.g1.png`` (Roman Antiqua S (specimens)); ``0121.g2.png`` (Roman Antiqua T)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=121>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0121.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0121.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0121.notes.rst>`__
-   * - `0122 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=122>`__
-     - ``L iij``
-     - ``0122.g1.png`` (Roman Antiqua V); ``0122.g2.png`` (Roman Antiqua X)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=122>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0122.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0122.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0122.notes.rst>`__
-   * - `0123 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=123>`__
-     - ``[L iij v]``
-     - ``0123.g1.png`` (Roman Antiqua Y); ``0123.g2.png`` (Roman Antiqua Z)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=123>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0123.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0123.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0123.notes.rst>`__
-   * - `0124 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=124>`__
-     - ``L iiij``
-     - ``0124.g1.png`` (Roman Antiqua Specimen Plate A–D)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=124>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0124.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0124.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0124.notes.rst>`__
-   * - `0125 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=125>`__
-     - ``[L iiij v]``
-     - ``0125.g1.png`` (Roman Antiqua Specimen Plate E–L)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=125>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0125.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0125.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0125.notes.rst>`__
-   * - `0126 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=126>`__
-     - ``[L v]``
-     - ``0126.g1.png`` (Roman Antiqua Specimen Plate M–P)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=126>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0126.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0126.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0126.notes.rst>`__
-   * - `0127 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=127>`__
-     - ``[L v v]``
-     - ``0127.g1.png`` (Roman Antiqua Specimen Plate Q–V)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=127>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0127.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0127.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0127.notes.rst>`__
-   * - `0128 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=128>`__
-     - ``[L vj]``
-     - ``0128.g1.png`` (Roman Antiqua Specimen Plate X–Z)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=128>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0128.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0128.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0128.notes.rst>`__
+   **Archival Provenance:** Folios ``0108``–``0128`` · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/durer/tree/main/resources/underweysung/folios>`_ · `Edit this unit <https://github.com/geometor/durer/tree/main/docsrc/underweysung/buch_03/sec_03>`_.

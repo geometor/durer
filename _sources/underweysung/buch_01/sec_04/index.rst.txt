@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 34–42
 :canonical_id: I.34–42
 :breadcrumb_title: I.34–42
 :order: 4
@@ -13,8 +14,8 @@
 .. _buch_01-sec_04:
 .. _buch_01-sec_04-en:
 
-Two-View Conic Sections, Conchoid & Kinematic Machines (Figs. 34–42)
-====================================================================
+Figures 34–42
+=============
 
 The ancients (:person:`Apollonius <apollonius>`, :cite:`apollonius:conics`) have shown that one
 may make **three kinds of sections through a cone** which differ from one another and do not

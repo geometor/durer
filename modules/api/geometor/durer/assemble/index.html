@@ -128,14 +128,13 @@
         <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">figure::</span></code> conversion with <code class="docutils literal notranslate"><span class="pre">:class:</span> <span class="pre">archival-plate</span></code> and captions from <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.json</span></code></p></li>
         <li><p><code class="docutils literal notranslate"><span class="pre">summary.rst</span></code>: Analytical synopsis wrapped from <code class="docutils literal notranslate"><span class="pre">resources/underweysung/summaries/&lt;unit&gt;.rst</span></code></p></li>
         <li><p><code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>: Critical notes wrapped from <code class="docutils literal notranslate"><span class="pre">resources/underweysung/notes/&lt;unit&gt;.rst</span></code> plus
-        an auditable <strong>Archival Folio Provenance</strong> table linking every folio to BSB München
-        <code class="docutils literal notranslate"><span class="pre">bsb00084858</span></code> and GitHub repository source files</p></li>
+        a compact <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">container::</span> <span class="pre">provenance-colophon</span></code> rendered via
+        <code class="docutils literal notranslate"><span class="pre">photon_platform.publish.folio_assemble.render_provenance_colophon</span></code></p></li>
         </ul>
         </li>
         <li><p>All 196 cropped woodcut graphics (39 plates + 157 geometric diagrams) deterministically
         inverted to crisp dark-mode white-on-black <code class="docutils literal notranslate"><span class="pre">archival-plate</span></code> PNGs directly into each unit
-        directory while preserving raw un-inverted scan crops untouched under <code class="docutils literal notranslate"><span class="pre">resources/underweysung/folios/</span></code></p></li>
-        <li><p>Live verified edition statistics emitted to <code class="docutils literal notranslate"><span class="pre">docsrc/sources/_stats.rst.inc</span></code>.</p></li>
+        directory while preserving raw un-inverted scan crops untouched under <code class="docutils literal notranslate"><span class="pre">resources/underweysung/folios/</span></code>.</p></li>
         </ul>
         <section class="level-2" id="attributes">
         <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
@@ -157,6 +156,9 @@
         <td><p></p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.durer.assemble.PROVENANCE_HEADING" title="geometor.durer.assemble.PROVENANCE_HEADING"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PROVENANCE_HEADING</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.durer.assemble.PROVENANCE_MARKER" title="geometor.durer.assemble.PROVENANCE_MARKER"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PROVENANCE_MARKER</span></code></a></p></td>
         <td><p></p></td>
         </tr>
         </tbody>
@@ -211,6 +213,11 @@
         <dl class="py data">
         <dt class="sig sig-object py" id="geometor.durer.assemble.PROVENANCE_HEADING">
         <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">PROVENANCE_HEADING</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'Archival</span> <span class="pre">Folio</span> <span class="pre">Provenance'</span></span><a class="headerlink" href="#geometor.durer.assemble.PROVENANCE_HEADING" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.durer.assemble.PROVENANCE_MARKER">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.assemble.</span></span><span class="sig-name descname"><span class="pre">PROVENANCE_MARKER</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'..</span> <span class="pre">container::</span> <span class="pre">provenance-colophon'</span></span><a class="headerlink" href="#geometor.durer.assemble.PROVENANCE_MARKER" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         <dl class="py function">
@@ -334,7 +341,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../../../_static/documentation_options.js?v=000c92bf"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>

@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 29–43
 :canonical_id: IV.29–43
 :breadcrumb_title: IV.29–43
 :order: 1
@@ -13,8 +14,8 @@
 .. _buch_04-sec_01:
 .. _buch_04-sec_01-en:
 
-First Printed Planar Fold-Out Nets for Platonic & Archimedean Solids (Figs. 29–43)
-==================================================================================
+Figures 29–43
+=============
 
 .. rubric:: The Fourth Little Book
 

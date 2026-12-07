@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 44–51
 :canonical_id: IV.44–51
 :breadcrumb_title: IV.44–51
 :order: 2
 :type: section
 :language: de
-:excerpt: Neusis cube doubling, tripling, and quadrupling via Sporus, Plato's mechanical square, and Hero of Alexandria's Euclidean proof, culminating in the 1-to-100-pound cannonball gauge.
 :folios: 0147, 0148, 0149, 0150, 0151, 0152, 0153, 0154, 0155
 :folio: 0147–0155
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_04-sec_02-de:
 
-Duplicatio Cubi (Delisches Problem) vnnd Büchsenkugel-Maßstab (Fig. 44–51b)
-===========================================================================
+Figuren 44–51
+=============
 
 der einen seyten auf den puncten .d. vnd laß das stets daran haften / es schieb sich auf oder nider / vnd so du das ander teyl des richtscheyt bewegst / so peleybt mit dem mittel puncten das richtscheyt albeg auf der lini .a.b.c. vnd beweg das richtscheyt so lang piß das du ein mittel findest zwischen der lini .e.f. vnd des cirkelryß / vnd wo das beweglich richtscheyt durch schneydet die lini .e.f. da setz ein .g. vnd wo es durch schneydet die lini .a.b.c. da setz ein .h. vnd wo das egedacht richtscheyt aussen den cirkelryß rüret da setz ein .i. also werden .g.h. vnd .h.i. zwo geleyche lenge / so ist dann .h.c. die erst gefunden lini / darauß zůfinden ist die seyten des zwifachen cubi. Darnach setz die lini .h.c. vñ die seyten von dem einfachen cubo .a.b. zwerchs an einander / darauß wirt .a.h.c. vnnd setz ein cirkel mit dem einen fues in die mitt .a.c. vnnd reyß oben herumb ein halben cirkel .a.c. Darnach zeuch auß dem .h. vbersich ein aufrechte lini piß an den cirkelryß / da setz ein .k. dise lini .k.h. gibt dir ein seyten zů dem zwifachen cubo / wie jch das hernach hab aufgerissen.
 

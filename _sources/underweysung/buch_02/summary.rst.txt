@@ -1,6 +1,7 @@
 :layout: book
 :orphan:
 :type: summary
+:title: Summary — Book II
 :canonical_id: Book II (Summary)
 :breadcrumb_title: Summary
 :order: 2
@@ -9,8 +10,10 @@
 
 .. _buch_02-summary:
 
-Summary — Book II: Plane Figures, Regular Polygons & Tilings
-============================================================
+Summary — Book II
+=================
+
+.. rubric:: Plane Figures, Regular Polygons, Circle Packings, Tilings & Circle Quadrature
 
 Book II (*Das ander Büchlein von den ebnen Felderen*, folios ``0053``–``0076``, signatures ``E``
 through ``[F vj v]``, Figs. 1–36) transitions from Book I's geometry of lines and curves to the

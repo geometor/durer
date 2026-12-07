@@ -1,4 +1,5 @@
 :layout: book
+:title: Summary — Errata & Imperial Privilege
 :canonical_id: IV.Errata (Summary)
 :breadcrumb_title: Summary
 :order: 4
@@ -10,8 +11,10 @@
 
 .. _buch_04-sec_04-summary:
 
-Summary — Author's Errata (Corrigenda) & Imperial Privilege Notice
-==================================================================
+Summary — Errata & Imperial Privilege
+=====================================
+
+.. rubric:: Author's Thirteen Corrigenda & Imperial Printing Privilege Notice
 
 - **Thirteen Authorial Corrigenda (Folio ``0169``)**: Preserves :person:`Albrecht Dürer's <durer>` closing errata sheet (*Corrigenda*) attributing textual and diagram slips to pressroom type resetting and haste, and specifying thirteen concrete corrections across signatures ``B``, ``E``, ``F``, ``I``, ``K``, ``N`` (including the transposed digits ``34`` for ``43`` and ``manicherley`` → ``vierley`` on folio ``0146``), and ``P`` (including ``fornen gemels`` → ``den ferren genieß`` on folio ``0160`` and a verso correction corroborating leaf ``[P iiij v]``).
 - **Imperial Printing Privilege Notice**: Concludes the 1525 first edition by notifying readers that the Imperial privilege (*Keyserliche freyheit*) protecting Dürer's works against piracy will be incorporated into his forthcoming treatise on human proportion (:cite:`durer:1528`).

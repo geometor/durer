@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 20–27
 :canonical_id: III.20–27
 :breadcrumb_title: III.20–27
 :order: 2
@@ -13,8 +14,8 @@
 .. _buch_03-sec_02:
 .. _buch_03-sec_02-en:
 
-Nuremberg Sundials (49° Pole) & Optical Tower Inscription Scaling (Figs. 20–27)
-===============================================================================
+Figures 20–27
+=============
 
 Sundials (*Horologia*) for the Latitude of Nuremberg
 ----------------------------------------------------

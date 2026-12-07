@@ -9,23 +9,15 @@
 Sources
 =======
 
-.. rubric:: Primary Witnesses, Semantic Assembly & Graphics Provenance
+.. rubric:: Primary Archival Witnesses & Critical Editions
 
-*Instruction in Measurement* is transcribed directly from Public Domain archival scans indexed in ``resources/underweysung/``, preserving original pagination and figure provenance without relying on raw OCR.
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Folio-to-Codex Assembly** — Visually inspected archival folios under ``resources/underweysung/`` compile into synchronized reading tracks (EN · DE · Summary · Notes) with bottom-bar folio links and GitHub provenance tables.
-* **Structured Semantic Apparatus** — Prose tracks carry cross-corpus links to definitions, people, primary-source citations, and symbolic modeling studies.
-
-.. include:: _stats.rst.inc
+*Instruction in Measurement* is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.
 
 Specimen Pages
 --------------
 
-* :doc:`Title & Dedication to Willibald Pirckheimer (1525) </underweysung/buch_01/sec_01/index>` — Opening unit of the compiled Book Codex.
-* :doc:`Point, Elementary Lines & Parallel Curves (Figs. 1–5) </underweysung/buch_01/sec_02/index>` — Synchronized parallel reading unit.
+* :doc:`Title & Dedication </underweysung/buch_01/sec_01/index>` — Opening unit of the compiled Book Codex (folios ``0005``–``0006``).
+* :doc:`Figures 1–5 </underweysung/buch_01/sec_02/index>` — Synchronized parallel reading unit (folios ``0007``–``0009``).
 
 Apparatus Scope
 ---------------

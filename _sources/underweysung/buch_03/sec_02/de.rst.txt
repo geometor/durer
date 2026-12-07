@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 20–27
 :canonical_id: III.20–27
 :breadcrumb_title: III.20–27
 :order: 2
 :type: section
 :language: de
-:excerpt: Equinoctial, horizontal, mural, and chamfered polyhedral sundials calibrated to Nuremberg's 49° latitude (including cancel-slip states of Fig. 26) and equal-visual-angle letter scaling.
 :folios: 0100, 0101, 0102, 0103, 0104, 0105, 0106, 0107
 :folio: 0100–0107
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_03-sec_02-de:
 
-Sonnenuhren (Horalogia) vnnd Schrift an hohen Thürnen (Fig. 20–27)
-==================================================================
+Figuren 20–27
+=============
 
 ES ist auch den steinmetzen / maleren / vnd schreyneren nutz das sie an die thürn heuser vnd
 gemeur ein gemeine sonnē or konnen aufrichten / des halben will jch nachfolget ein wenig

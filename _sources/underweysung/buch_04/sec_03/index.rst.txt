@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 52–62
 :canonical_id: IV.52–62
 :breadcrumb_title: IV.52–62
 :order: 3
@@ -13,8 +14,8 @@
 .. _buch_04-sec_03:
 .. _buch_04-sec_03-en:
 
-Cube Sciagraphy, Central Projection Perspective Apparatuses & Colophon (Figs. 52–62)
-====================================================================================
+Figures 52–62
+=============
 
 Now that I have shown above how to construct sundry solid bodies, I will also teach how one may bring such objects into a painting as they appear when looked upon. For this purpose I will take the simplest solid—namely the cube—and show by it how one may proceed in the same manner with all bodies, and also give some understanding of light and shadow and how to employ the one together with the other.
 

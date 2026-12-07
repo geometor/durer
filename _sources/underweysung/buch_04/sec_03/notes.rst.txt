@@ -1,4 +1,5 @@
 :layout: book
+:title: Notes — Figures 52–62
 :canonical_id: IV.52–62 (Notes)
 :breadcrumb_title: Notes
 :order: 3
@@ -10,8 +11,10 @@
 
 .. _buch_04-sec_03-notes:
 
-Notes — Cube Sciagraphy, Central Projection Perspective Apparatuses & Colophon (Figs. 52–62)
-============================================================================================
+Notes — Figures 52–62
+=====================
+
+.. rubric:: Cube Sciagraphy, Central-Projection Perspective Apparatuses & Colophon
 
 Homogeneous Central Projection & Cross-Ratio Invariance
 -------------------------------------------------------
@@ -65,68 +68,6 @@ Philological Notes & Closing Colophon (Folios ``0155``–``0168``)
 - **Folio ``0164`` (``Q``)**: Preserves the celebrated pasted-on horizontal paper fold-out extension showing a standing Renaissance observer sighting the eye ray in **Fig. 61**. In line 8, Dürer's text prints *"setz jch den puncten.o. auf der lini die vom.o. herab gezogen ist"*—a momentary slip for ground-foot point ``p.``, as confirmed by the immediately following clause (*"ruck jch den puncten.p. dest ferrer herab"*).
 - **Folios ``0167``–``0168`` (``[Q ij v]``–``Q iij``)**: Folio ``0167`` contains the dittography ``an der der ram``; folio ``0168`` contains turned-``n`` ``au`` (*an*) and omitted-``i`` ``wrt`` (*wirt*). The tapered pyramidal colophon addresses :person:`Willibald Pirckheimer <pirckheimer>` (*günstiger liber Herr*), promises the forthcoming *Vier Bücher von menschlicher Proportion* (:cite:`durer:1528`), threatens unauthorized reprinters with an enlarged authorial second edition, and concludes with the doxology *Got dem Herren sey lob vnd eer ewigklich.* A later reader added in pale pencil below the colophon: *Gedruckt zů Nůrenberg. Im 1525. Jar.*
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Albrecht Dürer, *Underweysung der Messung, mit dem Zirckel vnd Richtscheyt* (Nürnberg: Hieronymus Andreae, 1525; Bayerische Staatsbibliothek München, MDZ ``bsb00084858``, 176 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 14 26 48
-
-   * - Folio
-     - Signature
-     - Woodcut Graphics
-     - Archival Witness & Repository Sources
-   * - `0156 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=156>`__
-     - ``[O iiij]``
-     - —
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=156>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0156.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0156.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0156.notes.rst>`__
-   * - `0157 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=157>`__
-     - ``[O iiij v]``
-     - ``0157.g1.png`` (Fig. 52)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=157>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0157.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0157.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0157.notes.rst>`__
-   * - `0158 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=158>`__
-     - ``P``
-     - ``0158.g1.png`` (Fig. 53)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=158>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0158.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0158.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0158.notes.rst>`__
-   * - `0159 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=159>`__
-     - ``[P v]``
-     - ``0159.g1.png`` (Fig. 54); ``0159.g2.png`` (Fig. 55)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=159>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0159.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0159.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0159.notes.rst>`__
-   * - `0160 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=160>`__
-     - ``P ij``
-     - —
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=160>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0160.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0160.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0160.notes.rst>`__
-   * - `0161 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=161>`__
-     - ``[P ij v]``
-     - ``0161.g1.png`` (Fig. 56 (left))
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=161>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0161.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0161.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0161.notes.rst>`__
-   * - `0162 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=162>`__
-     - ``P iij``
-     - ``0162.g1.png`` (Fig. 56 (right))
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=162>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0162.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0162.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0162.notes.rst>`__
-   * - `0163 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=163>`__
-     - ``[P iij v]``
-     - ``0163.g1.png`` (Fig. 57)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=163>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0163.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0163.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0163.notes.rst>`__
-   * - `0164 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=164>`__
-     - ``Q``
-     - ``0164.g1.png`` (Fig. 61)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=164>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0164.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0164.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0164.notes.rst>`__
-   * - `0165 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=165>`__
-     - ``[Q v]``
-     - ``0165.g1.png`` (Fig. 62)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=165>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0165.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0165.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0165.notes.rst>`__
-   * - `0166 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=166>`__
-     - ``Q ij``
-     - —
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=166>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0166.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0166.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0166.notes.rst>`__
-   * - `0167 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=167>`__
-     - ``[Q ij v]``
-     - ``0167.g1.png`` (Plate — Draftsman Drawing a Seated Portrait)
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=167>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0167.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0167.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0167.notes.rst>`__
-   * - `0168 <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=168>`__
-     - ``Q iij``
-     - ``0168.g1.png`` (Plate — Two Draftsmen Drawing a Lute (1525 AD))
-     - `BSB Viewer <https://www.digitale-sammlungen.de/en/view/bsb00084858?page=168>`__ · `Scan (.png) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0168.png>`__ · `Transcription (.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0168.rst>`__ · `Folio Notes (.notes.rst) <https://github.com/geometor/durer/blob/main/resources/underweysung/folios/0168.notes.rst>`__
+   **Archival Provenance:** Folios ``0156``–``0168`` · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/durer/tree/main/resources/underweysung/folios>`_ · `Edit this unit <https://github.com/geometor/durer/tree/main/docsrc/underweysung/buch_04/sec_03>`_.

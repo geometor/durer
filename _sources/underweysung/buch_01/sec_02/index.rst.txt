@@ -1,4 +1,5 @@
 :layout: book
+:title: Figures 1–5
 :canonical_id: I.1–5
 :breadcrumb_title: I.1–5
 :order: 2
@@ -13,8 +14,8 @@
 .. _buch_01-sec_02:
 .. _buch_01-sec_02-en:
 
-Point, Elementary Lines, Surfaces & Solids (Figs. 1–5)
-======================================================
+Figures 1–5
+===========
 
 The most acute-minded :person:`Euclid <euclid>` (*der aller scharff sinnigst Euclides*) has
 assembled the foundation of Geometry (:cite:`euclid:elements`). Whoever understands him well has

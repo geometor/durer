@@ -25,13 +25,12 @@ geometor.durer.assemble
        ``.. figure::`` conversion with ``:class: archival-plate`` and captions from ``<NNNN>.json``
      - ``summary.rst``: Analytical synopsis wrapped from ``resources/underweysung/summaries/<unit>.rst``
      - ``notes.rst``: Critical notes wrapped from ``resources/underweysung/notes/<unit>.rst`` plus
-       an auditable **Archival Folio Provenance** table linking every folio to BSB München
-       ``bsb00084858`` and GitHub repository source files
+       a compact ``.. container:: provenance-colophon`` rendered via
+       ``photon_platform.publish.folio_assemble.render_provenance_colophon``
 
    - All 196 cropped woodcut graphics (39 plates + 157 geometric diagrams) deterministically
      inverted to crisp dark-mode white-on-black ``archival-plate`` PNGs directly into each unit
-     directory while preserving raw un-inverted scan crops untouched under ``resources/underweysung/folios/``
-   - Live verified edition statistics emitted to ``docsrc/sources/_stats.rst.inc``.
+     directory while preserving raw un-inverted scan crops untouched under ``resources/underweysung/folios/``.
 
 
 
@@ -46,6 +45,7 @@ Attributes
    geometor.durer.assemble.BSB_VIEWER_BASE
    geometor.durer.assemble.UNIT_TRACKS
    geometor.durer.assemble.PROVENANCE_HEADING
+   geometor.durer.assemble.PROVENANCE_MARKER
 
 
 Functions
@@ -84,6 +84,10 @@ Module Contents
 
 .. py:data:: PROVENANCE_HEADING
    :value: 'Archival Folio Provenance'
+
+
+.. py:data:: PROVENANCE_MARKER
+   :value: '.. container:: provenance-colophon'
 
 
 .. py:function:: compile_unit_de_rst(unit: dict[str, Any], folios_dir: pathlib.Path) -> tuple[str, list[str]]

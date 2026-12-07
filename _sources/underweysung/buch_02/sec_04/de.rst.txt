@@ -1,18 +1,18 @@
 :layout: book
+:title: Figuren 26–36
 :canonical_id: II.26–36
 :breadcrumb_title: II.26–36
 :order: 4
 :type: section
 :language: de
-:excerpt: Mean-proportional squaring of rectangles, triangles, and regular polygons, homothetic area scaling, Dürer's 8:10 diagonal circle quadrature, and Book II's closing vesica.
 :folios: 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
 :folio: 0069–0076
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
 .. _buch_02-sec_04-de:
 
-Vergleychung der Ebnen, Quadratura Circuli vnnd Beschluß des anderen Buchs (Fig. 26–36)
-=======================================================================================
+Figuren 26–36
+=============
 
 .. figure:: 0069.g1.png
    :class: archival-plate
