@@ -19,11 +19,8 @@ unnd gantzen Corporen* (Nuremberg, 1525; 2nd ed. 1538; Camerarius Latin ed. 1532
 
 from __future__ import annotations
 
-from geometor.durer.assemble import (
-    EDITION_SLUG,
-    assemble_edition,
-    audit_underweysung_structure,
-)
+from typing import TYPE_CHECKING
+
 from geometor.durer.concordance import (
     ConcordanceEntry,
     UnderweysungApparatus,
@@ -71,7 +68,27 @@ from geometor.durer.typography import (
     construct_durer_textura_minuscules,
 )
 
-__version__ = "0.2.1"
+__version__ = "0.2.2"
+
+if TYPE_CHECKING:
+    from geometor.durer.assemble import (
+        EDITION_SLUG,
+        assemble_edition,
+        audit_underweysung_structure,
+    )
+
+_LAZY_ASSEMBLE_EXPORTS = frozenset(
+    {"EDITION_SLUG", "assemble_edition", "audit_underweysung_structure"}
+)
+
+
+def __getattr__(name: str) -> object:
+    """Lazily load build-time assembler exports without importing publish at package init."""
+    if name in _LAZY_ASSEMBLE_EXPORTS:
+        from geometor.durer import assemble
+
+        return getattr(assemble, name)
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
 
 __all__ = [
     "DURER_BOOK4_SOLIDS_CATALOG",
