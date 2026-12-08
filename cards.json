@@ -2664,6 +2664,7 @@
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
       "image": "https://geometor.github.io/durer/_static/figures/book4_dodecahedron_net.svg",
       "image_alt": "Instruction in Measurement",
+      "media_style": "vector",
       "facets": {
         "author": "Albrecht Dürer",
         "year": "1525",

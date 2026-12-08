@@ -1,6 +1,3 @@
-:navigation: header
-:order: 14
-:nav_title: Concordance
 
 ======================================================
 Cross-Corpus Concordance (*Underweysung* ↔ GEOMETOR)
