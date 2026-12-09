@@ -344,7 +344,7 @@
       "title": "Changelog",
       "url": "https://geometor.github.io/durer/changelog.html",
       "kicker": "GEOMETOR • durer",
-      "description": "Fixed: Lazy-load EDITION_SLUG, assemble_edition, and audit_underweysung_structure via PEP 562 __getattr__ in geometor.durer.__init__ so importing geometor.durer in Sphinx docsrc/conf.py on GitHub Actions does not eagerly pull in…",
+      "description": "fixed: Synced 0106.g2.png into en/buch_03/sec_02.rst, stripped 60 (Folio 0xxx) captions across resources/underweysung/, and scrubbed folio 0161/0162 body references in resource folios; verified zero-diff publish assemble --check and clean…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
       "image_alt": "Changelog"
@@ -610,6 +610,26 @@
       "image_alt": "26.112 — Initial Bilingual Codex & Exact Symbolic Engine (v0.1.0)",
       "facets": {
         "date": "26.112-initial-codex"
+      }
+    },
+    "log/26.342-193000/index": {
+      "id": "log/26.342-193000/index",
+      "docname": "log/26.342-193000/index",
+      "type": "log",
+      "title": "Graphic Parity & Folio Caption Scrubbing (v0.2.3)",
+      "url": "https://geometor.github.io/durer/log/26.342-193000/",
+      "kicker": "GEOMETOR • durer",
+      "description": "fixed: Synced 0106.g2.png into en/buch_03/sec_02.rst, stripped 60 (Folio 0xxx) captions across resources/underweysung/, and scrubbed folio 0161/0162 body references in resource folios; verified zero-diff publish assemble --check and clean…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image_alt": "Graphic Parity & Folio Caption Scrubbing (v0.2.3)",
+      "facets": {
+        "author": "phi",
+        "date": "26.342-193000",
+        "tags": [
+          "release",
+          "v0.2.3"
+        ]
       }
     },
     "log/index": {
@@ -2910,7 +2930,6 @@
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
       "image": "https://geometor.github.io/durer/_static/figures/book4_dodecahedron_net.svg",
       "image_alt": "Instruction in Measurement",
-      "media_style": "vector",
       "facets": {
         "author": "Albrecht Dürer",
         "year": "1525",

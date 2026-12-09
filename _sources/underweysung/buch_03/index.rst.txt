@@ -1,5 +1,5 @@
 :layout: book
-:type: section
+:type: book
 :order: 3
 :nav_title: Book III
 :breadcrumb_title: Book III

@@ -82,15 +82,15 @@ Erstlich far auß dem puncten des gesichtz mit streym linien auf die vier eck de
 
 .. figure:: 0161.g1.png
    :class: archival-plate
-   :alt: Fig. 56 (left half of two-page spread) — Perspective ray projection of the illuminated cube (Cubus aufrecht, Cubus Im grund, schatten) from light o/p through the vertical transparent picture plane bearing two eye symbols, rays continuing onto folio 0162
+   :alt: Fig. 56 (left half of two-page spread) — Perspective ray projection of the illuminated cube (Cubus aufrecht, Cubus Im grund, schatten) from light o/p through the vertical transparent picture plane bearing two eye symbols, rays continuing onto the right half of the spread
 
-   Fig. 56 (left half of two-page spread) — Dual-projection cube (Cubus aufrecht and Cubus Im grund) with cast shadow and perspective rays intersecting the vertical picture plane (superficies) toward the viewpoints on folio 0162.
+   Fig. 56 (left half of two-page spread) — Dual-projection cube (Cubus aufrecht and Cubus Im grund) with cast shadow and perspective rays intersecting the vertical picture plane (superficies) toward the viewpoints on the right half of the spread.
 
 .. figure:: 0162.g1.png
    :class: archival-plate
-   :alt: Fig. 56 (right half of two-page spread) — Convergence of all perspective visual rays from folio 0161 into the upper elevation eye and lower plan eye set along the vertical viewpoint axis
+   :alt: Fig. 56 (right half of two-page spread) — Convergence of all perspective visual rays from the left half of the spread into the upper elevation eye and lower plan eye set along the vertical viewpoint axis
 
-   Fig. 56 (right half of two-page spread) — Perspective rays from folio 0161 converging to the upper elevation eye and lower plan eye on the vertical viewpoint axis.
+   Fig. 56 (right half of two-page spread) — Perspective rays from the left half of the spread converging to the upper elevation eye and lower plan eye on the vertical viewpoint axis.
 
 SO du nůn die for beschribnen meynung vor augen sihest vnd verstest sie / so nym ein ander papir vnd reyß Darauf zwo kreutz linien zů rechten wincklen / vnd in der mitt da sie sich durch einander schliessen / da setz den puncten des augs / das stet hie an stat der forigen vier augen / zů disem puncten des augs můsen alle höhe / nideren / tieffen vnd preyten auf peden seyten gepracht vnd gisetzt werden / die dy forigen streym linien anzeygen.
 
