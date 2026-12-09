@@ -4,4 +4,4 @@
 :language: de
 
 .. picture:: 0162.g1.png
-   :alt: Fig. 56 (right half of two-page spread) — Convergence of all perspective visual rays from folio 0161 into the upper elevation eye and lower plan eye set along the vertical viewpoint axis
+   :alt: Fig. 56 (right half of two-page spread) — Convergence of all perspective visual rays from the left half of the spread into the upper elevation eye and lower plan eye set along the vertical viewpoint axis

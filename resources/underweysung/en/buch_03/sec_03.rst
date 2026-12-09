@@ -16,7 +16,7 @@ Likewise, you may trim this ``.a.`` flat across the top along the square's edge 
    :class: archival-plate
    :alt: Roman Antiqua capital A — geometric square construction and three finished solid variants
 
-   Roman *Antiqua* capital **A**: geometric construction in the :math:`10 \times 10` square ``a–b–c–d`` with three finished solid black variants (Folio 0108).
+   Roman *Antiqua* capital **A**: geometric construction in the :math:`10 \times 10` square ``a–b–c–d`` with three finished solid black variants.
 
 .. picture:: /_static/figures/book3_roman_letter_a.svg
    :caption: Exact symbolic reconstruction of Dürer's Roman *Antiqua* capital **A** inside the :math:`10 \times 10` square (:g:`a`, :g:`b`, :g:`d`, :g:`c`), showing :math:`1 : \frac{1}{3}` stroke contrast, counter apex :g:`V` :math:`= (\frac{14}{3}, \frac{200}{21})`, and tangent outer serif fillet circles centered at :g:`S_L` and :g:`S_R`.
@@ -32,13 +32,13 @@ Or construct ``.b.`` in this second manner: divide the height of the square into
    :class: archival-plate
    :alt: Roman Antiqua capital B — two geometric square constructions (symmetric bisection left and 4:5 pen-ductus bowl construction right)
 
-   Roman *Antiqua* capital **B**: dual geometric constructions inside square ``a–b–c–d`` (Folio 0109).
+   Roman *Antiqua* capital **B**: dual geometric constructions inside square ``a–b–c–d``.
 
 .. figure:: 0110.g1.png
    :class: archival-plate
    :alt: Roman Antiqua capital B — two finished solid black specimen letters
 
-   Roman *Antiqua* capital **B**: two finished solid black specimen letters (Folio 0110).
+   Roman *Antiqua* capital **B**: two finished solid black specimen letters.
 
 Letter C
 ~~~~~~~~
@@ -51,13 +51,13 @@ Secondly, construct ``.c.`` thus: draw a diagonal ``.c.b.`` across the square, s
    :class: archival-plate
    :alt: Roman Antiqua capital C — two geometric circle-in-square constructions (horizontal center shift left, diagonal c–b pen-ductus right)
 
-   Roman *Antiqua* capital **C**: symmetric and oblique diagonal compass constructions (Folio 0110).
+   Roman *Antiqua* capital **C**: symmetric and oblique diagonal compass constructions.
 
 .. figure:: 0111.g1.png
    :class: archival-plate
    :alt: Roman Antiqua capital C — two finished solid black specimen letters
 
-   Roman *Antiqua* capital **C**: two finished solid black specimen letters (Folio 0111).
+   Roman *Antiqua* capital **C**: two finished solid black specimen letters.
 
 Letter D
 ~~~~~~~~
@@ -70,7 +70,7 @@ Construct the curved bowl of ``.d.`` in a second way as well, so that it follows
    :class: archival-plate
    :alt: Roman Antiqua capital D — two geometric constructions above two finished solid black specimens
 
-   Roman *Antiqua* capital **D**: symmetric and diagonal-shifted bowl constructions above two finished solid black specimens (Folio 0111).
+   Roman *Antiqua* capital **D**: symmetric and diagonal-shifted bowl constructions above two finished solid black specimens.
 
 Letter E
 ~~~~~~~~
@@ -81,7 +81,7 @@ Draw ``.e.`` in its square thus: draw a horizontal midline ``.e.f.`` across ``.a
    :class: archival-plate
    :alt: Roman Antiqua capital E — geometric construction in square a–b–c–d alongside finished solid specimen
 
-   Roman *Antiqua* capital **E**: geometric construction with proportional serif circles alongside finished solid specimen (Folio 0112).
+   Roman *Antiqua* capital **E**: geometric construction with proportional serif circles alongside finished solid specimen.
 
 Letter F
 ~~~~~~~~
@@ -92,7 +92,7 @@ Construct ``.f.`` in the very same manner as ``.e.``, except omit the lowest hor
    :class: archival-plate
    :alt: Roman Antiqua capital F — geometric construction derived from E alongside finished solid specimen
 
-   Roman *Antiqua* capital **F**: geometric construction derived from **E** alongside finished solid specimen (Folio 0112).
+   Roman *Antiqua* capital **F**: geometric construction derived from **E** alongside finished solid specimen.
 
 Letter G
 ~~~~~~~~
@@ -105,7 +105,7 @@ Or construct ``.g.`` in the already-divided square thus: draw a diagonal ``.c.b.
    :class: archival-plate
    :alt: Roman Antiqua capital G — two geometric constructions above two finished solid black specimens
 
-   Roman *Antiqua* capital **G**: symmetric and diagonal pen-ductus constructions above two finished solid specimens (Folio 0113).
+   Roman *Antiqua* capital **G**: symmetric and diagonal pen-ductus constructions above two finished solid specimens.
 
 Letter H
 ~~~~~~~~
@@ -116,7 +116,7 @@ Construct ``.h.`` in its square from two upright strokes of the thicker breadth 
    :class: archival-plate
    :alt: Roman Antiqua capital H — geometric construction in square a–b–c–d with eight serif circles alongside finished solid specimen
 
-   Roman *Antiqua* capital **H**: geometric construction with symmetrical flared stems alongside finished solid specimen (Folio 0114).
+   Roman *Antiqua* capital **H**: geometric construction with symmetrical flared stems alongside finished solid specimen.
 
 Letter I
 ~~~~~~~~
@@ -127,7 +127,7 @@ Construct ``.i.`` with a single thick upright stroke centered in its square, tou
    :class: archival-plate
    :alt: Roman Antiqua capital I — geometric construction of centered vertical stem alongside finished solid specimen
 
-   Roman *Antiqua* capital **I**: geometric construction of the centered flared upright stem alongside finished solid specimen (Folio 0114).
+   Roman *Antiqua* capital **I**: geometric construction of the centered flared upright stem alongside finished solid specimen.
 
 Letter K
 ~~~~~~~~
@@ -140,7 +140,7 @@ Or construct ``.k.`` in a second way: keep the upright stem and upper thin diago
    :class: archival-plate
    :alt: Roman Antiqua capital K — geometric construction with compass-curved lower leg alongside two finished solid black variants
 
-   Roman *Antiqua* capital **K**: geometric construction of the compass-curved leg alongside both curved and straight-leg solid specimens (Folio 0115).
+   Roman *Antiqua* capital **K**: geometric construction of the compass-curved leg alongside both curved and straight-leg solid specimens.
 
 Letter L
 ~~~~~~~~
@@ -151,7 +151,7 @@ Construct ``.l.`` by combining parts of two letters shown earlier: namely, draw 
    :class: archival-plate
    :alt: Roman Antiqua capital L — geometric construction combining upright stem of I and lower arm of E alongside finished solid specimen
 
-   Roman *Antiqua* capital **L**: composite geometric construction alongside finished solid specimen (Folio 0115).
+   Roman *Antiqua* capital **L**: composite geometric construction alongside finished solid specimen.
 
 Letter M
 ~~~~~~~~
@@ -166,7 +166,7 @@ Or give ``.m.`` sharp pointed apexes at the top, causing the side strokes to lea
    :class: archival-plate
    :alt: Roman Antiqua capital M — two geometric constructions (vertical stems and 6-part splayed stems) above three finished solid black variants
 
-   Roman *Antiqua* capital **M**: vertical and splayed six-part constructions above three finished solid black variants (Folio 0116).
+   Roman *Antiqua* capital **M**: vertical and splayed six-part constructions above three finished solid black variants.
 
 Letter N
 ~~~~~~~~
@@ -179,7 +179,7 @@ Or make ``.n.`` so that its upper-front serif flare stays inside the square, or 
    :class: archival-plate
    :alt: Roman Antiqua capital N — geometric construction with curved outer upper-left serif alongside three finished solid black variants
 
-   Roman *Antiqua* capital **N**: geometric construction with dual-arc upper serif alongside three finished solid black variants (Folio 0117).
+   Roman *Antiqua* capital **N**: geometric construction with dual-arc upper serif alongside three finished solid black variants.
 
 Letter O
 ~~~~~~~~
@@ -190,7 +190,7 @@ Construct ``.o.`` in its square thus: draw a :term:`diagonal <ortstrich>` :g:`c`
    :class: archival-plate
    :alt: Roman Antiqua capital O — geometric construction along diagonal c–b with shifted centers f and g alongside finished solid specimen
 
-   Roman *Antiqua* capital **O**: shifted-diagonal two-circle construction alongside finished solid specimen (Folio 0117).
+   Roman *Antiqua* capital **O**: shifted-diagonal two-circle construction alongside finished solid specimen.
 
 Letter P
 ~~~~~~~~
@@ -205,7 +205,7 @@ Or construct the curved bowl of ``.p.`` by shifting the compass along the diagon
    :class: archival-plate
    :alt: Roman Antiqua capital P — geometric construction in square a–b–c–d showing both rounded and pointed lower bowl tips alongside finished solid specimen
 
-   Roman *Antiqua* capital **P**: geometric construction of closed and pointed bowls alongside finished solid specimen (Folio 0118).
+   Roman *Antiqua* capital **P**: geometric construction of closed and pointed bowls alongside finished solid specimen.
 
 Letter Q
 ~~~~~~~~
@@ -218,7 +218,7 @@ Or give ``.q.`` a shorter tail thus: take the length ``.c.d.`` with a compass an
    :class: archival-plate
    :alt: Roman Antiqua capital Q — double-tail geometric construction in square a–b–c–d above two finished solid black variants
 
-   Roman *Antiqua* capital **Q**: dual-tail geometric construction above long-tailed and short-tailed solid specimens (Folio 0119).
+   Roman *Antiqua* capital **Q**: dual-tail geometric construction above long-tailed and short-tailed solid specimens.
 
 .. picture:: /_static/figures/book3_roman_letters_oq.svg
    :caption: Exact symbolic reconstruction of Dürer's two-circle shifted-diagonal Roman **O** and **Q**: congruent circles centered at :g:`f` and :g:`g` along :math:`45^\circ` diagonal :g:`c`–:g:`b` (:math:`|fg| = 1`, radius :math:`5 - \frac{\sqrt{2}}{4}`), intersecting at lens points :g:`P_1`, :g:`P_2`, with **Q**'s compass tail sweeping through :g:`d` to :g:`h`.
@@ -234,7 +234,7 @@ Or construct ``.r.`` so that its curved bowl swells broad above and narrow below
    :class: archival-plate
    :alt: Roman Antiqua capital R — geometric construction derived from P with curved leg from s to d alongside two finished solid black variants
 
-   Roman *Antiqua* capital **R**: geometric construction alongside closed-bowl and open-bowl solid specimens (Folio 0119).
+   Roman *Antiqua* capital **R**: geometric construction alongside closed-bowl and open-bowl solid specimens.
 
 Letter S
 ~~~~~~~~
@@ -247,13 +247,13 @@ Construct ``.s.`` in a second way as well: set center point ``.m.`` on horizonta
    :class: archival-plate
    :alt: Roman Antiqua capital S — two geometric square constructions (four-circle symmetric construction left and diagonal c–b pen-ductus construction right)
 
-   Roman *Antiqua* capital **S**: four-circle and oblique diagonal constructions (Folio 0120).
+   Roman *Antiqua* capital **S**: four-circle and oblique diagonal constructions.
 
 .. figure:: 0121.g1.png
    :class: archival-plate
    :alt: Roman Antiqua capital S — two finished solid black specimen letters
 
-   Roman *Antiqua* capital **S**: two finished solid black specimen letters (Folio 0121).
+   Roman *Antiqua* capital **S**: two finished solid black specimen letters.
 
 Letter T
 ~~~~~~~~
@@ -266,7 +266,7 @@ Or construct ``.t.`` in its square thus: place point ``.e.`` behind ``.a.`` as b
    :class: archival-plate
    :alt: Roman Antiqua capital T — geometric construction with large and small serif circles alongside two finished solid black variants
 
-   Roman *Antiqua* capital **T**: geometric construction alongside horned and level-bar solid specimens (Folio 0121).
+   Roman *Antiqua* capital **T**: geometric construction alongside horned and level-bar solid specimens.
 
 Letter V
 ~~~~~~~~
@@ -277,7 +277,7 @@ Construct ``.v.`` in its square thus: bisect bottom side ``.c.d.`` at point ``.e
    :class: archival-plate
    :alt: Roman Antiqua capital V — geometric construction in square a–b–c–d with vertex e and top offsets f, g alongside finished solid specimen
 
-   Roman *Antiqua* capital **V**: geometric construction alongside finished solid specimen (Folio 0122).
+   Roman *Antiqua* capital **V**: geometric construction alongside finished solid specimen.
 
 Letter X
 ~~~~~~~~
@@ -290,7 +290,7 @@ Or vary ``.x.`` thus: leave everything as before, except steepen the upper end o
    :class: archival-plate
    :alt: Roman Antiqua capital X — geometric construction with verticals e–f, g–h and eight serif circles alongside two finished solid black variants
 
-   Roman *Antiqua* capital **X**: geometric construction alongside symmetric and raised-counter solid specimens (Folio 0122).
+   Roman *Antiqua* capital **X**: geometric construction alongside symmetric and raised-counter solid specimens.
 
 Letter Y
 ~~~~~~~~
@@ -301,7 +301,7 @@ Construct the lower half of ``.y.`` centered in its square exactly as ``.i.`` wa
    :class: archival-plate
    :alt: Roman Antiqua capital Y — geometric construction in square a–b–c–d alongside finished solid specimen
 
-   Roman *Antiqua* capital **Y**: geometric construction alongside finished solid specimen (Folio 0123).
+   Roman *Antiqua* capital **Y**: geometric construction alongside finished solid specimen.
 
 Letter Z
 ~~~~~~~~
@@ -314,7 +314,7 @@ Or construct ``.z.`` thus: narrow the square ``.a.b.c.d.`` with a vertical line 
    :class: archival-plate
    :alt: Roman Antiqua capital Z — two geometric constructions above two finished solid black specimens
 
-   Roman *Antiqua* capital **Z**: full-square and trimmed-square constructions above two finished solid specimens (Folio 0123).
+   Roman *Antiqua* capital **Z**: full-square and trimmed-square constructions above two finished solid specimens.
 
 The Nine-Part Canon, Handwritten Capitals, and *Versalien* Specimen Plates
 --------------------------------------------------------------------------
@@ -329,28 +329,28 @@ In this script one makes the initial capitals (*Versal*) of the same proportion 
    :class: archival-plate
    :alt: Roman Antiqua Specimen Plate A–D — four-row woodcut gallery presenting geometric 1:9 constructions and three solid variants each for A, B, C, and D
 
-   Consolidated 1:9 Roman *Antiqua* Specimen Plate **A–D** (Folio 0124).
+   Consolidated 1:9 Roman *Antiqua* Specimen Plate **A–D**.
 
 .. figure:: 0125.g1.png
    :class: archival-plate
    :alt: Roman Antiqua Specimen Plate E–L — four-row woodcut gallery presenting geometric constructions and solid variants for E, F, G, H, I, K, and L
 
-   Consolidated 1:9 Roman *Antiqua* Specimen Plate **E–L** (Folio 0125).
+   Consolidated 1:9 Roman *Antiqua* Specimen Plate **E–L**.
 
 .. figure:: 0126.g1.png
    :class: archival-plate
    :alt: Roman Antiqua Specimen Plate M–P — four-row woodcut gallery presenting geometric constructions and solid variants for M, N, O, and P
 
-   Consolidated 1:9 Roman *Antiqua* Specimen Plate **M–P** (Folio 0126).
+   Consolidated 1:9 Roman *Antiqua* Specimen Plate **M–P**.
 
 .. figure:: 0127.g1.png
    :class: archival-plate
    :alt: Roman Antiqua Specimen Plate Q–V — four-row woodcut gallery presenting geometric constructions and solid variants for Q, R, S, T, and V
 
-   Consolidated 1:9 Roman *Antiqua* Specimen Plate **Q–V** (Folio 0127).
+   Consolidated 1:9 Roman *Antiqua* Specimen Plate **Q–V**.
 
 .. figure:: 0128.g1.png
    :class: archival-plate
    :alt: Roman Antiqua Specimen Plate X–Z — closing three-row woodcut gallery presenting geometric constructions and solid variants for X, Y, and Z
 
-   Consolidated 1:9 Roman *Antiqua* Specimen Plate **X–Z** (Folio 0128).
+   Consolidated 1:9 Roman *Antiqua* Specimen Plate **X–Z**.

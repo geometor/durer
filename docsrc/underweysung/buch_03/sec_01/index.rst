@@ -32,7 +32,7 @@ Likewise, you may make these ground plans for columns with as many corners as yo
    :class: archival-plate
    :alt: Fig. 1 — Six upright cylindrical, prismatic, and helically twisted columns projected above their circular and polygonal ground plans (a, d, e, f, g, h)
 
-   Fig. 1 — Six upright cylindrical, prismatic, and helically twisted columns projected above their geometric ground plans (Folio 0078).
+   Fig. 1 — Six upright cylindrical, prismatic, and helically twisted columns projected above their geometric ground plans.
 
 Another Method for Making Pointed Bodies
 ----------------------------------------
@@ -43,7 +43,7 @@ Again, I carry all the aforementioned ground plans upward as high as I wish into
    :class: archival-plate
    :alt: Fig. 2 — Six pointed cones and polygonal pyramids (Piramides) erected above circular and polygonal ground plans (a, d, e, f, g, h)
 
-   Fig. 2 — Six pointed cones and pyramids (*Pyramides*) erected above circular and polygonal ground plans (Folio 0079).
+   Fig. 2 — Six pointed cones and pyramids (*Pyramides*) erected above circular and polygonal ground plans.
 
 When these cones are set in proper proportion upon the columns shown above, they display the body of a tower; yet ornament must afterwards be applied to it.
 
@@ -57,7 +57,7 @@ The third is made so that its apex overhangs outward beyond its base, as is draw
    :class: archival-plate
    :alt: Fig. 3 — Three classes of cones and pyramids: right-centered apex, edge-vertical right-angled apex, and oblique overhanging apex
 
-   Fig. 3 — Three classes of cones and pyramids: right-centered, right-angled over the base edge, and oblique overhanging (Folio 0079).
+   Fig. 3 — Three classes of cones and pyramids: right-centered, right-angled over the base edge, and oblique overhanging.
 
 Piers, Rib Vaulting, and Plinth Cornices
 ----------------------------------------
@@ -70,13 +70,13 @@ Likewise, I will draw several projecting plinth cornices used at the base of pie
    :class: archival-plate
    :alt: Fig. 4 — Square ground plan of an intersecting Gothic star-rib vault connecting four corner piers
 
-   Fig. 4 — Square ground plan of an intersecting Gothic star-rib vault uniting four corner piers (Folio 0080).
+   Fig. 4 — Square ground plan of an intersecting Gothic star-rib vault uniting four corner piers.
 
 .. figure:: 0081.g1.png
    :class: archival-plate
    :alt: Five stepped Gothic plinth cornice profiles alongside six compass-constructed polygonal, cusped, ribbed, and quatrefoil pier ground plans
 
-   Five stepped Gothic plinth cornice elevation profiles alongside six polygonal, cusped, ribbed, and quatrefoil pier cross-section plans (Folio 0081).
+   Five stepped Gothic plinth cornice elevation profiles alongside six polygonal, cusped, ribbed, and quatrefoil pier cross-section plans.
 
 On Vitruvius, Helical Columns, Capitals, Bases, and Pedestals
 -------------------------------------------------------------
@@ -114,7 +114,7 @@ Now this column requires a pedestal upon which to stand; make it as follows. Fir
    :class: archival-plate
    :alt: Fig. 5 — Elevation of tapered column shaft with 14-tier double-helical grid projected above a 16-division circular ground plan
 
-   Fig. 5 — Tapered column shaft gridded for 14-tier double-helical fluting above its 16-division circular ground plan (Folio 0085).
+   Fig. 5 — Tapered column shaft gridded for 14-tier double-helical fluting above its 16-division circular ground plan.
 
 The Six Molding Primitives and Proportional Scaling
 ---------------------------------------------------
@@ -134,7 +134,7 @@ All these elements may be used together or in part; one may make them shallow or
    :class: archival-plate
    :alt: Fig. 6 (Molding Primitives) — Proportional fascia scaling triangle a.b.d.e.c alongside the six molding primitives: Ein fasen, Holkeln, Wellen, Eck, Winkell, and Schlangenlini
 
-   Fig. 6 (Molding Primitives) — Proportional scaling triangle ``a.b.d.e.c`` and the six fundamental plane-and-lathe molding primitives (Folio 0085).
+   Fig. 6 (Molding Primitives) — Proportional scaling triangle ``a.b.d.e.c`` and the six fundamental plane-and-lathe molding primitives.
 
 as far apart as you want the molding strip to be; where it touches ray ``.c.a.`` mark ``.d.``, from there carry a horizontal line across to the other ray ``.c.b.`` and mark ``.e.``, and from ``.e.`` drop an upright line downward. Thus ``.d.e.`` becomes rightly proportioned to ``.a.b.``. All this—together with the six elements belonging to ornament, as well as the columns, capitals, base, and pedestal—is drawn below; and in the very same manner as one proceeds with the fascia, so one proceeds with all the other elements named above.
 
@@ -142,7 +142,7 @@ as far apart as you want the molding strip to be; where it touches ray ``.c.a.``
    :class: archival-plate
    :alt: Fig. 6 — Proportional construction sheet of six column capitals, base elevation, pedestal elevation, and octagonal, square, concave, and circular ground plans
 
-   Fig. 6 — Proportional construction sheet of the six column capitals, column base, pedestal (*Bossament*), and abacus ground plans (Folio 0086).
+   Fig. 6 — Proportional construction sheet of the six column capitals, column base, pedestal (*Bossament*), and abacus ground plans.
 
 Column Entasis and Progressive Helical Fluting
 ----------------------------------------------
@@ -157,7 +157,7 @@ If you afterwards wish to adorn the column, you may do so with straight upright 
    :class: archival-plate
    :alt: Fig. 7 — Entasis column shaft subdivision, progressively fluted double-helical entasis column, proportional triangle a.b.c (1–15), and two 32-division fluted cross-sections
 
-   Fig. 7 — Column entasis subdivision, progressively fluted double-helical shaft, proportional arc-and-triangle ``a.b.c``, and 32-division cross-section plans (Folio 0088).
+   Fig. 7 — Column entasis subdivision, progressively fluted double-helical shaft, proportional arc-and-triangle ``a.b.c``, and 32-division cross-section plans.
 
 The Twisted Column as an Envelope of Spheres
 --------------------------------------------
@@ -170,7 +170,7 @@ And if through every circular ring representing the sphere's section you draw a 
    :class: archival-plate
    :alt: Fig. 9 — Graduated 60-tier vertical column shaft a–b projected from angular sighting quadrant f–g–h (10–60) alongside a 60-division spiral plan
 
-   Fig. 9 — Graduated 60-tier column elevation ``a``–``b``, angular sighting quadrant ``f``–``g``–``h``, and 60-division spiral plan (Folio 0090).
+   Fig. 9 — Graduated 60-tier column elevation ``a``–``b``, angular sighting quadrant ``f``–``g``–``h``, and 60-division spiral plan.
 
 Stepped and Molded Column Pedestals
 -----------------------------------
@@ -181,7 +181,7 @@ Stepped and Molded Column Pedestals
    :class: archival-plate
    :alt: Fig. 13 — Stepped square column pedestal (possament) elevation with four-step base, molded cornice, recessed tablet panel, diagonal construction line, and proportional scales
 
-   Fig. 13 — Stepped square column pedestal (*Possament*) elevation with four-step base, recessed panel, and proportional scales (Folio 0091).
+   Fig. 13 — Stepped square column pedestal (*Possament*) elevation with four-step base, recessed panel, and proportional scales.
 
 If, however, you wish, you may omit the steps from the pedestal just described and adorn it differently with moldings than before. Proceed thus: make this upright block two squares high; make the lower cornice half a square high and project it equally far outward at the bottom on each side, and draw a diagonal miter line from the bottom outer projection upward to the top of the cornice against the block, along which the ornament is to be shaped. Divide this height into three parts: of the lowest third make a squared stone with a flat fascia, and of the upper two-thirds make the remaining ornament. In the lower half of those upper two-thirds make the lowest third a fascia and the upper two-thirds a hollow; in the upper half divide its lower half in the same way into a lowest-third fascia with a hollow above it, and in the uppermost portion make two narrow fascias with a convex rod between them equal in size to both fascias together.
 
@@ -191,7 +191,7 @@ Make the upper cornice one-third narrower than the lower and project it outward 
    :class: archival-plate
    :alt: Fig. 14 — Alternative unstepped column pedestal elevation with diagonal profile construction lines and proportional scales
 
-   Fig. 14 — Alternative molded column pedestal elevation constructed along diagonal profile lines (Folio 0092).
+   Fig. 14 — Alternative molded column pedestal elevation constructed along diagonal profile lines.
 
 Triumphal and Commemorative Monuments
 -------------------------------------
@@ -206,19 +206,19 @@ Likewise, whoever wishes to erect a memorial upon a drunkard's tomb may use the 
    :class: archival-plate
    :alt: Fig. 16 (base) — Peasants' War Monument base woodcut: two-tier square plinth (20 and 10 feet) surrounded by bound cattle, sheep, and pigs, topped at the corners by baskets of produce
 
-   Fig. 16 (base) — Base of the Peasants' War Monument (*Bauernkriegsdenkmal*): stepped plinth with bound livestock and corner baskets of produce (Folio 0093).
+   Fig. 16 (base) — Base of the Peasants' War Monument (*Bauernkriegsdenkmal*): stepped plinth with bound livestock and corner baskets of produce.
 
 .. figure:: 0094.g1.png
    :class: archival-plate
    :alt: Fig. 16 — Peasants' War Monument upper column woodcut: 7-foot base, oat chest inscribed ANNO DOMINI 1525, upturned cauldron, cheese bowl, butter churn, milk jug, bound wheat sheaf with farm tools, hen coop, lard pot, and mourning peasant pierced by a sword
 
-   Fig. 16 — Upper elevation of the Peasants' War Monument inscribed ``ANNO DOMINI 1525``, with vertical foot-height scales along the left margin (Folio 0094).
+   Fig. 16 — Upper elevation of the Peasants' War Monument inscribed ``ANNO DOMINI 1525``, with vertical foot-height scales along the left margin.
 
 .. figure:: 0095.g1.png
    :class: archival-plate
    :alt: Fig. 17 — Drunkard's Tomb Monument woodcut inscribed ANNO DOMINI 1525 with beer barrel, backgammon board, upturned dishes, two-handled beer pitcher, inverted tall glass, and basket of bread, cheese, and butter
 
-   Fig. 17 — Drunkard's Tomb Monument (*Trunkenboldsgrab*) inscribed ``ANNO · DOMINI · 1 · 5 · 2 · 5 ·`` (Folio 0095).
+   Fig. 17 — Drunkard's Tomb Monument (*Trunkenboldsgrab*) inscribed ``ANNO · DOMINI · 1 · 5 · 2 · 5 ·``.
 
 The Strong Round Market Tower
 -----------------------------
@@ -235,7 +235,7 @@ Next set a vaulted masonry roof upon the tower wall, drawing its outer profile b
    :class: archival-plate
    :alt: Fig. 18 — Round Market Tower architectural woodcut elevation: 18-step circular base (10 ft) with scale halberdier, tapered 200-foot masonry shaft, 8-foot gallery, 50-foot vaulted spire, 10-foot belfry, 10-foot cupola, and 10-foot weathervane finial
 
-   Fig. 18 — Elevation of the 200-foot Round Market Tower (*fester runder Thuren*) with calibrated vertical height scale (Folio 0097).
+   Fig. 18 — Elevation of the 200-foot Round Market Tower (*fester runder Thuren*) with calibrated vertical height scale.
 
 Measuring the Height of a Tower
 -------------------------------
@@ -248,7 +248,7 @@ Then, without moving from that spot, lay your square and fixed sighting rule dow
    :class: archival-plate
    :alt: Fig. 19 — Geometric tower height surveying diagram using a hinged carpenter's square and pivoted sighting rule at eye a to project vertical right triangle a–b–c onto horizontal ground triangle a–c–d
 
-   Fig. 19 — Optical tower height measurement using a hinged carpenter's square to reflect vertical right triangle ``a``–``b``–``c`` onto horizontal ground triangle ``a``–``c``–``d`` (Folio 0099).
+   Fig. 19 — Optical tower height measurement using a hinged carpenter's square to reflect vertical right triangle ``a``–``b``–``c`` onto horizontal ground triangle ``a``–``c``–``d``.
 
 .. toctree::
    :hidden:

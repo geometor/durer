@@ -68,7 +68,7 @@ from geometor.durer.typography import (
     construct_durer_textura_minuscules,
 )
 
-__version__ = "0.2.2"
+__version__ = "0.2.3"
 
 if TYPE_CHECKING:
     from geometor.durer.assemble import (

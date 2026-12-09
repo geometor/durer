@@ -9,7 +9,7 @@ First, learn to drop a perpendicular line from a point standing above a straight
    :class: archival-plate
    :alt: Fig. 20 — Compass construction for dropping a perpendicular c–h–g from point c onto straight line a–b via equal arcs from d and e
 
-   Fig. 20 — Compass-and-straightedge construction of a perpendicular ``c``–``h``–``g`` from point ``c`` onto line ``a``–``b`` (Folio 0100).
+   Fig. 20 — Compass-and-straightedge construction of a perpendicular ``c``–``h``–``g`` from point ``c`` onto line ``a``–``b``.
 
 Next construct a quarter of a circle whose center is ``.a.`` and whose ends are ``.b.`` and ``.c.``. Divide this arc into ninety parts or degrees: first divide it into three parts; then divide each third into three parts, making nine; then divide each ninth into two, making eighteen; then divide each eighteenth into five parts, so that ninety parts are obtained along the circular arc. Stand this quadrant with ``.c.a.`` upright and ``.a.b.`` horizontal, and count the degrees upward from ``.b.`` toward ``.c.``. Now, in whatever city you find yourself when you wish to construct a *horologium* (sundial), first ascertain by means of an instrument—or from tables compiled for that purpose—how high the pole is elevated above the earth; thus at Nuremberg its elevation is forty-nine degrees. Count upward from ``.b.`` to the end of the forty-ninth degree, set ``.d.`` there, and join ``.a.d.`` with a straight line; this line ``.a.d.`` is called in Latin *axis mundi*, that is, the axis upon which the entire world turns.
 
@@ -19,7 +19,7 @@ Next drop another upright line, as you were taught above, from point ``.d.`` ont
    :class: archival-plate
    :alt: Fig. 21 — 90-degree gnomonic quadrant for Nuremberg at 49 degrees latitude showing Zenit, in plano, Axis mundi a–d, murale d–e, and Equinotial e–f
 
-   Fig. 21 — Ninety-degree gnomonic quadrant calibrated to Nuremberg's :math:`49^\circ` pole altitude (Folio 0101).
+   Fig. 21 — Ninety-degree gnomonic quadrant calibrated to Nuremberg's :math:`49^\circ` pole altitude.
 
 Equinoctial, Vertical Wall, and Horizontal Sundials
 ---------------------------------------------------
@@ -30,7 +30,7 @@ Now begin constructing the sundial: draw a straight line ``.g.h.`` and draw anot
    :class: archival-plate
    :alt: Fig. 22 — Equatorial and meridian sundial projection grid with 24-hour divisions, tangents p–q and r–s, and inset reference quadrant
 
-   Fig. 22 — Equinoctial 24-hour projection wheel between tangents ``p``–``q`` and ``r``–``s`` with inset reference quadrant (Folio 0101).
+   Fig. 22 — Equinoctial 24-hour projection wheel between tangents ``p``–``q`` and ``r``–``s`` with inset reference quadrant.
 
 Thus the figure above serves facing the equinoctial and midday (south); set its gnomon upright at center ``.m.`` directed toward the equinoctial, taking its length from center ``.m.`` to point ``.n.`` or ``.o.``. Fashion the gnomons for the eastern (*Oriental*) and western (*Occidental*) dials in the same manner, taking their length from the semidiameter of their equinoctial circle.
 
@@ -40,7 +40,7 @@ Next take with a compass from the triangle constructed earlier the length ``.d.e
    :class: archival-plate
    :alt: Fig. 23 — Unified master construction coupling the upright vertical South wall dial (v), the equinoctial band (m), and the horizontal dial (x)
 
-   Fig. 23 — Master gnomonic projection uniting the vertical South-wall dial (``v``), equinoctial circle (``m``), and horizontal dial (``x``) (Folio 0102).
+   Fig. 23 — Master gnomonic projection uniting the vertical South-wall dial (``v``), equinoctial circle (``m``), and horizontal dial (``x``).
 
 The Chamfered Polyhedral Cube Sundial
 -------------------------------------
@@ -57,19 +57,19 @@ By this means the cube is divided into an octagon upon its square face ``.k.l.m.
    :class: archival-plate
    :alt: Fig. 24 — Square-in-circle chamfering template for the octagonal polyhedral cube sundial (k–l–m–n, Axis mundi f–g, Equinotial h–i, Zenit d, Basis, mitdag a, mitnacht b)
 
-   Fig. 24 — Chamfering template of square face ``k``–``l``–``m``–``n`` cutting the cube into eight dial faces calibrated to :math:`49^\circ` / :math:`41^\circ` (Folio 0103).
+   Fig. 24 — Chamfering template of square face ``k``–``l``–``m``–``n`` cutting the cube into eight dial faces calibrated to :math:`49^\circ` / :math:`41^\circ`.
 
 .. figure:: 0104.g1.png
    :class: archival-plate
    :alt: Fig. 25 (upper) — Orthographic side elevation of the chamfered octagonal sundial block showing Zenit, Mitdag lini, Axt der welt, Dag vnd nacht teiler, and basis
 
-   Fig. 25 (upper) — Orthographic elevation of the chamfered octagonal sundial block showing world axis and equinoctial planes (Folio 0104).
+   Fig. 25 (upper) — Orthographic elevation of the chamfered octagonal sundial block showing world axis and equinoctial planes.
 
 .. figure:: 0104.g2.png
    :class: archival-plate
    :alt: Fig. 25 — Three-dimensional polyhedral octagonal sundial block displaying engraved hour faces, projecting gnomons, and orientation labels
 
-   Fig. 25 (lower) — Finished three-dimensional polyhedral sundial block with mounted gnomons and labeled faces (Folio 0104).
+   Fig. 25 (lower) — Finished three-dimensional polyhedral sundial block with mounted gnomons and labeled faces.
 
 North-Facing Under-Earth and Declining Wall Sundials
 ----------------------------------------------------
@@ -80,7 +80,7 @@ Construct the following sundial facing the equinoctial beneath the earth toward 
    :class: archival-plate
    :alt: Fig. 26 (pasted-in cancel slip) — Corrected north-facing under-earth equinoctial sundial with gnomon length a–b and foot a
 
-   Fig. 26 (pasted-in cancel slip) — Corrected north-facing under-earth equinoctial sundial (Folio 0105).
+   Fig. 26 (pasted-in cancel slip) — Corrected north-facing under-earth equinoctial sundial.
 
 ``.a.b.`` is the length of the gnomon. ``a.`` is the point in which the gnomon shall stand upright.
 
@@ -88,7 +88,7 @@ Construct the following sundial facing the equinoctial beneath the earth toward 
    :class: archival-plate
    :alt: Fig. 26 (original state beneath lifted cancel flap) — Original 4x2 grid woodcut of the north-facing under-earth equinoctial sundial
 
-   Fig. 26 (original underlying woodcut beneath lifted cancel flap) — Earlier four-column state of the north-facing equinoctial dial (Folio 0106).
+   Fig. 26 (original underlying woodcut beneath lifted cancel flap) — Earlier four-column state of the north-facing equinoctial dial.
 
 Likewise, to construct sundials upon any wall whatsoever, however it may stand—finding its declinations toward any quarter, or its inclination backward or forward from the zenith—seek them by means of two shifted degree-arcs ``.aa.`` and ``.bb.``, the first for the horizontal and the second for the vertical line, upon which the rays grow longer or shorter and the hour spaces between them wider or narrower, as is drawn below.
 
@@ -96,7 +96,13 @@ Likewise, to construct sundials upon any wall whatsoever, however it may stand�
    :class: archival-plate
    :alt: Fig. 27 — Double-circle graphical sundial projection for declining and inclining walls
 
-   Fig. 27 — Graphical hour-line projection for declining and inclining walls (Folio 0105).
+   Fig. 27 — Graphical hour-line projection for declining and inclining walls.
+
+.. figure:: 0106.g2.png
+   :class: archival-plate
+   :alt: Fig. 27 (underlying state) — Sundial construction for declining and inclining walls
+
+   Fig. 27 (underlying woodcut state) — Graphical hour-line projection for declining and inclining walls.
 
 And although there are many other kinds of sundials in which one can read at every hour which zodiacal sign is ascending, how the day waxes and wanes, in which sign the sun stands, the planetary hours, and the like, I have chosen to show only the common hours, and that as briefly as possible—because showing the hours is not my foremost purpose here, but merely an incidental addition.
 
@@ -113,7 +119,7 @@ In this manner any line may be divided after another in equal or unequal parts�
    :class: archival-plate
    :alt: Optical tower inscription scaling diagram projecting equal visual angles from eye c through arc b–e onto high wall a–b bearing a nine-line capital inscription
 
-   Equal-visual-angle optical projection for monumental tower lettering and sculpture, illustrating the inscription *THE WORD OF GOD ENDURES FOREVER / THIS WORD IS CHRIST, THE SALVATION OF ALL CHRISTIAN BELIEVERS* (Folio 0107).
+   Equal-visual-angle optical projection for monumental tower lettering and sculpture, illustrating the inscription *THE WORD OF GOD ENDURES FOREVER / THIS WORD IS CHRIST, THE SALVATION OF ALL CHRISTIAN BELIEVERS*.
 
 .. line-block::
 

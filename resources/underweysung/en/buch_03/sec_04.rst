@@ -104,6 +104,6 @@ Now this is the older manner as stated above; nowadays, however, one writes *Tex
    :class: archival-plate
    :alt: Gothic Textura Specimen Plate — 23 ornate Gothic Textura initial capitals (Versalien A–Z with Q following Z and a floral rosette) above 26 freer-style Gothic Textura minuscules (a–z with long ſ and short s)
 
-   Gothic *Textura* Specimen Plate: 23 ornate *Versalien* initial capitals (``A``–``Z``, with ``Q`` placed after ``Z`` and a closing rosette) above 26 freer-style *Textura* minuscules (Folio 0132).
+   Gothic *Textura* Specimen Plate: 23 ornate *Versalien* initial capitals (``A``–``Z``, with ``Q`` placed after ``Z`` and a closing rosette) above 26 freer-style *Textura* minuscules.
 
 *Here ends the Third Little Book.*

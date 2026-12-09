@@ -14,7 +14,6 @@
 :description: Instruction in Measurement (Underweysung der Messung, mit dem Zirckel und Richtscheyt) — Complete 1525 Nuremberg witness (BSB bsb00084858) assembled from semantically parsed folios.
 :excerpt: Albrecht Dürer's foundational treatise on compass and straightedge construction, spirals, conics, planar polyhedral nets, typography, and perspective.
 :card_image: _static/figures/book4_dodecahedron_net.svg
-:media_style: vector
 
 .. _underweysung-der-messung:
 .. _durer-index:

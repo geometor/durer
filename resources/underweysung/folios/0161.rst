@@ -4,4 +4,4 @@
 :language: de
 
 .. picture:: 0161.g1.png
-   :alt: Fig. 56 (left half of two-page spread) — Perspective ray projection of the illuminated cube (Cubus aufrecht, Cubus Im grund, schatten) from light o/p through the vertical transparent picture plane bearing two eye symbols, rays continuing onto folio 0162
+   :alt: Fig. 56 (left half of two-page spread) — Perspective ray projection of the illuminated cube (Cubus aufrecht, Cubus Im grund, schatten) from light o/p through the vertical transparent picture plane bearing two eye symbols, rays continuing onto the right half of the spread
