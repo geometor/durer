@@ -1,16 +1,17 @@
 :layout: book
 :type: book
+:canonical_id: Book I
 :order: 1
 :nav_title: Book I
 :breadcrumb_title: Book I
 :title: Book I
+:subtitle: Dedication, Elementary Lines, Spirals, Conic Sections & Proportions
 :book_subtitle: Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer
 :author: Albrecht Dürer
 :year: 1525
-:tracks: English: index | Summary: summary
+:tracks: English: index | German: de | Summary: summary
 :excerpt: Dedication to Willibald Pirckheimer, foundational geometric definitions, Archimedean spirals, volutes, two-view conic sections, and proportional line progressions.
 :featured_image: /_static/figures/book1_spiral_volute.svg
-:canonical_id: Book I
 
 .. _buch-01:
 .. _buch_01:
@@ -36,4 +37,5 @@ Sections
 .. toctree::
    :hidden:
 
+   de
    summary

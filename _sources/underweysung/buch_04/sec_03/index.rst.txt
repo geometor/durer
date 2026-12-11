@@ -1,5 +1,6 @@
 :layout: book
 :title: Figures 52–62
+:subtitle: Cube Sciagraphy, Central-Projection Perspective Apparatuses & Colophon
 :canonical_id: IV.52–62
 :breadcrumb_title: IV.52–62
 :order: 3
@@ -8,7 +9,7 @@
 :folios: 0156, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168
 :folio: 0156–0168
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:card_image: /_static/figures/book4_perspective_cube_apparatus.svg
+:card_image: 0158.g1.svg
 :media_style: vector
 
 .. _buch_04-sec_03:
@@ -16,6 +17,8 @@
 
 Figures 52–62
 =============
+
+.. rubric:: *Schattenwurff, Perspectiva & Durchsehung*
 
 Now that I have shown above how to construct sundry solid bodies, I will also teach how one may bring such objects into a painting as they appear when looked upon. For this purpose I will take the simplest solid—namely the cube—and show by it how one may proceed in the same manner with all bodies, and also give some understanding of light and shadow and how to employ the one together with the other.
 
@@ -42,7 +45,6 @@ And for the laid-down ground plan, set the second light ``p.`` upon whichever si
 And note especially that these two lights are one single light, just as line ``e.h.`` and ``f.g.`` together with the plane ``e.f.g.h.`` beneath it are one thing, as stated above, and the laid-down and raised-up cube are one: in sum, both plans and both lights are altogether one single thing, split apart solely for ease in practice—as is drawn hereafter.
 
 .. figure:: 0157.g1.png
-   :align: center
    :class: archival-plate
    :alt: Fig. 52 — Dual orthographic projection of a cube and its cast shadow from a point light source: elevation (Cubus aufrecht, light o) above ground line e.h–f.g and plan (Cubus Im grund, light p, hatched shadow schatten l.m.n) on ground plane e.f.g.h, with printed numeral 52
 
@@ -62,30 +64,24 @@ There must also be a fitting distance or interval between the eye and that which
 
 Understand this as follows: set a point ``a.`` to be your assumed eye, and place quite close in front of it a line ``b.c.``, letting visual rays proceed from point ``a.`` to both ends ``b.`` and ``c.``—then you find your eye wholly covered. Next remove this line ``b.c.`` and set another line ``d.e.`` farther out at a fitting distance, drawing visual rays from ``a.`` to both ends ``d.`` and ``e.``: this the eye will see well. Now remove this line ``d.e.`` as well and set a line ``f.g.`` very far away, and draw visual rays again from ``a.`` to the ends ``f.`` and ``g.``: then behind, near the eye ``a.``, the visual rays close together so tightly that the eye can no longer well discern the interval between them. Therefore, when one sees a human figure very far away in the distance, sight does not recognize him on account of its weakness. Consequently, in such matters, whatever is to be seen distinctly must stand at a discernible distance. Yet to behold and paint landscapes, where one sometimes sees six or seven miles away, requires its own special manner.
 
-.. figure:: 0158.g1.png
-   :align: center
-   :class: archival-plate
+.. picture:: 0158.g1.svg
    :alt: Fig. 53 — Visual angle and viewing distance from eye a to equal-sized lines b.c (too close, obscuring sight), d.e (optimal viewing distance), and f.g (too far, rays converging too closely to resolve), with printed numeral 53
-
-   Fig. 53 — Visual angle and viewing distance from eye ``a`` to equal segments ``b.c`` (too close), ``d.e`` (fitting distance), and ``f.g`` (too distant).
-
-Now note that between the distance of the eye and that which is seen there is to be taken a plane :term:`transparent section <durchsichtige-abschneydung>` cutting all the visual rays that pass from the eye to the things it beholds. This flat transparent field may be placed in the section near to the eye, or far from it and near to the object it sees: if the plane is placed near to the eye, the resulting painting falls small upon it; if, however, one moves the intersecting plane far from the eye and near to the object seen, the painting falls larger upon it. Take this understanding of it: join two lines at two of their ends so that they form an acute angle ``a.``, and let the two other ends of the two lines be ``b.`` and ``c.``; between them set two upright lines, the farther from ``a.`` being ``d.e.`` and the nearer to ``a.`` being ``f.g.``. Where these two lines ``d.e.`` and ``f.g.`` are cut off by the two forked lines ``b.`` and ``c.``, construct true squares upon those segments: then you see that the farther square ``d.e.`` becomes larger, and the nearer square ``f.g.`` smaller, together with everything that falls within it, as I have drawn beside here.
-
-.. figure:: 0159.g1.png
-   :align: center
+   :caption: Fig. 53 — Visual angle and viewing distance from eye ``a`` to equal segments ``b.c`` (too close), ``d.e`` (fitting distance), and ``f.g`` (too distant).
    :class: archival-plate
+
+Now note that between the distance of the eye and that which is seen there is to be taken a plane :term:`transparent section <durchsichtige-abschneydung>` cutting all the visual rays that pass from the eye to the things it beholds. This flat transparent field may be placed in the section near to the eye, or far from it and near to the object it sees: if the plane is placed near to the eye, the resulting painting falls small upon it; if, however, one moves the intersecting plane far from the eye and near to the object seen, the painting falls larger upon it. Take this understanding of it: join two lines at two of their ends so that they form an acute angle ``a.``, and let the two other ends of the two lines be :g:`b <0159.g1:/ray_ab/>` and :g:`c <0159.g1:/ray_ac/>`; between them set two upright lines, the farther from ``a.`` being ``d.e.`` and the nearer to ``a.`` being ``f.g.``. Where these two lines ``d.e.`` and ``f.g.`` are cut off by the two forked lines ``b.`` and ``c.``, construct true squares upon those segments: then you see that the farther square :g:`d.e <0159.g1:/s0_l/>` becomes larger, and the nearer square :g:`f.g <0159.g1:/s1_l/>` smaller, together with everything that falls within it, as I have drawn beside here.
+
+.. picture:: 0159.g1.svg
    :alt: Fig. 54 — Perspective picture-plane intersection showing that square d.e farther from eye a between visual rays a.b and a.c is larger than nearer square f.g, with printed numeral 54
-
-   Fig. 54 — Transparent picture-plane scale: farther square ``d.e`` subtends the same visual rays ``a.b``, ``a.c`` as smaller nearer square ``f.g``.
-
-Whatever in sight is enclosed between the two forked lines ``a.b.c.`` and touches them—whether near or far, upright, oblique, or curved—appears to the eye ``a.`` to be all of one size, as I have drawn hereafter.
-
-.. figure:: 0159.g2.png
-   :align: center
+   :caption: Fig. 54 — Transparent picture-plane scale: farther square ``d.e`` subtends the same visual rays ``a.b``, ``a.c`` as smaller nearer square ``f.g``.
    :class: archival-plate
-   :alt: Fig. 55 — Visual equivalence between rays a.b and a.c: vertical, slanted, and curved lines touching both visual rays subtend the exact same visual angle at eye a, with printed numeral 55
 
-   Fig. 55 — Visual-angle equivalence: upright, oblique, and curved lines spanning forked rays ``a.b`` and ``a.c`` appear equal to eye ``a``.
+Whatever in sight is enclosed between the two forked lines :g:`a.b <0159.g2:/ray_ab/>` and :g:`a.c <0159.g2:/ray_ac/>` and touches them—whether near or far, :g:`upright <0159.g2:/vert/>`, :g:`oblique <0159.g2:/diag1/>`, or :g:`curved <0159.g2:curve>`—appears to the eye ``a.`` to be all of one size, as I have drawn hereafter.
+
+.. picture:: 0159.g2.svg
+   :alt: Fig. 55 — Visual equivalence between rays a.b and a.c: vertical, slanted, and curved lines touching both visual rays subtend the exact same visual angle at eye a, with printed numeral 55
+   :caption: Fig. 55 — Visual-angle equivalence: upright, oblique, and curved lines spanning forked rays ``a.b`` and ``a.c`` appear equal to eye ``a``.
+   :class: archival-plate
 
 Now I will set to work and take before me the previously described cube standing upon its square plane, together with the light and the indicated shadow which it casts in the laid-down ground plan and the raised-up elevation as drawn above. How it also appears to sight when beheld I will make clear in drafting by turning sight into points and dividing it into two—just as the single object above was divided into two, into a laid-down ground plan and a raised-up elevation—and to mark sight I will draw eyes upon the set-down points. These points of sight I set off to one side in the drawing as far from the two plans as I wish, and draw an upright line through them parallel to the edge of the laid-down ground plan. Upon it I place one point of sight for the raised-up elevation, high or low according to how I wish to view the object; from it I measure height, lowness, and depth or distance. The second point of sight I place beneath the upper eye, also upon the aforementioned upright line, toward whichever side of the laid-down ground plan I wish, or toward the middle; from it I measure all breadths to both sides, far and near. Then from the point of the upper eye I draw visual rays to all things that can be seen—or that I wish to project—which are marked with letters or numerals. The first visual ray from the eye assigned to the raised-up elevation I draw into the point of light ``o.``; the second I draw below to the edge of the light's circle. Next I draw two lines above into the four corners of the cube, where two corners ``2.3.`` coincide in front and two corners ``a.d.`` [upper rear ``1.4.``] coincide behind. Next I draw two visual rays into the two shadow points ``k.`` and ``i.``.
 
@@ -94,18 +90,15 @@ Again, draw two lines to the two ends of the transverse line upon which the cube
 First proceed from the point of sight with visual rays to the four corners of the plane ``f.g.h.e.``. Next, to the four corners of the cube's plan—which signify eight corners, and are therefore marked ``b2.`` and ``c3.`` in front and ``d4.`` and ``a1.`` behind. Next draw three more visual rays to the three corners ``l.``, ``m.``, ``n.`` of the cube's shadow. Now all visual rays to both plans are drawn, as many as you require. Once sight thus reaches by its visual rays whatever it beholds, it is to be brought into a painting; this one accomplishes through the aforementioned *superficies*—that is, a transparent plane or flat field cutting all visual rays. In drafting you must let this plane be a straight line: therefore draw this upright parallel line near the plans between them and the eye, so that the objects appear large, as stated above. And upon this line the two eyes must stand at right angles [in accordance with the distances]; one might also tilt this line backward or forward where needed, yet this line cuts across all the visual rays. Next draw from the points of sight two transverse lines at right angles onto the upright line of the *superficies*, and draw two eyes also at the points where they meet it: these four eyes signify merely one single eye, yet this division brings great ease in the work.
 
 .. figure:: 0161.g1.png
-   :align: center
    :class: archival-plate
    :alt: Fig. 56 (left half of two-page spread) — Perspective ray projection of the illuminated cube (Cubus aufrecht, Cubus Im grund, schatten) from lights o and p through the vertical transparent picture plane bearing two eye symbols, with printed numeral 56
 
    Fig. 56 (left page of two-page spread) — Dual-view ray projection of the illuminated cube and its cast shadow through the vertical transparent picture plane (*superficies*).
 
-.. figure:: 0162.g1.png
-   :align: center
-   :class: archival-plate
+.. picture:: 0162.g1.svg
    :alt: Fig. 56 (right half of two-page spread) — Convergence of all perspective visual rays from the left page into the upper elevation eye and lower plan eye set along the vertical viewpoint axis
-
-   Fig. 56 (right page of two-page spread) — Convergence of the elevation and ground-plan visual rays into the upper and lower eye points on the shared vertical axis.
+   :caption: Fig. 56 (right page of two-page spread) — Convergence of the elevation and ground-plan visual rays into the upper and lower eye points on the shared vertical axis.
+   :class: archival-plate
 
 Now when you have the above-described construction before your eyes and understand it, take another sheet of paper and draw upon it two crossed lines at right angles (*kreutz linien*), and at the center where they intersect set the point of the eye, which stands here in place of the previous four eyes. Relative to this point of the eye must be brought and plotted all heights, lownesses, depths, and breadths to either side that the preceding visual rays indicate.
 
@@ -118,7 +111,6 @@ Next take the second compass, set it on the *superficies* or transparent line in
 Next join the plotted points together with taut straight lines, and you will see what emerges from them; and by these means you learn where every corner of any object must stand—even those that cannot be seen by the eye, which are shown here with hidden construction lines (*plintryssen*). This I have drawn carefully hereafter upon its cross-hair lines; opposite thereto, however, I have drawn solely what is visible and indicated the shadow slightly with hatching to guide you. This is the true foundation of :term:`transferring measurements <abstelen>` for everything that belongs to painting.
 
 .. figure:: 0163.g1.png
-   :align: center
    :class: archival-plate
    :alt: Fig. 57 — Constructed central-perspective wireframe (plintryssen) of the cube, ground plane g.h.e.f, and cast shadow transferred via two compasses onto the perpendicular cross-hair reticle (kreutz lini) with eye symbol and elevated light source licht o.p, with printed numeral 57
 
@@ -134,14 +126,12 @@ Place the light high above the eye on whichever side you wish; let this light be
 Afterward I have also drawn separately solely what is to remain in the finished painting, and hatched it so that it may be the better understood.
 
 .. figure:: 0164.g1.png
-   :align: center
    :class: archival-plate
    :alt: Fig. 61 — Direct central-perspective shadow construction on the foreshortened cube using elevated light o and ground-plane foot p along vertical axis a.a–b.b, with fold-out extension slip showing a standing Renaissance observer sighting the perspective eye ray, with printed numeral 61
 
    Fig. 61 — Direct perspective shadow construction using light ``o`` and ground foot ``p`` on vertical ``a.a–b.b``, with fold-out paper slip showing a standing observer sighting the eye ray.
 
 .. figure:: 0165.g1.png
-   :align: center
    :class: archival-plate
    :alt: Fig. 62 — Finished shaded perspective view of the cube resting on its square ground slab illuminated by a radiant sun at upper right and casting a hatched shadow across the plane, with printed numeral 62
 
@@ -162,7 +152,6 @@ And bore a round hole through the lower part of this tenoned upright timber and 
 Further, if you nail two cross-battens underneath the aforementioned board to which the glass is attached, bore two holes in each batten, and fit into them turned legs tipped with iron spikes at their feet—everything neatly fitted together—you may conveniently use this apparatus as a table of its own; and the whole thing can be taken apart so that it is easy to carry and handle. This I have drawn hereafter.
 
 .. figure:: 0167.g1.png
-   :align: center
    :class: archival-plate
    :alt: Monumental Renaissance woodcut — Draftsman Drawing a Seated Portrait through Dürer's hinged glass-frame perspective machine with adjustable peephole sight-rod in an interior studio
 
@@ -175,13 +164,12 @@ By means of three threads you may bring into a painting, plotted upon a panel, a
 If you are in a hall, drive into a wall a large needle made for this purpose with a wide eye, and appoint it for the eye point. Through it draw a strong thread and hang a lead weight upon its lower end. Next set a table or bench as far from the needle's eye holding the thread as you wish; upon it set firmly an upright frame facing crosswise toward the needle's eye—high or low, to whichever side you choose—having a small hinged door (*thürlein*) that can be opened and shut; this little door is to be your panel upon which you intend to paint. Next nail two threads as long as the upright frame is tall and wide—one at the top center of the frame and the other at the center of one side—and let them hang loose. Then make a long iron pin with a needle-eye at its front tip, thread through it the long thread drawn from the needle's eye on the wall, pass the pin and long thread out through the open frame, and hand them to an assistant while you attend to the other two threads hanging upon the frame. Now use this apparatus thus: lay a lute, or whatever else pleases you, as far beyond the frame as you wish, ensuring that it remains unmoved for as long as you need it. Have your assistant stretch the pin with the thread out to the most essential points of the lute; and every time he pauses upon a point and draws the long thread taut, bring the two threads on the frame straight across against the long thread, stick them fast to the frame at both ends with a bit of wax, and bid your assistant slacken his long thread. Then swing shut the little door and mark upon the panel the very point where the two threads cross one another; afterward open the little door again and do the same with another point, continuing until you have plotted the entire lute point by point onto the panel. Then connect all the points made from the lute upon the panel with lines, and you will see what emerges from them. In the same way you may also draw other objects. This method I have drawn hereafter.
 
 .. figure:: 0168.g1.png
-   :align: center
    :class: archival-plate
    :alt: Monumental Renaissance woodcut signed 1525 AD — Two Draftsmen Drawing a Lute using Dürer's three-thread perspective machine with weighted wall pulley eye-point, hinged drawing door, and stretched coordinate threads
 
    Plate — *Two Draftsmen Drawing a Lute* (dated ``1525`` with monogram ``AD``): three-thread perspective projection machine with weighted wall eye-point, coordinate cross-threads, and hinged drawing panel.
 
-And therewith, gracious dear Lord, I will bring my writing to an end; and if God grants me grace, I will in due time bring to print the books that I have written on human proportion and other matters belonging thereto (:cite:`durer:1528`). And herewith let all and sundry be warned that should anyone presume to reprint this published little book of mine, I myself will reprint the same again and send it forth with more and greater additions than have now been made—by which everyone may govern himself. To God the Lord be praise and honor forever.
+And therewith, gracious dear Lord, I will bring my writing to an end; and if God grants me grace, I will in due time bring to print the books that I have written on human proportion and other matters belonging thereto. And herewith let all and sundry be warned that should anyone presume to reprint this published little book of mine, I myself will reprint the same again and send it forth with more and greater additions than have now been made—by which everyone may govern himself. To God the Lord be praise and honor forever.
 
 .. toctree::
    :hidden:

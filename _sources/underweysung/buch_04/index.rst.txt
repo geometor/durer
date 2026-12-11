@@ -1,16 +1,17 @@
 :layout: book
 :type: book
+:canonical_id: Book IV
 :order: 4
 :nav_title: Book IV
 :breadcrumb_title: Book IV
 :title: Book IV
+:subtitle: Polyhedral Fold-Out Nets, Doubling the Cube & Perspective
 :book_subtitle: Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer
 :author: Albrecht Dürer
 :year: 1525
-:tracks: English: index | Summary: summary
+:tracks: English: index | German: de | Summary: summary
 :excerpt: First printed planar fold-out polyhedral nets, the Delian cube duplication and cannonball gauge, cube sciagraphy, perspective drawing machines, and Author's Errata.
 :featured_image: /_static/figures/book4_dodecahedron_net.svg
-:canonical_id: Book IV
 
 .. _buch-04:
 .. _buch_04:
@@ -36,4 +37,5 @@ Sections
 .. toctree::
    :hidden:
 
+   de
    summary

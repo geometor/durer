@@ -1,5 +1,6 @@
 :layout: book
 :title: Figures 1–5
+:subtitle: Point, Elementary Lines, Surfaces & Solids
 :canonical_id: I.1–5
 :breadcrumb_title: I.1–5
 :order: 2
@@ -8,8 +9,8 @@
 :folios: 0007, 0008, 0009
 :folio: 0007–0009
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:card_image: 0007.g1.png
-:media_style: dark-plate
+:card_image: 0007.g1.svg
+:media_style: vector
 
 .. _buch_01-sec_02:
 .. _buch_01-sec_02-en:
@@ -17,8 +18,10 @@
 Figures 1–5
 ===========
 
+.. rubric:: *Von dem Punckt, den Linien, Ebnen vnnd Corporen*
+
 The most acute-minded :person:`Euclid <euclid>` (*der aller scharff sinnigst Euclides*) has
-assembled the foundation of Geometry (:cite:`euclid:elements`). Whoever understands him well has
+assembled the foundation of Geometry (:cite:`Elements <euclid:elements>`). Whoever understands him well has
 no need whatever of the things written hereafter; for they are written solely for the young and
 for those who have no one else to instruct them faithfully.
 
@@ -41,14 +44,13 @@ word *point* beside it so that the point is signified: point, ``.``.
 
 When this point is drawn from its first beginning to another end, it is called a **line**
 (*Lini*), and this line is a length without any thickness or breadth, and may be drawn as long as
-one wills. I will sketch this line opposite here with a straight stroke of the pen, and write the
+one wills. I will sketch this :g:`line <0007.g1:/lini/>` opposite here with a straight stroke of the pen, and write the
 name *Line* upon it,
 
-.. figure:: 0007.g1.png
-   :class: archival-plate
+.. picture:: 0007.g1.svg
    :alt: Fig. 1 — Horizontal straight line segment labeled Lini above with endpoint ticks and figure numeral 1 below
-
-   Fig. 1 — A straight line (*Lini*) drawn with the pen to represent the invisible mathematical line.
+   :caption: Fig. 1 — A straight :g:`line <0007.g1:/lini/>` (*Lini*) drawn with the pen to represent the invisible mathematical line.
+   :class: archival-plate
 
 so that the invisible line may be understood in the mind through the straight stroke; for in this
 manner the inward understanding must be displayed in the outward work. Therefore I will also
@@ -56,20 +58,19 @@ sketch alongside everything that I describe in this little book, so that youths 
 exposition before their eyes as a visible image and comprehend it all the better.
 
 Now it is to be noted that lines may be drawn in many ways, and in particular there are **three
-kinds of lines** out of which much can be made. First is a **straight line** (*gerade Lini*);
-second, the **circular line** (*Cirkellini*); after that there is yet a curved line which may be
+kinds of lines** out of which much can be made. First is a :g:`straight line <0007.g2:/straight/>` (*gerade Lini*);
+second, the :g:`circular line <0007.g2:(circle)>` (*Cirkellini*); after that there is yet a curved line which may be
 drawn either freehand at will or from point to point, as certain arts show, whereby manifold
-variations arise. This curved line I know not how to name better than a **serpentine line**
+variations arise. This curved line I know not how to name better than a :g:`serpentine line <0007.g2:s_top>`
 (:term:`Schlangenlini <schlangenlini>`), because it may be drawn to and fro just as one wills.
 For clear understanding thereof, I have sketched them here below and written its name upon each:
 
-*A straight line — A circular line — A serpentine line*
+:g:`A straight line <0007.g2:/straight/>` — :g:`A circular line <0007.g2:(circle)>` — :g:`A serpentine line <0007.g2:s_top>`
 
-.. figure:: 0007.g2.png
-   :class: archival-plate
+.. picture:: 0007.g2.svg
    :alt: Fig. 2 — The three fundamental classes of lines: straight line, circular line, and serpentine line
-
-   Fig. 2 — The three primary lines: straight line (*gerade Lini*), circular line (*zirckel Lini*), and serpentine line (*schlangen Lini*).
+   :caption: Fig. 2 — The three primary lines: straight line (*gerade Lini*), circular line (*zirckel Lini*), and serpentine line (*schlangen Lini*).
+   :class: archival-plate
 
 Parallel Lines and Plumb Lines
 ------------------------------
@@ -103,13 +104,12 @@ center of the Earth—that their convergence becomes and remains imperceptible t
 sight. Now I have sketched these kinds of parallel and plumb lines here below: straight,
 serpentine-curved, circular-curved, and plumb-vertical.
 
-*Straight parallel lines — Circular parallel lines — Serpentine parallel lines — Plumb lines*
+*Straight parallel lines* — :g:`Circular parallel lines <0008.g1:arc_out>` — *Serpentine parallel lines* — :g:`Plumb lines <0008.g1:/plumb1/>`
 
-.. figure:: 0008.g1.png
-   :class: archival-plate
+.. picture:: 0008.g1.svg
    :alt: Fig. 3 — Parallel and plumb lines: straight parallels, concentric circular arcs, parallel serpentine curves, and two plumb lines converging to the center a of the Earth
-
-   Fig. 3 — Straight, circular, and serpentine :term:`Barlinien <barlini>` alongside two plumb lines converging to the Earth's center ``a``.
+   :caption: Fig. 3 — Straight, :g:`circular <0008.g1:arc_out>`, and serpentine :term:`Barlinien <barlini>` alongside two :g:`plumb lines <0008.g1:/plumb1/>` and :g:`plumb <0008.g1:/plumb2/>` converging toward the Earth (:g:`earth <0008.g1:(earth)>`).
+   :class: archival-plate
 
 Surfaces (*Ebnen* / *Plana*)
 ----------------------------

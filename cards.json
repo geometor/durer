@@ -884,13 +884,40 @@
         "sources"
       ]
     },
+    "underweysung/buch_01/de": {
+      "id": "underweysung/buch_01/de",
+      "docname": "underweysung/buch_01/de",
+      "type": "section",
+      "title": "Das erst büchlein",
+      "url": "https://geometor.github.io/durer/underweysung/buch_01/de.html",
+      "subtitle": "Linien, Schneckenlinien, Kegelschnitte & Proportionen",
+      "kicker": "GEOMETOR • durer",
+      "description": "Widmung an Willibald Pirckheimer, Punckt, Gerade, Zirckel- und Schlangenlini, Schneckenlinien, Kegelschnitte und Proportional-Linien.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image": "https://geometor.github.io/durer/_static/figures/book1_spiral_volute.svg",
+      "image_alt": "Das erst büchlein",
+      "facets": {
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "year_sort": 1525,
+        "year_display": "1525",
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "buch-01-de"
+      ]
+    },
     "underweysung/buch_01/index": {
       "id": "underweysung/buch_01/index",
       "docname": "underweysung/buch_01/index",
       "type": "section",
       "title": "Book I",
       "url": "https://geometor.github.io/durer/underweysung/buch_01/",
-      "subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
+      "subtitle": "Dedication, Elementary Lines, Spirals, Conic Sections & Proportions",
       "kicker": "GEOMETOR • durer",
       "description": "Dedication to Willibald Pirckheimer, foundational geometric definitions, Archimedean spirals, volutes, two-view conic sections, and proportional line progressions.",
       "description_source": "meta",
@@ -903,7 +930,8 @@
         "year_sort": 1525,
         "year_display": "1525",
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
@@ -922,6 +950,7 @@
       "type": "section",
       "title": "Titel & Widmung",
       "url": "https://geometor.github.io/durer/underweysung/buch_01/sec_01/de.html",
+      "subtitle": "Titelblatt & Widmung an Willibald Pirckheimer",
       "kicker": "GEOMETOR • durer",
       "description": "MEynem in sonders lieben herren vnd freündt / herrn Wilbolden Pirckheymer / wünsch ich Albrecht Důrer / heyl vnd seligkeyt günstiger herr vnd freündt / man hat byßher in vnsern deutzschen landen / vil geschickter jungen / zů der kůnst der…",
       "description_source": "fallback",
@@ -950,6 +979,7 @@
       "type": "section",
       "title": "Title & Dedication",
       "url": "https://geometor.github.io/durer/underweysung/buch_01/sec_01/",
+      "subtitle": "Title Page & Dedication to Willibald Pirckheimer",
       "kicker": "GEOMETOR • durer",
       "description": "Title page and Albrecht Dürer’s 1525 Nuremberg dedication to humanist Willibald Pirckheimer defending measurement as the true foundation of painting and workshop craft.",
       "description_source": "meta",
@@ -1036,17 +1066,12 @@
       "type": "section",
       "title": "Figuren 1–5",
       "url": "https://geometor.github.io/durer/underweysung/buch_01/sec_02/de.html",
+      "subtitle": "Von dem Punckt, den Linien, Ebnen vnnd Corporen",
       "kicker": "GEOMETOR • durer",
-      "description": "Der aller scharff sinnigst Euclides / hat den grundt der Geometria zůsamē gesetzt wer den selben woll versteht / der darff diser hernach geschrieben ding gar nit / dann sie sind alleyn den iungen vnd denen so sonst niemandt haben der sie…",
+      "description": "Der aller scharff sinnigst Euclides [Euclid I] / hat den grundt der Geometria zůsamē gesetzt wer den selben woll versteht / der darff diser hernach geschrieben ding gar nit / dann sie sind alleyn den iungen vnd denen so sonst niemandt…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0007.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0007_g1_thumb_9acc4b8fb5.webp",
-      "image_thumb_width": 383,
-      "image_thumb_height": 78,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0007_g1_hero_175e1a3c21.webp",
-      "image_hero_width": 383,
-      "image_hero_height": 78,
+      "image": "https://geometor.github.io/durer/underweysung/buch_01/sec_02/0007.g1.svg",
       "image_alt": "Fig. 1 — Horizontal straight line segment labeled Lini above with endpoint ticks and figure numeral 1 below",
       "facets": {
         "languages": [
@@ -1064,19 +1089,14 @@
       "type": "section",
       "title": "Figures 1–5",
       "url": "https://geometor.github.io/durer/underweysung/buch_01/sec_02/",
+      "subtitle": "Point, Elementary Lines, Surfaces & Solids",
       "kicker": "GEOMETOR • durer",
       "description": "Dürer’s vernacular Euclid: point, straight line, circular line, serpentine curve, parallel curves, five classes of surfaces, and the generation of the cube and sphere.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0007.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0007_g1_thumb_9acc4b8fb5.webp",
-      "image_thumb_width": 383,
-      "image_thumb_height": 78,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0007_g1_hero_175e1a3c21.webp",
-      "image_hero_width": 383,
-      "image_hero_height": 78,
-      "image_alt": "Figures 1–5",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/durer/underweysung/buch_01/sec_02/0007.g1.svg",
+      "image_alt": "Fig. 1 — Horizontal straight line segment labeled Lini above with endpoint ticks and figure numeral 1 below",
+      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -1098,13 +1118,7 @@
       "description": "Dürer’s vernacular Euclid: point, straight line, circular line, serpentine curve, parallel curves, five classes of surfaces, and the generation of the cube and sphere.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0007.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0007_g1_thumb_9acc4b8fb5.webp",
-      "image_thumb_width": 383,
-      "image_thumb_height": 78,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0007_g1_hero_175e1a3c21.webp",
-      "image_hero_width": 383,
-      "image_hero_height": 78,
+      "image": "https://geometor.github.io/durer/underweysung/buch_01/sec_02/0007.g1.svg",
       "image_alt": "Fig. 1 — Horizontal straight line segment labeled Lini above with endpoint ticks and figure numeral 1 below",
       "facets": {
         "languages": [
@@ -1126,13 +1140,7 @@
       "description": "Dürer’s vernacular Euclid: point, straight line, circular line, serpentine curve, parallel curves, five classes of surfaces, and the generation of the cube and sphere.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0007.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0007_g1_thumb_9acc4b8fb5.webp",
-      "image_thumb_width": 383,
-      "image_thumb_height": 78,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0007_g1_hero_175e1a3c21.webp",
-      "image_hero_width": 383,
-      "image_hero_height": 78,
+      "image": "https://geometor.github.io/durer/underweysung/buch_01/sec_02/0007.g1.svg",
       "image_alt": "Fig. 1 — Horizontal straight line segment labeled Lini above with endpoint ticks and figure numeral 1 below",
       "facets": {
         "languages": [
@@ -1150,17 +1158,12 @@
       "type": "section",
       "title": "Figuren 6–33",
       "url": "https://geometor.github.io/durer/underweysung/buch_01/sec_03/de.html",
+      "subtitle": "Schneckenlinien, Schrauffenlinien & Eyerlini",
       "kicker": "GEOMETOR • durer",
       "description": "WO nun angezeagt ist / was ein lini / eyn breyte oder ebne / vnd eyn Corpus / das ist eyn leib sey so muß man auch wyssen / Das solche ding / sie seyen groß oder kleyn / durch kunst gemessen můgen werden / dann das maß ereicht das fern…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0010.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0010_g1_thumb_72ad42a171.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 314,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0010_g1_hero_8db2bb79a3.webp",
-      "image_hero_width": 766,
-      "image_hero_height": 501,
+      "image": "https://geometor.github.io/durer/underweysung/buch_01/sec_03/0010.g1.svg",
       "image_alt": "Fig. 6 — Compass-constructed semicircle spiral (Schnecken lini) on vertical axis a–b with centers d, f, and midpoint of d–f, lateral markers g and h, horizontal tangents extended from a and c to a 4-part vertical scale 1–4, and numeral 6",
       "facets": {
         "languages": [
@@ -1178,12 +1181,13 @@
       "type": "section",
       "title": "Figures 6–33",
       "url": "https://geometor.github.io/durer/underweysung/buch_01/sec_03/",
+      "subtitle": "Planar Spirals, Volutes, Spatial Helices & Graduated Curves",
       "kicker": "GEOMETOR • durer",
       "description": "Archimedean spirals, bishop’s crozier volutes, two-view conical and cylindrical helices, egg curves, circular arc centers, and asymptotic eternal spirals.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book1_spiral_volute.svg",
-      "image_alt": "Figures 6–33",
+      "image": "https://geometor.github.io/durer/underweysung/buch_01/sec_03/0010.g1.svg",
+      "image_alt": "Fig. 6 — Compass-constructed semicircle spiral (Schnecken lini) on vertical axis a–b with centers d, f, and midpoint of d–f, lateral markers g and h, horizontal tangents extended from a and c to a 4-part vertical scale 1–4, and numeral 6",
       "media_style": "vector",
       "facets": {
         "languages": [
@@ -1206,8 +1210,8 @@
       "description": "Archimedean spirals, bishop’s crozier volutes, two-view conical and cylindrical helices, egg curves, circular arc centers, and asymptotic eternal spirals.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book1_spiral_volute.svg",
-      "image_alt": "Notes — Figures 6–33",
+      "image": "https://geometor.github.io/durer/underweysung/buch_01/sec_03/0010.g1.svg",
+      "image_alt": "Fig. 6 — Compass-constructed semicircle spiral (Schnecken lini) on vertical axis a–b with centers d, f, and midpoint of d–f, lateral markers g and h, horizontal tangents extended from a and c to a 4-part vertical scale 1–4, and numeral 6",
       "facets": {
         "languages": [
           "English",
@@ -1228,8 +1232,8 @@
       "description": "Archimedean spirals, bishop’s crozier volutes, two-view conical and cylindrical helices, egg curves, circular arc centers, and asymptotic eternal spirals.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book1_spiral_volute.svg",
-      "image_alt": "Summary — Figures 6–33",
+      "image": "https://geometor.github.io/durer/underweysung/buch_01/sec_03/0010.g1.svg",
+      "image_alt": "Fig. 6 — Compass-constructed semicircle spiral (Schnecken lini) on vertical axis a–b with centers d, f, and midpoint of d–f, lateral markers g and h, horizontal tangents extended from a and c to a 4-part vertical scale 1–4, and numeral 6",
       "facets": {
         "languages": [
           "English",
@@ -1246,18 +1250,13 @@
       "type": "section",
       "title": "Figuren 34–42",
       "url": "https://geometor.github.io/durer/underweysung/buch_01/sec_04/de.html",
+      "subtitle": "Elipsis, Parabola, Hiperbole & Muschellini",
       "kicker": "GEOMETOR • durer",
       "description": "seytten / Also thů ich jm durch die gantzen zal / so dann dise punckten zů rings herum gemacht sind / alß dañ zeüch ich die eyer lini Elipsis von punckt zů punckt / wie ich sölchs hie bey hab aufgeryssen.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0035.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0035_g1_thumb_7a485fc2cb.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 631,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0035_g1_hero_af73253f3b.webp",
-      "image_hero_width": 960,
-      "image_hero_height": 1261,
-      "image_alt": "Fig. 34 — Conic section construction of the ellipse (eyer lini Elipsis) via orthographic projection of cone a.b.c.d.e (kegell), oblique section f.g (der schnit der elipsis) divided into 12 parts, circular base plan (der grund zum kegell), and plotted ellipse curve (Die lini elipsis)",
+      "image": "https://geometor.github.io/durer/underweysung/buch_01/sec_04/0036.g1.svg",
+      "image_alt": "Fig. 35 — Conic section construction of the parabola (brennlini parabola) via orthographic projection of cone a.b.c.d.e (kegell), section line f.g.h parallel to cone side a.b (Der schnitt parabola), circular base plan (Der grund zum kegell), and plotted parabolic curve (Die lini parabola)",
       "facets": {
         "languages": [
           "English",
@@ -1274,11 +1273,12 @@
       "type": "section",
       "title": "Figures 34–42",
       "url": "https://geometor.github.io/durer/underweysung/buch_01/sec_04/",
+      "subtitle": "Conic Sections by Descriptive Projection, Conchoid & Kinematic Curves",
       "kicker": "GEOMETOR • durer",
       "description": "First printed Mongean elevation-and-plan constructions of the ellipse, parabola, burning mirror, and hyperbola alongside Nicomedes’s conchoid and articulated linkage machines.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book1_cone_ellipse_projection.svg",
+      "image": "https://geometor.github.io/durer/underweysung/buch_01/sec_04/0036.g1.svg",
       "image_alt": "Figures 34–42",
       "media_style": "vector",
       "facets": {
@@ -1342,6 +1342,7 @@
       "type": "section",
       "title": "Figuren 43–51",
       "url": "https://geometor.github.io/durer/underweysung/buch_01/sec_05/de.html",
+      "subtitle": "Vergleichung der Linien & Beschluß des ersten Büchleins",
       "kicker": "GEOMETOR • durer",
       "description": "Erstlich will ich etlich lini im abschneiden ordenlich gegen einander erlengē / das verstee also . stoß zwue gerad lini .a.b. vñ .b.c. zůsamē / also das das .b. ein rechter winckel sey / vñ zeüch ein gerade lini vber ort .a / c / Darnach…",
       "description_source": "fallback",
@@ -1370,6 +1371,7 @@
       "type": "section",
       "title": "Figures 43–51",
       "url": "https://geometor.github.io/durer/underweysung/buch_01/sec_05/",
+      "subtitle": "Proportional Line Progressions, Circular Ordinates & Book I Epilogue",
       "kicker": "GEOMETOR • durer",
       "description": "Arithmetic and geometric progressions, convex and concave quarter-circle ordinates, powers of 2 and 3, third-proportional triangles, and Dürer’s epilogue to Book I.",
       "description_source": "meta",
@@ -1471,13 +1473,40 @@
         "buch_01-summary"
       ]
     },
+    "underweysung/buch_02/de": {
+      "id": "underweysung/buch_02/de",
+      "docname": "underweysung/buch_02/de",
+      "type": "section",
+      "title": "Das ander büchlein von den ebnen felderen",
+      "url": "https://geometor.github.io/durer/underweysung/buch_02/de.html",
+      "subtitle": "Ebne Felder, Vielecke, Pflasterungen & Quadratur",
+      "kicker": "GEOMETOR • durer",
+      "description": "Ebne Felder, Winckel, regulierte Vielecke mit vnuerrucktem Zirckel, Rosen, fünfeckige Pflasterungen und Vergleichung der Ebnen.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image": "https://geometor.github.io/durer/_static/figures/book2_durer_vs_euclid_pentagon.svg",
+      "image_alt": "Das ander büchlein von den ebnen felderen",
+      "facets": {
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "year_sort": 1525,
+        "year_display": "1525",
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "buch-02-de"
+      ]
+    },
     "underweysung/buch_02/index": {
       "id": "underweysung/buch_02/index",
       "docname": "underweysung/buch_02/index",
       "type": "section",
       "title": "Book II",
       "url": "https://geometor.github.io/durer/underweysung/buch_02/",
-      "subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
+      "subtitle": "Plane Enclosure, Regular Polygons, Tilings & Circle Quadrature",
       "kicker": "GEOMETOR • durer",
       "description": "Plane figures, angles, regular polygons (exact and rusty-compass workshop methods), Gothic rosettes, pentagonal planar tilings, and area quadrature.",
       "description_source": "meta",
@@ -1490,7 +1519,8 @@
         "year_sort": 1525,
         "year_display": "1525",
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
@@ -1509,17 +1539,12 @@
       "type": "section",
       "title": "Figuren 1–8",
       "url": "https://geometor.github.io/durer/underweysung/buch_02/sec_01/de.html",
+      "subtitle": "Von den Ebnen Felderen, Winckeln, Dryangeln & Vierungen",
       "kicker": "GEOMETOR • durer",
       "description": "Hernach folget das ander büchlein von den ebnen felderen.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0053.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0053_g1_thumb_e54e4fa642.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 185,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0053_g1_hero_fb9a4d3898.webp",
-      "image_hero_width": 865,
-      "image_hero_height": 334,
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_01/0053.g1.svg",
       "image_alt": "Fig. 1 — Two parallel straight lines a.b and c.d and two converging straight lines e.f and g.h illustrating that two straight lines cannot enclose a plane figure",
       "facets": {
         "languages": [
@@ -1537,19 +1562,14 @@
       "type": "section",
       "title": "Figures 1–8",
       "url": "https://geometor.github.io/durer/underweysung/buch_02/sec_01/",
+      "subtitle": "Plane Enclosure, Angles, Triangles & Quadrilaterals",
       "kicker": "GEOMETOR • durer",
       "description": "Opening of Book II on plane boundary closure, lune and circular figures, rectilinear and curved angles, twelve species of triangles, and twenty quadrilaterals.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0053.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0053_g1_thumb_e54e4fa642.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 185,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0053_g1_hero_fb9a4d3898.webp",
-      "image_hero_width": 865,
-      "image_hero_height": 334,
-      "image_alt": "Figures 1–8",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_01/0053.g1.svg",
+      "image_alt": "Fig. 1 — Two parallel straight lines a.b and c.d and two converging straight lines e.f and g.h illustrating that two straight lines cannot enclose a plane figure",
+      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -1571,13 +1591,7 @@
       "description": "Opening of Book II on plane boundary closure, lune and circular figures, rectilinear and curved angles, twelve species of triangles, and twenty quadrilaterals.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0053.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0053_g1_thumb_e54e4fa642.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 185,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0053_g1_hero_fb9a4d3898.webp",
-      "image_hero_width": 865,
-      "image_hero_height": 334,
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_01/0053.g1.svg",
       "image_alt": "Fig. 1 — Two parallel straight lines a.b and c.d and two converging straight lines e.f and g.h illustrating that two straight lines cannot enclose a plane figure",
       "facets": {
         "languages": [
@@ -1599,13 +1613,7 @@
       "description": "Opening of Book II on plane boundary closure, lune and circular figures, rectilinear and curved angles, twelve species of triangles, and twenty quadrilaterals.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0053.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0053_g1_thumb_e54e4fa642.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 185,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0053_g1_hero_fb9a4d3898.webp",
-      "image_hero_width": 865,
-      "image_hero_height": 334,
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_01/0053.g1.svg",
       "image_alt": "Fig. 1 — Two parallel straight lines a.b and c.d and two converging straight lines e.f and g.h illustrating that two straight lines cannot enclose a plane figure",
       "facets": {
         "languages": [
@@ -1623,17 +1631,12 @@
       "type": "section",
       "title": "Figuren 9–20",
       "url": "https://geometor.github.io/durer/underweysung/buch_02/sec_02/de.html",
+      "subtitle": "Regulierte Vielecke & Fünfeck auß vnuerrucktem Zirckel",
       "kicker": "GEOMETOR • durer",
-      "description": "NVn will ich anzeygē wie man auf einer ebne gleych ecket figurē / gerad od’ vngerad / als da sind / drey / fier / fünf / sechs ecket figuren ꝛc. sol machē. Erstlich mach ein sechs ecket figur / darum das die der zirkell vnuerzuckt selbs…",
+      "description": "NVn will ich anzeygē wie man auf einer ebne gleych ecket figurē / gerad od’ vngerad / als da sind / drey / fier / fünf / sechs ecket figuren ꝛc. sol machē. Erstlich mach ein sechs ecket figur [Euclid IV.15] / darum das die der zirkell…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0057.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0057_g1_thumb_0ee2f9a29e.webp",
-      "image_thumb_width": 371,
-      "image_thumb_height": 422,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0057_g1_hero_1d45241760.webp",
-      "image_hero_width": 371,
-      "image_hero_height": 422,
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_02/0057.g1.svg",
       "image_alt": "Fig. 9 — Regular hexagon inscribed in a circle centered at a with vertices 1 through 6",
       "facets": {
         "languages": [
@@ -1651,12 +1654,13 @@
       "type": "section",
       "title": "Figures 9–20",
       "url": "https://geometor.github.io/durer/underweysung/buch_02/sec_02/",
+      "subtitle": "Regular Polygons (Demonstrative & Mechanice) and the Fixed-Aperture Compass",
       "kicker": "GEOMETOR • durer",
       "description": "Constructions of regular 3- through 16-gons contrasting Ptolemy’s exact golden-ratio pentagon with Dürer’s fixed-aperture rusty-compass pentagon and workshop heptagon.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book2_durer_vs_euclid_pentagon.svg",
-      "image_alt": "Figures 9–20",
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_02/0057.g1.svg",
+      "image_alt": "Fig. 9 — Regular hexagon inscribed in a circle centered at a with vertices 1 through 6",
       "media_style": "vector",
       "facets": {
         "languages": [
@@ -1679,8 +1683,8 @@
       "description": "Constructions of regular 3- through 16-gons contrasting Ptolemy’s exact golden-ratio pentagon with Dürer’s fixed-aperture rusty-compass pentagon and workshop heptagon.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book2_durer_vs_euclid_pentagon.svg",
-      "image_alt": "Notes — Figures 9–20",
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_02/0057.g1.svg",
+      "image_alt": "Fig. 9 — Regular hexagon inscribed in a circle centered at a with vertices 1 through 6",
       "facets": {
         "languages": [
           "English",
@@ -1701,8 +1705,8 @@
       "description": "Constructions of regular 3- through 16-gons contrasting Ptolemy’s exact golden-ratio pentagon with Dürer’s fixed-aperture rusty-compass pentagon and workshop heptagon.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book2_durer_vs_euclid_pentagon.svg",
-      "image_alt": "Summary — Figures 9–20",
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_02/0057.g1.svg",
+      "image_alt": "Fig. 9 — Regular hexagon inscribed in a circle centered at a with vertices 1 through 6",
       "facets": {
         "languages": [
           "English",
@@ -1719,17 +1723,12 @@
       "type": "section",
       "title": "Figuren 21–25",
       "url": "https://geometor.github.io/durer/underweysung/buch_02/sec_03/de.html",
+      "subtitle": "Zirckelründung, Rosen & Ebne Pflasterung",
       "kicker": "GEOMETOR • durer",
       "description": "Zům ersten / mach ein rechte firung / van gleychen seyten vnd wincklen / vnd teyll die mit vier bar liniē / aufrecht vnd vberzwerch / in.9.kleyn firung / vnd setz in ytliche ein mittel puncten / vnnd nim ein cirkel setz jn mit dem ein fuß…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0063.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0063_g1_thumb_88bea36210.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 479,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0063_g1_hero_e136c25b9e.webp",
-      "image_hero_width": 661,
-      "image_hero_height": 660,
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_03/0063.g1.svg",
       "image_alt": "Fig. 21a — 3×3 square-lattice circle packing (nine tangent circles in nine squares)",
       "facets": {
         "languages": [
@@ -1747,19 +1746,14 @@
       "type": "section",
       "title": "Figures 21–25",
       "url": "https://geometor.github.io/durer/underweysung/buch_02/sec_03/",
+      "subtitle": "Circle Packings, Gothic Rosettes & Planar Tilings",
       "kicker": "GEOMETOR • durer",
       "description": "Square and hexagonal circle packings, Gothic star rosettes, and regular, rhombic, and proto-Penrose pentagonal planar tilings that inspired Kepler’s Harmonices Mundi.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0063.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0063_g1_thumb_88bea36210.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 479,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0063_g1_hero_e136c25b9e.webp",
-      "image_hero_width": 661,
-      "image_hero_height": 660,
-      "image_alt": "Figures 21–25",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_03/0063.g1.svg",
+      "image_alt": "Fig. 21a — 3×3 square-lattice circle packing (nine tangent circles in nine squares)",
+      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -1781,13 +1775,7 @@
       "description": "Square and hexagonal circle packings, Gothic star rosettes, and regular, rhombic, and proto-Penrose pentagonal planar tilings that inspired Kepler’s Harmonices Mundi.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0063.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0063_g1_thumb_88bea36210.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 479,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0063_g1_hero_e136c25b9e.webp",
-      "image_hero_width": 661,
-      "image_hero_height": 660,
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_03/0063.g1.svg",
       "image_alt": "Fig. 21a — 3×3 square-lattice circle packing (nine tangent circles in nine squares)",
       "facets": {
         "languages": [
@@ -1809,13 +1797,7 @@
       "description": "Square and hexagonal circle packings, Gothic star rosettes, and regular, rhombic, and proto-Penrose pentagonal planar tilings that inspired Kepler’s Harmonices Mundi.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0063.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0063_g1_thumb_88bea36210.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 479,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0063_g1_hero_e136c25b9e.webp",
-      "image_hero_width": 661,
-      "image_hero_height": 660,
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_03/0063.g1.svg",
       "image_alt": "Fig. 21a — 3×3 square-lattice circle packing (nine tangent circles in nine squares)",
       "facets": {
         "languages": [
@@ -1833,18 +1815,13 @@
       "type": "section",
       "title": "Figuren 26–36",
       "url": "https://geometor.github.io/durer/underweysung/buch_02/sec_04/de.html",
+      "subtitle": "Vergleichung der Ebnen & Quadratura Circuli",
       "kicker": "GEOMETOR • durer",
       "description": "FVrter will ich ein acht eck dreyerley weyß an einander setzen. Erstlich / das sie mit jren ecken vñ zweyen seyten an einander an rüren / so bleyben dryangel darzwischen.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0069.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0069_g1_thumb_ecdad94ec4.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 523,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0069_g1_hero_76dd60a870.webp",
-      "image_hero_width": 960,
-      "image_hero_height": 1046,
-      "image_alt": "Fig. 26 — Four pentagonal and decagonal planar tilings and polygon rings",
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_04/0070.g2.svg",
+      "image_alt": "Six pairs of interpenetrating rotated regular polygons numbered 3 through 8",
       "facets": {
         "languages": [
           "English",
@@ -1861,19 +1838,14 @@
       "type": "section",
       "title": "Figures 26–36",
       "url": "https://geometor.github.io/durer/underweysung/buch_02/sec_04/",
+      "subtitle": "Area Transformations, Squaring Polygons & Circle Quadrature",
       "kicker": "GEOMETOR • durer",
       "description": "Mean-proportional squaring of rectangles, triangles, and regular polygons, homothetic area scaling, Dürer’s 8:10 diagonal circle quadrature, and Book II’s closing vesica.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0069.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0069_g1_thumb_ecdad94ec4.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 523,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0069_g1_hero_76dd60a870.webp",
-      "image_hero_width": 960,
-      "image_hero_height": 1046,
-      "image_alt": "Figures 26–36",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_04/0070.g2.svg",
+      "image_alt": "Six pairs of interpenetrating rotated regular polygons numbered 3 through 8",
+      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -1895,8 +1867,8 @@
       "description": "Mean-proportional squaring of rectangles, triangles, and regular polygons, homothetic area scaling, Dürer’s 8:10 diagonal circle quadrature, and Book II’s closing vesica.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book2_heptagon_and_quadrature.svg",
-      "image_alt": "Notes — Figures 26–36",
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_04/0070.g2.svg",
+      "image_alt": "Six pairs of interpenetrating rotated regular polygons numbered 3 through 8",
       "facets": {
         "languages": [
           "English",
@@ -1917,8 +1889,8 @@
       "description": "Mean-proportional squaring of rectangles, triangles, and regular polygons, homothetic area scaling, Dürer’s 8:10 diagonal circle quadrature, and Book II’s closing vesica.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book2_heptagon_and_quadrature.svg",
-      "image_alt": "Summary — Figures 26–36",
+      "image": "https://geometor.github.io/durer/underweysung/buch_02/sec_04/0070.g2.svg",
+      "image_alt": "Six pairs of interpenetrating rotated regular polygons numbered 3 through 8",
       "facets": {
         "languages": [
           "English",
@@ -1950,13 +1922,40 @@
         "buch_02-summary"
       ]
     },
+    "underweysung/buch_03/de": {
+      "id": "underweysung/buch_03/de",
+      "docname": "underweysung/buch_03/de",
+      "type": "section",
+      "title": "Das dryt büchlein, von den Corperlichen dingen",
+      "url": "https://geometor.github.io/durer/underweysung/buch_03/de.html",
+      "subtitle": "Seulen, Sonnenuhren, Lateinisch ABC & Textur",
+      "kicker": "GEOMETOR • durer",
+      "description": "Seulenordnungen, Gedechtnusmal, Nürnberger Sonnenuhren, Thurnschrifft, Lateinisches ABC (A–Z) und modulare Textur.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image": "https://geometor.github.io/durer/_static/figures/book3_roman_letter_a.svg",
+      "image_alt": "Das dryt büchlein, von den Corperlichen dingen",
+      "facets": {
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "year_sort": 1525,
+        "year_display": "1525",
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "buch-03-de"
+      ]
+    },
     "underweysung/buch_03/index": {
       "id": "underweysung/buch_03/index",
       "docname": "underweysung/buch_03/index",
       "type": "section",
       "title": "Book III",
       "url": "https://geometor.github.io/durer/underweysung/buch_03/",
-      "subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
+      "subtitle": "Columns, Monuments, Nuremberg Sundials & Geometric Typography",
       "kicker": "GEOMETOR • durer",
       "description": "Architectural columns, triumphal monuments, Nuremberg 49° sundials, optical tower lettering, Roman Antiqua capitals A–Z, and modular Gothic Textura.",
       "description_source": "meta",
@@ -1969,7 +1968,8 @@
         "year_sort": 1525,
         "year_display": "1525",
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
@@ -1988,6 +1988,7 @@
       "type": "section",
       "title": "Figuren 1–19",
       "url": "https://geometor.github.io/durer/underweysung/buch_03/sec_01/de.html",
+      "subtitle": "Seulen, Possament, Gedechtnusmal & Thurnmessung",
       "kicker": "GEOMETOR • durer",
       "description": "Das dryt bůchlein / von den Corperlichen dingen.",
       "description_source": "fallback",
@@ -2016,6 +2017,7 @@
       "type": "section",
       "title": "Figures 1–19",
       "url": "https://geometor.github.io/durer/underweysung/buch_03/sec_01/",
+      "subtitle": "Architectural Columns, Pedestals, Triumphal Monuments & Tower Surveying",
       "kicker": "GEOMETOR • durer",
       "description": "Opening of Book III on prismatic and entasis columns, spiral shafts, pedestals, the Peasants’ War and Drunkard’s monuments, the 200-foot market tower, and triangulation.",
       "description_source": "meta",
@@ -2102,6 +2104,7 @@
       "type": "section",
       "title": "Figuren 20–27",
       "url": "https://geometor.github.io/durer/underweysung/buch_03/sec_02/de.html",
+      "subtitle": "Sonnenuhren auff Nürnberger Polushöhe & Thurnschrifft",
       "kicker": "GEOMETOR • durer",
       "description": "ES ist auch den steinmetzen / maleren / vnd schreyneren nutz das sie an die thürn heuser vnd gemeur ein gemeine sonnē or konnen aufrichten / des halben will jch nachfolget ein wenig darfan anzeygen / so vil für den gemeinen man not ist /…",
       "description_source": "fallback",
@@ -2130,6 +2133,7 @@
       "type": "section",
       "title": "Figures 20–27",
       "url": "https://geometor.github.io/durer/underweysung/buch_03/sec_02/",
+      "subtitle": "Nuremberg Sundials (49° Pole) & Optical Tower Inscription Scaling",
       "kicker": "GEOMETOR • durer",
       "description": "Equinoctial, horizontal, mural, and chamfered polyhedral sundials calibrated to Nuremberg’s 49° latitude (including cancel-slip states of Fig. 26) and equal-visual-angle letter scaling.",
       "description_source": "meta",
@@ -2216,17 +2220,18 @@
       "type": "section",
       "title": "Lateinisch ABC (A–Z)",
       "url": "https://geometor.github.io/durer/underweysung/buch_03/sec_03/de.html",
+      "subtitle": "Das Lateinisch ABC in der Rechten Fierung",
       "kicker": "GEOMETOR • durer",
       "description": "SO dañ die bauleüt auch maler vnd ander etwan schrift an die hohen gemeüer pflegen zů machen / so thůt not das sie recht bustaben leren machen / Darumb will ich hie ein wenig dafon anzeygen / erstlich ein Lateinisch .a b c. für schreyben…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
       "image": "https://geometor.github.io/durer/_images/0108.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0108_g1_thumb_f2f4573984.webp",
+      "image_thumb": "https://geometor.github.io/durer/_thumbs/0108_g1_thumb_c29477181e.webp",
       "image_thumb_width": 480,
-      "image_thumb_height": 406,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0108_g1_hero_274ce0a2be.webp",
+      "image_thumb_height": 397,
+      "image_hero": "https://geometor.github.io/durer/_thumbs/0108_g1_hero_6febce2f79.webp",
       "image_hero_width": 960,
-      "image_hero_height": 811,
+      "image_hero_height": 794,
       "image_alt": "Roman Antiqua capital A — geometric square construction and three solid variants",
       "facets": {
         "languages": [
@@ -2244,6 +2249,7 @@
       "type": "section",
       "title": "Latin Alphabet (A–Z)",
       "url": "https://geometor.github.io/durer/underweysung/buch_03/sec_03/",
+      "subtitle": "Typography: Roman Antiqua Capital Alphabet (A–Z) & Specimen Plates",
       "kicker": "GEOMETOR • durer",
       "description": "Complete compass-and-straightedge construction of all twenty-three Roman capital letters A through Z in 1:10 and 1:9 squares with 1:3 stroke contrast and full specimen woodcut plates.",
       "description_source": "meta",
@@ -2312,6 +2318,7 @@
       "type": "section",
       "title": "Die Textur",
       "url": "https://geometor.github.io/durer/underweysung/buch_03/sec_04/de.html",
+      "subtitle": "Die Textur Buchstaben & Beschluß des drytten Büchleins",
       "kicker": "GEOMETOR • durer",
       "description": "DIe alten textur hat man etwan in solicher mas geschriben / wie wol man sie yetzt einer anderen art macht / das jch dann auch schreyben will. Vnd wiewol man das alpfabet am .a. an hebt zůschreyben / so will jch doch auß vrsach hie zům…",
       "description_source": "fallback",
@@ -2340,6 +2347,7 @@
       "type": "section",
       "title": "Textura Alphabet",
       "url": "https://geometor.github.io/durer/underweysung/buch_03/sec_04/",
+      "subtitle": "Typography: Modular Gothic Textura Minuscules, Specimen Plate & Book III Colophon",
       "kicker": "GEOMETOR • durer",
       "description": "Unit-square combinatorial construction of Gothic Textura minuscules (i through s), the freer 3.5-square hand, the full Versalien and minuscule specimen plate, and Book III’s colophon.",
       "description_source": "meta",
@@ -2423,13 +2431,40 @@
         "buch_03-summary"
       ]
     },
+    "underweysung/buch_04/de": {
+      "id": "underweysung/buch_04/de",
+      "docname": "underweysung/buch_04/de",
+      "type": "section",
+      "title": "Das Viert büchlein",
+      "url": "https://geometor.github.io/durer/underweysung/buch_04/de.html",
+      "subtitle": "Aufgeschnittene Corpora, Duplicatio Cubi & Perspectiva",
+      "kicker": "GEOMETOR • durer",
+      "description": "Die ersten gedruckten Polyedernetze, Verdoppelung des Würfels, Büchsenkugeln, Schattenwurff, Perspectiva-Instrumente und Errata.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
+      "image": "https://geometor.github.io/durer/_static/figures/book4_dodecahedron_net.svg",
+      "image_alt": "Das Viert büchlein",
+      "facets": {
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "year_sort": 1525,
+        "year_display": "1525",
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "buch-04-de"
+      ]
+    },
     "underweysung/buch_04/index": {
       "id": "underweysung/buch_04/index",
       "docname": "underweysung/buch_04/index",
       "type": "section",
       "title": "Book IV",
       "url": "https://geometor.github.io/durer/underweysung/buch_04/",
-      "subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
+      "subtitle": "Polyhedral Fold-Out Nets, Doubling the Cube & Perspective",
       "kicker": "GEOMETOR • durer",
       "description": "First printed planar fold-out polyhedral nets, the Delian cube duplication and cannonball gauge, cube sciagraphy, perspective drawing machines, and Author’s Errata.",
       "description_source": "meta",
@@ -2442,7 +2477,8 @@
         "year_sort": 1525,
         "year_display": "1525",
         "languages": [
-          "English"
+          "English",
+          "German"
         ]
       },
       "labels": [
@@ -2461,17 +2497,12 @@
       "type": "section",
       "title": "Figuren 29–43",
       "url": "https://geometor.github.io/durer/underweysung/buch_04/sec_01/de.html",
+      "subtitle": "Aufgeschnittene vnnd nidergelegte Corpora Regularia",
       "kicker": "GEOMETOR • durer",
       "description": "Das Viert büchlein.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0133.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0133_g1_thumb_1a07b08b8c.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 534,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0133_g1_hero_ad5f09a9d5.webp",
-      "image_hero_width": 960,
-      "image_hero_height": 1068,
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_01/0133.g1.svg",
       "image_alt": "Fig. 29 — Regular Tetrahedron (dryanglich corpus): unfolded 4-triangle net (left), orthographic elevation inscribed in a circle labeled a, b, c, d (upper right), and orthographic plan inscribed in a circle labeled d, a, b, c (lower right), with printed numeral 29",
       "facets": {
         "languages": [
@@ -2489,12 +2520,13 @@
       "type": "section",
       "title": "Figures 29–43",
       "url": "https://geometor.github.io/durer/underweysung/buch_04/sec_01/",
+      "subtitle": "Planar Fold-Out Nets for Platonic & Archimedean Solids",
       "kicker": "GEOMETOR • durer",
       "description": "Opening of Book IV presenting planar fold-out paper nets for the regular Platonic solids, the 16-gore sphere, and seven Archimedean and non-Platonic polyhedra.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book4_platonic_nets.svg",
-      "image_alt": "Figures 29–43",
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_01/0133.g1.svg",
+      "image_alt": "Fig. 29 — Regular Tetrahedron (dryanglich corpus): unfolded 4-triangle net at left, orthographic elevation inscribed in a circle labeled a, b, c, d at upper right, and orthographic ground plan inscribed in a circle labeled d, a, b, c at lower right, with printed numeral 29",
       "media_style": "vector",
       "facets": {
         "languages": [
@@ -2517,8 +2549,8 @@
       "description": "Opening of Book IV presenting planar fold-out paper nets for the regular Platonic solids, the 16-gore sphere, and seven Archimedean and non-Platonic polyhedra.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book4_platonic_nets.svg",
-      "image_alt": "Notes — Figures 29–43",
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_01/0133.g1.svg",
+      "image_alt": "Fig. 29 — Regular Tetrahedron (dryanglich corpus): unfolded 4-triangle net at left, orthographic elevation inscribed in a circle labeled a, b, c, d at upper right, and orthographic ground plan inscribed in a circle labeled d, a, b, c at lower right, with printed numeral 29",
       "facets": {
         "languages": [
           "English",
@@ -2539,8 +2571,8 @@
       "description": "Opening of Book IV presenting planar fold-out paper nets for the regular Platonic solids, the 16-gore sphere, and seven Archimedean and non-Platonic polyhedra.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book4_platonic_nets.svg",
-      "image_alt": "Summary — Figures 29–43",
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_01/0133.g1.svg",
+      "image_alt": "Fig. 29 — Regular Tetrahedron (dryanglich corpus): unfolded 4-triangle net at left, orthographic elevation inscribed in a circle labeled a, b, c, d at upper right, and orthographic ground plan inscribed in a circle labeled d, a, b, c at lower right, with printed numeral 29",
       "facets": {
         "languages": [
           "English",
@@ -2557,18 +2589,13 @@
       "type": "section",
       "title": "Figuren 44–51",
       "url": "https://geometor.github.io/durer/underweysung/buch_04/sec_02/de.html",
+      "subtitle": "Duplicatio Cubi & Büchsenkugeln",
       "kicker": "GEOMETOR • durer",
       "description": "der einen seyten auf den puncten .d. vnd laß das stets daran haften / es schieb sich auf oder nider / vnd so du das ander teyl des richtscheyt bewegst / so peleybt mit dem mittel puncten das richtscheyt albeg auf der lini .a.b.c. vnd…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0147.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0147_g1_thumb_248dd20ebd.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 830,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0147_g1_hero_d21ff102da.webp",
-      "image_hero_width": 630,
-      "image_hero_height": 1089,
-      "image_alt": "Fig. 44 — Four-part construction for doubling the cube via Sporus's graduated-ruler neusis: two unit cubes a.b.c, semicircle d.a.e with chord e.f and sliding secant d.g.h.i (g.h = h.i), mean-proportional semicircle a.k.c yielding k.h, and face comparison of unit square 1 (a.b) and doubled-cube face 2 (k.h)",
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_02/0150.g1.svg",
+      "image_alt": "Fig. 47 — Proportional cube-scaling chart: right angle f.e.I enclosing four nested cube-face squares along diagonal e.h with vertical lines 1, 2, 3, 4 cut by oblique scaling ray e.a.b.c.d.g",
       "facets": {
         "languages": [
           "English",
@@ -2585,19 +2612,14 @@
       "type": "section",
       "title": "Figures 44–51",
       "url": "https://geometor.github.io/durer/underweysung/buch_04/sec_02/",
+      "subtitle": "The Delian Problem: Doubling the Cube & Cannonball Scaling",
       "kicker": "GEOMETOR • durer",
       "description": "Neusis cube doubling, tripling, and quadrupling via Sporus, Plato’s mechanical square, and Hero of Alexandria’s Euclidean proof, culminating in the 1-to-100-pound cannonball gauge.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0147.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0147_g1_thumb_248dd20ebd.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 830,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0147_g1_hero_d21ff102da.webp",
-      "image_hero_width": 630,
-      "image_hero_height": 1089,
-      "image_alt": "Figures 44–51",
-      "media_style": "dark-plate",
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_02/0150.g1.svg",
+      "image_alt": "Fig. 47 — Proportional cube-scaling chart: right angle f.e.I enclosing four nested cube-face squares along diagonal e.h with vertical lines 1, 2, 3, 4 cut by oblique scaling ray e.a.b.c.d.g",
+      "media_style": "vector",
       "facets": {
         "languages": [
           "English",
@@ -2619,14 +2641,8 @@
       "description": "Neusis cube doubling, tripling, and quadrupling via Sporus, Plato’s mechanical square, and Hero of Alexandria’s Euclidean proof, culminating in the 1-to-100-pound cannonball gauge.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0147.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0147_g1_thumb_248dd20ebd.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 830,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0147_g1_hero_d21ff102da.webp",
-      "image_hero_width": 630,
-      "image_hero_height": 1089,
-      "image_alt": "Fig. 44 — Four-part construction for doubling the cube via Sporus's graduated-ruler neusis: two unit cubes a.b.c, semicircle d.a.e with chord e.f and sliding secant d.g.h.i where g.h = h.i, mean-proportional semicircle a.k.c yielding k.h, and face comparison of unit square 1 and doubled-cube face 2",
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_02/0150.g1.svg",
+      "image_alt": "Fig. 47 — Proportional cube-scaling chart: right angle f.e.I enclosing four nested cube-face squares along diagonal e.h with vertical lines 1, 2, 3, 4 cut by oblique scaling ray e.a.b.c.d.g",
       "facets": {
         "languages": [
           "English",
@@ -2647,14 +2663,8 @@
       "description": "Neusis cube doubling, tripling, and quadrupling via Sporus, Plato’s mechanical square, and Hero of Alexandria’s Euclidean proof, culminating in the 1-to-100-pound cannonball gauge.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0147.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0147_g1_thumb_248dd20ebd.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 830,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0147_g1_hero_d21ff102da.webp",
-      "image_hero_width": 630,
-      "image_hero_height": 1089,
-      "image_alt": "Fig. 44 — Four-part construction for doubling the cube via Sporus's graduated-ruler neusis: two unit cubes a.b.c, semicircle d.a.e with chord e.f and sliding secant d.g.h.i where g.h = h.i, mean-proportional semicircle a.k.c yielding k.h, and face comparison of unit square 1 and doubled-cube face 2",
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_02/0150.g1.svg",
+      "image_alt": "Fig. 47 — Proportional cube-scaling chart: right angle f.e.I enclosing four nested cube-face squares along diagonal e.h with vertical lines 1, 2, 3, 4 cut by oblique scaling ray e.a.b.c.d.g",
       "facets": {
         "languages": [
           "English",
@@ -2671,18 +2681,13 @@
       "type": "section",
       "title": "Figuren 52–62",
       "url": "https://geometor.github.io/durer/underweysung/buch_04/sec_03/de.html",
+      "subtitle": "Schattenwurff, Perspectiva & Durchsehung",
       "kicker": "GEOMETOR • durer",
       "description": "Darumb mach zům ersten ein nider gedruckten grund vierecket vñ gleych wincklich. e. f. g. h. auf disse ebne stell ein würffel das wirt im grund ein gefirt felt / dann die vier oberen eck fallen auf die vier vnderen / darum̄ wirt ein…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_images/0157.g1.png",
-      "image_thumb": "https://geometor.github.io/durer/_thumbs/0157_g1_thumb_99b586ff25.webp",
-      "image_thumb_width": 480,
-      "image_thumb_height": 749,
-      "image_hero": "https://geometor.github.io/durer/_thumbs/0157_g1_hero_10cc649829.webp",
-      "image_hero_width": 960,
-      "image_hero_height": 1499,
-      "image_alt": "Fig. 52 — Dual orthographic projection of a cube and its cast shadow from a point light source: elevation (Cubus aufrecht, light o) above ground line e.h–f.g and plan (Cubus Im grund, light p, hatched shadow schatten l.m.n) on ground plane e.f.g.h",
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_03/0158.g1.svg",
+      "image_alt": "Fig. 53 — Visual angle and distance from eye a to equal-sized lines b.c (too close, obscuring sight), d.e (optimal viewing distance), and f.g (too far, rays converging too closely to resolve)",
       "facets": {
         "languages": [
           "English",
@@ -2699,12 +2704,13 @@
       "type": "section",
       "title": "Figures 52–62",
       "url": "https://geometor.github.io/durer/underweysung/buch_04/sec_03/",
+      "subtitle": "Cube Sciagraphy, Central-Projection Perspective Apparatuses & Colophon",
       "kicker": "GEOMETOR • durer",
       "description": "Orthographic shadow projection of a cube, two-view central perspective rays, the glass-pane portrait frame, the three-thread lute drawing machine (1525 AD), and Dürer’s colophon.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book4_perspective_cube_apparatus.svg",
-      "image_alt": "Figures 52–62",
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_03/0158.g1.svg",
+      "image_alt": "Fig. 53 — Visual angle and viewing distance from eye a to equal-sized lines b.c (too close, obscuring sight), d.e (optimal viewing distance), and f.g (too far, rays converging too closely to resolve), with printed numeral 53",
       "media_style": "vector",
       "facets": {
         "languages": [
@@ -2727,8 +2733,8 @@
       "description": "Orthographic shadow projection of a cube, two-view central perspective rays, the glass-pane portrait frame, the three-thread lute drawing machine (1525 AD), and Dürer’s colophon.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book4_perspective_cube_apparatus.svg",
-      "image_alt": "Notes — Figures 52–62",
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_03/0158.g1.svg",
+      "image_alt": "Fig. 53 — Visual angle and viewing distance from eye a to equal-sized lines b.c (too close, obscuring sight), d.e (optimal viewing distance), and f.g (too far, rays converging too closely to resolve), with printed numeral 53",
       "facets": {
         "languages": [
           "English",
@@ -2749,8 +2755,8 @@
       "description": "Orthographic shadow projection of a cube, two-view central perspective rays, the glass-pane portrait frame, the three-thread lute drawing machine (1525 AD), and Dürer’s colophon.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image": "https://geometor.github.io/durer/_static/figures/book4_perspective_cube_apparatus.svg",
-      "image_alt": "Summary — Figures 52–62",
+      "image": "https://geometor.github.io/durer/underweysung/buch_04/sec_03/0158.g1.svg",
+      "image_alt": "Fig. 53 — Visual angle and viewing distance from eye a to equal-sized lines b.c (too close, obscuring sight), d.e (optimal viewing distance), and f.g (too far, rays converging too closely to resolve), with printed numeral 53",
       "facets": {
         "languages": [
           "English",
@@ -2767,6 +2773,7 @@
       "type": "section",
       "title": "Berichtigungen & Keyserliche Freyheit",
       "url": "https://geometor.github.io/durer/underweysung/buch_04/sec_04/de.html",
+      "subtitle": "Errata & Keyserliche Freyheit (1525)",
       "kicker": "GEOMETOR • durer",
       "description": "WIe wol ich müglichen fleyß hab an gekert / das dise büchlein recht vnd wol corregirt auß geen möchten / noch dann haben sich durch die auß ziehung vnd wider eynsetzung der pustaben / auch die eyl etlich yrtum in worten vnd dem verstand…",
       "description_source": "fallback",
@@ -2788,6 +2795,7 @@
       "type": "section",
       "title": "Errata & Imperial Privilege",
       "url": "https://geometor.github.io/durer/underweysung/buch_04/sec_04/",
+      "subtitle": "Author’s Thirteen Corrigenda & Imperial Printing Privilege Notice",
       "kicker": "GEOMETOR • durer",
       "description": "Albrecht Dürer’s closing errata leaf listing thirteen typographical and diagram corrections across signatures B through P and announcing the forthcoming treatise on human proportion.",
       "description_source": "meta",
@@ -2877,7 +2885,8 @@
       "description": "The table below links the thirteen canonical mathematical loci across Books I–IV of Albrecht Dürer’s Underweysung der Messung (1525) to their algebraic fields in geometor.durer and sister editions across the GEOMETOR Digital Scriptorium.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image_alt": "Cross-Corpus Concordance (Underweysung ↔ GEOMETOR)"
+      "image": "https://geometor.github.io/durer/_static/figures/book4_dodecahedron_net.svg",
+      "image_alt": "Instruction in Measurement"
     },
     "underweysung/glossary": {
       "id": "underweysung/glossary",
@@ -2889,7 +2898,8 @@
       "description": "Dürer’s workshop verb in Books I, III, and IV (“to steal off”) for transferring coordinates and chord widths between elevation (aufgezogner Grund) and ground plan (nidergedruckter Grund) via perpendicular projectors.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/durer/_static/medallion.svg",
-      "image_alt": "Bilingual Technical Glossary (1525 German • 1532 Latin)",
+      "image": "https://geometor.github.io/durer/_static/figures/book4_dodecahedron_net.svg",
+      "image_alt": "Instruction in Measurement",
       "labels": [
         "term-abstelen",
         "term-aufgezogner-grund",
@@ -3702,6 +3712,7 @@
     "cite-durer-1532-camerarius": "sources/durer-1532-camerarius",
     "cite-durer-1538": "sources/durer-1538",
     "sources": "sources/index",
+    "buch-01-de": "underweysung/buch_01/de",
     "buch-01": "underweysung/buch_01/index",
     "buch_01": "underweysung/buch_01/index",
     "unit-1-lines-spirals-conics": "underweysung/buch_01/index",
@@ -3735,6 +3746,7 @@
     "buch_01-sec_05-notes": "underweysung/buch_01/sec_05/notes",
     "buch_01-sec_05-summary": "underweysung/buch_01/sec_05/summary",
     "buch_01-summary": "underweysung/buch_01/summary",
+    "buch-02-de": "underweysung/buch_02/de",
     "buch-02": "underweysung/buch_02/index",
     "buch_02": "underweysung/buch_02/index",
     "unit-2-polygons-tilings-quadrature": "underweysung/buch_02/index",
@@ -3763,6 +3775,7 @@
     "buch_02-sec_04-notes": "underweysung/buch_02/sec_04/notes",
     "buch_02-sec_04-summary": "underweysung/buch_02/sec_04/summary",
     "buch_02-summary": "underweysung/buch_02/summary",
+    "buch-03-de": "underweysung/buch_03/de",
     "buch-03": "underweysung/buch_03/index",
     "buch_03": "underweysung/buch_03/index",
     "unit-3-architecture-gnomonics-typography": "underweysung/buch_03/index",
@@ -3791,6 +3804,7 @@
     "buch_03-sec_04-notes": "underweysung/buch_03/sec_04/notes",
     "buch_03-sec_04-summary": "underweysung/buch_03/sec_04/summary",
     "buch_03-summary": "underweysung/buch_03/summary",
+    "buch-04-de": "underweysung/buch_04/de",
     "buch-04": "underweysung/buch_04/index",
     "buch_04": "underweysung/buch_04/index",
     "unit-4-polyhedral-nets-perspective": "underweysung/buch_04/index",

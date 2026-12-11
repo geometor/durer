@@ -1,5 +1,6 @@
 :layout: book
 :title: Figuren 6–33
+:subtitle: Schneckenlinien, Schrauffenlinien & Eyerlini
 :canonical_id: I.6–33
 :breadcrumb_title: I.6–33
 :order: 3
@@ -17,24 +18,20 @@ Figuren 6–33
 WO nun angezeagt ist / was ein lini / eyn breyte oder ebne / vnd eyn Corpus / das ist eyn leib sey so muß man auch wyssen / Das solche ding / sie seyen groß oder kleyn / durch kunst gemessen můgen werden / dann das maß ereicht das fern vnd nahent / Nun will ich erstlich wider vornen anheben / vnnd will etlich gemessen linien zyhen / die dann in etlichen wercken dinstlich zů brauchen sind / Es ist wyßlich / das auß einer lini allein villerley gestalt gezogen / vnnd im auffreissen / angezeigt můgen werden / Aber erstlich will ich ein schnecken lini / mit dem zirkel zyhen / auff einer ebne / dann es wirdet sich der planus oder ebne / stettigs müssen brauchen lassen / es sey vmb der lini oder Corpus willen / Dise schneckenlini reiß ich also / ich mach ein auffrechte lini die sey oben .a. vnden .b. die theyl ich mit dreyen punckten .c.d.e / in vier gleiche felt / Darnach teyl ich .d.e. mit einē punckten .f. in zwey gleiche felt / Darnach setz ich auff die recht seytten der lini ein .g. auff die linck ein .h. darnach nym ich ein zirckel / vnd setz jn mit dem einen fuß in den punckten .d. vnnd mit dem andern in den punckten .a. vnd reiß auff die seyten .h. byß vnden in den punckten .b. Darnach nym ich den zirckel vnd setz jn mit dem ein fuß in den punckten .f. vnd mit dem andern fuß auff den punckten .c. vnnd reiß gegen der seyten .g. byß vnden in den punckten .b. Aber nym ich den zirckel / setz jn mit dem ein fuß in den puncktē d. vnd reiß gegen der seyten .h. mit dem andern fuß auß dem punckten .c. byß in den punckten .e. Darnach setz ich den zirckel mit dem einen fuß in den punckten .f. vnd den andern in den punckten .d. vnnd reiß von dann auff die seyten .g. byß in den puncktē .e. Darnach setz ich den zirckel auff die lini .a.b. mit dem einen fuß / mitten zwischen .d.f. vnd den andern fuß setz ich in den punckten .d. vnd reiß von dann auff die seytten .h. byß in den punckten .f. Also ist dise lini vertig / vnd ist zůuil dingen gebreuchlich vnd vnder andern / ist sie
 zů einem hornaffen / an ein capitel nützlich / Vnd das destbaß zůuersteen / hab ich zwů gerad zwerchlini hie vnden auffgeryssen / auß den zweyen puncktē .a.c. vnd von der schnecken lini hyndersich gezogen.
 
-Dise Schnecken lini ist mit dem zirckel zogen.
+Dise Schnecken lini ist mit dem zirckel zogen (:g:`a–b <0010.g1:/axis/>`, :g:`s1 <0010.g1:s1>`, :g:`s2 <0010.g1:s2>`, :g:`s3 <0010.g1:s3>`, :g:`s4 <0010.g1:s4>`, :g:`a–1 <0010.g1:/tan1/>`, :g:`c–1 <0010.g1:/tan2/>`).
 
-.. figure:: 0010.g1.png
-   :class: archival-plate
+.. picture:: 0010.g1.svg
    :alt: Fig. 6 — Compass-constructed semicircle spiral (Schnecken lini) on vertical axis a–b with centers d, f, and midpoint of d–f, lateral markers g and h, horizontal tangents extended from a and c to a 4-part vertical scale 1–4, and numeral 6
-
-   Fig. 6 — Compass-constructed semicircle spiral (Schnecken lini) on vertical axis a–b with centers d, f, midpoint of d–f, lateral markers g and h, horizontal tangents, and vertical scale 1–4.
+   :caption: Fig. 6 — Compass-constructed semicircle spiral (Schnecken lini) on vertical axis a–b with centers d, f, midpoint of d–f, lateral markers g and h, horizontal tangents, and vertical scale 1–4.
 
 NVn will ich ein andre schnecken lini / vnd einer andern weiß zihen / die in vil dingen zů brauchen vnd fast nützlich ist / wirdet auch vil darauß erlernt / sie ist auch an der vorigen lini stat zů brauchen / jren anfang nym ich auß dem mittel punckten / von dañ geet jr leng in die weyten / so fern man will / doch bleybt jr felt / zwischen der vberlegung der liniē alweg gleich weit darzwischen / allein im ersten vmlauff nit / aber dise schneckenlini / mach ich also ich setz ein punckten .a. vnd reiß ein zirckelris darum so weit ich die schnecken lini will lauffen lassen / Vnd teyl dise runde lini mit .12. punckten in .12. gleiche felt / darnach reiß ich auß dem Centro .a. ein gerade lini vbersich byß an den runden ryß der ende sey .b. in den selben punckten setz ich .12. vnnd heb die teylung der punckten des runden ryß an zů zelen gegen der lincken hand / 1 / 2 / 3 / ꝛc. byß herum auff die 12. Aber die gerad lini .a. b. teyl ich mit .23. punckten in .24. gleiche felt vnd heb am .a. an zů zellen / 1 / 2 / 3 / ꝛc. Darnach nym ich ein gerad richtscheyt vnd stich die punckten der itzt gemelten lini .a.b. darauff vnd bezeychens mit jren zyffern / vnd leg das bey der myndern zal mit dem ein ort .a. auff den Centrum .a. vnd / mit dem ort .b. auff den zirkelryß auff den punckten .1. vnnd wo dann das richtscheyt mit seim punckteu .1. hyn zeygt da setz ich auch ein punckten .1. Also far ich zů ring herumb zů allen zalen im zirckelryß vnd laß allweg das richtscheyt im Centro .a. stet bleiben / so werden die punckten des richtscheyt alle puncktē der schneckenlini anzeygen durch die zal wo man sie hyn setzen soll / Darumb merck eben auff die zal so kanst du nit jrre werden / Aber so die lini zwyfach vber einander laufft / vnd im zirckelriß nun .12. stett / aber im vmlauffeten richtscheyt .23. so hab acht das die zal des richtscheytz ordenlich fürge / dann zů der zal .1. kumbt .13. auff / 2 / 14 / 3 / 15 / 4 / 16 / 5 / 17 / 6 / 18 / 7 / 19 / 8 / 20 / 9 / 21 / 10 / 22 / 11 / 23 /
 man mag auch dise lini vilfeltig vbereinander zihen / wer seyn bedarff / der mehr die zal im richtscheyt mit den punckten / vnd laß die punckten im zirckelryß vngeendert / dise schnecken lini ist hiebey also auff geryssen mit allen zyffern / So man aber dise schnecken lini recht sehen vnd brauchen will / muß man die zirckellini vñ das puncktirt richtscheyt mit allen jren ziffern dannen thůn / dardurch dann die schneckenlini gemacht ist worden / vnd allein die schnecken lini mit jren punckten bleiben vnd ledig steen lassen / vnd wie sie gezogen sollen werden / also hab ich sie zweymal wie obgemelt hie nach auffgeryssen / Vnnd sonderlich hab ich zů der ledigen schneckenlini zwů gestrackt linien gethan vnnd vberzwerch gezogen gegen der lincken hand / zů gleichenn wincklen / die ober auß dem punckten .12. da das .b. stett / aber die vnnder von dem punckten .12. der schnecken lini / auff das man sehe was vnderschydt sie gegen der ersten hab.
 
-Die Schnecken lini /
+Die :g:`Schnecken lini <0011.g1:spiral>` (:g:`a–b <0011.g1:/d_0/>`, :g:`outer <0011.g1:(outer)>`) /
 
-.. figure:: 0011.g1.png
-   :class: archival-plate
+.. picture:: 0011.g1.svg
    :alt: Fig. 7 — Two-turn Archimedean spiral (Die Schnecken lini) constructed in a 12-division circle around center a with graduated vertical radius a–b (1–23) and spiral vertices numbered 1–23
-
-   Fig. 7 — Two-turn Archimedean spiral (Die Schnecken lini) constructed in a 12-division circle around center a with graduated radius a–b (1–23) and spiral points 1–23.
+   :caption: Fig. 7 — Two-turn Archimedean spiral (Die Schnecken lini) constructed in a 12-division circle around center a with graduated radius a–b (1–23) and spiral points 1–23.
 
 Schnecken lini ledig /
 

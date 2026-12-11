@@ -1,5 +1,6 @@
 :layout: book
 :title: Figures 43–51
+:subtitle: Proportional Line Progressions, Circular Ordinates & Book I Epilogue
 :canonical_id: I.43–51
 :breadcrumb_title: I.43–51
 :order: 5
@@ -16,6 +17,8 @@
 
 Figures 43–51
 =============
+
+.. rubric:: *Vergleichung der Linien & Beschluß des ersten Büchleins*
 
 Straight lines stand in length against one another in manifold sorts and families; part of these
 distinctions I will show, because they are useful for many things, since one can make manifold
@@ -144,7 +147,7 @@ against one another.
 
 That I shift the compass along the straight lines ``a`` or ``b``, however, is done out of sound
 geometric fitness: for :person:`Euclid <euclid>` proves in :ref:`Book III, tenth theorem,
-eleventh proposition <euclid:iii.11>` of his *Elements* (:cite:`euclid:elements`) that when a
+eleventh proposition <euclid:iii.11>` of his *Elements* (:cite:`Euclid, Elements <euclid:elements>`) that when a
 larger and a smaller circle touch one another internally, the two centers of both circles always
 stand upon a single straight line; and moreover this straight line drawn through both centers
 always shows the point where the circles touch one another. Understand this thus: draw from

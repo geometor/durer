@@ -1,5 +1,6 @@
 :layout: book
 :title: Lateinisch ABC (A–Z)
+:subtitle: Das Lateinisch ABC in der Rechten Fierung
 :canonical_id: III.ABC
 :breadcrumb_title: III.ABC
 :order: 3

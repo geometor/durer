@@ -1,5 +1,6 @@
 :layout: book
 :title: Figuren 21–25
+:subtitle: Zirckelründung, Rosen & Ebne Pflasterung
 :canonical_id: II.21–25
 :breadcrumb_title: II.21–25
 :order: 3
@@ -25,29 +26,21 @@ Welicher in einer cirkellini ein.6.ecketten stern will reysen / der mach jn mit 
 Item ein andre meinung / reyß auß einen Centrum.a.ein cirkellini / die teyl mit vier puncten.a.b.c.d. in vier gleyche teyl / also das / das.b.oben / das.c.vnden / vnd.d.e.auf beden seyten ste / Daanach teyl.b.d. mit einem puncten.o.vñ.b.e.mit einem puncten.q.vñ.e.c.mit eim punctē.p.vnd.c.d.mit einem punctē r. / ytlichs in zwey gleyche teyl. Darnach nym ein cirkel / setz jn mit dem ein fuß / in den puncten / b.vnnd mit dem andern fuß / reyß auß dem.f.durch das.a. ins.g.Darnach setz den cirkel mit dem ein fuß in dʒ c.vnd reyß mit dem anderen fuß.f.a.i.zůsamen.Darnach setz den cirkel in das.e.vnd reyß mit dem andern fuß.m.a.n.zůsamen.Darnach setz den cirkel mit dem ein fuß in den puncten.d.vnd mit dem andern reyß.k.a.l zůsamen. Darnach setz den cirkel in den puncten.o.vñ reyß mit dem andern fuß durch das.a.auf bede seyten / an die cirkellini / vñ setz in die selben puncten zwischen.b.m ein.s. vnd zwischē.d.h.ein.t. Darnach setz den cirkel in den puncten.p.vñ reyß mit dem andern fuß durch dʒ.a.auf bede seyten der cirkellini / in die selben puncten / setz zwischē.l.c.ein.v.vnd zwischen.g.e.ein.x.Darnach setz den cirkel in den puncten.r. vnnd reyß mit dem anderen fuß durch dʒ.a. an beden seyten in die cirkellini / in die selben puncten setz zwischen.f.d.ein.y.vnnd zwischen.c.n.ein.z.Darnach nym den cirkel / setz jn in den puncten.q.vnd reyß mit dem anderen fuß durch das.a.zů bedē seyten an die cirkellini / in die selbē puncten setz zwischen.k.b. ein.a1.vñ zwischē.e.i.ein.a2.Darnach reyß die zwen ryß / in allen spitzigen bletteren / die van den cirkelliniē wordē sind also setz den cirkel mit dem ein fuß in den puncten.g.vnnd reyß mit dem anderenn / den ersten ryß in dem spitzigē blat gegen.k.a1. Darnach setz den cirkel in den puncten.10.vñ reyß mit dem andern fuß auß dem Centrum.a.im forgemelten blat / den anderen ryß / also thů jm durch alle sechs spitzige bletter / vnnd such diser ryß centra / in den puncten der bustaben der spitzigen bletteren. Es sind auch zweyerley
 steren zůreysen / auß eim fünfeck / vnd sibeneck / thů jm also / reyß ein cirkellinien vmb ein fünf / vnd auch vmb ein sibenn eck. Darnach setz ein cirkel mit dem einen fuß in der puncten einen / der im cirkelryß stett / vnnd thů den anderen fuß / so weyt auf / das er die zwen negsten puncten in den seyten růr / vnd reyß rund von eim zům anderen / also far zů rings herumb / das thů im fünf vñ siben teylen. so sichstu wʒ disse ryß für zwen sterē machē. Wie ich sölichs alles hernach aufgerissen hab / auß solichem würst du geursacht vil anders mer zů ziehen. Es ist auch vill seltzams maßwerchs / Durch die drümer des cirkels zů reyssen.
 
-.. figure:: 0063.g1.png
-   :class: archival-plate
+.. picture:: 0063.g1.svg
    :alt: Fig. 21a — 3×3 square-lattice circle packing (nine tangent circles in nine squares)
+   :caption: Fig. 21a — 3×3 square-lattice circle packing (nine tangent circles inscribed in nine equal squares).
 
-   Fig. 21a — 3×3 square-lattice circle packing (nine tangent circles inscribed in nine equal squares).
-
-.. figure:: 0063.g2.png
-   :class: archival-plate
+.. picture:: 0063.g2.svg
    :alt: Fig. 21b — Hexagonal/rhombic circle packing inside a 24-triangle rectangle 1.2.3.4 with centers a through r (7 whole and 10 half circles)
+   :caption: Fig. 21b — Hexagonal/rhombic circle packing inside rectangle 1.2.3.4 divided into 24 equilateral triangles with centers a through r.
 
-   Fig. 21b — Hexagonal/rhombic circle packing inside rectangle 1.2.3.4 divided into 24 equilateral triangles with centers a through r.
-
-.. figure:: 0063.g3.png
-   :class: archival-plate
+.. picture:: 0063.g3.svg
    :alt: Fig. 21 — Twelve overlapping circles passing through center a (1–12) with four concentric inner circles a, b, c, d, e
+   :caption: Fig. 21 — Twelve overlapping circles passing through center a (1–12) with four concentric inner circles a, b, c, d, e.
 
-   Fig. 21 — Twelve overlapping circles passing through center a (1–12) with four concentric inner circles a, b, c, d, e.
-
-.. figure:: 0064.g1.png
-   :class: archival-plate
+.. picture:: 0064.g1.svg
    :alt: Fig. 21c — Six-pointed compass star rosette inscribed in circle a with perimeter points b, c, d, e, f, g
-
-   Fig. 21c — Six-pointed compass star rosette inscribed in circle a with perimeter vertices b, c, d, e, f, g.
+   :caption: Fig. 21c — Six-pointed compass star rosette inscribed in circle a with perimeter vertices b, c, d, e, f, g.
 
 .. figure:: 0064.g2.png
    :class: archival-plate
@@ -115,11 +108,9 @@ Du magst auch fünf rosen van den fünfecken zůsamen setzen / die all an einand
 
    Fig. 24b — Dürer's five-fold pentagonal rosette tiling with narrow 36-degree rhombic interstices (proto-Penrose packing).
 
-.. figure:: 0067.g2.png
-   :class: archival-plate
+.. picture:: 0067.g2.svg
    :alt: Fig. 24c — Cluster of five six-pentagon rosettes (fünf rosen van den fünfecken) touching at their outer vertices
-
-   Fig. 24c — Cluster of five six-pentagon rosettes (fünf rosen van den fünfecken) linked vertex-to-vertex.
+   :caption: Fig. 24c — Cluster of five six-pentagon rosettes (fünf rosen van den fünfecken) linked vertex-to-vertex.
 
 ITem die sechs eck will ich dreyerley weyß zůsamen setzen. Erstlich steck ich sie in ein ander / das all seyten eck vnd winckel an einander an růren / vnd nichts lers von feldt darzwischen bleybt.
 

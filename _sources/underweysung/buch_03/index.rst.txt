@@ -1,16 +1,17 @@
 :layout: book
 :type: book
+:canonical_id: Book III
 :order: 3
 :nav_title: Book III
 :breadcrumb_title: Book III
 :title: Book III
+:subtitle: Columns, Monuments, Nuremberg Sundials & Geometric Typography
 :book_subtitle: Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer
 :author: Albrecht Dürer
 :year: 1525
-:tracks: English: index | Summary: summary
+:tracks: English: index | German: de | Summary: summary
 :excerpt: Architectural columns, triumphal monuments, Nuremberg 49° sundials, optical tower lettering, Roman Antiqua capitals A–Z, and modular Gothic Textura.
 :featured_image: /_static/figures/book3_roman_letter_a.svg
-:canonical_id: Book III
 
 .. _buch-03:
 .. _buch_03:
@@ -36,4 +37,5 @@ Sections
 .. toctree::
    :hidden:
 
+   de
    summary

@@ -1,99 +1,154 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" viewBox="0 0 840 480" role="img">
-  <style>
+<svg xmlns="http://www.w3.org/2000/svg" class="geometor-svg euclid-graphic" viewBox="0 0 840 480" data-initial-viewbox="0 0 840 480" data-coord-space="math" data-graphic-id="book4_platonic_nets">
+  <style type="text/css">
 .euclid-graphic {
-    --svg-bg: #fafaf9;
-    --ink: #1c1917;
-    --label-halo: rgba(250, 250, 249, 0.92);
-    --grid-stroke: #94a3b8;
-    --aux-stroke: #64748b;
-    --durer-stroke: #b45309;
-    --durer-fill: #f59e0b;
-    --euclid-stroke: #0369a1;
-    --euclid-fill: #0ea5e9;
-    --accent-stroke: #0f766e;
-    --accent-fill: #14b8a6;
-    --violet-stroke: #7c3aed;
-    --crimson-stroke: #be123c;
-    font-family: "Inter", "Fira Sans", "Segoe UI", system-ui, sans-serif;
+    --geom-bg: #fafaf9;
+    --geom-fg: #18181b;
+    --geom-muted: #64748b;
+    --geom-grid: #94a3b8;
+    --geom-label-halo: rgba(250, 250, 249, 0.92);
+    --geom-accent: #b45309;
+    --geom-accent-fill: #f59e0b;
+    --geom-coincide: #0369a1;
+    --geom-coincide-fill: #0ea5e9;
+    --geom-assert: #0f766e;
+    --geom-assert-fill: #14b8a6;
+    --geom-violet: #7c3aed;
+    --geom-crimson: #be123c;
+    --geom-font-sans: "Fira Sans Condensed", "Fira Sans", system-ui, -apple-system, sans-serif;
+    font-family: var(--geom-font-sans);
   }
   @media (prefers-color-scheme: dark) {
     .euclid-graphic {
-      --svg-bg: #141417;
-      --ink: #f4f4f5;
-      --label-halo: rgba(20, 20, 23, 0.92);
-      --grid-stroke: #64748b;
-      --aux-stroke: #94a3b8;
-      --durer-stroke: #fbbf24;
-      --durer-fill: #fbbf24;
-      --euclid-stroke: #38bdf8;
-      --euclid-fill: #38bdf8;
-      --accent-stroke: #2dd4bf;
-      --accent-fill: #2dd4bf;
-      --violet-stroke: #c084fc;
-      --crimson-stroke: #fb7185;
+      --geom-bg: #141417;
+      --geom-fg: #f4f4f5;
+      --geom-muted: #94a3b8;
+      --geom-grid: #64748b;
+      --geom-label-halo: rgba(20, 20, 23, 0.92);
+      --geom-accent: #fbbf24;
+      --geom-accent-fill: #fbbf24;
+      --geom-coincide: #38bdf8;
+      --geom-coincide-fill: #38bdf8;
+      --geom-assert: #2dd4bf;
+      --geom-assert-fill: #2dd4bf;
+      --geom-violet: #c084fc;
+      --geom-crimson: #fb7185;
     }
   }
-  [data-theme="dark"] .euclid-graphic {
-    --svg-bg: #141417;
-    --ink: #f4f4f5;
-    --label-halo: rgba(20, 20, 23, 0.92);
-    --grid-stroke: #64748b;
-    --aux-stroke: #94a3b8;
-    --durer-stroke: #fbbf24;
-    --durer-fill: #fbbf24;
-    --euclid-stroke: #38bdf8;
-    --euclid-fill: #38bdf8;
-    --accent-stroke: #2dd4bf;
-    --accent-fill: #2dd4bf;
-    --violet-stroke: #c084fc;
-    --crimson-stroke: #fb7185;
+  [data-theme="dark"] .euclid-graphic,
+  [data-geom-theme="dark"] .euclid-graphic {
+    --geom-bg: #141417;
+    --geom-fg: #f4f4f5;
+    --geom-muted: #94a3b8;
+    --geom-grid: #64748b;
+    --geom-label-halo: rgba(20, 20, 23, 0.92);
+    --geom-accent: #fbbf24;
+    --geom-accent-fill: #fbbf24;
+    --geom-coincide: #38bdf8;
+    --geom-coincide-fill: #38bdf8;
+    --geom-assert: #2dd4bf;
+    --geom-assert-fill: #2dd4bf;
+    --geom-violet: #c084fc;
+    --geom-crimson: #fb7185;
   }
-  .euclid-graphic .canvas-bg { fill: #fafaf9; fill: var(--svg-bg); }
-  .euclid-graphic .geom-circle { fill: none; stroke: var(--aux-stroke); stroke-width: 1.35; stroke-dasharray: 5 3.5; opacity: 0.72; }
-  .euclid-graphic .geom-circle.primary-circle { stroke: var(--euclid-stroke); stroke-width: 2.15; stroke-dasharray: none; opacity: 0.95; }
-  .euclid-graphic .geom-circle.bowl-circle { stroke: var(--durer-stroke); stroke-width: 2.35; stroke-dasharray: none; opacity: 0.95; }
-  .euclid-graphic .geom-circle.serif-circle { stroke: var(--violet-stroke); stroke-width: 1.55; stroke-dasharray: 4 2.5; opacity: 0.85; }
-  .euclid-graphic .geom-line { fill: none; stroke: var(--grid-stroke); stroke-width: 1.25; stroke-dasharray: 4 3; opacity: 0.65; }
-  .euclid-graphic .geom-line.ray-line { stroke: var(--durer-stroke); stroke-width: 1.5; stroke-dasharray: 5 3; opacity: 0.82; }
-  .euclid-graphic .geom-segment { fill: none; stroke: var(--ink); stroke-width: 1.9; stroke-linecap: round; }
-  .euclid-graphic .geom-segment.fold-seam { stroke: var(--euclid-stroke); stroke-width: 1.85; stroke-dasharray: 6 3.5; }
-  .euclid-graphic .geom-segment.cut-seam { stroke: var(--ink); stroke-width: 2.15; }
-  .euclid-graphic .geom-segment.spiral-seg { stroke: var(--durer-stroke); stroke-width: 2.55; }
-  .euclid-graphic .geom-segment.sector-seg { stroke: var(--grid-stroke); stroke-width: 1.05; stroke-dasharray: 3 3; opacity: 0.58; }
-  .euclid-graphic .geom-segment.accent-seg { stroke: var(--accent-stroke); stroke-width: 2.35; }
-  .euclid-graphic .geom-segment.projector-seg { stroke: var(--grid-stroke); stroke-width: 1.1; stroke-dasharray: 3 3; opacity: 0.7; }
-  .euclid-graphic .geom-polygon { fill: var(--euclid-fill); fill-opacity: 0.08; stroke: var(--euclid-stroke); stroke-width: 2.15; stroke-linejoin: round; }
-  .euclid-graphic .geom-polygon.durer-poly { fill: var(--durer-fill); fill-opacity: 0.11; stroke: var(--durer-stroke); stroke-width: 2.4; }
-  .euclid-graphic .geom-polygon.euclid-poly { fill: var(--euclid-fill); fill-opacity: 0.08; stroke: var(--euclid-stroke); stroke-width: 2.2; stroke-dasharray: 7 3.5; }
-  .euclid-graphic .geom-polygon.frame-poly { fill: none; stroke: var(--grid-stroke); stroke-width: 1.5; stroke-dasharray: 5 3; }
-  .euclid-graphic .geom-polygon.glyph-poly { fill: var(--durer-fill); fill-opacity: 0.16; stroke: var(--durer-stroke); stroke-width: 2.35; }
-  .euclid-graphic .geom-polygon.counter-poly { fill: var(--svg-bg); fill-opacity: 0.92; stroke: var(--euclid-stroke); stroke-width: 1.85; }
-  .euclid-graphic .geom-polygon.net-3gon { fill: var(--euclid-fill); fill-opacity: 0.11; stroke: none; }
-  .euclid-graphic .geom-polygon.net-4gon { fill: var(--durer-fill); fill-opacity: 0.13; stroke: none; }
-  .euclid-graphic .geom-polygon.net-5gon { fill: var(--accent-fill); fill-opacity: 0.13; stroke: none; }
-  .euclid-graphic .geom-point { fill: var(--ink); stroke: var(--svg-bg); stroke-width: 1.4; }
-  .euclid-graphic .geom-point.durer-pt { fill: var(--durer-stroke); }
-  .euclid-graphic .geom-point.euclid-pt { fill: var(--euclid-stroke); }
-  .euclid-graphic .geom-point.accent-pt { fill: var(--crimson-stroke); }
+  .euclid-graphic .canvas-bg { fill: var(--geom-bg, #fafaf9); }
+  .euclid-graphic .geom-circle { fill: none; stroke: var(--geom-muted, #64748b); stroke-width: 1.35; stroke-dasharray: 5 3.5; opacity: 0.72; }
+  .euclid-graphic .geom-circle.primary-circle { stroke: var(--geom-coincide, #0369a1); stroke-width: 2.15; stroke-dasharray: none; opacity: 0.95; }
+  .euclid-graphic .geom-circle.bowl-circle { stroke: var(--geom-accent, #b45309); stroke-width: 2.35; stroke-dasharray: none; opacity: 0.95; }
+  .euclid-graphic .geom-circle.serif-circle { stroke: var(--geom-violet, #7c3aed); stroke-width: 1.55; stroke-dasharray: 4 2.5; opacity: 0.85; }
+  .euclid-graphic .geom-line { fill: none; stroke: var(--geom-grid, #94a3b8); stroke-width: 1.25; stroke-dasharray: 4 3; opacity: 0.65; }
+  .euclid-graphic .geom-line.ray-line { stroke: var(--geom-accent, #b45309); stroke-width: 1.5; stroke-dasharray: 5 3; opacity: 0.82; }
+  .euclid-graphic .geom-segment { fill: none; stroke: var(--geom-fg, #18181b); stroke-width: 1.9; stroke-linecap: round; }
+  .euclid-graphic .geom-segment.fold-seam { stroke: var(--geom-coincide, #0369a1); stroke-width: 1.85; stroke-dasharray: 6 3.5; }
+  .euclid-graphic .geom-segment.cut-seam { stroke: var(--geom-fg, #18181b); stroke-width: 2.15; }
+  .euclid-graphic .geom-segment.spiral-seg { stroke: var(--geom-accent, #b45309); stroke-width: 2.55; }
+  .euclid-graphic .geom-segment.sector-seg { stroke: var(--geom-grid, #94a3b8); stroke-width: 1.05; stroke-dasharray: 3 3; opacity: 0.58; }
+  .euclid-graphic .geom-segment.accent-seg { stroke: var(--geom-assert, #0f766e); stroke-width: 2.35; }
+  .euclid-graphic .geom-segment.projector-seg { stroke: var(--geom-grid, #94a3b8); stroke-width: 1.1; stroke-dasharray: 3 3; opacity: 0.7; }
+  .euclid-graphic .geom-polygon { fill: var(--geom-coincide-fill, #0ea5e9); fill-opacity: 0.08; stroke: var(--geom-coincide, #0369a1); stroke-width: 2.15; stroke-linejoin: round; }
+  .euclid-graphic .geom-polygon.durer-poly { fill: var(--geom-accent-fill, #f59e0b); fill-opacity: 0.11; stroke: var(--geom-accent, #b45309); stroke-width: 2.4; }
+  .euclid-graphic .geom-polygon.euclid-poly { fill: var(--geom-coincide-fill, #0ea5e9); fill-opacity: 0.08; stroke: var(--geom-coincide, #0369a1); stroke-width: 2.2; stroke-dasharray: 7 3.5; }
+  .euclid-graphic .geom-polygon.frame-poly { fill: none; stroke: var(--geom-grid, #94a3b8); stroke-width: 1.5; stroke-dasharray: 5 3; }
+  .euclid-graphic .geom-polygon.glyph-poly { fill: var(--geom-accent-fill, #f59e0b); fill-opacity: 0.16; stroke: var(--geom-accent, #b45309); stroke-width: 2.35; }
+  .euclid-graphic .geom-polygon.counter-poly { fill: var(--geom-bg, #fafaf9); fill-opacity: 0.92; stroke: var(--geom-coincide, #0369a1); stroke-width: 1.85; }
+  .euclid-graphic .geom-polygon.net-3gon { fill: var(--geom-coincide-fill, #0ea5e9); fill-opacity: 0.11; stroke: none; }
+  .euclid-graphic .geom-polygon.net-4gon { fill: var(--geom-accent-fill, #f59e0b); fill-opacity: 0.13; stroke: none; }
+  .euclid-graphic .geom-polygon.net-5gon { fill: var(--geom-assert-fill, #14b8a6); fill-opacity: 0.13; stroke: none; }
+  .euclid-graphic .geom-point { fill: var(--geom-fg, #18181b); stroke: var(--geom-bg, #fafaf9); stroke-width: 1.4; }
+  .euclid-graphic .geom-point.durer-pt { fill: var(--geom-accent, #b45309); }
+  .euclid-graphic .geom-point.euclid-pt { fill: var(--geom-coincide, #0369a1); }
+  .euclid-graphic .geom-point.accent-pt { fill: var(--geom-crimson, #be123c); }
+  .euclid-graphic .geom-label,
   .euclid-graphic .euclid-label {
-    fill: var(--ink);
-    font-size: 13px;
-    font-weight: 650;
+    fill: var(--geom-fg, #18181b);
+    font-family: var(--geom-font-sans);
+    font-size: 13.5px;
+    font-weight: 700;
+    font-style: normal;
     paint-order: stroke fill;
-    stroke: var(--label-halo);
+    stroke: var(--geom-label-halo, rgba(250, 250, 249, 0.92));
     stroke-width: 3.5px;
     stroke-linejoin: round;
     user-select: none;
   }
-  .euclid-graphic .euclid-sub { font-size: 9.6px; font-weight: 650; }
+  .euclid-graphic .euclid-sub { font-size: 9.8px; font-weight: 700; font-style: normal; }
   .euclid-graphic .caption-note {
-    fill: var(--aux-stroke);
+    fill: var(--geom-muted, #64748b);
+    font-family: var(--geom-font-sans);
     font-size: 12px;
-    font-weight: 550;
+    font-weight: 600;
+    font-style: normal;
   }
+  .euclid-graphic .geom-tick-mark {
+    stroke: var(--geom-assert, #0f766e);
+    stroke-width: 2;
+    stroke-linecap: round;
+    fill: none;
+  }
+  .euclid-graphic .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease; }
+  .euclid-graphic [data-ref]:hover,
+  .euclid-graphic .highlight,
+  .euclid-graphic .geom-highlight-active {
+    opacity: 1 !important;
+    stroke: var(--geom-accent, #b45309) !important;
+    cursor: pointer;
+  }
+  .euclid-graphic text[data-ref]:hover,
+  .euclid-graphic text.highlight,
+  .euclid-graphic text.geom-highlight-active,
+  .euclid-graphic text.geom-highlight-active * {
+    opacity: 1 !important;
+    fill: var(--geom-accent, #b45309) !important;
+    stroke: var(--geom-label-halo, rgba(250, 250, 249, 0.92)) !important;
+  }
+  .euclid-graphic circle.geom-point.geom-highlight-active,
+  .euclid-graphic .geom-point:hover {
+    opacity: 1 !important;
+    fill: var(--geom-accent, #b45309) !important;
+  }
+  .euclid-graphic .geom-assert-active {
+    opacity: 1 !important;
+    stroke: var(--geom-assert, #0f766e) !important;
+  }
+  .euclid-graphic path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+  .euclid-graphic path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+  .euclid-graphic path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
   </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark"/>
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark"/>
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+  </defs>
   <rect class="canvas-bg" x="0" y="0" width="840" height="480" rx="8"/>
-  <g class="layer-polygons">
+  <g data-layer="graphics" id="graphics">
     <polygon class="geom-polygon net-3gon" data-ref="&lt; A B C &gt;" points="123.66,240 186.71,240 155.19,185.4"/>
     <polygon class="geom-polygon net-3gon" data-ref="&lt; B A D &gt;" points="186.71,240 123.66,240 155.19,294.6"/>
     <polygon class="geom-polygon net-3gon" data-ref="&lt; C B E &gt;" points="155.19,185.4 186.71,240 218.24,185.4"/>
@@ -112,10 +167,6 @@
     <polygon class="geom-polygon net-4gon" data-ref="&lt; T S Y Z &gt;" points="628.07,240 691.12,240 691.12,176.95 628.07,176.95"/>
     <polygon class="geom-polygon net-4gon" data-ref="&lt; Q T AA BB &gt;" points="628.07,303.05 628.07,240 565.02,240 565.02,303.05"/>
     <polygon class="geom-polygon net-4gon" data-ref="&lt; Z Y CC DD &gt;" points="628.07,176.95 691.12,176.95 691.12,113.9 628.07,113.9"/>
-  </g>
-  <g class="layer-circles">
-  </g>
-  <g class="layer-segments">
     <path class="geom-segment fold-seam" data-ref="/ A B /" d="M 123.66 240 L 155.19 240 L 186.71 240"/>
     <path class="geom-segment fold-seam" data-ref="/ B C /" d="M 186.71 240 L 170.95 212.7 L 155.19 185.4"/>
     <path class="geom-segment fold-seam" data-ref="/ C A /" d="M 155.19 185.4 L 139.42 212.7 L 123.66 240"/>
@@ -162,7 +213,74 @@
     <path class="geom-segment cut-seam" data-ref="/ CC DD /" d="M 691.12 113.9 L 659.59 113.9 L 628.07 113.9"/>
     <path class="geom-segment cut-seam" data-ref="/ DD Z /" d="M 628.07 113.9 L 628.07 145.42 L 628.07 176.95"/>
   </g>
-  <g class="layer-points">
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; A B C &gt;" points="123.66,240 186.71,240 155.19,185.4"/>
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; B A D &gt;" points="186.71,240 123.66,240 155.19,294.6"/>
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; C B E &gt;" points="155.19,185.4 186.71,240 218.24,185.4"/>
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; A C F &gt;" points="123.66,240 155.19,185.4 92.14,185.4"/>
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; G H I &gt;" points="344.34,240 375.86,185.4 312.81,185.4"/>
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; G J H &gt;" points="344.34,240 407.39,240 375.86,185.4"/>
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; H J K &gt;" points="375.86,185.4 407.39,240 438.92,185.4"/>
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; K J L &gt;" points="438.92,185.4 407.39,240 470.44,240"/>
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; J M N &gt;" points="407.39,240 375.86,294.6 438.92,294.6"/>
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; J G M &gt;" points="407.39,240 344.34,240 375.86,294.6"/>
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; M G O &gt;" points="375.86,294.6 344.34,240 312.81,294.6"/>
+    <polygon class="geom-polygon net-3gon geom-overlay" data-ref="&lt; O G P &gt;" points="312.81,294.6 344.34,240 281.29,240"/>
+    <polygon class="geom-polygon net-4gon geom-overlay" data-ref="&lt; Q R S T &gt;" points="628.07,303.05 691.12,303.05 691.12,240 628.07,240"/>
+    <polygon class="geom-polygon net-4gon geom-overlay" data-ref="&lt; R Q U V &gt;" points="691.12,303.05 628.07,303.05 628.07,366.1 691.12,366.1"/>
+    <polygon class="geom-polygon net-4gon geom-overlay" data-ref="&lt; S R W X &gt;" points="691.12,240 691.12,303.05 754.17,303.05 754.17,240"/>
+    <polygon class="geom-polygon net-4gon geom-overlay" data-ref="&lt; T S Y Z &gt;" points="628.07,240 691.12,240 691.12,176.95 628.07,176.95"/>
+    <polygon class="geom-polygon net-4gon geom-overlay" data-ref="&lt; Q T AA BB &gt;" points="628.07,303.05 628.07,240 565.02,240 565.02,303.05"/>
+    <polygon class="geom-polygon net-4gon geom-overlay" data-ref="&lt; Z Y CC DD &gt;" points="628.07,176.95 691.12,176.95 691.12,113.9 628.07,113.9"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ A B /" d="M 123.66 240 L 155.19 240 L 186.71 240"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ B C /" d="M 186.71 240 L 170.95 212.7 L 155.19 185.4"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ C A /" d="M 155.19 185.4 L 139.42 212.7 L 123.66 240"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ A D /" d="M 123.66 240 L 139.42 267.3 L 155.19 294.6"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ D B /" d="M 155.19 294.6 L 170.95 267.3 L 186.71 240"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ B E /" d="M 186.71 240 L 202.47 212.7 L 218.24 185.4"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ E C /" d="M 218.24 185.4 L 186.71 185.4 L 155.19 185.4"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ C F /" d="M 155.19 185.4 L 123.66 185.4 L 92.14 185.4"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ F A /" d="M 92.14 185.4 L 107.9 212.7 L 123.66 240"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ G H /" d="M 344.34 240 L 360.1 212.7 L 375.86 185.4"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ G J /" d="M 344.34 240 L 375.86 240 L 407.39 240"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ J H /" d="M 407.39 240 L 391.63 212.7 L 375.86 185.4"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ J K /" d="M 407.39 240 L 423.15 212.7 L 438.92 185.4"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ J M /" d="M 407.39 240 L 391.63 267.3 L 375.86 294.6"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ G M /" d="M 344.34 240 L 360.1 267.3 L 375.86 294.6"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ G O /" d="M 344.34 240 L 328.58 267.3 L 312.81 294.6"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ H I /" d="M 375.86 185.4 L 344.34 185.4 L 312.81 185.4"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ I G /" d="M 312.81 185.4 L 328.58 212.7 L 344.34 240"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ K H /" d="M 438.92 185.4 L 407.39 185.4 L 375.86 185.4"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ J L /" d="M 407.39 240 L 438.92 240 L 470.44 240"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ L K /" d="M 470.44 240 L 454.68 212.7 L 438.92 185.4"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ M N /" d="M 375.86 294.6 L 407.39 294.6 L 438.92 294.6"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ N J /" d="M 438.92 294.6 L 423.15 267.3 L 407.39 240"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ O M /" d="M 312.81 294.6 L 344.34 294.6 L 375.86 294.6"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ G P /" d="M 344.34 240 L 312.81 240 L 281.29 240"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ P O /" d="M 281.29 240 L 297.05 267.3 L 312.81 294.6"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ Q R /" d="M 628.07 303.05 L 659.59 303.05 L 691.12 303.05"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ R S /" d="M 691.12 303.05 L 691.12 271.53 L 691.12 240"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ S T /" d="M 691.12 240 L 659.59 240 L 628.07 240"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ T Q /" d="M 628.07 240 L 628.07 271.53 L 628.07 303.05"/>
+    <path class="geom-segment fold-seam geom-overlay" data-ref="/ Y Z /" d="M 691.12 176.95 L 659.59 176.95 L 628.07 176.95"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ Q U /" d="M 628.07 303.05 L 628.07 334.58 L 628.07 366.1"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ U V /" d="M 628.07 366.1 L 659.59 366.1 L 691.12 366.1"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ V R /" d="M 691.12 366.1 L 691.12 334.58 L 691.12 303.05"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ R W /" d="M 691.12 303.05 L 722.64 303.05 L 754.17 303.05"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ W X /" d="M 754.17 303.05 L 754.17 271.53 L 754.17 240"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ X S /" d="M 754.17 240 L 722.64 240 L 691.12 240"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ S Y /" d="M 691.12 240 L 691.12 208.47 L 691.12 176.95"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ Z T /" d="M 628.07 176.95 L 628.07 208.47 L 628.07 240"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ T AA /" d="M 628.07 240 L 596.54 240 L 565.02 240"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ AA BB /" d="M 565.02 240 L 565.02 271.53 L 565.02 303.05"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ BB Q /" d="M 565.02 303.05 L 596.54 303.05 L 628.07 303.05"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ Y CC /" d="M 691.12 176.95 L 691.12 145.42 L 691.12 113.9"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ CC DD /" d="M 691.12 113.9 L 659.59 113.9 L 628.07 113.9"/>
+    <path class="geom-segment cut-seam geom-overlay" data-ref="/ DD Z /" d="M 628.07 113.9 L 628.07 145.42 L 628.07 176.95"/>
+  </g>
+  <g data-layer="elements" id="elements">
+  </g>
+  <g data-layer="points" id="points">
     <circle class="geom-point" data-ref="A" data-aliases="A,A" data-latex-x="0" data-latex-y="\frac{1}{2}" cx="123.66" cy="240" r="2.4"><title>A: (0, \frac{1}{2})</title></circle>
     <circle class="geom-point" data-ref="B" data-aliases="B,B" data-latex-x="1" data-latex-y="\frac{1}{2}" cx="186.71" cy="240" r="2.4"><title>B: (1, \frac{1}{2})</title></circle>
     <circle class="geom-point" data-ref="C" data-aliases="C,C" data-latex-x="\frac{1}{2}" data-latex-y="\frac{1}{2} + \frac{\sqrt{3}}{2}" cx="155.19" cy="185.4" r="2.4"><title>C: (\frac{1}{2}, \frac{1}{2} + \frac{\sqrt{3}}{2})</title></circle>
@@ -194,7 +312,7 @@
     <circle class="geom-point" data-ref="CC" data-aliases="CC,CC" data-latex-x="9" data-latex-y="\frac{5}{2}" cx="691.12" cy="113.9" r="2.4"><title>CC: (9, \frac{5}{2})</title></circle>
     <circle class="geom-point" data-ref="DD" data-aliases="DD,DD" data-latex-x="8" data-latex-y="\frac{5}{2}" cx="628.07" cy="113.9" r="2.4"><title>DD: (8, \frac{5}{2})</title></circle>
   </g>
-  <g class="layer-labels">
+  <g data-layer="labels" id="labels">
     <text class="caption-note" x="155.19" y="388.17" text-anchor="middle">Tetrahedron (Fig. 29)</text>
     <text class="caption-note" x="388.47" y="388.17" text-anchor="middle">Octahedron (Fig. 30)</text>
     <text class="caption-note" x="659.59" y="388.17" text-anchor="middle">Cube (Fig. 32)</text>

@@ -1,5 +1,6 @@
 :layout: book
 :title: Latin Alphabet (A–Z)
+:subtitle: Typography: Roman Antiqua Capital Alphabet (A–Z) & Specimen Plates
 :canonical_id: III.ABC
 :breadcrumb_title: III.ABC
 :order: 3
@@ -16,6 +17,8 @@
 
 Latin Alphabet (A–Z)
 ====================
+
+.. rubric:: *Das Lateinisch ABC in der Rechten Fierung*
 
 The Latin Alphabet (*Antiqua*) in the Square
 --------------------------------------------

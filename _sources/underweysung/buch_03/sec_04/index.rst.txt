@@ -1,5 +1,6 @@
 :layout: book
 :title: Textura Alphabet
+:subtitle: Typography: Modular Gothic Textura Minuscules, Specimen Plate & Book III Colophon
 :canonical_id: III.Textura
 :breadcrumb_title: III.Textura
 :order: 4
@@ -16,6 +17,8 @@
 
 Textura Alphabet
 ================
+
+.. rubric:: *Die Textur Buchstaben & Beschluß des drytten Büchleins*
 
 The Old *Textura* Minuscules
 ----------------------------

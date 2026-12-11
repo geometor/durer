@@ -1,0 +1,470 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1486 1855" width="1486" height="1855" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0144.g1" data-folio="0144" data-graphic="g1">
+  <style type="text/css">
+:root {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #000000;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-font-sans: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-bg: #1e1e20;
+        --geom-point-stroke: #1e1e20;
+        --geom-poly-fill: #d6cfc5;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+      }
+    }
+    [data-theme="dark"] .euclid-graphic,
+    [data-geom-theme="dark"] .euclid-graphic {
+      --geom-fg: #d6cfc5;
+      --geom-bg: #1e1e20;
+      --geom-point-stroke: #1e1e20;
+      --geom-poly-fill: #d6cfc5;
+      --geom-accent: #e8b85a;
+      --geom-assert: #5ec27e;
+    }
+    .euclid-graphic {
+      font-family: var(--geom-font-sans);
+      font-style: normal;
+      font-weight: 700;
+    }
+    .geom-line {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-bold {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+    .geom-circle, .geom-curve, .geom-ellipse {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-arc {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.1;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-dashed, .geom-aux, .geom-construction {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 1.6;
+      stroke-dasharray: 5, 3.5;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert, #16a34a);
+      stroke-width: 2;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill, #000000);
+      fill-opacity: 0.03;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .geom-polygon-stroked {
+      fill: var(--geom-poly-fill, #000000);
+      fill-opacity: 0.04;
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linejoin: round;
+    }
+    .geom-point {
+      fill: var(--geom-fg, #18181b);
+      stroke: var(--geom-point-stroke, #ffffff);
+      stroke-width: 1;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: var(--geom-font-sans);
+      font-size: 16px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-label-lg {
+      font-family: var(--geom-font-sans);
+      font-size: 22px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-label-sm {
+      font-family: var(--geom-font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    [data-ref]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent, #c88a1e) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text.highlight, text.geom-highlight-active, text.geom-highlight-active * {
+      opacity: 1 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: none !important;
+    }
+    .geom-polygon:hover, .geom-polygon.highlight, polygon.geom-highlight-active, path.geom-polygon.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.22 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: var(--geom-accent, #c88a1e) !important;
+    }
+    .geom-point:hover, .geom-point.highlight, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: none !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert, #16a34a) !important;
+    }
+    path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+    path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+    path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark"/>
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark"/>
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <polygon data-ref="Oct_0" data-type="polygon" points="682.62,932.44 806.38,930.56 898.79,839.77 900.9,706.43 812.65,615.48 684.89,619.36 598.48,714.15 596.37,843.49" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_S1" data-type="polygon" points="806.38,930.56 682.62,932.44 680.51,1059.78 808.27,1055.9" class="geom-polygon-stroked"/>
+    <polygon data-ref="Oct_S" data-type="polygon" points="808.27,1055.9 680.51,1059.78 588.1,1154.57 591.98,1285.91 678.24,1376.86 806,1376.98 896.41,1286.19 896.52,1148.85" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_S2" data-type="polygon" points="806,1376.98 678.24,1376.86 680.13,1510.2 805.89,1510.32" class="geom-polygon-stroked"/>
+    <polygon data-ref="Oct_bot" data-type="polygon" points="805.89,1510.32 680.13,1510.2 587.72,1602.99 587.6,1734.33 677.86,1827.29 805.62,1827.4 896.03,1734.61 896.14,1603.27" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_E1" data-type="polygon" points="900.9,706.43 898.79,839.77 1028.55,835.88 1026.66,702.54" class="geom-polygon-stroked"/>
+    <polygon data-ref="Oct_E" data-type="polygon" points="1026.66,702.54 1028.55,835.88 1114.8,918.83 1242.56,916.95 1328.97,824.16 1333.09,692.82 1246.83,605.87 1117.07,609.75" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_E2" data-type="polygon" points="1333.09,692.82 1328.97,824.16 1460.73,820.27 1460.84,708.93" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_N1" data-type="polygon" points="684.89,619.36 812.65,615.48 808.76,488.14 683,488.02" class="geom-polygon-stroked"/>
+    <polygon data-ref="Oct_N" data-type="polygon" points="683,488.02 808.76,488.14 905.17,389.35 905.28,258.01 817.03,171.05 695.27,176.94 598.86,267.73 598.75,395.07" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_N2" data-type="polygon" points="695.27,176.94 817.03,171.05 815.14,43.71 695.38,47.6" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_W1" data-type="polygon" points="596.37,843.49 598.48,714.15 466.72,718.04 466.61,843.38" class="geom-polygon-stroked"/>
+    <polygon data-ref="Oct_W" data-type="polygon" points="466.61,843.38 466.72,718.04 370.46,623.08 242.71,612.97 154.29,723.76 154.18,851.1 242.44,938.05 370.2,936.17" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_W2" data-type="polygon" points="154.18,851.1 154.29,723.76 26.54,711.64 24.43,850.98" class="geom-polygon-stroked"/>
+    <polygon data-ref="Hex_SE1" data-type="polygon" points="898.79,839.77 806.38,930.56 839.34,1045.45 960.71,1079.56 1051.12,986.77 1020.17,871.87" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_SE" data-type="polygon" points="1051.12,986.77 960.71,1079.56 1048.97,1174.51 1139.38,1077.72" class="geom-polygon-stroked"/>
+    <polygon data-ref="Hex_SE2" data-type="polygon" points="1139.38,1077.72 1048.97,1174.51 1079.92,1299.4 1197.3,1327.51 1291.71,1236.72 1266.75,1113.82" class="geom-polygon-stroked"/>
+    <polygon data-ref="Hex_NE1" data-type="polygon" points="812.65,615.48 900.9,706.43 1022.33,668.54 1055.51,547.71 969.25,454.76 849.82,490.64" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_NE" data-type="polygon" points="969.25,454.76 1055.51,547.71 1145.92,450.92 1059.67,359.97" class="geom-polygon-stroked"/>
+    <polygon data-ref="Hex_NE2" data-type="polygon" points="1059.67,359.97 1145.92,450.92 1267.35,413.04 1302.53,292.2 1218.27,201.25 1096.84,237.13" class="geom-polygon-stroked"/>
+    <polygon data-ref="Hex_NW1" data-type="polygon" points="598.48,714.15 684.89,619.36 645.93,492.47 522.56,466.36 436.15,563.15 469.1,686.05" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_NW" data-type="polygon" points="436.15,563.15 522.56,466.36 424.3,369.41 353.89,466.2" class="geom-polygon-stroked"/>
+    <polygon data-ref="Hex_NW2" data-type="polygon" points="353.89,466.2 424.3,369.41 393.35,238.52 275.97,198.41 185.56,299.2 214.52,416.1" class="geom-polygon-stroked"/>
+    <polygon data-ref="Hex_SW1" data-type="polygon" points="682.62,932.44 596.37,843.49 464.93,879.37 431.76,998.21 522.02,1089.16 643.45,1057.28" class="geom-polygon-stroked"/>
+    <polygon data-ref="Sq_SW" data-type="polygon" points="522.02,1089.16 431.76,998.21 339.35,1091 427.6,1181.95" class="geom-polygon-stroked"/>
+    <polygon data-ref="Hex_SW2" data-type="polygon" points="427.6,1181.95 339.35,1091 219.92,1130.88 182.74,1259.72 273,1346.67 392.43,1310.79" class="geom-polygon-stroked"/>
+    <path data-ref="fold0" data-type="segment" class="geom-line" d="M 682.62 932.44 L 744.5 931.5 L 806.38 930.56"/>
+    <path data-ref="fold1" data-type="segment" class="geom-line" d="M 806.38 930.56 L 852.58 885.16 L 898.79 839.77"/>
+    <path data-ref="fold2" data-type="segment" class="geom-line" d="M 898.79 839.77 L 899.85 773.1 L 900.9 706.43"/>
+    <path data-ref="fold3" data-type="segment" class="geom-line" d="M 900.9 706.43 L 856.78 660.95 L 812.65 615.48"/>
+    <path data-ref="fold4" data-type="segment" class="geom-line" d="M 812.65 615.48 L 748.77 617.42 L 684.89 619.36"/>
+    <path data-ref="fold5" data-type="segment" class="geom-line" d="M 684.89 619.36 L 641.68 666.76 L 598.48 714.15"/>
+    <path data-ref="fold6" data-type="segment" class="geom-line" d="M 598.48 714.15 L 597.42 778.82 L 596.37 843.49"/>
+    <path data-ref="fold7" data-type="segment" class="geom-line" d="M 596.37 843.49 L 639.49 887.97 L 682.62 932.44"/>
+    <path data-ref="fold8" data-type="segment" class="geom-line" d="M 680.51 1059.78 L 744.39 1057.84 L 808.27 1055.9"/>
+    <path data-ref="fold9" data-type="segment" class="geom-line" d="M 678.24 1376.86 L 742.12 1376.92 L 806 1376.98"/>
+    <path data-ref="fold10" data-type="segment" class="geom-line" d="M 680.13 1510.2 L 743.01 1510.26 L 805.89 1510.32"/>
+    <path data-ref="fold11" data-type="segment" class="geom-line" d="M 1028.55 835.88 L 1027.6 769.21 L 1026.66 702.54"/>
+    <path data-ref="fold12" data-type="segment" class="geom-line" d="M 1328.97 824.16 L 1331.03 758.49 L 1333.09 692.82"/>
+    <path data-ref="fold13" data-type="segment" class="geom-line" d="M 808.76 488.14 L 745.88 488.08 L 683 488.02"/>
+    <path data-ref="fold14" data-type="segment" class="geom-line" d="M 817.03 171.05 L 756.15 174 L 695.27 176.94"/>
+    <path data-ref="fold15" data-type="segment" class="geom-line" d="M 466.72 718.04 L 466.67 780.71 L 466.61 843.38"/>
+    <path data-ref="fold16" data-type="segment" class="geom-line" d="M 154.29 723.76 L 154.24 787.43 L 154.18 851.1"/>
+    <path data-ref="fold17" data-type="segment" class="geom-line" d="M 960.71 1079.56 L 1005.92 1033.16 L 1051.12 986.77"/>
+    <path data-ref="fold18" data-type="segment" class="geom-line" d="M 1048.97 1174.51 L 1094.17 1126.11 L 1139.38 1077.72"/>
+    <path data-ref="fold19" data-type="segment" class="geom-line" d="M 1055.51 547.71 L 1012.38 501.23 L 969.25 454.76"/>
+    <path data-ref="fold20" data-type="segment" class="geom-line" d="M 1145.92 450.92 L 1102.79 405.44 L 1059.67 359.97"/>
+    <path data-ref="fold21" data-type="segment" class="geom-line" d="M 522.56 466.36 L 479.35 514.76 L 436.15 563.15"/>
+    <path data-ref="fold22" data-type="segment" class="geom-line" d="M 424.3 369.41 L 389.1 417.81 L 353.89 466.2"/>
+    <path data-ref="fold23" data-type="segment" class="geom-line" d="M 431.76 998.21 L 476.89 1043.68 L 522.02 1089.16"/>
+    <path data-ref="fold24" data-type="segment" class="geom-line" d="M 339.35 1091 L 383.48 1136.47 L 427.6 1181.95"/>
+    <path data-ref="cut0" data-type="segment" class="geom-bold" d="M 682.62 932.44 L 681.57 996.11 L 680.51 1059.78"/>
+    <path data-ref="cut1" data-type="segment" class="geom-bold" d="M 808.27 1055.9 L 807.32 993.23 L 806.38 930.56"/>
+    <path data-ref="cut2" data-type="segment" class="geom-bold" d="M 680.51 1059.78 L 634.3 1107.18 L 588.1 1154.57"/>
+    <path data-ref="cut3" data-type="segment" class="geom-bold" d="M 588.1 1154.57 L 590.04 1220.24 L 591.98 1285.91"/>
+    <path data-ref="cut4" data-type="segment" class="geom-bold" d="M 591.98 1285.91 L 635.11 1331.39 L 678.24 1376.86"/>
+    <path data-ref="cut5" data-type="segment" class="geom-bold" d="M 806 1376.98 L 851.2 1331.58 L 896.41 1286.19"/>
+    <path data-ref="cut6" data-type="segment" class="geom-bold" d="M 896.41 1286.19 L 896.47 1217.52 L 896.52 1148.85"/>
+    <path data-ref="cut7" data-type="segment" class="geom-bold" d="M 896.52 1148.85 L 852.39 1102.37 L 808.27 1055.9"/>
+    <path data-ref="cut8" data-type="segment" class="geom-bold" d="M 678.24 1376.86 L 679.19 1443.53 L 680.13 1510.2"/>
+    <path data-ref="cut9" data-type="segment" class="geom-bold" d="M 805.89 1510.32 L 805.94 1443.65 L 806 1376.98"/>
+    <path data-ref="cut10" data-type="segment" class="geom-bold" d="M 680.13 1510.2 L 633.92 1556.6 L 587.72 1602.99"/>
+    <path data-ref="cut11" data-type="segment" class="geom-bold" d="M 587.72 1602.99 L 587.66 1668.66 L 587.6 1734.33"/>
+    <path data-ref="cut12" data-type="segment" class="geom-bold" d="M 587.6 1734.33 L 632.73 1780.81 L 677.86 1827.29"/>
+    <path data-ref="cut13" data-type="segment" class="geom-bold" d="M 677.86 1827.29 L 741.74 1827.34 L 805.62 1827.4"/>
+    <path data-ref="cut14" data-type="segment" class="geom-bold" d="M 805.62 1827.4 L 850.82 1781.01 L 896.03 1734.61"/>
+    <path data-ref="cut15" data-type="segment" class="geom-bold" d="M 896.03 1734.61 L 896.09 1668.94 L 896.14 1603.27"/>
+    <path data-ref="cut16" data-type="segment" class="geom-bold" d="M 896.14 1603.27 L 851.01 1556.8 L 805.89 1510.32"/>
+    <path data-ref="cut17" data-type="segment" class="geom-bold" d="M 898.79 839.77 L 963.67 837.82 L 1028.55 835.88"/>
+    <path data-ref="cut18" data-type="segment" class="geom-bold" d="M 1026.66 702.54 L 963.78 704.48 L 900.9 706.43"/>
+    <path data-ref="cut19" data-type="segment" class="geom-bold" d="M 1028.55 835.88 L 1071.68 877.36 L 1114.8 918.83"/>
+    <path data-ref="cut20" data-type="segment" class="geom-bold" d="M 1114.8 918.83 L 1178.68 917.89 L 1242.56 916.95"/>
+    <path data-ref="cut21" data-type="segment" class="geom-bold" d="M 1242.56 916.95 L 1285.77 870.55 L 1328.97 824.16"/>
+    <path data-ref="cut22" data-type="segment" class="geom-bold" d="M 1333.09 692.82 L 1289.96 649.34 L 1246.83 605.87"/>
+    <path data-ref="cut23" data-type="segment" class="geom-bold" d="M 1246.83 605.87 L 1181.95 607.81 L 1117.07 609.75"/>
+    <path data-ref="cut24" data-type="segment" class="geom-bold" d="M 1117.07 609.75 L 1071.87 656.15 L 1026.66 702.54"/>
+    <path data-ref="cut25" data-type="segment" class="geom-bold" d="M 1328.97 824.16 L 1394.85 822.22 L 1460.73 820.27"/>
+    <path data-ref="cut26" data-type="segment" class="geom-bold" d="M 1460.73 820.27 L 1460.79 764.6 L 1460.84 708.93"/>
+    <path data-ref="cut27" data-type="segment" class="geom-bold" d="M 1460.84 708.93 L 1396.96 700.88 L 1333.09 692.82"/>
+    <path data-ref="cut28" data-type="segment" class="geom-bold" d="M 812.65 615.48 L 810.7 551.81 L 808.76 488.14"/>
+    <path data-ref="cut29" data-type="segment" class="geom-bold" d="M 683 488.02 L 683.95 553.69 L 684.89 619.36"/>
+    <path data-ref="cut30" data-type="segment" class="geom-bold" d="M 808.76 488.14 L 856.97 438.74 L 905.17 389.35"/>
+    <path data-ref="cut31" data-type="segment" class="geom-bold" d="M 905.17 389.35 L 905.23 323.68 L 905.28 258.01"/>
+    <path data-ref="cut32" data-type="segment" class="geom-bold" d="M 905.28 258.01 L 861.16 214.53 L 817.03 171.05"/>
+    <path data-ref="cut33" data-type="segment" class="geom-bold" d="M 695.27 176.94 L 647.06 222.33 L 598.86 267.73"/>
+    <path data-ref="cut34" data-type="segment" class="geom-bold" d="M 598.86 267.73 L 598.8 331.4 L 598.75 395.07"/>
+    <path data-ref="cut35" data-type="segment" class="geom-bold" d="M 598.75 395.07 L 640.87 441.54 L 683 488.02"/>
+    <path data-ref="cut36" data-type="segment" class="geom-bold" d="M 817.03 171.05 L 816.08 107.38 L 815.14 43.71"/>
+    <path data-ref="cut37" data-type="segment" class="geom-bold" d="M 815.14 43.71 L 755.26 45.66 L 695.38 47.6"/>
+    <path data-ref="cut38" data-type="segment" class="geom-bold" d="M 695.38 47.6 L 695.33 112.27 L 695.27 176.94"/>
+    <path data-ref="cut39" data-type="segment" class="geom-bold" d="M 598.48 714.15 L 532.6 716.09 L 466.72 718.04"/>
+    <path data-ref="cut40" data-type="segment" class="geom-bold" d="M 466.61 843.38 L 531.49 843.43 L 596.37 843.49"/>
+    <path data-ref="cut41" data-type="segment" class="geom-bold" d="M 466.72 718.04 L 418.59 670.56 L 370.46 623.08"/>
+    <path data-ref="cut42" data-type="segment" class="geom-bold" d="M 370.46 623.08 L 306.59 618.03 L 242.71 612.97"/>
+    <path data-ref="cut43" data-type="segment" class="geom-bold" d="M 242.71 612.97 L 198.5 668.36 L 154.29 723.76"/>
+    <path data-ref="cut44" data-type="segment" class="geom-bold" d="M 154.18 851.1 L 198.31 894.58 L 242.44 938.05"/>
+    <path data-ref="cut45" data-type="segment" class="geom-bold" d="M 242.44 938.05 L 306.32 937.11 L 370.2 936.17"/>
+    <path data-ref="cut46" data-type="segment" class="geom-bold" d="M 370.2 936.17 L 418.4 889.77 L 466.61 843.38"/>
+    <path data-ref="cut47" data-type="segment" class="geom-bold" d="M 154.29 723.76 L 90.42 717.7 L 26.54 711.64"/>
+    <path data-ref="cut48" data-type="segment" class="geom-bold" d="M 26.54 711.64 L 25.48 781.31 L 24.43 850.98"/>
+    <path data-ref="cut49" data-type="segment" class="geom-bold" d="M 24.43 850.98 L 89.31 851.04 L 154.18 851.1"/>
+    <path data-ref="cut50" data-type="segment" class="geom-bold" d="M 806.38 930.56 L 822.86 988 L 839.34 1045.45"/>
+    <path data-ref="cut51" data-type="segment" class="geom-bold" d="M 839.34 1045.45 L 900.02 1062.5 L 960.71 1079.56"/>
+    <path data-ref="cut52" data-type="segment" class="geom-bold" d="M 1051.12 986.77 L 1035.64 929.32 L 1020.17 871.87"/>
+    <path data-ref="cut53" data-type="segment" class="geom-bold" d="M 1020.17 871.87 L 959.48 855.82 L 898.79 839.77"/>
+    <path data-ref="cut54" data-type="segment" class="geom-bold" d="M 960.71 1079.56 L 1004.84 1127.03 L 1048.97 1174.51"/>
+    <path data-ref="cut55" data-type="segment" class="geom-bold" d="M 1139.38 1077.72 L 1095.25 1032.24 L 1051.12 986.77"/>
+    <path data-ref="cut56" data-type="segment" class="geom-bold" d="M 1048.97 1174.51 L 1064.44 1236.95 L 1079.92 1299.4"/>
+    <path data-ref="cut57" data-type="segment" class="geom-bold" d="M 1079.92 1299.4 L 1138.61 1313.45 L 1197.3 1327.51"/>
+    <path data-ref="cut58" data-type="segment" class="geom-bold" d="M 1197.3 1327.51 L 1244.5 1282.11 L 1291.71 1236.72"/>
+    <path data-ref="cut59" data-type="segment" class="geom-bold" d="M 1291.71 1236.72 L 1279.23 1175.27 L 1266.75 1113.82"/>
+    <path data-ref="cut60" data-type="segment" class="geom-bold" d="M 1266.75 1113.82 L 1203.07 1095.77 L 1139.38 1077.72"/>
+    <path data-ref="cut61" data-type="segment" class="geom-bold" d="M 900.9 706.43 L 961.62 687.49 L 1022.33 668.54"/>
+    <path data-ref="cut62" data-type="segment" class="geom-bold" d="M 1022.33 668.54 L 1038.92 608.13 L 1055.51 547.71"/>
+    <path data-ref="cut63" data-type="segment" class="geom-bold" d="M 969.25 454.76 L 909.53 472.7 L 849.82 490.64"/>
+    <path data-ref="cut64" data-type="segment" class="geom-bold" d="M 849.82 490.64 L 831.23 553.06 L 812.65 615.48"/>
+    <path data-ref="cut65" data-type="segment" class="geom-bold" d="M 1055.51 547.71 L 1100.72 499.31 L 1145.92 450.92"/>
+    <path data-ref="cut66" data-type="segment" class="geom-bold" d="M 1059.67 359.97 L 1014.46 407.36 L 969.25 454.76"/>
+    <path data-ref="cut67" data-type="segment" class="geom-bold" d="M 1145.92 450.92 L 1206.64 431.98 L 1267.35 413.04"/>
+    <path data-ref="cut68" data-type="segment" class="geom-bold" d="M 1267.35 413.04 L 1284.94 352.62 L 1302.53 292.2"/>
+    <path data-ref="cut69" data-type="segment" class="geom-bold" d="M 1302.53 292.2 L 1260.4 246.73 L 1218.27 201.25"/>
+    <path data-ref="cut70" data-type="segment" class="geom-bold" d="M 1218.27 201.25 L 1157.55 219.19 L 1096.84 237.13"/>
+    <path data-ref="cut71" data-type="segment" class="geom-bold" d="M 1096.84 237.13 L 1078.25 298.55 L 1059.67 359.97"/>
+    <path data-ref="cut72" data-type="segment" class="geom-bold" d="M 684.89 619.36 L 665.41 555.91 L 645.93 492.47"/>
+    <path data-ref="cut73" data-type="segment" class="geom-bold" d="M 645.93 492.47 L 584.25 479.41 L 522.56 466.36"/>
+    <path data-ref="cut74" data-type="segment" class="geom-bold" d="M 436.15 563.15 L 452.62 624.6 L 469.1 686.05"/>
+    <path data-ref="cut75" data-type="segment" class="geom-bold" d="M 469.1 686.05 L 533.79 700.1 L 598.48 714.15"/>
+    <path data-ref="cut76" data-type="segment" class="geom-bold" d="M 522.56 466.36 L 473.43 417.89 L 424.3 369.41"/>
+    <path data-ref="cut77" data-type="segment" class="geom-bold" d="M 353.89 466.2 L 395.02 514.68 L 436.15 563.15"/>
+    <path data-ref="cut78" data-type="segment" class="geom-bold" d="M 424.3 369.41 L 408.82 303.96 L 393.35 238.52"/>
+    <path data-ref="cut79" data-type="segment" class="geom-bold" d="M 393.35 238.52 L 334.66 218.46 L 275.97 198.41"/>
+    <path data-ref="cut80" data-type="segment" class="geom-bold" d="M 275.97 198.41 L 230.77 248.81 L 185.56 299.2"/>
+    <path data-ref="cut81" data-type="segment" class="geom-bold" d="M 185.56 299.2 L 200.04 357.65 L 214.52 416.1"/>
+    <path data-ref="cut82" data-type="segment" class="geom-bold" d="M 214.52 416.1 L 284.2 441.15 L 353.89 466.2"/>
+    <path data-ref="cut83" data-type="segment" class="geom-bold" d="M 596.37 843.49 L 530.65 861.43 L 464.93 879.37"/>
+    <path data-ref="cut84" data-type="segment" class="geom-bold" d="M 464.93 879.37 L 448.35 938.79 L 431.76 998.21"/>
+    <path data-ref="cut85" data-type="segment" class="geom-bold" d="M 522.02 1089.16 L 582.73 1073.22 L 643.45 1057.28"/>
+    <path data-ref="cut86" data-type="segment" class="geom-bold" d="M 643.45 1057.28 L 663.04 994.86 L 682.62 932.44"/>
+    <path data-ref="cut87" data-type="segment" class="geom-bold" d="M 431.76 998.21 L 385.55 1044.6 L 339.35 1091"/>
+    <path data-ref="cut88" data-type="segment" class="geom-bold" d="M 427.6 1181.95 L 474.81 1135.56 L 522.02 1089.16"/>
+    <path data-ref="cut89" data-type="segment" class="geom-bold" d="M 339.35 1091 L 279.63 1110.94 L 219.92 1130.88"/>
+    <path data-ref="cut90" data-type="segment" class="geom-bold" d="M 219.92 1130.88 L 201.33 1195.3 L 182.74 1259.72"/>
+    <path data-ref="cut91" data-type="segment" class="geom-bold" d="M 182.74 1259.72 L 227.87 1303.19 L 273 1346.67"/>
+    <path data-ref="cut92" data-type="segment" class="geom-bold" d="M 273 1346.67 L 332.72 1328.73 L 392.43 1310.79"/>
+    <path data-ref="cut93" data-type="segment" class="geom-bold" d="M 392.43 1310.79 L 410.02 1246.37 L 427.6 1181.95"/>
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <polygon data-ref="Oct_0" points="682.62,932.44 806.38,930.56 898.79,839.77 900.9,706.43 812.65,615.48 684.89,619.36 598.48,714.15 596.37,843.49" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_S1" points="806.38,930.56 682.62,932.44 680.51,1059.78 808.27,1055.9" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Oct_S" points="808.27,1055.9 680.51,1059.78 588.1,1154.57 591.98,1285.91 678.24,1376.86 806,1376.98 896.41,1286.19 896.52,1148.85" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_S2" points="806,1376.98 678.24,1376.86 680.13,1510.2 805.89,1510.32" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Oct_bot" points="805.89,1510.32 680.13,1510.2 587.72,1602.99 587.6,1734.33 677.86,1827.29 805.62,1827.4 896.03,1734.61 896.14,1603.27" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_E1" points="900.9,706.43 898.79,839.77 1028.55,835.88 1026.66,702.54" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Oct_E" points="1026.66,702.54 1028.55,835.88 1114.8,918.83 1242.56,916.95 1328.97,824.16 1333.09,692.82 1246.83,605.87 1117.07,609.75" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_E2" points="1333.09,692.82 1328.97,824.16 1460.73,820.27 1460.84,708.93" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_N1" points="684.89,619.36 812.65,615.48 808.76,488.14 683,488.02" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Oct_N" points="683,488.02 808.76,488.14 905.17,389.35 905.28,258.01 817.03,171.05 695.27,176.94 598.86,267.73 598.75,395.07" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_N2" points="695.27,176.94 817.03,171.05 815.14,43.71 695.38,47.6" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_W1" points="596.37,843.49 598.48,714.15 466.72,718.04 466.61,843.38" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Oct_W" points="466.61,843.38 466.72,718.04 370.46,623.08 242.71,612.97 154.29,723.76 154.18,851.1 242.44,938.05 370.2,936.17" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_W2" points="154.18,851.1 154.29,723.76 26.54,711.64 24.43,850.98" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Hex_SE1" points="898.79,839.77 806.38,930.56 839.34,1045.45 960.71,1079.56 1051.12,986.77 1020.17,871.87" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_SE" points="1051.12,986.77 960.71,1079.56 1048.97,1174.51 1139.38,1077.72" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Hex_SE2" points="1139.38,1077.72 1048.97,1174.51 1079.92,1299.4 1197.3,1327.51 1291.71,1236.72 1266.75,1113.82" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Hex_NE1" points="812.65,615.48 900.9,706.43 1022.33,668.54 1055.51,547.71 969.25,454.76 849.82,490.64" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_NE" points="969.25,454.76 1055.51,547.71 1145.92,450.92 1059.67,359.97" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Hex_NE2" points="1059.67,359.97 1145.92,450.92 1267.35,413.04 1302.53,292.2 1218.27,201.25 1096.84,237.13" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Hex_NW1" points="598.48,714.15 684.89,619.36 645.93,492.47 522.56,466.36 436.15,563.15 469.1,686.05" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_NW" points="436.15,563.15 522.56,466.36 424.3,369.41 353.89,466.2" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Hex_NW2" points="353.89,466.2 424.3,369.41 393.35,238.52 275.97,198.41 185.56,299.2 214.52,416.1" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Hex_SW1" points="682.62,932.44 596.37,843.49 464.93,879.37 431.76,998.21 522.02,1089.16 643.45,1057.28" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Sq_SW" points="522.02,1089.16 431.76,998.21 339.35,1091 427.6,1181.95" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Hex_SW2" points="427.6,1181.95 339.35,1091 219.92,1130.88 182.74,1259.72 273,1346.67 392.43,1310.79" class="geom-polygon geom-overlay"/>
+    <path data-ref="fold0" class="geom-line geom-overlay" d="M 682.62 932.44 L 744.5 931.5 L 806.38 930.56"/>
+    <path data-ref="fold1" class="geom-line geom-overlay" d="M 806.38 930.56 L 852.58 885.16 L 898.79 839.77"/>
+    <path data-ref="fold2" class="geom-line geom-overlay" d="M 898.79 839.77 L 899.85 773.1 L 900.9 706.43"/>
+    <path data-ref="fold3" class="geom-line geom-overlay" d="M 900.9 706.43 L 856.78 660.95 L 812.65 615.48"/>
+    <path data-ref="fold4" class="geom-line geom-overlay" d="M 812.65 615.48 L 748.77 617.42 L 684.89 619.36"/>
+    <path data-ref="fold5" class="geom-line geom-overlay" d="M 684.89 619.36 L 641.68 666.76 L 598.48 714.15"/>
+    <path data-ref="fold6" class="geom-line geom-overlay" d="M 598.48 714.15 L 597.42 778.82 L 596.37 843.49"/>
+    <path data-ref="fold7" class="geom-line geom-overlay" d="M 596.37 843.49 L 639.49 887.97 L 682.62 932.44"/>
+    <path data-ref="fold8" class="geom-line geom-overlay" d="M 680.51 1059.78 L 744.39 1057.84 L 808.27 1055.9"/>
+    <path data-ref="fold9" class="geom-line geom-overlay" d="M 678.24 1376.86 L 742.12 1376.92 L 806 1376.98"/>
+    <path data-ref="fold10" class="geom-line geom-overlay" d="M 680.13 1510.2 L 743.01 1510.26 L 805.89 1510.32"/>
+    <path data-ref="fold11" class="geom-line geom-overlay" d="M 1028.55 835.88 L 1027.6 769.21 L 1026.66 702.54"/>
+    <path data-ref="fold12" class="geom-line geom-overlay" d="M 1328.97 824.16 L 1331.03 758.49 L 1333.09 692.82"/>
+    <path data-ref="fold13" class="geom-line geom-overlay" d="M 808.76 488.14 L 745.88 488.08 L 683 488.02"/>
+    <path data-ref="fold14" class="geom-line geom-overlay" d="M 817.03 171.05 L 756.15 174 L 695.27 176.94"/>
+    <path data-ref="fold15" class="geom-line geom-overlay" d="M 466.72 718.04 L 466.67 780.71 L 466.61 843.38"/>
+    <path data-ref="fold16" class="geom-line geom-overlay" d="M 154.29 723.76 L 154.24 787.43 L 154.18 851.1"/>
+    <path data-ref="fold17" class="geom-line geom-overlay" d="M 960.71 1079.56 L 1005.92 1033.16 L 1051.12 986.77"/>
+    <path data-ref="fold18" class="geom-line geom-overlay" d="M 1048.97 1174.51 L 1094.17 1126.11 L 1139.38 1077.72"/>
+    <path data-ref="fold19" class="geom-line geom-overlay" d="M 1055.51 547.71 L 1012.38 501.23 L 969.25 454.76"/>
+    <path data-ref="fold20" class="geom-line geom-overlay" d="M 1145.92 450.92 L 1102.79 405.44 L 1059.67 359.97"/>
+    <path data-ref="fold21" class="geom-line geom-overlay" d="M 522.56 466.36 L 479.35 514.76 L 436.15 563.15"/>
+    <path data-ref="fold22" class="geom-line geom-overlay" d="M 424.3 369.41 L 389.1 417.81 L 353.89 466.2"/>
+    <path data-ref="fold23" class="geom-line geom-overlay" d="M 431.76 998.21 L 476.89 1043.68 L 522.02 1089.16"/>
+    <path data-ref="fold24" class="geom-line geom-overlay" d="M 339.35 1091 L 383.48 1136.47 L 427.6 1181.95"/>
+    <path data-ref="cut0" class="geom-bold geom-overlay" d="M 682.62 932.44 L 681.57 996.11 L 680.51 1059.78"/>
+    <path data-ref="cut1" class="geom-bold geom-overlay" d="M 808.27 1055.9 L 807.32 993.23 L 806.38 930.56"/>
+    <path data-ref="cut2" class="geom-bold geom-overlay" d="M 680.51 1059.78 L 634.3 1107.18 L 588.1 1154.57"/>
+    <path data-ref="cut3" class="geom-bold geom-overlay" d="M 588.1 1154.57 L 590.04 1220.24 L 591.98 1285.91"/>
+    <path data-ref="cut4" class="geom-bold geom-overlay" d="M 591.98 1285.91 L 635.11 1331.39 L 678.24 1376.86"/>
+    <path data-ref="cut5" class="geom-bold geom-overlay" d="M 806 1376.98 L 851.2 1331.58 L 896.41 1286.19"/>
+    <path data-ref="cut6" class="geom-bold geom-overlay" d="M 896.41 1286.19 L 896.47 1217.52 L 896.52 1148.85"/>
+    <path data-ref="cut7" class="geom-bold geom-overlay" d="M 896.52 1148.85 L 852.39 1102.37 L 808.27 1055.9"/>
+    <path data-ref="cut8" class="geom-bold geom-overlay" d="M 678.24 1376.86 L 679.19 1443.53 L 680.13 1510.2"/>
+    <path data-ref="cut9" class="geom-bold geom-overlay" d="M 805.89 1510.32 L 805.94 1443.65 L 806 1376.98"/>
+    <path data-ref="cut10" class="geom-bold geom-overlay" d="M 680.13 1510.2 L 633.92 1556.6 L 587.72 1602.99"/>
+    <path data-ref="cut11" class="geom-bold geom-overlay" d="M 587.72 1602.99 L 587.66 1668.66 L 587.6 1734.33"/>
+    <path data-ref="cut12" class="geom-bold geom-overlay" d="M 587.6 1734.33 L 632.73 1780.81 L 677.86 1827.29"/>
+    <path data-ref="cut13" class="geom-bold geom-overlay" d="M 677.86 1827.29 L 741.74 1827.34 L 805.62 1827.4"/>
+    <path data-ref="cut14" class="geom-bold geom-overlay" d="M 805.62 1827.4 L 850.82 1781.01 L 896.03 1734.61"/>
+    <path data-ref="cut15" class="geom-bold geom-overlay" d="M 896.03 1734.61 L 896.09 1668.94 L 896.14 1603.27"/>
+    <path data-ref="cut16" class="geom-bold geom-overlay" d="M 896.14 1603.27 L 851.01 1556.8 L 805.89 1510.32"/>
+    <path data-ref="cut17" class="geom-bold geom-overlay" d="M 898.79 839.77 L 963.67 837.82 L 1028.55 835.88"/>
+    <path data-ref="cut18" class="geom-bold geom-overlay" d="M 1026.66 702.54 L 963.78 704.48 L 900.9 706.43"/>
+    <path data-ref="cut19" class="geom-bold geom-overlay" d="M 1028.55 835.88 L 1071.68 877.36 L 1114.8 918.83"/>
+    <path data-ref="cut20" class="geom-bold geom-overlay" d="M 1114.8 918.83 L 1178.68 917.89 L 1242.56 916.95"/>
+    <path data-ref="cut21" class="geom-bold geom-overlay" d="M 1242.56 916.95 L 1285.77 870.55 L 1328.97 824.16"/>
+    <path data-ref="cut22" class="geom-bold geom-overlay" d="M 1333.09 692.82 L 1289.96 649.34 L 1246.83 605.87"/>
+    <path data-ref="cut23" class="geom-bold geom-overlay" d="M 1246.83 605.87 L 1181.95 607.81 L 1117.07 609.75"/>
+    <path data-ref="cut24" class="geom-bold geom-overlay" d="M 1117.07 609.75 L 1071.87 656.15 L 1026.66 702.54"/>
+    <path data-ref="cut25" class="geom-bold geom-overlay" d="M 1328.97 824.16 L 1394.85 822.22 L 1460.73 820.27"/>
+    <path data-ref="cut26" class="geom-bold geom-overlay" d="M 1460.73 820.27 L 1460.79 764.6 L 1460.84 708.93"/>
+    <path data-ref="cut27" class="geom-bold geom-overlay" d="M 1460.84 708.93 L 1396.96 700.88 L 1333.09 692.82"/>
+    <path data-ref="cut28" class="geom-bold geom-overlay" d="M 812.65 615.48 L 810.7 551.81 L 808.76 488.14"/>
+    <path data-ref="cut29" class="geom-bold geom-overlay" d="M 683 488.02 L 683.95 553.69 L 684.89 619.36"/>
+    <path data-ref="cut30" class="geom-bold geom-overlay" d="M 808.76 488.14 L 856.97 438.74 L 905.17 389.35"/>
+    <path data-ref="cut31" class="geom-bold geom-overlay" d="M 905.17 389.35 L 905.23 323.68 L 905.28 258.01"/>
+    <path data-ref="cut32" class="geom-bold geom-overlay" d="M 905.28 258.01 L 861.16 214.53 L 817.03 171.05"/>
+    <path data-ref="cut33" class="geom-bold geom-overlay" d="M 695.27 176.94 L 647.06 222.33 L 598.86 267.73"/>
+    <path data-ref="cut34" class="geom-bold geom-overlay" d="M 598.86 267.73 L 598.8 331.4 L 598.75 395.07"/>
+    <path data-ref="cut35" class="geom-bold geom-overlay" d="M 598.75 395.07 L 640.87 441.54 L 683 488.02"/>
+    <path data-ref="cut36" class="geom-bold geom-overlay" d="M 817.03 171.05 L 816.08 107.38 L 815.14 43.71"/>
+    <path data-ref="cut37" class="geom-bold geom-overlay" d="M 815.14 43.71 L 755.26 45.66 L 695.38 47.6"/>
+    <path data-ref="cut38" class="geom-bold geom-overlay" d="M 695.38 47.6 L 695.33 112.27 L 695.27 176.94"/>
+    <path data-ref="cut39" class="geom-bold geom-overlay" d="M 598.48 714.15 L 532.6 716.09 L 466.72 718.04"/>
+    <path data-ref="cut40" class="geom-bold geom-overlay" d="M 466.61 843.38 L 531.49 843.43 L 596.37 843.49"/>
+    <path data-ref="cut41" class="geom-bold geom-overlay" d="M 466.72 718.04 L 418.59 670.56 L 370.46 623.08"/>
+    <path data-ref="cut42" class="geom-bold geom-overlay" d="M 370.46 623.08 L 306.59 618.03 L 242.71 612.97"/>
+    <path data-ref="cut43" class="geom-bold geom-overlay" d="M 242.71 612.97 L 198.5 668.36 L 154.29 723.76"/>
+    <path data-ref="cut44" class="geom-bold geom-overlay" d="M 154.18 851.1 L 198.31 894.58 L 242.44 938.05"/>
+    <path data-ref="cut45" class="geom-bold geom-overlay" d="M 242.44 938.05 L 306.32 937.11 L 370.2 936.17"/>
+    <path data-ref="cut46" class="geom-bold geom-overlay" d="M 370.2 936.17 L 418.4 889.77 L 466.61 843.38"/>
+    <path data-ref="cut47" class="geom-bold geom-overlay" d="M 154.29 723.76 L 90.42 717.7 L 26.54 711.64"/>
+    <path data-ref="cut48" class="geom-bold geom-overlay" d="M 26.54 711.64 L 25.48 781.31 L 24.43 850.98"/>
+    <path data-ref="cut49" class="geom-bold geom-overlay" d="M 24.43 850.98 L 89.31 851.04 L 154.18 851.1"/>
+    <path data-ref="cut50" class="geom-bold geom-overlay" d="M 806.38 930.56 L 822.86 988 L 839.34 1045.45"/>
+    <path data-ref="cut51" class="geom-bold geom-overlay" d="M 839.34 1045.45 L 900.02 1062.5 L 960.71 1079.56"/>
+    <path data-ref="cut52" class="geom-bold geom-overlay" d="M 1051.12 986.77 L 1035.64 929.32 L 1020.17 871.87"/>
+    <path data-ref="cut53" class="geom-bold geom-overlay" d="M 1020.17 871.87 L 959.48 855.82 L 898.79 839.77"/>
+    <path data-ref="cut54" class="geom-bold geom-overlay" d="M 960.71 1079.56 L 1004.84 1127.03 L 1048.97 1174.51"/>
+    <path data-ref="cut55" class="geom-bold geom-overlay" d="M 1139.38 1077.72 L 1095.25 1032.24 L 1051.12 986.77"/>
+    <path data-ref="cut56" class="geom-bold geom-overlay" d="M 1048.97 1174.51 L 1064.44 1236.95 L 1079.92 1299.4"/>
+    <path data-ref="cut57" class="geom-bold geom-overlay" d="M 1079.92 1299.4 L 1138.61 1313.45 L 1197.3 1327.51"/>
+    <path data-ref="cut58" class="geom-bold geom-overlay" d="M 1197.3 1327.51 L 1244.5 1282.11 L 1291.71 1236.72"/>
+    <path data-ref="cut59" class="geom-bold geom-overlay" d="M 1291.71 1236.72 L 1279.23 1175.27 L 1266.75 1113.82"/>
+    <path data-ref="cut60" class="geom-bold geom-overlay" d="M 1266.75 1113.82 L 1203.07 1095.77 L 1139.38 1077.72"/>
+    <path data-ref="cut61" class="geom-bold geom-overlay" d="M 900.9 706.43 L 961.62 687.49 L 1022.33 668.54"/>
+    <path data-ref="cut62" class="geom-bold geom-overlay" d="M 1022.33 668.54 L 1038.92 608.13 L 1055.51 547.71"/>
+    <path data-ref="cut63" class="geom-bold geom-overlay" d="M 969.25 454.76 L 909.53 472.7 L 849.82 490.64"/>
+    <path data-ref="cut64" class="geom-bold geom-overlay" d="M 849.82 490.64 L 831.23 553.06 L 812.65 615.48"/>
+    <path data-ref="cut65" class="geom-bold geom-overlay" d="M 1055.51 547.71 L 1100.72 499.31 L 1145.92 450.92"/>
+    <path data-ref="cut66" class="geom-bold geom-overlay" d="M 1059.67 359.97 L 1014.46 407.36 L 969.25 454.76"/>
+    <path data-ref="cut67" class="geom-bold geom-overlay" d="M 1145.92 450.92 L 1206.64 431.98 L 1267.35 413.04"/>
+    <path data-ref="cut68" class="geom-bold geom-overlay" d="M 1267.35 413.04 L 1284.94 352.62 L 1302.53 292.2"/>
+    <path data-ref="cut69" class="geom-bold geom-overlay" d="M 1302.53 292.2 L 1260.4 246.73 L 1218.27 201.25"/>
+    <path data-ref="cut70" class="geom-bold geom-overlay" d="M 1218.27 201.25 L 1157.55 219.19 L 1096.84 237.13"/>
+    <path data-ref="cut71" class="geom-bold geom-overlay" d="M 1096.84 237.13 L 1078.25 298.55 L 1059.67 359.97"/>
+    <path data-ref="cut72" class="geom-bold geom-overlay" d="M 684.89 619.36 L 665.41 555.91 L 645.93 492.47"/>
+    <path data-ref="cut73" class="geom-bold geom-overlay" d="M 645.93 492.47 L 584.25 479.41 L 522.56 466.36"/>
+    <path data-ref="cut74" class="geom-bold geom-overlay" d="M 436.15 563.15 L 452.62 624.6 L 469.1 686.05"/>
+    <path data-ref="cut75" class="geom-bold geom-overlay" d="M 469.1 686.05 L 533.79 700.1 L 598.48 714.15"/>
+    <path data-ref="cut76" class="geom-bold geom-overlay" d="M 522.56 466.36 L 473.43 417.89 L 424.3 369.41"/>
+    <path data-ref="cut77" class="geom-bold geom-overlay" d="M 353.89 466.2 L 395.02 514.68 L 436.15 563.15"/>
+    <path data-ref="cut78" class="geom-bold geom-overlay" d="M 424.3 369.41 L 408.82 303.96 L 393.35 238.52"/>
+    <path data-ref="cut79" class="geom-bold geom-overlay" d="M 393.35 238.52 L 334.66 218.46 L 275.97 198.41"/>
+    <path data-ref="cut80" class="geom-bold geom-overlay" d="M 275.97 198.41 L 230.77 248.81 L 185.56 299.2"/>
+    <path data-ref="cut81" class="geom-bold geom-overlay" d="M 185.56 299.2 L 200.04 357.65 L 214.52 416.1"/>
+    <path data-ref="cut82" class="geom-bold geom-overlay" d="M 214.52 416.1 L 284.2 441.15 L 353.89 466.2"/>
+    <path data-ref="cut83" class="geom-bold geom-overlay" d="M 596.37 843.49 L 530.65 861.43 L 464.93 879.37"/>
+    <path data-ref="cut84" class="geom-bold geom-overlay" d="M 464.93 879.37 L 448.35 938.79 L 431.76 998.21"/>
+    <path data-ref="cut85" class="geom-bold geom-overlay" d="M 522.02 1089.16 L 582.73 1073.22 L 643.45 1057.28"/>
+    <path data-ref="cut86" class="geom-bold geom-overlay" d="M 643.45 1057.28 L 663.04 994.86 L 682.62 932.44"/>
+    <path data-ref="cut87" class="geom-bold geom-overlay" d="M 431.76 998.21 L 385.55 1044.6 L 339.35 1091"/>
+    <path data-ref="cut88" class="geom-bold geom-overlay" d="M 427.6 1181.95 L 474.81 1135.56 L 522.02 1089.16"/>
+    <path data-ref="cut89" class="geom-bold geom-overlay" d="M 339.35 1091 L 279.63 1110.94 L 219.92 1130.88"/>
+    <path data-ref="cut90" class="geom-bold geom-overlay" d="M 219.92 1130.88 L 201.33 1195.3 L 182.74 1259.72"/>
+    <path data-ref="cut91" class="geom-bold geom-overlay" d="M 182.74 1259.72 L 227.87 1303.19 L 273 1346.67"/>
+    <path data-ref="cut92" class="geom-bold geom-overlay" d="M 273 1346.67 L 332.72 1328.73 L 392.43 1310.79"/>
+    <path data-ref="cut93" class="geom-bold geom-overlay" d="M 392.43 1310.79 L 410.02 1246.37 L 427.6 1181.95"/>
+  </g>
+  <g data-layer="elements" id="elements">
+  </g>
+  <g data-layer="points" id="points">
+  </g>
+  <g data-layer="labels" id="labels">
+    <text x="591.44" y="49.31" text-anchor="middle" class="geom-label" font-size="34px">41</text>
+  </g>
+</svg>

@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../../../../_static/css/print.css" type="text/css" media="print" />
@@ -154,7 +154,13 @@
         <table class="autosummary longtable docutils align-default">
         <tbody>
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.durer.polyhedra.construct_durer_polyhedral_nets" title="geometor.durer.polyhedra.construct_durer_polyhedral_nets"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_durer_polyhedral_nets</span></code></a>() → dict[str, PolyhedralNet]</p></td>
-        <td><p>Construct all 6 exact symbolic planar polyhedral nets from Dürer's Book IV.</p></td>
+        <td><p>Construct the 6 core exact symbolic planar polyhedral nets from Dürer's Book IV.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.durer.polyhedra.construct_durer_archimedean_nets" title="geometor.durer.polyhedra.construct_durer_archimedean_nets"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_durer_archimedean_nets</span></code></a>() → dict[str, PolyhedralNet]</p></td>
+        <td><p>Construct the remaining 6 exact symbolic Archimedean nets from Dürer's Book IV (Figs. 35–41).</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.durer.polyhedra.construct_all_durer_polyhedral_nets" title="geometor.durer.polyhedra.construct_all_durer_polyhedral_nets"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_all_durer_polyhedral_nets</span></code></a>() → dict[str, PolyhedralNet]</p></td>
+        <td><p>Construct all 12 exact Platonic &amp; Archimedean planar nets cataloged in Book IV (Figs. 29–41).</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.durer.polyhedra.polyhedral_net_to_model" title="geometor.durer.polyhedra.polyhedral_net_to_model"><code class="xref py py-obj docutils literal notranslate"><span class="pre">polyhedral_net_to_model</span></code></a>(net[, model]) → geometor.model.Model</p></td>
         <td><p>Populate a <code class="docutils literal notranslate"><span class="pre">geometor.model.Model</span></code> with exact vertices, face polygons, and fold/cut seams.</p></td>
@@ -330,16 +336,19 @@
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.durer.polyhedra.construct_durer_polyhedral_nets">
         <span class="sig-prename descclassname"><span class="pre">geometor.durer.polyhedra.</span></span><span class="sig-name descname"><span class="pre">construct_durer_polyhedral_nets</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#geometor.durer.polyhedra.PolyhedralNet" title="geometor.durer.polyhedra.PolyhedralNet"><span class="pre">PolyhedralNet</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.durer.polyhedra.construct_durer_polyhedral_nets" title="Link to this definition">¶</a></dt>
-        <dd><p>Construct all 6 exact symbolic planar polyhedral nets from Dürer’s Book IV.</p>
-        <dl class="field-list simple">
-        <dt class="field-odd">Returns<span class="colon">:</span></dt>
-        <dd class="field-odd"><p>Mapping from <code class="docutils literal notranslate"><span class="pre">'tetrahedron'</span></code>, <code class="docutils literal notranslate"><span class="pre">'cube'</span></code>, <code class="docutils literal notranslate"><span class="pre">'octahedron'</span></code>, <code class="docutils literal notranslate"><span class="pre">'dodecahedron'</span></code>,
-        <code class="docutils literal notranslate"><span class="pre">'icosahedron'</span></code>, and <code class="docutils literal notranslate"><span class="pre">'cuboctahedron'</span></code> to verified exact planar nets.</p>
-        </dd>
-        <dt class="field-even">Return type<span class="colon">:</span></dt>
-        <dd class="field-even"><p>dict[str, <a class="reference internal" href="#geometor.durer.polyhedra.PolyhedralNet" title="geometor.durer.polyhedra.PolyhedralNet">PolyhedralNet</a>]</p>
-        </dd>
-        </dl>
+        <dd><p>Construct the 6 core exact symbolic planar polyhedral nets from Dürer’s Book IV.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.durer.polyhedra.construct_durer_archimedean_nets">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.polyhedra.</span></span><span class="sig-name descname"><span class="pre">construct_durer_archimedean_nets</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#geometor.durer.polyhedra.PolyhedralNet" title="geometor.durer.polyhedra.PolyhedralNet"><span class="pre">PolyhedralNet</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.durer.polyhedra.construct_durer_archimedean_nets" title="Link to this definition">¶</a></dt>
+        <dd><p>Construct the remaining 6 exact symbolic Archimedean nets from Dürer’s Book IV (Figs. 35–41).</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.durer.polyhedra.construct_all_durer_polyhedral_nets">
+        <span class="sig-prename descclassname"><span class="pre">geometor.durer.polyhedra.</span></span><span class="sig-name descname"><span class="pre">construct_all_durer_polyhedral_nets</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#geometor.durer.polyhedra.PolyhedralNet" title="geometor.durer.polyhedra.PolyhedralNet"><span class="pre">PolyhedralNet</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.durer.polyhedra.construct_all_durer_polyhedral_nets" title="Link to this definition">¶</a></dt>
+        <dd><p>Construct all 12 exact Platonic &amp; Archimedean planar nets cataloged in Book IV (Figs. 29–41).</p>
         </dd></dl>
 
         <dl class="py function">
@@ -443,7 +452,7 @@
   <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script src="../../../../../_static/js/search_highlight.js"></script>
 
 </body>

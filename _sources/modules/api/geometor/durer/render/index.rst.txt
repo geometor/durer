@@ -8,8 +8,10 @@ geometor.durer.render
    Theme-adaptive ``.euclid-graphic`` SVG renderer & figure generator for ``geometor.durer``.
 
    Serializes exact :class:`~geometor.model.Model` constructions from Books I–IV of Albrecht Dürer's
-   *Underweysung der Messung* (1525) into interactive, publication-grade ``.euclid-graphic`` SVGs
-   compatible with ``photon-platform/publish``'s ``.. picture::`` directive and ``:g:`` hover roles.
+   *Underweysung der Messung* (1525) into interactive, publication-grade 5-layer
+   ``.geometor-svg.euclid-graphic`` SVGs compatible with ``geometor.explorer``,
+   ``photon-platform/publish``'s ``.. picture::`` directive, EPUB 3, Print PDF, and ``:g:``/``:eq:``
+   hover roles.
 
 
 
@@ -39,9 +41,9 @@ Module Contents
    :value: ''
 
 
-.. py:function:: render_model_svg(model: geometor.model.Model, *, width: int = 760, height: int = 560, padding: float = 48.0, math_bounds: tuple[float, float, float, float] | None = None, labeled_keys: dict[str, str] | None = None, extra_annotations: list[tuple[float, float, str]] | None = None, show_lines: bool = True, show_unlabeled_points: bool = False) -> str
+.. py:function:: render_model_svg(model: geometor.model.Model, *, width: int = 760, height: int = 560, padding: float = 48.0, math_bounds: tuple[float, float, float, float] | None = None, labeled_keys: dict[str, str] | None = None, extra_annotations: list[tuple[float, float, str]] | None = None, show_lines: bool = True, show_unlabeled_points: bool = False, graphic_id: str | None = None) -> str
 
-   Serialize a :class:`~geometor.model.Model` into a crisp ``.euclid-graphic`` SVG string.
+   Serialize a :class:`~geometor.model.Model` into a canonical 5-layer ``.euclid-graphic`` SVG.
 
 
 .. py:function:: export_svg(svg_text: str, output_path: str | pathlib.Path) -> pathlib.Path
@@ -51,6 +53,6 @@ Module Contents
 
 .. py:function:: generate_all_codex_figures(output_dir: str | pathlib.Path) -> list[pathlib.Path]
 
-   Generate all 10 interactive ``.euclid-graphic`` SVG figures for ``docsrc/_static/figures/``.
+   Generate all 11 interactive ``.euclid-graphic`` SVG figures for ``docsrc/_static/figures/``.
 
 

@@ -47,6 +47,8 @@ Functions
 .. autoapisummary::
 
    geometor.durer.polyhedra.construct_durer_polyhedral_nets
+   geometor.durer.polyhedra.construct_durer_archimedean_nets
+   geometor.durer.polyhedra.construct_all_durer_polyhedral_nets
    geometor.durer.polyhedra.polyhedral_net_to_model
 
 
@@ -185,11 +187,17 @@ Module Contents
 
 .. py:function:: construct_durer_polyhedral_nets() -> dict[str, PolyhedralNet]
 
-   Construct all 6 exact symbolic planar polyhedral nets from Dürer's Book IV.
+   Construct the 6 core exact symbolic planar polyhedral nets from Dürer's Book IV.
 
-   :returns: Mapping from ``'tetrahedron'``, ``'cube'``, ``'octahedron'``, ``'dodecahedron'``,
-             ``'icosahedron'``, and ``'cuboctahedron'`` to verified exact planar nets.
-   :rtype: dict[str, PolyhedralNet]
+
+.. py:function:: construct_durer_archimedean_nets() -> dict[str, PolyhedralNet]
+
+   Construct the remaining 6 exact symbolic Archimedean nets from Dürer's Book IV (Figs. 35–41).
+
+
+.. py:function:: construct_all_durer_polyhedral_nets() -> dict[str, PolyhedralNet]
+
+   Construct all 12 exact Platonic & Archimedean planar nets cataloged in Book IV (Figs. 29–41).
 
 
 .. py:function:: polyhedral_net_to_model(net: PolyhedralNet, model: geometor.model.Model | None = None) -> geometor.model.Model

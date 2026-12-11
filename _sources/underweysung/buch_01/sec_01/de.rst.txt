@@ -1,5 +1,6 @@
 :layout: book
 :title: Titel & Widmung
+:subtitle: Titelblatt & Widmung an Willibald Pirckheimer
 :canonical_id: I.Ded
 :breadcrumb_title: I.Ded
 :order: 1

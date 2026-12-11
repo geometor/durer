@@ -1,5 +1,6 @@
 :layout: book
 :title: Figures 6–33
+:subtitle: Planar Spirals, Volutes, Spatial Helices & Graduated Curves
 :canonical_id: I.6–33
 :breadcrumb_title: I.6–33
 :order: 3
@@ -8,7 +9,7 @@
 :folios: 0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034
 :folio: 0010–0034
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:card_image: /_static/figures/book1_spiral_volute.svg
+:card_image: 0010.g1.svg
 :media_style: vector
 
 .. _buch_01-sec_03:
@@ -16,6 +17,8 @@
 
 Figures 6–33
 ============
+
+.. rubric:: *Schneckenlinien, Schrauffenlinien & Eyerlini*
 
 Now that it has been shown what a line, a breadth or surface, and a *Corpus*—that is, a solid
 body—are, one must also know that such things, whether large or small, can be measured by art;
@@ -47,16 +50,15 @@ backward from the two points ``a`` and ``c`` away from the spiral line.
 
 *This spiral line is drawn with the compass.*
 
-.. figure:: 0010.g1.png
-   :class: archival-plate
+.. picture:: 0010.g1.svg
    :alt: Fig. 6 — Compass-constructed semicircle spiral (Schnecken lini) on vertical axis a–b with centers d, f, and midpoint of d–f, lateral markers g and h, horizontal tangents extended from a and c to a 4-part vertical scale 1–4, and numeral 6
-
-   Fig. 6 — Compass-built semicircle spiral (*Schneckenlini*) on vertical axis ``a–b`` with horizontal tangents extending from ``a`` and ``c``.
+   :caption: Fig. 6 — Compass-built semicircle spiral (*Schneckenlini*, arcs :g:`a–b <0010.g1:s1>`, :g:`c–b <0010.g1:s2>`, :g:`c–e <0010.g1:s3>`, :g:`d–e <0010.g1:s4>`) on vertical axis :g:`a–b <0010.g1:/axis/>` with horizontal tangents :g:`a–1 <0010.g1:/tan1/>` and :g:`c–1 <0010.g1:/tan2/>` meeting scale :g:`1–4 <0010.g1:/scale/>`.
+   :class: archival-plate
 
 Uniform Twelve-Sector Archimedean Spiral
 ----------------------------------------
 
-Now I will draw another :term:`spiral line <schneckenlini>` (:cite:`archimedes:spirals`), and in
+Now I will draw another :term:`spiral line <schneckenlini>` (:cite:`Archimedes, On Spirals <archimedes:spirals>`), and in
 another manner, which is very useful and serviceable in many things, and from which much is
 learned; it may also be used in place of the preceding line. I take its beginning from the center
 point, whence its length runs outward into the breadth as far as one wills, yet the space
@@ -96,11 +98,10 @@ of the spiral line—so that one may see what difference it has compared with th
 
 *The spiral line*
 
-.. figure:: 0011.g1.png
-   :class: archival-plate
+.. picture:: 0011.g1.svg
    :alt: Fig. 7 — Two-turn Archimedean spiral (Die Schnecken lini) constructed in a 12-division circle around center a with graduated vertical radius a–b (1–23) and spiral vertices numbered 1–23
-
-   Fig. 7 — Full construction of the two-turn twelve-sector Archimedean *Schneckenlini* around center ``a``.
+   :caption: Fig. 7 — Full construction of the two-turn twelve-sector Archimedean :g:`Schneckenlini <0011.g1:spiral>` inside circle :g:`12 <0011.g1:(outer)>` with graduated ray :g:`a–b <0011.g1:/d_0/>`.
+   :class: archival-plate
 
 *The bare spiral line*
 

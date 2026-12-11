@@ -1,5 +1,6 @@
 :layout: book
 :title: Figures 20–27
+:subtitle: Nuremberg Sundials (49° Pole) & Optical Tower Inscription Scaling
 :canonical_id: III.20–27
 :breadcrumb_title: III.20–27
 :order: 2
@@ -16,6 +17,8 @@
 
 Figures 20–27
 =============
+
+.. rubric:: *Sonnenuhren auff Nürnberger Polushöhe & Thurnschrifft*
 
 Sundials (*Horologia*) for the Latitude of Nuremberg
 ----------------------------------------------------

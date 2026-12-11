@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 679 983" width="679" height="983" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0150.g1" data-folio="0150" data-graphic="g1">
+  <style type="text/css">
+:root {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #000000;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-font-sans: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-bg: #1e1e20;
+        --geom-point-stroke: #1e1e20;
+        --geom-poly-fill: #d6cfc5;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+      }
+    }
+    [data-theme="dark"] .euclid-graphic,
+    [data-geom-theme="dark"] .euclid-graphic {
+      --geom-fg: #d6cfc5;
+      --geom-bg: #1e1e20;
+      --geom-point-stroke: #1e1e20;
+      --geom-poly-fill: #d6cfc5;
+      --geom-accent: #e8b85a;
+      --geom-assert: #5ec27e;
+    }
+    .euclid-graphic {
+      font-family: var(--geom-font-sans);
+      font-style: normal;
+      font-weight: 700;
+    }
+    .geom-line {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-bold {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+    .geom-circle, .geom-curve, .geom-ellipse {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-arc {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.1;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-dashed, .geom-aux, .geom-construction {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 1.6;
+      stroke-dasharray: 5, 3.5;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert, #16a34a);
+      stroke-width: 2;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill, #000000);
+      fill-opacity: 0.03;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .geom-polygon-stroked {
+      fill: var(--geom-poly-fill, #000000);
+      fill-opacity: 0.04;
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linejoin: round;
+    }
+    .geom-point {
+      fill: var(--geom-fg, #18181b);
+      stroke: var(--geom-point-stroke, #ffffff);
+      stroke-width: 1;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: var(--geom-font-sans);
+      font-size: 16px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-label-lg {
+      font-family: var(--geom-font-sans);
+      font-size: 22px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-label-sm {
+      font-family: var(--geom-font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    [data-ref]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent, #c88a1e) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text.highlight, text.geom-highlight-active, text.geom-highlight-active * {
+      opacity: 1 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: none !important;
+    }
+    .geom-polygon:hover, .geom-polygon.highlight, polygon.geom-highlight-active, path.geom-polygon.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.22 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: var(--geom-accent, #c88a1e) !important;
+    }
+    .geom-point:hover, .geom-point.highlight, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: none !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert, #16a34a) !important;
+    }
+    path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+    path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+    path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark"/>
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark"/>
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <path data-ref="/ef/" data-type="segment" class="geom-line" d="M 60 24 L 60 464.18 L 60 904.36"/>
+    <path data-ref="/eI/" data-type="segment" class="geom-line" d="M 60 904.36 L 353 904.36 L 646 904.36"/>
+    <path data-ref="/v_1/" data-type="segment" class="geom-line" d="M 177 24 L 177 464.18 L 177 904.36"/>
+    <path data-ref="/v_2/" data-type="segment" class="geom-line" d="M 214 24 L 214 464.18 L 214 904.36"/>
+    <path data-ref="/v_3/" data-type="segment" class="geom-line" d="M 243 24 L 243 464.18 L 243 904.36"/>
+    <path data-ref="/v_4/" data-type="segment" class="geom-line" d="M 265 24 L 265 464.18 L 265 904.36"/>
+    <path data-ref="/sq_top_0/" data-type="segment" class="geom-line" d="M 177 579 L 288.5 579 L 400 579"/>
+    <path data-ref="/sq_right_0/" data-type="segment" class="geom-line" d="M 400 579 L 400 741.68 L 400 904.36"/>
+    <path data-ref="/sq_top_1/" data-type="segment" class="geom-line" d="M 214 542 L 355 542 L 496 542"/>
+    <path data-ref="/sq_right_1/" data-type="segment" class="geom-line" d="M 496 542 L 496 723.18 L 496 904.36"/>
+    <path data-ref="/h_left_0/" data-type="segment" class="geom-line" d="M 60 721 L 162.5 721 L 265 721"/>
+    <path data-ref="/h_left_1/" data-type="segment" class="geom-line" d="M 60 743 L 151.5 743 L 243 743"/>
+    <path data-ref="/h_left_2/" data-type="segment" class="geom-line" d="M 60 769 L 137 769 L 214 769"/>
+    <path data-ref="/h_left_3/" data-type="segment" class="geom-line" d="M 60 801 L 118.5 801 L 177 801"/>
+    <path data-ref="/eg/" data-type="segment" class="geom-line" d="M 60 904.36 L 162.21 688.87 L 264.41 473.39"/>
+    <path data-ref="/eh/" data-type="segment" class="geom-line" d="M 60 904.36 L 350.38 639.21 L 640.76 374.05"/>
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <path data-ref="/ef/" class="geom-line geom-overlay" d="M 60 24 L 60 464.18 L 60 904.36"/>
+    <path data-ref="/eI/" class="geom-line geom-overlay" d="M 60 904.36 L 353 904.36 L 646 904.36"/>
+    <path data-ref="/v_1/" class="geom-line geom-overlay" d="M 177 24 L 177 464.18 L 177 904.36"/>
+    <path data-ref="/v_2/" class="geom-line geom-overlay" d="M 214 24 L 214 464.18 L 214 904.36"/>
+    <path data-ref="/v_3/" class="geom-line geom-overlay" d="M 243 24 L 243 464.18 L 243 904.36"/>
+    <path data-ref="/v_4/" class="geom-line geom-overlay" d="M 265 24 L 265 464.18 L 265 904.36"/>
+    <path data-ref="/sq_top_0/" class="geom-line geom-overlay" d="M 177 579 L 288.5 579 L 400 579"/>
+    <path data-ref="/sq_right_0/" class="geom-line geom-overlay" d="M 400 579 L 400 741.68 L 400 904.36"/>
+    <path data-ref="/sq_top_1/" class="geom-line geom-overlay" d="M 214 542 L 355 542 L 496 542"/>
+    <path data-ref="/sq_right_1/" class="geom-line geom-overlay" d="M 496 542 L 496 723.18 L 496 904.36"/>
+    <path data-ref="/h_left_0/" class="geom-line geom-overlay" d="M 60 721 L 162.5 721 L 265 721"/>
+    <path data-ref="/h_left_1/" class="geom-line geom-overlay" d="M 60 743 L 151.5 743 L 243 743"/>
+    <path data-ref="/h_left_2/" class="geom-line geom-overlay" d="M 60 769 L 137 769 L 214 769"/>
+    <path data-ref="/h_left_3/" class="geom-line geom-overlay" d="M 60 801 L 118.5 801 L 177 801"/>
+    <path data-ref="/eg/" class="geom-line geom-overlay" d="M 60 904.36 L 162.21 688.87 L 264.41 473.39"/>
+    <path data-ref="/eh/" class="geom-line geom-overlay" d="M 60 904.36 L 350.38 639.21 L 640.76 374.05"/>
+  </g>
+  <g data-layer="elements" id="elements">
+  </g>
+  <g data-layer="points" id="points">
+  </g>
+  <g data-layer="labels" id="labels">
+    <text x="538.41" y="85.61" text-anchor="middle" class="geom-label" font-size="34px">47</text>
+    <text x="48.47" y="56.04" text-anchor="middle" class="geom-label" font-size="26px">f</text>
+    <text x="40.59" y="930.72" text-anchor="middle" class="geom-label" font-size="26px">e</text>
+    <text x="646.41" y="911.17" text-anchor="middle" class="geom-label" font-size="26px">I</text>
+    <text x="430.17" y="235.58" text-anchor="middle" class="geom-label" font-size="26px">g</text>
+    <text x="624.68" y="420.86" text-anchor="middle" class="geom-label" font-size="26px">h</text>
+  </g>
+</svg>
