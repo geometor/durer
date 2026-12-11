@@ -49,6 +49,8 @@ from geometor.durer.polyhedra import (
     Book4SolidCatalogEntry,
     PolyhedralFace,
     PolyhedralNet,
+    construct_all_durer_polyhedral_nets,
+    construct_durer_archimedean_nets,
     construct_durer_polyhedral_nets,
     polyhedral_net_to_model,
 )
@@ -113,6 +115,8 @@ __all__ = [
     "__version__",
     "assemble_edition",
     "audit_underweysung_structure",
+    "construct_all_durer_polyhedral_nets",
+    "construct_durer_archimedean_nets",
     "construct_durer_conic_sections",
     "construct_durer_heptagon_workshop",
     "construct_durer_perspective_apparatus",

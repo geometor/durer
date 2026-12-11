@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0036.g1",
       "file": "0036.g1.png",
-      "svg_file": "",
+      "svg_file": "0036.g1.svg",
       "bbox": [
         515,
         840,
@@ -26,7 +26,7 @@
       "label": "Fig. 35",
       "caption": "Fig. 35 — Conic section construction of the parabola (Die lini parabola) via cone a.b.c.d.e (kegell), parallel section f.g.h (Der schnitt parabola), and circular plan (Der grund zum kegell).",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

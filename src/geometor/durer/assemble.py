@@ -94,8 +94,8 @@ _BSB_COLLATION_GAP_AFTER: frozenset[str] = frozenset(
 )
 
 _QUIRE_SIG_RE = re.compile(r"^[A-Q](?:\s+[ijv]+)?$")
-_PICTURE_BLOCK_RE = re.compile(r"^\.\.\s+picture::\s*(\S+)\s*$")
-_GRAPHIC_DIRECTIVE_RE = re.compile(r"^\.\.\s+(?:figure|picture)::\s*(\d{4}\.g\d+\.png)\s*$")
+_PICTURE_BLOCK_RE = re.compile(r"^\.\.\s+(?:picture|figure)::\s*(\S+)\s*$")
+_GRAPHIC_DIRECTIVE_RE = re.compile(r"^\.\.\s+(?:figure|picture)::\s*(\d{4}\.g\d+\.(?:png|svg))\s*$")
 _INLINE_FOLIO_RE = re.compile(r"^\.\.\s+folio::\s*", re.MULTILINE)
 _TOCTREE_SPLIT_RE = re.compile(r"\n+\.\.\s+toctree::\b")
 _PROVENANCE_SPLIT_RE = re.compile(
@@ -307,34 +307,71 @@ def _clean_prose_block(block: str) -> str:
     return "\n".join(ln.lstrip(" ") for ln in lines).strip()
 
 
-def _convert_picture_to_figure(
+def _convert_graphic_block(
     block: str,
     graphics_by_file: dict[str, dict[str, Any]],
-) -> str:
-    """Convert ``.. picture:: <NNNN>.g<k>.png`` into ``.. figure::`` with ``archival-plate`` and caption."""
+    folios_dir: Path,
+) -> tuple[str, str]:
+    """Resolve a ``.. picture::`` / ``.. figure::`` block to calibrated ``.svg`` or ``archival-plate`` ``.png``.
+
+    Returns:
+        ``(rendered_rst_block, published_filename)``
+    """
     lines = block.splitlines()
     m_pic = _PICTURE_BLOCK_RE.match(lines[0].strip())
     if not m_pic:
-        return block
+        return block, ""
 
     fname = m_pic.group(1).strip()
     alt_parts: list[str] = []
+    caption_parts: list[str] = []
     in_alt = False
+    in_caption = False
+    after_opts = False
     for ln in lines[1:]:
         stripped = ln.strip()
-        if stripped.startswith(":alt:"):
+        if not after_opts and stripped.startswith(":alt:"):
             in_alt = True
+            in_caption = False
             val = stripped[len(":alt:") :].strip()
             if val:
                 alt_parts.append(val)
-        elif stripped.startswith(":"):
+        elif not after_opts and stripped.startswith(":caption:"):
+            in_caption = True
             in_alt = False
+            val = stripped[len(":caption:") :].strip()
+            if val:
+                caption_parts.append(val)
+        elif not after_opts and stripped.startswith(":"):
+            in_alt = False
+            in_caption = False
+        elif not after_opts and not stripped:
+            in_alt = False
+            in_caption = False
+            after_opts = True
         elif in_alt and stripped:
             alt_parts.append(stripped)
+        elif in_caption and stripped:
+            caption_parts.append(stripped)
+        elif after_opts and stripped:
+            caption_parts.append(stripped)
 
     gmeta = graphics_by_file.get(fname, {})
-    caption = " ".join(str(gmeta.get("caption") or "").split())
+    svg_file = str(gmeta.get("svg_file") or "").strip()
+    publish_png = bool(gmeta.get("publish_png", True))
+    use_vector = bool(svg_file and (folios_dir / svg_file).is_file() and not publish_png)
+
+    caption = " ".join(caption_parts) or " ".join(str(gmeta.get("caption") or "").split())
     alt_text = " ".join(alt_parts) or caption or str(gmeta.get("label") or fname)
+
+    if use_vector:
+        pic_lines = [
+            f".. picture:: {svg_file}",
+            f"   :alt: {alt_text}",
+        ]
+        if caption:
+            pic_lines.append(f"   :caption: {caption}")
+        return "\n".join(pic_lines), svg_file
 
     fig_lines = [
         f".. figure:: {fname}",
@@ -343,7 +380,51 @@ def _convert_picture_to_figure(
     ]
     if caption:
         fig_lines.extend(["", f"   {caption}"])
-    return "\n".join(fig_lines)
+    return "\n".join(fig_lines), fname
+
+
+def _merge_graphic_caption_blocks(blocks: list[str]) -> list[str]:
+    """Attach indented figure-body caption blocks onto their preceding ``.. figure::``/``.. picture::`` block."""
+    merged: list[str] = []
+    idx = 0
+    while idx < len(blocks):
+        blk = blocks[idx]
+        first = blk.strip().splitlines()[0].strip() if blk.strip() else ""
+        if _PICTURE_BLOCK_RE.match(first):
+            while idx + 1 < len(blocks):
+                nxt = blocks[idx + 1]
+                nxt_lines = [ln for ln in nxt.splitlines() if ln.strip()]
+                if (
+                    nxt_lines
+                    and all(ln.startswith(("   ", "\t")) for ln in nxt_lines)
+                    and not nxt_lines[0].lstrip().startswith((":", ".. "))
+                ):
+                    blk = blk.rstrip() + "\n\n" + nxt.strip("\n")
+                    idx += 1
+                else:
+                    break
+        merged.append(blk)
+        idx += 1
+    return merged
+
+
+def _rewrite_en_vector_figures(
+    en_body: str,
+    graphics_by_file: dict[str, dict[str, Any]],
+    folios_dir: Path,
+) -> str:
+    """Promote ``.. figure:: <NNNN>.g<k>.png`` blocks in English prose to ``.. picture:: <NNNN>.g<k>.svg`` when vectorized."""
+    blocks = _merge_graphic_caption_blocks(re.split(r"\n\s*\n", en_body.strip()))
+    out_blocks: list[str] = []
+    for blk in blocks:
+        first = blk.strip().splitlines()[0].strip() if blk.strip() else ""
+        m_pic = _PICTURE_BLOCK_RE.match(first)
+        if m_pic and m_pic.group(1).strip() in graphics_by_file:
+            converted, _ = _convert_graphic_block(blk, graphics_by_file, folios_dir)
+            out_blocks.append(converted)
+        else:
+            out_blocks.append(blk)
+    return "\n\n".join(out_blocks).strip()
 
 
 def _wrap_long_prose_line(line: str, *, max_len: int = 2000) -> str:
@@ -423,6 +504,7 @@ def compile_unit_de_rst(
     order = int(unit["order"])
     canonical_id = str(unit["canonical_id"])
     title_de = str(unit["title_de"])
+    subtitle_de = str(unit.get("subtitle_de") or "").strip()
     excerpt_de = str(unit.get("excerpt_de") or "")
     folios: list[str] = [str(f) for f in unit["folios"]]
     folios_csv = ", ".join(folios)
@@ -441,15 +523,16 @@ def compile_unit_de_rst(
         graphics_by_file: dict[str, dict[str, Any]] = {}
         for g in jdata.get("graphics") or []:
             gfile = str(g.get("file") or "").strip()
+            svg_f = str(g.get("svg_file") or "").strip()
             if gfile:
                 graphics_by_file[gfile] = g
-                if gfile not in seen_graphics:
-                    seen_graphics.add(gfile)
-                    referenced_graphics.append(gfile)
+            if svg_f:
+                graphics_by_file[svg_f] = g
 
         fm, raw_blocks, fn_blocks = parse_rst_frontmatter_and_blocks(
             rst_path.read_text(encoding="utf-8")
         )
+        raw_blocks = _merge_graphic_caption_blocks(raw_blocks)
         sig_label = str(fm.get("signature") or jdata.get("signature") or "").strip()
 
         clean_blocks: list[str] = []
@@ -464,7 +547,11 @@ def compile_unit_de_rst(
             if sig_label and stripped == sig_label and _QUIRE_SIG_RE.fullmatch(stripped):
                 continue
             if _PICTURE_BLOCK_RE.match(stripped.splitlines()[0].strip()):
-                clean_blocks.append(_convert_picture_to_figure(blk, graphics_by_file))
+                rendered_blk, pub_file = _convert_graphic_block(blk, graphics_by_file, folios_dir)
+                clean_blocks.append(rendered_blk)
+                if pub_file and pub_file not in seen_graphics:
+                    seen_graphics.add(pub_file)
+                    referenced_graphics.append(pub_file)
             else:
                 clean_blocks.append(_clean_prose_block(blk))
 
@@ -485,12 +572,18 @@ def compile_unit_de_rst(
     header_lines = [
         ":layout: book",
         f":title: {title_de}",
-        f":canonical_id: {canonical_id}",
-        f":breadcrumb_title: {canonical_id}",
-        f":order: {order}",
-        ":type: section",
-        ":language: de",
     ]
+    if subtitle_de:
+        header_lines.append(f":subtitle: {subtitle_de}")
+    header_lines.extend(
+        [
+            f":canonical_id: {canonical_id}",
+            f":breadcrumb_title: {canonical_id}",
+            f":order: {order}",
+            ":type: section",
+            ":language: de",
+        ]
+    )
     if excerpt_de:
         header_lines.append(f":excerpt: {excerpt_de}")
     header_lines.extend(
@@ -892,7 +985,9 @@ def assemble_edition(
         order = int(unit["order"])
         canonical_id = str(unit["canonical_id"])
         title_en = str(unit["title_en"])
+        unit_subtitle = str(unit.get("subtitle") or "").strip()
         unit_rubric = str(unit.get("rubric") or "").strip()
+        unit_rubric_de = str(unit.get("rubric_de") or "").strip()
         excerpt = str(unit.get("excerpt") or "")
         folios: list[str] = [str(f) for f in unit["folios"]]
         folios_csv = ", ".join(folios)
@@ -902,16 +997,35 @@ def assemble_edition(
         unit_dir = book_docsrc / unit_path
         unit_changed: list[str] = []
 
+        # Collect graphics map across unit folios for EN vector promotion
+        unit_graphics_map: dict[str, dict[str, Any]] = {}
+        for fid in folios:
+            jdata = _load_folio_json(folios_dir, fid)
+            for g in jdata.get("graphics") or []:
+                gfile = str(g.get("file") or "").strip()
+                svg_f = str(g.get("svg_file") or "").strip()
+                if gfile:
+                    unit_graphics_map[gfile] = g
+                if svg_f:
+                    unit_graphics_map[svg_f] = g
+
         # Discover & compile verbatim 1525 German track (and collect ordered unit graphics)
         rendered_de, unit_graphics = compile_unit_de_rst(unit, folios_dir)
         graphics_total += len(unit_graphics)
 
         if not notes_only:
-            # Queue dark-mode inverted woodcut PNGs for parallel deterministic rendering
+            # Stage calibrated SVGs directly and queue dark-mode inverted woodcut PNGs
+            unit_svgs: list[str] = []
             for gfile in unit_graphics:
                 rel_g = f"{unit_path}/{gfile}"
                 expected_files.add(rel_g)
-                plate_jobs.append((folios_dir / gfile, unit_dir / gfile, rel_g))
+                if gfile.endswith(".svg"):
+                    unit_svgs.append(gfile)
+                    if _copy_if_changed(folios_dir / gfile, unit_dir / gfile, write=effective_write):
+                        unit_changed.append(gfile)
+                        diffs.append(rel_g)
+                else:
+                    plate_jobs.append((folios_dir / gfile, unit_dir / gfile, rel_g))
 
             # Track 2: de.rst
             rel_de = f"{unit_path}/de.rst"
@@ -928,18 +1042,23 @@ def assemble_edition(
             en_meta, en_body_raw = _split_source_meta_and_body(en_src.read_text(encoding="utf-8"))
             en_body = _TOCTREE_SPLIT_RE.split(en_body_raw)[0].strip()
             en_body = _strip_inline_folios(en_body)
+            en_body = _rewrite_en_vector_figures(en_body, unit_graphics_map, folios_dir)
             en_body = _ensure_archival_plate_class(en_body)
             en_body = _inject_anchors_and_title(
                 en_body,
                 [f"{book}-{section}", f"{book}-{section}-en"],
                 title_en,
+                rubric=unit_rubric_de,
             )
 
             en_excerpt = excerpt or en_meta.get("excerpt") or ""
             card_image = en_meta.get("card_image") or en_meta.get("featured_image") or ""
             media_style = en_meta.get("media_style") or ""
             if not card_image:
-                if symbolic_svgs:
+                if unit_svgs:
+                    card_image = unit_svgs[0]
+                    media_style = media_style or "vector"
+                elif symbolic_svgs:
                     card_image = f"/_static/figures/{symbolic_svgs[0]}"
                     media_style = media_style or "vector"
                 elif unit_graphics:
@@ -949,11 +1068,17 @@ def assemble_edition(
             fm_en = [
                 ":layout: book",
                 f":title: {title_en}",
-                f":canonical_id: {canonical_id}",
-                f":breadcrumb_title: {canonical_id}",
-                f":order: {order}",
-                ":type: section",
             ]
+            if unit_subtitle:
+                fm_en.append(f":subtitle: {unit_subtitle}")
+            fm_en.extend(
+                [
+                    f":canonical_id: {canonical_id}",
+                    f":breadcrumb_title: {canonical_id}",
+                    f":order: {order}",
+                    ":type: section",
+                ]
+            )
             if en_excerpt:
                 fm_en.append(f":excerpt: {en_excerpt}")
             fm_en.extend(

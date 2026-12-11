@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0152.g1",
       "file": "0152.g1.png",
-      "svg_file": "",
+      "svg_file": "0152.g1.svg",
       "bbox": [
         540,
         380,
@@ -26,7 +26,7 @@
       "label": "Fig. 49",
       "caption": "Fig. 49 — Geometric-progression cube-scaling wedge for a 1:3 volume ratio (squares labeled 1/3, 1, 3, and 9), printed numeral 49 at center right.",
       "white_point": 249,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

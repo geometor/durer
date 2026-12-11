@@ -34,7 +34,10 @@
         "0005",
         "0006"
       ],
-      "symbolic_svgs": []
+      "symbolic_svgs": [],
+      "subtitle": "Title Page & Dedication to Willibald Pirckheimer",
+      "subtitle_de": "Titelblatt & Widmung an Willibald Pirckheimer",
+      "rubric_de": "*Titelblatt & Widmung an Willibald Pirckheimer*"
     },
     {
       "path": "buch_01/sec_02",
@@ -51,7 +54,10 @@
         "0008",
         "0009"
       ],
-      "symbolic_svgs": []
+      "symbolic_svgs": [],
+      "subtitle": "Point, Elementary Lines, Surfaces & Solids",
+      "subtitle_de": "Von dem Punckt, den Linien, Ebnen vnnd Corporen",
+      "rubric_de": "*Von dem Punckt, den Linien, Ebnen vnnd Corporen*"
     },
     {
       "path": "buch_01/sec_03",
@@ -92,7 +98,10 @@
       ],
       "symbolic_svgs": [
         "book1_spiral_volute.svg"
-      ]
+      ],
+      "subtitle": "Planar Spirals, Volutes, Spatial Helices & Graduated Curves",
+      "subtitle_de": "Schneckenlinien, Schrauffenlinien & Eyerlini",
+      "rubric_de": "*Schneckenlinien, Schrauffenlinien & Eyerlini*"
     },
     {
       "path": "buch_01/sec_04",
@@ -119,7 +128,10 @@
       ],
       "symbolic_svgs": [
         "book1_cone_ellipse_projection.svg"
-      ]
+      ],
+      "subtitle": "Conic Sections by Descriptive Projection, Conchoid & Kinematic Curves",
+      "subtitle_de": "Elipsis, Parabola, Hiperbole & Muschellini",
+      "rubric_de": "*Elipsis, Parabola, Hiperbole & Muschellini*"
     },
     {
       "path": "buch_01/sec_05",
@@ -140,7 +152,10 @@
         "0051",
         "0052"
       ],
-      "symbolic_svgs": []
+      "symbolic_svgs": [],
+      "subtitle": "Proportional Line Progressions, Circular Ordinates & Book I Epilogue",
+      "subtitle_de": "Vergleichung der Linien & Beschluß des ersten Büchleins",
+      "rubric_de": "*Vergleichung der Linien & Beschluß des ersten Büchleins*"
     },
     {
       "path": "buch_02/sec_01",
@@ -158,7 +173,10 @@
         "0055",
         "0056"
       ],
-      "symbolic_svgs": []
+      "symbolic_svgs": [],
+      "subtitle": "Plane Enclosure, Angles, Triangles & Quadrilaterals",
+      "subtitle_de": "Von den Ebnen Felderen, Winckeln, Dryangeln & Vierungen",
+      "rubric_de": "*Von den Ebnen Felderen, Winckeln, Dryangeln & Vierungen*"
     },
     {
       "path": "buch_02/sec_02",
@@ -180,7 +198,10 @@
       "symbolic_svgs": [
         "book2_durer_vs_euclid_pentagon.svg",
         "book2_heptagon_and_quadrature.svg"
-      ]
+      ],
+      "subtitle": "Regular Polygons (Demonstrative & Mechanice) and the Fixed-Aperture Compass",
+      "subtitle_de": "Regulierte Vielecke & Fünfeck auß vnuerrucktem Zirckel",
+      "rubric_de": "*Regulierte Vielecke & Fünfeck auß vnuerrucktem Zirckel*"
     },
     {
       "path": "buch_02/sec_03",
@@ -201,7 +222,10 @@
         "0067",
         "0068"
       ],
-      "symbolic_svgs": []
+      "symbolic_svgs": [],
+      "subtitle": "Circle Packings, Gothic Rosettes & Planar Tilings",
+      "subtitle_de": "Zirckelründung, Rosen & Ebne Pflasterung",
+      "rubric_de": "*Zirckelründung, Rosen & Ebne Pflasterung*"
     },
     {
       "path": "buch_02/sec_04",
@@ -223,7 +247,10 @@
         "0075",
         "0076"
       ],
-      "symbolic_svgs": []
+      "symbolic_svgs": [],
+      "subtitle": "Area Transformations, Squaring Polygons & Circle Quadrature",
+      "subtitle_de": "Vergleichung der Ebnen & Quadratura Circuli",
+      "rubric_de": "*Vergleichung der Ebnen & Quadratura Circuli*"
     },
     {
       "path": "buch_03/sec_01",
@@ -260,7 +287,10 @@
         "0098",
         "0099"
       ],
-      "symbolic_svgs": []
+      "symbolic_svgs": [],
+      "subtitle": "Architectural Columns, Pedestals, Triumphal Monuments & Tower Surveying",
+      "subtitle_de": "Seulen, Possament, Gedechtnusmal & Thurnmessung",
+      "rubric_de": "*Seulen, Possament, Gedechtnusmal & Thurnmessung*"
     },
     {
       "path": "buch_03/sec_02",
@@ -282,7 +312,10 @@
         "0106",
         "0107"
       ],
-      "symbolic_svgs": []
+      "symbolic_svgs": [],
+      "subtitle": "Nuremberg Sundials (49° Pole) & Optical Tower Inscription Scaling",
+      "subtitle_de": "Sonnenuhren auff Nürnberger Polushöhe & Thurnschrifft",
+      "rubric_de": "*Sonnenuhren auff Nürnberger Polushöhe & Thurnschrifft*"
     },
     {
       "path": "buch_03/sec_03",
@@ -320,7 +353,10 @@
       "symbolic_svgs": [
         "book3_roman_letter_a.svg",
         "book3_roman_letters_oq.svg"
-      ]
+      ],
+      "subtitle": "Typography: Roman Antiqua Capital Alphabet (A–Z) & Specimen Plates",
+      "subtitle_de": "Das Lateinisch ABC in der Rechten Fierung",
+      "rubric_de": "*Das Lateinisch ABC in der Rechten Fierung*"
     },
     {
       "path": "buch_03/sec_04",
@@ -340,7 +376,10 @@
       ],
       "symbolic_svgs": [
         "book3_textura_minuscules.svg"
-      ]
+      ],
+      "subtitle": "Typography: Modular Gothic Textura Minuscules, Specimen Plate & Book III Colophon",
+      "subtitle_de": "Die Textur Buchstaben & Beschluß des drytten Büchleins",
+      "rubric_de": "*Die Textur Buchstaben & Beschluß des drytten Büchleins*"
     },
     {
       "path": "buch_04/sec_01",
@@ -372,7 +411,10 @@
         "book4_platonic_nets.svg",
         "book4_cuboctahedron_icosahedron_nets.svg",
         "book4_dodecahedron_net.svg"
-      ]
+      ],
+      "subtitle": "Planar Fold-Out Nets for Platonic & Archimedean Solids",
+      "subtitle_de": "Aufgeschnittene vnnd nidergelegte Corpora Regularia",
+      "rubric_de": "*Aufgeschnittene vnnd nidergelegte Corpora Regularia*"
     },
     {
       "path": "buch_04/sec_02",
@@ -395,7 +437,10 @@
         "0154",
         "0155"
       ],
-      "symbolic_svgs": []
+      "symbolic_svgs": [],
+      "subtitle": "The Delian Problem: Doubling the Cube & Cannonball Scaling",
+      "subtitle_de": "Duplicatio Cubi & Büchsenkugeln",
+      "rubric_de": "*Duplicatio Cubi & Büchsenkugeln*"
     },
     {
       "path": "buch_04/sec_03",
@@ -424,7 +469,10 @@
       ],
       "symbolic_svgs": [
         "book4_perspective_cube_apparatus.svg"
-      ]
+      ],
+      "subtitle": "Cube Sciagraphy, Central-Projection Perspective Apparatuses & Colophon",
+      "subtitle_de": "Schattenwurff, Perspectiva & Durchsehung",
+      "rubric_de": "*Schattenwurff, Perspectiva & Durchsehung*"
     },
     {
       "path": "buch_04/sec_04",
@@ -439,7 +487,10 @@
       "folios": [
         "0169"
       ],
-      "symbolic_svgs": []
+      "symbolic_svgs": [],
+      "subtitle": "Author's Thirteen Corrigenda & Imperial Printing Privilege Notice",
+      "subtitle_de": "Errata & Keyserliche Freyheit (1525)",
+      "rubric_de": "*Errata & Keyserliche Freyheit (1525)*"
     }
   ],
   "collections": [
@@ -503,9 +554,10 @@
         "book_subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
         "author": "Albrecht Dürer",
         "year": "1525",
-        "tracks": "English: index | Summary: summary",
+        "tracks": "English: index | German: de | Summary: summary",
         "excerpt": "Dedication to Willibald Pirckheimer, foundational geometric definitions, Archimedean spirals, volutes, two-view conic sections, and proportional line progressions.",
-        "featured_image": "/_static/figures/book1_spiral_volute.svg"
+        "featured_image": "/_static/figures/book1_spiral_volute.svg",
+        "subtitle": "Dedication, Elementary Lines, Spirals, Conic Sections & Proportions"
       },
       "anchors": [
         "buch-01",
@@ -525,7 +577,7 @@
         "sort": "order"
       },
       "extra_blocks": [
-        ".. toctree::\n   :hidden:\n\n   summary"
+        ".. toctree::\n   :hidden:\n\n   de\n   summary"
       ]
     },
     {
@@ -540,9 +592,10 @@
         "book_subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
         "author": "Albrecht Dürer",
         "year": "1525",
-        "tracks": "English: index | Summary: summary",
+        "tracks": "English: index | German: de | Summary: summary",
         "excerpt": "Plane figures, angles, regular polygons (exact and rusty-compass workshop methods), Gothic rosettes, pentagonal planar tilings, and area quadrature.",
-        "featured_image": "/_static/figures/book2_durer_vs_euclid_pentagon.svg"
+        "featured_image": "/_static/figures/book2_durer_vs_euclid_pentagon.svg",
+        "subtitle": "Plane Enclosure, Regular Polygons, Tilings & Circle Quadrature"
       },
       "anchors": [
         "buch-02",
@@ -562,7 +615,7 @@
         "sort": "order"
       },
       "extra_blocks": [
-        ".. toctree::\n   :hidden:\n\n   summary"
+        ".. toctree::\n   :hidden:\n\n   de\n   summary"
       ]
     },
     {
@@ -577,9 +630,10 @@
         "book_subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
         "author": "Albrecht Dürer",
         "year": "1525",
-        "tracks": "English: index | Summary: summary",
+        "tracks": "English: index | German: de | Summary: summary",
         "excerpt": "Architectural columns, triumphal monuments, Nuremberg 49° sundials, optical tower lettering, Roman Antiqua capitals A–Z, and modular Gothic Textura.",
-        "featured_image": "/_static/figures/book3_roman_letter_a.svg"
+        "featured_image": "/_static/figures/book3_roman_letter_a.svg",
+        "subtitle": "Columns, Monuments, Nuremberg Sundials & Geometric Typography"
       },
       "anchors": [
         "buch-03",
@@ -599,7 +653,7 @@
         "sort": "order"
       },
       "extra_blocks": [
-        ".. toctree::\n   :hidden:\n\n   summary"
+        ".. toctree::\n   :hidden:\n\n   de\n   summary"
       ]
     },
     {
@@ -614,9 +668,10 @@
         "book_subtitle": "Instruction in Measurement (Nuremberg, 1525) — Albrecht Dürer",
         "author": "Albrecht Dürer",
         "year": "1525",
-        "tracks": "English: index | Summary: summary",
+        "tracks": "English: index | German: de | Summary: summary",
         "excerpt": "First printed planar fold-out polyhedral nets, the Delian cube duplication and cannonball gauge, cube sciagraphy, perspective drawing machines, and Author's Errata.",
-        "featured_image": "/_static/figures/book4_dodecahedron_net.svg"
+        "featured_image": "/_static/figures/book4_dodecahedron_net.svg",
+        "subtitle": "Polyhedral Fold-Out Nets, Doubling the Cube & Perspective"
       },
       "anchors": [
         "buch-04",
@@ -636,8 +691,145 @@
         "sort": "order"
       },
       "extra_blocks": [
-        ".. toctree::\n   :hidden:\n\n   summary"
+        ".. toctree::\n   :hidden:\n\n   de\n   summary"
       ]
+    },
+    {
+      "path": "buch_01/de.rst",
+      "meta": {
+        "layout": "book",
+        "order": "1",
+        "type": "book",
+        "language": "de",
+        "canonical_id": "Buch I",
+        "nav_title": "Buch I",
+        "breadcrumb_title": "Buch I",
+        "subtitle": "Linien, Schneckenlinien, Kegelschnitte & Proportionen",
+        "book_subtitle": "Underweysung der Messung (Nürnberg, 1525) — Albrecht Dürer",
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "tracks": "English: index | German: de | Summary: summary",
+        "excerpt": "Widmung an Willibald Pirckheimer, Punckt, Gerade, Zirckel- und Schlangenlini, Schneckenlinien, Kegelschnitte und Proportional-Linien.",
+        "featured_image": "/_static/figures/book1_spiral_volute.svg"
+      },
+      "anchors": [
+        "buch-01-de"
+      ],
+      "title": "Das erst büchlein",
+      "rubric": "*Underweysung der Messung* (Nürnberg, 1525)",
+      "intro": ".. picture:: /_static/figures/book1_spiral_volute.svg",
+      "collection_heading": "Abschnitte",
+      "collection": {
+        "docs": [
+          "sec_01/de",
+          "sec_02/de",
+          "sec_03/de",
+          "sec_04/de",
+          "sec_05/de"
+        ]
+      }
+    },
+    {
+      "path": "buch_02/de.rst",
+      "meta": {
+        "layout": "book",
+        "order": "2",
+        "type": "book",
+        "language": "de",
+        "canonical_id": "Buch II",
+        "nav_title": "Buch II",
+        "breadcrumb_title": "Buch II",
+        "subtitle": "Ebne Felder, Vielecke, Pflasterungen & Quadratur",
+        "book_subtitle": "Underweysung der Messung (Nürnberg, 1525) — Albrecht Dürer",
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "tracks": "English: index | German: de | Summary: summary",
+        "excerpt": "Ebne Felder, Winckel, regulierte Vielecke mit vnuerrucktem Zirckel, Rosen, fünfeckige Pflasterungen und Vergleichung der Ebnen.",
+        "featured_image": "/_static/figures/book2_durer_vs_euclid_pentagon.svg"
+      },
+      "anchors": [
+        "buch-02-de"
+      ],
+      "title": "Das ander büchlein von den ebnen felderen",
+      "rubric": "*Underweysung der Messung* (Nürnberg, 1525)",
+      "intro": ".. picture:: /_static/figures/book2_durer_vs_euclid_pentagon.svg",
+      "collection_heading": "Abschnitte",
+      "collection": {
+        "docs": [
+          "sec_01/de",
+          "sec_02/de",
+          "sec_03/de",
+          "sec_04/de"
+        ]
+      }
+    },
+    {
+      "path": "buch_03/de.rst",
+      "meta": {
+        "layout": "book",
+        "order": "3",
+        "type": "book",
+        "language": "de",
+        "canonical_id": "Buch III",
+        "nav_title": "Buch III",
+        "breadcrumb_title": "Buch III",
+        "subtitle": "Seulen, Sonnenuhren, Lateinisch ABC & Textur",
+        "book_subtitle": "Underweysung der Messung (Nürnberg, 1525) — Albrecht Dürer",
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "tracks": "English: index | German: de | Summary: summary",
+        "excerpt": "Seulenordnungen, Gedechtnusmal, Nürnberger Sonnenuhren, Thurnschrifft, Lateinisches ABC (A–Z) und modulare Textur.",
+        "featured_image": "/_static/figures/book3_roman_letter_a.svg"
+      },
+      "anchors": [
+        "buch-03-de"
+      ],
+      "title": "Das dryt büchlein, von den Corperlichen dingen",
+      "rubric": "*Underweysung der Messung* (Nürnberg, 1525)",
+      "intro": ".. picture:: /_static/figures/book3_roman_letter_a.svg",
+      "collection_heading": "Abschnitte",
+      "collection": {
+        "docs": [
+          "sec_01/de",
+          "sec_02/de",
+          "sec_03/de",
+          "sec_04/de"
+        ]
+      }
+    },
+    {
+      "path": "buch_04/de.rst",
+      "meta": {
+        "layout": "book",
+        "order": "4",
+        "type": "book",
+        "language": "de",
+        "canonical_id": "Buch IV",
+        "nav_title": "Buch IV",
+        "breadcrumb_title": "Buch IV",
+        "subtitle": "Aufgeschnittene Corpora, Duplicatio Cubi & Perspectiva",
+        "book_subtitle": "Underweysung der Messung (Nürnberg, 1525) — Albrecht Dürer",
+        "author": "Albrecht Dürer",
+        "year": "1525",
+        "tracks": "English: index | German: de | Summary: summary",
+        "excerpt": "Die ersten gedruckten Polyedernetze, Verdoppelung des Würfels, Büchsenkugeln, Schattenwurff, Perspectiva-Instrumente und Errata.",
+        "featured_image": "/_static/figures/book4_dodecahedron_net.svg"
+      },
+      "anchors": [
+        "buch-04-de"
+      ],
+      "title": "Das Viert büchlein",
+      "rubric": "*Underweysung der Messung* (Nürnberg, 1525)",
+      "intro": ".. picture:: /_static/figures/book4_dodecahedron_net.svg",
+      "collection_heading": "Abschnitte",
+      "collection": {
+        "docs": [
+          "sec_01/de",
+          "sec_02/de",
+          "sec_03/de",
+          "sec_04/de"
+        ]
+      }
     }
   ],
   "folios": {

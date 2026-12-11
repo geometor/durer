@@ -2,10 +2,10 @@ Circle Packings and Gothic Compass Rosettes
 -------------------------------------------
 
 First, construct a right square (:term:`rechte Fierung <fierung>`) of equal sides and equal angles,
-and divide it with four parallel lines (:term:`Barlinien <barlini>`), upright and horizontal, into
+and divide it with four parallel lines (:g:`vertical <0063.g1:/v0/>` and :g:`horizontal <0063.g1:/h0/>` :term:`Barlinien <barlini>`) into
 nine small squares, and set a center point in each one. Take a compass, set one foot in those
 points one after another, and open the other foot just so wide that in each square it touches all
-four sides, and draw round circles within them; thus every circular line touches four others.
+four sides, and draw round circles (:g:`corner circle <0063.g1:(c00)>`, :g:`center circle <0063.g1:(c11)>`) within them; thus every circular line touches four others.
 Moreover, four-cornered concave cutout fields always remain between every four circular lines.
 
 Second, if one sets circular lines together in rhombic array (*rautens weyß*), concave

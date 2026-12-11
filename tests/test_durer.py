@@ -35,7 +35,8 @@ def _assert_zero_floats_in_model(model: Model) -> None:
 
 
 def test_version_and_public_api() -> None:
-    assert gd.__version__ == "0.2.2"
+    parts = gd.__version__.split(".")
+    assert len(parts) == 3 and all(p.isdigit() for p in parts)
     assert zero_test(gd.PHI**2 - gd.PHI - 1)
 
 
@@ -130,6 +131,14 @@ def test_book4_polyhedral_nets_and_perspective() -> None:
         assert net.non_overlapping_verified is True, f"Self-overlap in {key}"
         assert net.euler_characteristic == 2, f"Euler characteristic != 2 in {key}"
 
+    all_nets = gd.construct_all_durer_polyhedral_nets()
+    assert len(all_nets) == 12
+    for key, net in all_nets.items():
+        assert net.unit_edge_verified is True, f"Non-unit edge in {key}"
+        assert net.seam_count_verified is True, f"Seam count mismatch in {key}"
+        assert net.non_overlapping_verified is True, f"Self-overlap in {key}"
+        assert net.euler_characteristic == 2, f"Euler characteristic != 2 in {key}"
+
     for key in ("tetrahedron", "cube", "cuboctahedron"):
         net_model = gd.polyhedral_net_to_model(nets[key])
         _assert_zero_floats_in_model(net_model)
@@ -182,12 +191,17 @@ def test_codex_apparatus_tracks_svgs_and_cli(tmp_path: Path) -> None:
     assert len(svg_files) == 11
     for svg_path in svg_files:
         svg_txt = svg_path.read_text(encoding="utf-8")
-        assert 'class="euclid-graphic"' in svg_txt
+        assert "euclid-graphic" in svg_txt
+        assert "geometor-svg" in svg_txt
+        assert 'type="text/css"' in svg_txt
+        assert 'data-layer="graphics"' in svg_txt
 
     svg_sample = gd.render_model_svg(gd.construct_durer_spiral_volute(turns=1).model)
     out_svg = gd.export_svg(svg_sample, tmp_path / "sample.svg")
     assert out_svg.is_file()
-    assert 'class="euclid-graphic"' in out_svg.read_text(encoding="utf-8")
+    sample_txt = out_svg.read_text(encoding="utf-8")
+    assert "euclid-graphic" in sample_txt
+    assert "geometor-svg" in sample_txt
 
     assert cli_main(["audit"]) == 0
     assert cli_main(["nets"]) == 0

@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0135.g1",
       "file": "0135.g1.png",
-      "svg_file": "",
+      "svg_file": "0135.g1.svg",
       "bbox": [
         326,
         336,
@@ -26,7 +26,7 @@
       "label": "Fig. 31",
       "caption": "Fig. 31 — Regular Icosahedron: unfolded 20-triangle polyhedral net (left), printed numeral 31 (upper right), orthographic elevation in circumcircle a.f.b.e.c.d.6.5.2.4.3.1 (upper right), and orthographic ground plan in circumcircle e.5.4.f.d.a.1.6.3.b.2.c (lower right).",
       "white_point": 249,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

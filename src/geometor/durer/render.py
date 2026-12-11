@@ -1,8 +1,10 @@
 """Theme-adaptive ``.euclid-graphic`` SVG renderer & figure generator for ``geometor.durer``.
 
 Serializes exact :class:`~geometor.model.Model` constructions from Books I–IV of Albrecht Dürer's
-*Underweysung der Messung* (1525) into interactive, publication-grade ``.euclid-graphic`` SVGs
-compatible with ``photon-platform/publish``'s ``.. picture::`` directive and ``:g:`` hover roles.
+*Underweysung der Messung* (1525) into interactive, publication-grade 5-layer
+``.geometor-svg.euclid-graphic`` SVGs compatible with ``geometor.explorer``,
+``photon-platform/publish``'s ``.. picture::`` directive, EPUB 3, Print PDF, and ``:g:``/``:eq:``
+hover roles.
 """
 
 from __future__ import annotations
@@ -43,96 +45,137 @@ __all__ = [
 
 EMBEDDED_SVG_STYLE: str = """
   .euclid-graphic {
-    --svg-bg: #fafaf9;
-    --ink: #1c1917;
-    --label-halo: rgba(250, 250, 249, 0.92);
-    --grid-stroke: #94a3b8;
-    --aux-stroke: #64748b;
-    --durer-stroke: #b45309;
-    --durer-fill: #f59e0b;
-    --euclid-stroke: #0369a1;
-    --euclid-fill: #0ea5e9;
-    --accent-stroke: #0f766e;
-    --accent-fill: #14b8a6;
-    --violet-stroke: #7c3aed;
-    --crimson-stroke: #be123c;
-    font-family: "Inter", "Fira Sans", "Segoe UI", system-ui, sans-serif;
+    --geom-bg: #fafaf9;
+    --geom-fg: #18181b;
+    --geom-muted: #64748b;
+    --geom-grid: #94a3b8;
+    --geom-label-halo: rgba(250, 250, 249, 0.92);
+    --geom-accent: #b45309;
+    --geom-accent-fill: #f59e0b;
+    --geom-coincide: #0369a1;
+    --geom-coincide-fill: #0ea5e9;
+    --geom-assert: #0f766e;
+    --geom-assert-fill: #14b8a6;
+    --geom-violet: #7c3aed;
+    --geom-crimson: #be123c;
+    --geom-font-sans: "Fira Sans Condensed", "Fira Sans", system-ui, -apple-system, sans-serif;
+    font-family: var(--geom-font-sans);
   }
   @media (prefers-color-scheme: dark) {
     .euclid-graphic {
-      --svg-bg: #141417;
-      --ink: #f4f4f5;
-      --label-halo: rgba(20, 20, 23, 0.92);
-      --grid-stroke: #64748b;
-      --aux-stroke: #94a3b8;
-      --durer-stroke: #fbbf24;
-      --durer-fill: #fbbf24;
-      --euclid-stroke: #38bdf8;
-      --euclid-fill: #38bdf8;
-      --accent-stroke: #2dd4bf;
-      --accent-fill: #2dd4bf;
-      --violet-stroke: #c084fc;
-      --crimson-stroke: #fb7185;
+      --geom-bg: #141417;
+      --geom-fg: #f4f4f5;
+      --geom-muted: #94a3b8;
+      --geom-grid: #64748b;
+      --geom-label-halo: rgba(20, 20, 23, 0.92);
+      --geom-accent: #fbbf24;
+      --geom-accent-fill: #fbbf24;
+      --geom-coincide: #38bdf8;
+      --geom-coincide-fill: #38bdf8;
+      --geom-assert: #2dd4bf;
+      --geom-assert-fill: #2dd4bf;
+      --geom-violet: #c084fc;
+      --geom-crimson: #fb7185;
     }
   }
-  [data-theme="dark"] .euclid-graphic {
-    --svg-bg: #141417;
-    --ink: #f4f4f5;
-    --label-halo: rgba(20, 20, 23, 0.92);
-    --grid-stroke: #64748b;
-    --aux-stroke: #94a3b8;
-    --durer-stroke: #fbbf24;
-    --durer-fill: #fbbf24;
-    --euclid-stroke: #38bdf8;
-    --euclid-fill: #38bdf8;
-    --accent-stroke: #2dd4bf;
-    --accent-fill: #2dd4bf;
-    --violet-stroke: #c084fc;
-    --crimson-stroke: #fb7185;
+  [data-theme="dark"] .euclid-graphic,
+  [data-geom-theme="dark"] .euclid-graphic {
+    --geom-bg: #141417;
+    --geom-fg: #f4f4f5;
+    --geom-muted: #94a3b8;
+    --geom-grid: #64748b;
+    --geom-label-halo: rgba(20, 20, 23, 0.92);
+    --geom-accent: #fbbf24;
+    --geom-accent-fill: #fbbf24;
+    --geom-coincide: #38bdf8;
+    --geom-coincide-fill: #38bdf8;
+    --geom-assert: #2dd4bf;
+    --geom-assert-fill: #2dd4bf;
+    --geom-violet: #c084fc;
+    --geom-crimson: #fb7185;
   }
-  .euclid-graphic .canvas-bg { fill: #fafaf9; fill: var(--svg-bg); }
-  .euclid-graphic .geom-circle { fill: none; stroke: var(--aux-stroke); stroke-width: 1.35; stroke-dasharray: 5 3.5; opacity: 0.72; }
-  .euclid-graphic .geom-circle.primary-circle { stroke: var(--euclid-stroke); stroke-width: 2.15; stroke-dasharray: none; opacity: 0.95; }
-  .euclid-graphic .geom-circle.bowl-circle { stroke: var(--durer-stroke); stroke-width: 2.35; stroke-dasharray: none; opacity: 0.95; }
-  .euclid-graphic .geom-circle.serif-circle { stroke: var(--violet-stroke); stroke-width: 1.55; stroke-dasharray: 4 2.5; opacity: 0.85; }
-  .euclid-graphic .geom-line { fill: none; stroke: var(--grid-stroke); stroke-width: 1.25; stroke-dasharray: 4 3; opacity: 0.65; }
-  .euclid-graphic .geom-line.ray-line { stroke: var(--durer-stroke); stroke-width: 1.5; stroke-dasharray: 5 3; opacity: 0.82; }
-  .euclid-graphic .geom-segment { fill: none; stroke: var(--ink); stroke-width: 1.9; stroke-linecap: round; }
-  .euclid-graphic .geom-segment.fold-seam { stroke: var(--euclid-stroke); stroke-width: 1.85; stroke-dasharray: 6 3.5; }
-  .euclid-graphic .geom-segment.cut-seam { stroke: var(--ink); stroke-width: 2.15; }
-  .euclid-graphic .geom-segment.spiral-seg { stroke: var(--durer-stroke); stroke-width: 2.55; }
-  .euclid-graphic .geom-segment.sector-seg { stroke: var(--grid-stroke); stroke-width: 1.05; stroke-dasharray: 3 3; opacity: 0.58; }
-  .euclid-graphic .geom-segment.accent-seg { stroke: var(--accent-stroke); stroke-width: 2.35; }
-  .euclid-graphic .geom-segment.projector-seg { stroke: var(--grid-stroke); stroke-width: 1.1; stroke-dasharray: 3 3; opacity: 0.7; }
-  .euclid-graphic .geom-polygon { fill: var(--euclid-fill); fill-opacity: 0.08; stroke: var(--euclid-stroke); stroke-width: 2.15; stroke-linejoin: round; }
-  .euclid-graphic .geom-polygon.durer-poly { fill: var(--durer-fill); fill-opacity: 0.11; stroke: var(--durer-stroke); stroke-width: 2.4; }
-  .euclid-graphic .geom-polygon.euclid-poly { fill: var(--euclid-fill); fill-opacity: 0.08; stroke: var(--euclid-stroke); stroke-width: 2.2; stroke-dasharray: 7 3.5; }
-  .euclid-graphic .geom-polygon.frame-poly { fill: none; stroke: var(--grid-stroke); stroke-width: 1.5; stroke-dasharray: 5 3; }
-  .euclid-graphic .geom-polygon.glyph-poly { fill: var(--durer-fill); fill-opacity: 0.16; stroke: var(--durer-stroke); stroke-width: 2.35; }
-  .euclid-graphic .geom-polygon.counter-poly { fill: var(--svg-bg); fill-opacity: 0.92; stroke: var(--euclid-stroke); stroke-width: 1.85; }
-  .euclid-graphic .geom-polygon.net-3gon { fill: var(--euclid-fill); fill-opacity: 0.11; stroke: none; }
-  .euclid-graphic .geom-polygon.net-4gon { fill: var(--durer-fill); fill-opacity: 0.13; stroke: none; }
-  .euclid-graphic .geom-polygon.net-5gon { fill: var(--accent-fill); fill-opacity: 0.13; stroke: none; }
-  .euclid-graphic .geom-point { fill: var(--ink); stroke: var(--svg-bg); stroke-width: 1.4; }
-  .euclid-graphic .geom-point.durer-pt { fill: var(--durer-stroke); }
-  .euclid-graphic .geom-point.euclid-pt { fill: var(--euclid-stroke); }
-  .euclid-graphic .geom-point.accent-pt { fill: var(--crimson-stroke); }
+  .euclid-graphic .canvas-bg { fill: var(--geom-bg, #fafaf9); }
+  .euclid-graphic .geom-circle { fill: none; stroke: var(--geom-muted, #64748b); stroke-width: 1.35; stroke-dasharray: 5 3.5; opacity: 0.72; }
+  .euclid-graphic .geom-circle.primary-circle { stroke: var(--geom-coincide, #0369a1); stroke-width: 2.15; stroke-dasharray: none; opacity: 0.95; }
+  .euclid-graphic .geom-circle.bowl-circle { stroke: var(--geom-accent, #b45309); stroke-width: 2.35; stroke-dasharray: none; opacity: 0.95; }
+  .euclid-graphic .geom-circle.serif-circle { stroke: var(--geom-violet, #7c3aed); stroke-width: 1.55; stroke-dasharray: 4 2.5; opacity: 0.85; }
+  .euclid-graphic .geom-line { fill: none; stroke: var(--geom-grid, #94a3b8); stroke-width: 1.25; stroke-dasharray: 4 3; opacity: 0.65; }
+  .euclid-graphic .geom-line.ray-line { stroke: var(--geom-accent, #b45309); stroke-width: 1.5; stroke-dasharray: 5 3; opacity: 0.82; }
+  .euclid-graphic .geom-segment { fill: none; stroke: var(--geom-fg, #18181b); stroke-width: 1.9; stroke-linecap: round; }
+  .euclid-graphic .geom-segment.fold-seam { stroke: var(--geom-coincide, #0369a1); stroke-width: 1.85; stroke-dasharray: 6 3.5; }
+  .euclid-graphic .geom-segment.cut-seam { stroke: var(--geom-fg, #18181b); stroke-width: 2.15; }
+  .euclid-graphic .geom-segment.spiral-seg { stroke: var(--geom-accent, #b45309); stroke-width: 2.55; }
+  .euclid-graphic .geom-segment.sector-seg { stroke: var(--geom-grid, #94a3b8); stroke-width: 1.05; stroke-dasharray: 3 3; opacity: 0.58; }
+  .euclid-graphic .geom-segment.accent-seg { stroke: var(--geom-assert, #0f766e); stroke-width: 2.35; }
+  .euclid-graphic .geom-segment.projector-seg { stroke: var(--geom-grid, #94a3b8); stroke-width: 1.1; stroke-dasharray: 3 3; opacity: 0.7; }
+  .euclid-graphic .geom-polygon { fill: var(--geom-coincide-fill, #0ea5e9); fill-opacity: 0.08; stroke: var(--geom-coincide, #0369a1); stroke-width: 2.15; stroke-linejoin: round; }
+  .euclid-graphic .geom-polygon.durer-poly { fill: var(--geom-accent-fill, #f59e0b); fill-opacity: 0.11; stroke: var(--geom-accent, #b45309); stroke-width: 2.4; }
+  .euclid-graphic .geom-polygon.euclid-poly { fill: var(--geom-coincide-fill, #0ea5e9); fill-opacity: 0.08; stroke: var(--geom-coincide, #0369a1); stroke-width: 2.2; stroke-dasharray: 7 3.5; }
+  .euclid-graphic .geom-polygon.frame-poly { fill: none; stroke: var(--geom-grid, #94a3b8); stroke-width: 1.5; stroke-dasharray: 5 3; }
+  .euclid-graphic .geom-polygon.glyph-poly { fill: var(--geom-accent-fill, #f59e0b); fill-opacity: 0.16; stroke: var(--geom-accent, #b45309); stroke-width: 2.35; }
+  .euclid-graphic .geom-polygon.counter-poly { fill: var(--geom-bg, #fafaf9); fill-opacity: 0.92; stroke: var(--geom-coincide, #0369a1); stroke-width: 1.85; }
+  .euclid-graphic .geom-polygon.net-3gon { fill: var(--geom-coincide-fill, #0ea5e9); fill-opacity: 0.11; stroke: none; }
+  .euclid-graphic .geom-polygon.net-4gon { fill: var(--geom-accent-fill, #f59e0b); fill-opacity: 0.13; stroke: none; }
+  .euclid-graphic .geom-polygon.net-5gon { fill: var(--geom-assert-fill, #14b8a6); fill-opacity: 0.13; stroke: none; }
+  .euclid-graphic .geom-point { fill: var(--geom-fg, #18181b); stroke: var(--geom-bg, #fafaf9); stroke-width: 1.4; }
+  .euclid-graphic .geom-point.durer-pt { fill: var(--geom-accent, #b45309); }
+  .euclid-graphic .geom-point.euclid-pt { fill: var(--geom-coincide, #0369a1); }
+  .euclid-graphic .geom-point.accent-pt { fill: var(--geom-crimson, #be123c); }
+  .euclid-graphic .geom-label,
   .euclid-graphic .euclid-label {
-    fill: var(--ink);
-    font-size: 13px;
-    font-weight: 650;
+    fill: var(--geom-fg, #18181b);
+    font-family: var(--geom-font-sans);
+    font-size: 13.5px;
+    font-weight: 700;
+    font-style: normal;
     paint-order: stroke fill;
-    stroke: var(--label-halo);
+    stroke: var(--geom-label-halo, rgba(250, 250, 249, 0.92));
     stroke-width: 3.5px;
     stroke-linejoin: round;
     user-select: none;
   }
-  .euclid-graphic .euclid-sub { font-size: 9.6px; font-weight: 650; }
+  .euclid-graphic .euclid-sub { font-size: 9.8px; font-weight: 700; font-style: normal; }
   .euclid-graphic .caption-note {
-    fill: var(--aux-stroke);
+    fill: var(--geom-muted, #64748b);
+    font-family: var(--geom-font-sans);
     font-size: 12px;
-    font-weight: 550;
+    font-weight: 600;
+    font-style: normal;
   }
+  .euclid-graphic .geom-tick-mark {
+    stroke: var(--geom-assert, #0f766e);
+    stroke-width: 2;
+    stroke-linecap: round;
+    fill: none;
+  }
+  .euclid-graphic .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease; }
+  .euclid-graphic [data-ref]:hover,
+  .euclid-graphic .highlight,
+  .euclid-graphic .geom-highlight-active {
+    opacity: 1 !important;
+    stroke: var(--geom-accent, #b45309) !important;
+    cursor: pointer;
+  }
+  .euclid-graphic text[data-ref]:hover,
+  .euclid-graphic text.highlight,
+  .euclid-graphic text.geom-highlight-active,
+  .euclid-graphic text.geom-highlight-active * {
+    opacity: 1 !important;
+    fill: var(--geom-accent, #b45309) !important;
+    stroke: var(--geom-label-halo, rgba(250, 250, 249, 0.92)) !important;
+  }
+  .euclid-graphic circle.geom-point.geom-highlight-active,
+  .euclid-graphic .geom-point:hover {
+    opacity: 1 !important;
+    fill: var(--geom-accent, #b45309) !important;
+  }
+  .euclid-graphic .geom-assert-active {
+    opacity: 1 !important;
+    stroke: var(--geom-assert, #0f766e) !important;
+  }
+  .euclid-graphic path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+  .euclid-graphic path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+  .euclid-graphic path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
 """.strip()
 
 
@@ -186,6 +229,31 @@ def _format_label_xml(raw: str) -> str:
     return html.escape(raw)
 
 
+def _build_tick_defs() -> str:
+    """Return canonical ``<defs>`` midpoint equality markers ``#geom-tick-1..3``."""
+    return "\n".join(
+        [
+            "  <defs>",
+            '    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" '
+            'markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">',
+            '      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>',
+            "    </marker>",
+            '    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" '
+            'markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">',
+            '      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark"/>',
+            '      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark"/>',
+            "    </marker>",
+            '    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" '
+            'markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">',
+            '      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark"/>',
+            '      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>',
+            '      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark"/>',
+            "    </marker>",
+            "  </defs>",
+        ]
+    )
+
+
 def render_model_svg(
     model: Model,
     *,
@@ -197,8 +265,9 @@ def render_model_svg(
     extra_annotations: list[tuple[float, float, str]] | None = None,
     show_lines: bool = True,
     show_unlabeled_points: bool = False,
+    graphic_id: str | None = None,
 ) -> str:
-    """Serialize a :class:`~geometor.model.Model` into a crisp ``.euclid-graphic`` SVG string."""
+    """Serialize a :class:`~geometor.model.Model` into a canonical 5-layer ``.euclid-graphic`` SVG."""
     pts: list[tuple[spg.Point, object]] = []
     circles: list[tuple[spg.Circle, object]] = []
     lines: list[tuple[spg.Line, object]] = []
@@ -253,15 +322,16 @@ def render_model_svg(
         py = 0.5 * height - (my - cy_math) * scale
         return px, py
 
-    out: list[str] = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" '
-        f'viewBox="0 0 {width} {height}" role="img">',
-        f"  <style>\n{EMBEDDED_SVG_STYLE}\n  </style>",
-        f'  <rect class="canvas-bg" x="0" y="0" width="{width}" height="{height}" rx="8"/>',
-    ]
+    gid = html.escape(graphic_id or str(getattr(model, "name", "") or "durer-figure"))
+    vb_str = f"0 0 {width} {height}"
 
-    # 1. Polygons
-    out.append('  <g class="layer-polygons">')
+    graphics_nodes: list[str] = []
+    highlights_nodes: list[str] = []
+    elements_nodes: list[str] = []
+    points_nodes: list[str] = []
+    labels_nodes: list[str] = []
+
+    # Layer 1 (graphics): Polygons & 3-vertex Segments (+ highlight overlays in Layer 2)
     for poly, info in polygons:
         classes = set(getattr(info, "classes", {}).keys())
         p_cls = "geom-polygon"
@@ -291,52 +361,13 @@ def render_model_svg(
             )
         )
         pid = html.escape(str(getattr(info, "ID", "")))
-        out.append(f'    <polygon class="{p_cls}" data-ref="{pid}" points="{coords_str}"/>')
-    out.append("  </g>")
-
-    # 2. Circles
-    out.append('  <g class="layer-circles">')
-    for circ, info in circles:
-        classes = set(getattr(info, "classes", {}).keys())
-        c_cls = "geom-circle"
-        if "given" in classes or "outer_circle" in classes or "plan_base_circle" in classes:
-            c_cls += " primary-circle"
-        elif "bowl_circle" in classes:
-            c_cls += " bowl-circle"
-        elif "serif_circle" in classes:
-            c_cls += " serif-circle"
-
-        cx_p, cy_p = to_px(float(circ.center.x.evalf()), float(circ.center.y.evalf()))
-        r_p = abs(float(circ.radius.evalf())) * scale
-        cid = html.escape(str(getattr(info, "ID", "")))
-        out.append(
-            f'    <circle class="{c_cls}" data-ref="{cid}" '
-            f'cx="{_fmt(cx_p)}" cy="{_fmt(cy_p)}" r="{_fmt(r_p)}"/>'
-        )
-    out.append("  </g>")
-
-    # 3. Clipped Lines
-    if show_lines and lines:
-        out.append('  <g class="layer-lines">')
-        for ln, info in lines:
-            clipped = _clip_line(ln, xmin, xmax, ymin, ymax)
-            if clipped is None:
-                continue
-            (mx1, my1), (mx2, my2) = clipped
-            px1, py1 = to_px(mx1, my1)
-            px2, py2 = to_px(mx2, my2)
-            classes = set(getattr(info, "classes", {}).keys())
-            l_cls = "geom-line"
-            if "durer_ray" in classes or "vanishing_ray" in classes:
-                l_cls += " ray-line"
-            lid = html.escape(str(getattr(info, "ID", "")))
-            out.append(
-                f'    <path class="{l_cls}" data-ref="{lid}" d="{_seg_path_d(px1, py1, px2, py2)}"/>'
+        ref_attr = f' data-ref="{pid}"' if pid else ""
+        graphics_nodes.append(f'    <polygon class="{p_cls}"{ref_attr} points="{coords_str}"/>')
+        if pid:
+            highlights_nodes.append(
+                f'    <polygon class="{p_cls} geom-overlay"{ref_attr} points="{coords_str}"/>'
             )
-        out.append("  </g>")
 
-    # 4. Segments
-    out.append('  <g class="layer-segments">')
     for seg, info in segments:
         px1, py1 = to_px(float(seg.p1.x.evalf()), float(seg.p1.y.evalf()))
         px2, py2 = to_px(float(seg.p2.x.evalf()), float(seg.p2.y.evalf()))
@@ -355,18 +386,63 @@ def render_model_svg(
         elif "heptagon_side" in classes or "plan_chord" in classes or "tail_axis" in classes:
             s_cls += " accent-seg"
         sid = html.escape(str(getattr(info, "ID", "")))
-        out.append(
-            f'    <path class="{s_cls}" data-ref="{sid}" d="{_seg_path_d(px1, py1, px2, py2)}"/>'
-        )
-    out.append("  </g>")
+        d_str = _seg_path_d(px1, py1, px2, py2)
+        ref_attr = f' data-ref="{sid}"' if sid else ""
+        graphics_nodes.append(f'    <path class="{s_cls}"{ref_attr} d="{d_str}"/>')
+        if sid:
+            highlights_nodes.append(
+                f'    <path class="{s_cls} geom-overlay"{ref_attr} d="{d_str}"/>'
+            )
 
-    # 5. Points & Collision-Free Labels
+    # Layer 3 (elements): Circles & Clipped 3-vertex Lines
+    for circ, info in circles:
+        classes = set(getattr(info, "classes", {}).keys())
+        c_cls = "geom-circle"
+        if "given" in classes or "outer_circle" in classes or "plan_base_circle" in classes:
+            c_cls += " primary-circle"
+        elif "bowl_circle" in classes:
+            c_cls += " bowl-circle"
+        elif "serif_circle" in classes:
+            c_cls += " serif-circle"
+
+        cx_p, cy_p = to_px(float(circ.center.x.evalf()), float(circ.center.y.evalf()))
+        r_p = abs(float(circ.radius.evalf())) * scale
+        cid = html.escape(str(getattr(info, "ID", "")))
+        ref_attr = f' data-ref="{cid}"' if cid else ""
+        elements_nodes.append(
+            f'    <circle class="{c_cls}"{ref_attr} '
+            f'cx="{_fmt(cx_p)}" cy="{_fmt(cy_p)}" r="{_fmt(r_p)}"/>'
+        )
+        if cid:
+            highlights_nodes.append(
+                f'    <circle class="{c_cls} geom-overlay"{ref_attr} '
+                f'cx="{_fmt(cx_p)}" cy="{_fmt(cy_p)}" r="{_fmt(r_p)}"/>'
+            )
+
+    if show_lines and lines:
+        for ln, info in lines:
+            clipped = _clip_line(ln, xmin, xmax, ymin, ymax)
+            if clipped is None:
+                continue
+            (mx1, my1), (mx2, my2) = clipped
+            px1, py1 = to_px(mx1, my1)
+            px2, py2 = to_px(mx2, my2)
+            classes = set(getattr(info, "classes", {}).keys())
+            l_cls = "geom-line"
+            if "durer_ray" in classes or "vanishing_ray" in classes:
+                l_cls += " ray-line"
+            lid = html.escape(str(getattr(info, "ID", "")))
+            ref_attr = f' data-ref="{lid}"' if lid else ""
+            d_str = _seg_path_d(px1, py1, px2, py2)
+            elements_nodes.append(f'    <path class="{l_cls}"{ref_attr} d="{d_str}"/>')
+            if lid:
+                highlights_nodes.append(
+                    f'    <path class="{l_cls} geom-overlay"{ref_attr} d="{d_str}"/>'
+                )
+
+    # Layer 4 (points) & Layer 5 (labels)
     labels_map = labeled_keys or {}
     placed_boxes: list[tuple[float, float]] = []
-    out.append('  <g class="layer-points">')
-    label_elems: list[str] = []
-
-    # Centroid of all points to push labels radially outward
     all_px = [to_px(float(p.x.evalf()), float(p.y.evalf())) for p, _ in pts]
     cen_x = sum(p[0] for p in all_px) / max(len(all_px), 1)
     cen_y = sum(p[1] for p in all_px) / max(len(all_px), 1)
@@ -392,8 +468,13 @@ def render_model_svg(
         disp = labels_map.get(key_id, key_id)
         esc_id = html.escape(key_id)
         esc_disp = html.escape(disp)
-        out.append(
-            f'    <circle class="{pt_cls}" data-ref="{esc_id}" data-aliases="{esc_id},{esc_disp}" '
+        ref_attrs = (
+            f'data-ref="{esc_id}" data-aliases="{esc_id},{esc_disp}" '
+            if esc_id
+            else ""
+        )
+        points_nodes.append(
+            f'    <circle class="{pt_cls}" {ref_attrs}'
             f'data-latex-x="{lx}" data-latex-y="{ly}" cx="{_fmt(px)}" cy="{_fmt(py)}" r="{r_dot}">'
             f"<title>{esc_disp}: ({lx}, {ly})</title></circle>"
         )
@@ -418,25 +499,43 @@ def render_model_svg(
                     best_tx, best_ty = cand_x, cand_y
                     break
             placed_boxes.append((best_tx, best_ty))
-            label_elems.append(
-                f'    <text class="euclid-label" data-ref="{esc_id}" '
+            labels_nodes.append(
+                f'    <text class="geom-label euclid-label" data-ref="{esc_id}" '
                 f'x="{_fmt(best_tx)}" y="{_fmt(best_ty)}" text-anchor="middle">'
                 f"{_format_label_xml(disp)}</text>"
             )
 
-    out.append("  </g>")
-    if label_elems or extra_annotations:
-        out.append('  <g class="layer-labels">')
-        out.extend(label_elems)
-        for ax, ay, text in extra_annotations or []:
-            px, py = to_px(ax, ay)
-            out.append(
-                f'    <text class="caption-note" x="{_fmt(px)}" y="{_fmt(py)}" '
-                f'text-anchor="middle">{html.escape(text)}</text>'
-            )
-        out.append("  </g>")
+    for ax, ay, text in extra_annotations or []:
+        px, py = to_px(ax, ay)
+        labels_nodes.append(
+            f'    <text class="caption-note" x="{_fmt(px)}" y="{_fmt(py)}" '
+            f'text-anchor="middle">{html.escape(text)}</text>'
+        )
 
-    out.append("</svg>\n")
+    out: list[str] = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" class="geometor-svg euclid-graphic" '
+        f'viewBox="{vb_str}" data-initial-viewbox="{vb_str}" '
+        f'data-coord-space="math" data-graphic-id="{gid}">',
+        f'  <style type="text/css">\n{EMBEDDED_SVG_STYLE}\n  </style>',
+        _build_tick_defs(),
+        f'  <rect class="canvas-bg" x="0" y="0" width="{width}" height="{height}" rx="8"/>',
+        '  <g data-layer="graphics" id="graphics">',
+        *graphics_nodes,
+        "  </g>",
+        '  <g data-layer="highlights" id="highlights" style="pointer-events: none;">',
+        *highlights_nodes,
+        "  </g>",
+        '  <g data-layer="elements" id="elements">',
+        *elements_nodes,
+        "  </g>",
+        '  <g data-layer="points" id="points">',
+        *points_nodes,
+        "  </g>",
+        '  <g data-layer="labels" id="labels">',
+        *labels_nodes,
+        "  </g>",
+        "</svg>\n",
+    ]
     return "\n".join(out)
 
 
@@ -473,7 +572,7 @@ def _translate_net_into_model(
 
 
 def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
-    """Generate all 10 interactive ``.euclid-graphic`` SVG figures for ``docsrc/_static/figures/``."""
+    """Generate all 11 interactive ``.euclid-graphic`` SVG figures for ``docsrc/_static/figures/``."""
     out_dir = Path(output_dir)
     written: list[Path] = []
 
@@ -487,6 +586,7 @@ def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
         labeled_keys={"O": "O", "S6": "P_6", "S12": "P_12", "S18": "P_18", "S24": "P_24"},
         extra_annotations=[(0.0, -13.0, "Book I, Figs. 7 & 17 — 12-Sector Archimedean Schneckenlini")],
         show_unlabeled_points=True,
+        graphic_id="book1_spiral_volute",
     )
     written.append(export_svg(svg1, out_dir / "book1_spiral_volute.svg"))
 
@@ -511,6 +611,7 @@ def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
             (12.0, 8.3, "Elipsis / Eierlini (w_k = w_{12-k})"),
         ],
         show_unlabeled_points=True,
+        graphic_id="book1_cone_ellipse_projection",
     )
     written.append(export_svg(svg2, out_dir / "book1_cone_ellipse_projection.svg"))
 
@@ -540,12 +641,12 @@ def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
         extra_annotations=[
             (0.5, 1.74, "Solid Gold: Dürer Rusty Compass (108.37°)  |  Dashed Blue: Euclid Q(phi) (108°)"),
         ],
+        graphic_id="book2_durer_vs_euclid_pentagon",
     )
     written.append(export_svg(svg3, out_dir / "book2_durer_vs_euclid_pentagon.svg"))
 
     # 4. Book II: Workshop Heptagon & Circle Quadrature
     hep_res = construct_durer_heptagon_workshop()
-    # Add quadrature square & circle to the right at x_offset = 3
     q_mod = hep_res.model
     sq_c = q_mod.set_point(sp.Integer(2), sp.Rational(-4, 5), classes=["frame"], ID="Sq_c")
     sq_d = q_mod.set_point(sp.Rational(18, 5), sp.Rational(-4, 5), classes=["frame"], ID="Sq_d")
@@ -579,6 +680,7 @@ def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
             (0.0, -1.24, "Heptagon: s_7 = sqrt(3)/2 R (P_7(3/4) = -1/64)"),
             (2.8, -1.24, "Quadrature: d = (8/10) diag => pi = 25/8 = 3.125"),
         ],
+        graphic_id="book2_heptagon_and_quadrature",
     )
     written.append(export_svg(svg4, out_dir / "book2_heptagon_and_quadrature.svg"))
 
@@ -605,10 +707,11 @@ def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
             "S_out_R": "S_R",
         },
         extra_annotations=[(5.0, -0.9, "Book III, p. 115 — Roman Antiqua A (10x10 Square, 1 : 1/3 Contrast)")],
+        graphic_id="book3_roman_letter_a",
     )
     written.append(export_svg(svg5, out_dir / "book3_roman_letter_a.svg"))
 
-    # 6. Book III: Shifted-Diagonal Roman O/Q & Textura Minuscules
+    # 6. Book III: Shifted-Diagonal Roman O/Q
     q_res = construct_durer_roman_letter_Q()
     svg6_oq = render_model_svg(
         q_res.model,
@@ -630,6 +733,7 @@ def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
         extra_annotations=[
             (8.5, -3.9, "Book III, pp. 124–125 — Two-Circle Shifted Diagonal O & Q (|fg| = 1, r = 5 - sqrt(2)/4)"),
         ],
+        graphic_id="book3_roman_letters_oq",
     )
     written.append(export_svg(svg6_oq, out_dir / "book3_roman_letters_oq.svg"))
 
@@ -646,6 +750,7 @@ def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
             (9.9, -1.85, "m (3 modular stems)"),
         ],
         show_lines=False,
+        graphic_id="book3_textura_minuscules",
     )
     written.append(export_svg(svg7_tex, out_dir / "book3_textura_minuscules.svg"))
 
@@ -666,6 +771,7 @@ def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
         ],
         show_lines=False,
         show_unlabeled_points=True,
+        graphic_id="book4_platonic_nets",
     )
     written.append(export_svg(svg8, out_dir / "book4_platonic_nets.svg"))
 
@@ -676,18 +782,12 @@ def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
         dod_mod,
         width=840,
         height=560,
-        extra_annotations=[
-            (2.8, -2.55, "Book IV, Fig. 33 — Regular Dodecahedron Net (Two 6-Pentagon Rosettes over Q(phi))"),
-        ],
         show_lines=False,
         show_unlabeled_points=True,
+        graphic_id="book4_dodecahedron_net",
     )
     written.append(export_svg(svg9, out_dir / "book4_dodecahedron_net.svg"))
 
-    # 10. Book IV: Cuboctahedron Net & Central Perspective Cube Apparatus
-    persp_res = construct_durer_perspective_apparatus()
-    # Place Cuboctahedron net to the left of the glass frame so Book IV's two twin glories shine side by side,
-    # OR export two separate clean SVGs? Let's export BOTH:
     # 10a: Icosahedron + Cuboctahedron planar nets
     ico_cub_mod = Model("durer_ico_cuboctahedron", logger=False, auto_intersect=False)
     _translate_net_into_model(ico_cub_mod, "icosahedron", sp.Integer(0), sp.Rational(1, 2))
@@ -703,10 +803,12 @@ def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
         ],
         show_lines=False,
         show_unlabeled_points=True,
+        graphic_id="book4_cuboctahedron_icosahedron_nets",
     )
     written.append(export_svg(svg10, out_dir / "book4_cuboctahedron_icosahedron_nets.svg"))
 
     # 10b: Central Perspective Cube Apparatus (Book IV, Figs. 56–63)
+    persp_res = construct_durer_perspective_apparatus()
     svg11 = render_model_svg(
         persp_res.model,
         width=740,
@@ -727,6 +829,7 @@ def generate_all_codex_figures(output_dir: str | Path) -> list[Path]:
         extra_annotations=[
             (0.8, -1.25, "Book IV, Figs. 56–63 — Glass Picture Plane Projection (CR(A', E'; M', V_x) = -1)"),
         ],
+        graphic_id="book4_perspective_cube_apparatus",
     )
     written.append(export_svg(svg11, out_dir / "book4_perspective_cube_apparatus.svg"))
 

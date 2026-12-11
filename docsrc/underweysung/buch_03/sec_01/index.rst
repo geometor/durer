@@ -1,5 +1,6 @@
 :layout: book
 :title: Figures 1–19
+:subtitle: Architectural Columns, Pedestals, Triumphal Monuments & Tower Surveying
 :canonical_id: III.1–19
 :breadcrumb_title: III.1–19
 :order: 1
@@ -16,6 +17,8 @@
 
 Figures 1–19
 ============
+
+.. rubric:: *Seulen, Possament, Gedechtnusmal & Thurnmessung*
 
 The Third Little Book, on Corporeal Things
 ------------------------------------------
@@ -81,7 +84,7 @@ Likewise, I will draw several projecting plinth cornices used at the base of pie
 On Vitruvius, Helical Columns, Capitals, Bases, and Pedestals
 -------------------------------------------------------------
 
-Whenever one wishes to speak of a whole building or of its parts, I judge it hidden from no famed master builder or craftsman how artfully and masterfully the ancient Roman :person:`Vitruvius <vitruvius>` wrote in his books concerning the durability, utility, and ornament of buildings (:cite:`vitruvius:architectura`), wherefore he is to be followed before others and his teaching used.
+Whenever one wishes to speak of a whole building or of its parts, I judge it hidden from no famed master builder or craftsman how artfully and masterfully the ancient Roman :person:`Vitruvius <vitruvius>` wrote in his books concerning the durability, utility, and ornament of buildings (:cite:`De architectura <vitruvius:architectura>`), wherefore he is to be followed before others and his teaching used.
 
 Yet since I now undertake to teach how to fashion a column or two for young apprentices to practice upon, I consider the German temper; for ordinarily all who wish to build something new would also gladly have a new fashion for it that has never been seen before. Therefore I will devise something different, from which each may take what pleases him and fashion according to his own will. I will also show from what elements the ornament of the plane and of the lathe may be made, and explain the reason where one should use them larger and where smaller; these ornaments apply to straight, round, and curved work alike.
 

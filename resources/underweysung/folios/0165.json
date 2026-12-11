@@ -22,12 +22,12 @@
         1670,
         1112
       ],
-      "type": "diagram",
+      "type": "plate",
       "label": "Fig. 62",
       "caption": "Fig. 62 — Finished shaded perspective view of the illuminated cube resting on its square slab beneath a radiant sun at upper right.",
       "white_point": 255,
       "publish_png": true,
-      "invert_png": false
+      "invert_png": true
     }
   ]
 }

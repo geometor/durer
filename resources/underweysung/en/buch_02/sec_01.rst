@@ -10,7 +10,7 @@ figure is: it is a thing bounded and set apart by lines that does not yet enclos
 (*Corpus*). Such figures are drawn partly with straight lines, partly with curved lines, and some
 with straight and curved lines joined together; and in the very same manner as lines enclose a
 plane, so planes enclose solid bodies (*Corpora*). Now it is known through :person:`Euclid <euclid>`
-(:cite:`euclid:elements`) that two straight lines do not enclose a plane; therefore they make no
+(:cite:`Elements <euclid:elements>`) that two straight lines do not enclose a plane; therefore they make no
 figure, for they make no whole enclosure. If one draws them parallel (:term:`Barlinien <barlini>`),
 there is an opening on both sides; if one draws them so that they run together at one end, they
 remain open behind—as I have sketched here below by two parallel lines ``a.b`` and ``c.d``, and

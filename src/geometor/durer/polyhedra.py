@@ -27,6 +27,7 @@ PHI: sp.Expr = (sp.Integer(1) + sp.sqrt(5)) / sp.Integer(2)
 SIN_36: sp.Expr = sp.sqrt(sp.Integer(10) - sp.Integer(2) * sp.sqrt(5)) / sp.Integer(4)
 COS_72: sp.Expr = (sp.sqrt(5) - sp.Integer(1)) / sp.Integer(4)
 SIN_72: sp.Expr = sp.expand(PHI * SIN_36)
+SQRT2_HALF: sp.Expr = sp.sqrt(2) / sp.Integer(2)
 SQRT3_HALF: sp.Expr = sp.sqrt(3) / sp.Integer(2)
 
 __all__ = [
@@ -34,6 +35,8 @@ __all__ = [
     "Book4SolidCatalogEntry",
     "PolyhedralFace",
     "PolyhedralNet",
+    "construct_all_durer_polyhedral_nets",
+    "construct_durer_archimedean_nets",
     "construct_durer_polyhedral_nets",
     "polyhedral_net_to_model",
 ]
@@ -146,7 +149,7 @@ def _regular_polygon_on_edge(
     a1: tuple[sp.Expr, sp.Expr],
     n_gon: int,
 ) -> tuple[tuple[sp.Expr, sp.Expr], ...]:
-    """Construct a CCW unit regular ``n_gon`` (``n_gon in {3, 4, 5}``) on directed base ``a0 -> a1``."""
+    """Construct a CCW unit regular ``n_gon`` (``n_gon in {3, 4, 5, 6, 8}``) on directed base ``a0 -> a1``."""
     tx = _norm_coord(a1[0] - a0[0])
     ty = _norm_coord(a1[1] - a0[1])
     nx = _norm_coord(-ty)
@@ -179,6 +182,32 @@ def _regular_polygon_on_edge(
             _norm_coord(a0[1] - COS_72 * ty + SIN_72 * ny),
         )
         return (a0, a1, a2, a3, a4)
+
+    if n_gon == 6:
+        a2 = (
+            _norm_coord(a1[0] + sp.Rational(1, 2) * tx + SQRT3_HALF * nx),
+            _norm_coord(a1[1] + sp.Rational(1, 2) * ty + SQRT3_HALF * ny),
+        )
+        a3 = (
+            _norm_coord(a2[0] - sp.Rational(1, 2) * tx + SQRT3_HALF * nx),
+            _norm_coord(a2[1] - sp.Rational(1, 2) * ty + SQRT3_HALF * ny),
+        )
+        a4 = (_norm_coord(a3[0] - tx), _norm_coord(a3[1] - ty))
+        a5 = (
+            _norm_coord(a0[0] - sp.Rational(1, 2) * tx + SQRT3_HALF * nx),
+            _norm_coord(a0[1] - sp.Rational(1, 2) * ty + SQRT3_HALF * ny),
+        )
+        return (a0, a1, a2, a3, a4, a5)
+
+    if n_gon == 8:
+        s = SQRT2_HALF
+        a2 = (_norm_coord(a1[0] + s * tx + s * nx), _norm_coord(a1[1] + s * ty + s * ny))
+        a3 = (_norm_coord(a2[0] + nx), _norm_coord(a2[1] + ny))
+        a4 = (_norm_coord(a3[0] - s * tx + s * nx), _norm_coord(a3[1] - s * ty + s * ny))
+        a5 = (_norm_coord(a4[0] - tx), _norm_coord(a4[1] - ty))
+        a6 = (_norm_coord(a5[0] - s * tx - s * nx), _norm_coord(a5[1] - s * ty - s * ny))
+        a7 = (_norm_coord(a0[0] - s * tx + s * nx), _norm_coord(a0[1] - s * ty + s * ny))
+        return (a0, a1, a2, a3, a4, a5, a6, a7)
 
     raise ValueError(f"Unsupported n_gon={n_gon}")
 
@@ -493,15 +522,216 @@ def _build_cuboctahedron_net() -> PolyhedralNet:
     )
 
 
-def construct_durer_polyhedral_nets() -> dict[str, PolyhedralNet]:
-    """Construct all 6 exact symbolic planar polyhedral nets from Dürer's Book IV.
+def _build_truncated_tetrahedron_net() -> PolyhedralNet:
+    # Dürer Fig. 35: 4 hexagons + 4 triangles
+    h0 = PolyhedralFace(
+        "Hex_0", 6, _regular_polygon_on_edge((sp.Integer(0), sp.Integer(0)), (sp.Integer(1), sp.Integer(0)), 6)
+    )
+    h_n = _unfold_across_edge(h0, 3, "Hex_N", 6)
+    t_top = _unfold_across_edge(h_n, 3, "Tri_N", 3)
+    t_ne = _unfold_across_edge(h0, 2, "Tri_NE", 3)
+    t_nw = _unfold_across_edge(h0, 4, "Tri_NW", 3)
+    t_s = _unfold_across_edge(h0, 0, "Tri_S", 3)
+    h_se = _unfold_across_edge(t_s, 1, "Hex_SE", 6)
+    h_sw = _unfold_across_edge(t_s, 2, "Hex_SW", 6)
+    return _assemble_net(
+        key="truncated_tetrahedron",
+        title="Truncated Tetrahedron (Book IV, Fig. 35)",
+        durer_figure="Book IV, Fig. 35 (p. 149)",
+        family="Archimedean",
+        algebraic_field="Q(sqrt(3))",
+        vertices_3d=12,
+        edges_3d=18,
+        faces=[h0, h_n, t_top, t_ne, t_nw, t_s, h_se, h_sw],
+    )
 
-    Returns
-    -------
-    dict[str, PolyhedralNet]
-        Mapping from ``'tetrahedron'``, ``'cube'``, ``'octahedron'``, ``'dodecahedron'``,
-        ``'icosahedron'``, and ``'cuboctahedron'`` to verified exact planar nets.
-    """
+
+def _build_truncated_cube_net() -> PolyhedralNet:
+    # Dürer Fig. 36: 6 octagons + 8 triangles
+    o1 = PolyhedralFace(
+        "Oct_1", 8, _regular_polygon_on_edge((sp.Integer(0), sp.Integer(0)), (sp.Integer(1), sp.Integer(0)), 8)
+    )
+    o0 = _unfold_across_edge(o1, 4, "Oct_0", 8)
+    o2 = _unfold_across_edge(o1, 0, "Oct_2", 8)
+    o3 = _unfold_across_edge(o2, 4, "Oct_3", 8)
+    o_e = _unfold_across_edge(o1, 2, "Oct_E", 8)
+    o_w = _unfold_across_edge(o1, 6, "Oct_W", 8)
+    tris = [
+        _unfold_across_edge(o0, 3, "Tri_0NE", 3),
+        _unfold_across_edge(o0, 5, "Tri_0NW", 3),
+        _unfold_across_edge(o1, 3, "Tri_1NE", 3),
+        _unfold_across_edge(o1, 5, "Tri_1NW", 3),
+        _unfold_across_edge(o1, 1, "Tri_1SE", 3),
+        _unfold_across_edge(o1, 7, "Tri_1SW", 3),
+        _unfold_across_edge(o2, 3, "Tri_2SE", 3),
+        _unfold_across_edge(o2, 5, "Tri_2SW", 3),
+    ]
+    return _assemble_net(
+        key="truncated_cube",
+        title="Truncated Cube (Book IV, Fig. 36)",
+        durer_figure="Book IV, Fig. 36 (p. 150)",
+        family="Archimedean",
+        algebraic_field="Q(sqrt(2), sqrt(3))",
+        vertices_3d=24,
+        edges_3d=36,
+        faces=[o0, o1, o2, o3, o_e, o_w, *tris],
+    )
+
+
+def _build_truncated_octahedron_net() -> PolyhedralNet:
+    # Dürer Fig. 38: 8 hexagons + 6 squares
+    h0 = PolyhedralFace(
+        "Hex_0", 6, _regular_polygon_on_edge((sp.Integer(0), sp.Integer(0)), (sp.Integer(1), sp.Integer(0)), 6)
+    )
+    h_n = _unfold_across_edge(h0, 3, "Hex_N", 6)
+    s_n2 = _unfold_across_edge(h_n, 3, "Sq_N2", 4)
+
+    s_s = _unfold_across_edge(h0, 0, "Sq_S", 4)
+    h_s = _unfold_across_edge(s_s, 2, "Hex_S", 6)
+    h_s2 = _unfold_across_edge(h_s, 3, "Hex_S2", 6)
+
+    s_ne = _unfold_across_edge(h0, 2, "Sq_NE", 4)
+    h_ne = _unfold_across_edge(s_ne, 2, "Hex_NE", 6)
+
+    s_nw = _unfold_across_edge(h0, 4, "Sq_NW", 4)
+    h_nw = _unfold_across_edge(s_nw, 2, "Hex_NW", 6)
+
+    h_se = _unfold_across_edge(h0, 1, "Hex_SE", 6)
+    s_se = _unfold_across_edge(h_se, 3, "Sq_SE", 4)
+
+    h_sw = _unfold_across_edge(h0, 5, "Hex_SW", 6)
+    s_sw = _unfold_across_edge(h_sw, 3, "Sq_SW", 4)
+
+    return _assemble_net(
+        key="truncated_octahedron",
+        title="Truncated Octahedron (Book IV, Fig. 38)",
+        durer_figure="Book IV, Fig. 38 (p. 152)",
+        family="Archimedean",
+        algebraic_field="Q(sqrt(3))",
+        vertices_3d=24,
+        edges_3d=36,
+        faces=[h0, h_n, s_n2, s_s, h_s, h_s2, s_ne, h_ne, s_nw, h_nw, h_se, s_se, h_sw, s_sw],
+    )
+
+
+def _build_rhombicuboctahedron_net() -> PolyhedralNet:
+    # Dürer Fig. 39: 18 squares + 8 triangles
+    s0 = PolyhedralFace(
+        "Sq_0", 4, _regular_polygon_on_edge((sp.Integer(0), sp.Integer(0)), (sp.Integer(1), sp.Integer(0)), 4)
+    )
+    spine: list[PolyhedralFace] = [s0]
+    for k in range(1, 8):
+        hinge = 0 if k == 1 else 2
+        spine.append(_unfold_across_edge(spine[-1], hinge, f"Sq_{k}", 4))
+
+    faces: list[PolyhedralFace] = list(spine)
+    # Row 1 has 2 left + 2 right wing squares; Rows 3, 5, 7 have 1 left + 1 right wing square
+    # Note: after unfolding across edge 0 then edge 2, left=edge 1, right=edge 3 for k >= 1
+    s1_e = _unfold_across_edge(spine[1], 1, "Sq_1E1", 4)
+    s1_e2 = _unfold_across_edge(s1_e, 2, "Sq_1E2", 4)
+    s1_w = _unfold_across_edge(spine[1], 3, "Sq_1W1", 4)
+    s1_w2 = _unfold_across_edge(s1_w, 2, "Sq_1W2", 4)
+    faces.extend([s1_e, s1_e2, s1_w, s1_w2])
+    for k in (3, 5, 7):
+        faces.append(_unfold_across_edge(spine[k], 1, f"Sq_{k}E", 4))
+        faces.append(_unfold_across_edge(spine[k], 3, f"Sq_{k}W", 4))
+
+    # Triangles on lateral edges of spine[0, 2, 4, 6]
+    faces.append(_unfold_across_edge(spine[0], 1, "Tri_0E", 3))
+    faces.append(_unfold_across_edge(spine[0], 3, "Tri_0W", 3))
+    for k in (2, 4, 6):
+        faces.append(_unfold_across_edge(spine[k], 1, f"Tri_{k}E", 3))
+        faces.append(_unfold_across_edge(spine[k], 3, f"Tri_{k}W", 3))
+
+    return _assemble_net(
+        key="rhombicuboctahedron",
+        title="Rhombicuboctahedron (Book IV, Fig. 39)",
+        durer_figure="Book IV, Fig. 39 (p. 153)",
+        family="Archimedean",
+        algebraic_field="Q(sqrt(3))",
+        vertices_3d=24,
+        edges_3d=48,
+        faces=faces,
+    )
+
+
+def _build_snub_cube_net() -> PolyhedralNet:
+    # Dürer Fig. 40: 6 squares + 32 triangles
+    s0 = PolyhedralFace(
+        "Sq_top", 4, _regular_polygon_on_edge((sp.Integer(0), sp.Integer(0)), (sp.Integer(1), sp.Integer(0)), 4)
+    )
+    faces: list[PolyhedralFace] = [s0]
+    arm_names = ("S", "E", "N", "W")
+    bot_anchor: PolyhedralFace | None = None
+
+    for idx, arm in enumerate(arm_names):
+        t0 = _unfold_across_edge(s0, idx, f"Tri_{arm}0", 3)
+        # On edge 2 of t0: lateral branch Tri_arm_a -> Sq_arm -> Tri_arm_tip
+        t_a = _unfold_across_edge(t0, 2, f"Tri_{arm}a", 3)
+        s_arm = _unfold_across_edge(t_a, 1, f"Sq_{arm}", 4)
+        t_tip = _unfold_across_edge(s_arm, 2, f"Tri_{arm}tip", 3)
+        faces.extend([t0, t_a, s_arm, t_tip])
+        # On edge 1 of t0: 5-triangle diagonal strip (alternating hinge 1, 2, 1, 2, 1)
+        curr = t0
+        for step in range(1, 6):
+            hinge = 1 if (step % 2 == 1) else 2
+            curr = _unfold_across_edge(curr, hinge, f"Tri_{arm}s{step}", 3)
+            faces.append(curr)
+        if arm == "S":
+            bot_anchor = curr
+
+    assert bot_anchor is not None
+    # Note: curr (step=5, odd hinge=1) has outer horizontal/terminal edge 2 -> attach Sq_bot
+    s_bot = _unfold_across_edge(bot_anchor, 2, "Sq_bot", 4)
+    faces.append(s_bot)
+
+    return _assemble_net(
+        key="snub_cube",
+        title="Snub Cube (Book IV, Fig. 40)",
+        durer_figure="Book IV, Fig. 40 (p. 154)",
+        family="Archimedean",
+        algebraic_field="Q(sqrt(3))",
+        vertices_3d=24,
+        edges_3d=60,
+        faces=faces,
+    )
+
+
+def _build_truncated_cuboctahedron_net() -> PolyhedralNet:
+    # Dürer Fig. 41: 6 octagons + 8 hexagons + 12 squares
+    o0 = PolyhedralFace(
+        "Oct_0", 8, _regular_polygon_on_edge((sp.Integer(0), sp.Integer(0)), (sp.Integer(1), sp.Integer(0)), 8)
+    )
+    faces: list[PolyhedralFace] = [o0]
+    for idx, arm in ((0, "S"), (2, "E"), (4, "N"), (6, "W")):
+        sq1 = _unfold_across_edge(o0, idx, f"Sq_{arm}1", 4)
+        oct1 = _unfold_across_edge(sq1, 2, f"Oct_{arm}", 8)
+        sq2 = _unfold_across_edge(oct1, 4, f"Sq_{arm}2", 4)
+        faces.extend([sq1, oct1, sq2])
+        if arm == "S":
+            oct_bot = _unfold_across_edge(sq2, 2, "Oct_bot", 8)
+            faces.append(oct_bot)
+
+    for idx, diag in ((1, "SE"), (3, "NE"), (5, "NW"), (7, "SW")):
+        hex1 = _unfold_across_edge(o0, idx, f"Hex_{diag}1", 6)
+        sq_d = _unfold_across_edge(hex1, 3, f"Sq_{diag}", 4)
+        hex2 = _unfold_across_edge(sq_d, 2, f"Hex_{diag}2", 6)
+        faces.extend([hex1, sq_d, hex2])
+
+    return _assemble_net(
+        key="truncated_cuboctahedron",
+        title="Truncated Cuboctahedron (Book IV, Fig. 41)",
+        durer_figure="Book IV, Fig. 41 (p. 155)",
+        family="Archimedean",
+        algebraic_field="Q(sqrt(2), sqrt(3))",
+        vertices_3d=48,
+        edges_3d=72,
+        faces=faces,
+    )
+
+
+def construct_durer_polyhedral_nets() -> dict[str, PolyhedralNet]:
+    """Construct the 6 core exact symbolic planar polyhedral nets from Dürer's Book IV."""
     return {
         "tetrahedron": _build_tetrahedron_net(),
         "cube": _build_cube_net(),
@@ -510,6 +740,26 @@ def construct_durer_polyhedral_nets() -> dict[str, PolyhedralNet]:
         "icosahedron": _build_icosahedron_net(),
         "cuboctahedron": _build_cuboctahedron_net(),
     }
+
+
+def construct_durer_archimedean_nets() -> dict[str, PolyhedralNet]:
+    """Construct the remaining 6 exact symbolic Archimedean nets from Dürer's Book IV (Figs. 35–41)."""
+    return {
+        "truncated_tetrahedron": _build_truncated_tetrahedron_net(),
+        "truncated_cube": _build_truncated_cube_net(),
+        "cuboctahedron": _build_cuboctahedron_net(),
+        "truncated_octahedron": _build_truncated_octahedron_net(),
+        "rhombicuboctahedron": _build_rhombicuboctahedron_net(),
+        "snub_cube": _build_snub_cube_net(),
+        "truncated_cuboctahedron": _build_truncated_cuboctahedron_net(),
+    }
+
+
+def construct_all_durer_polyhedral_nets() -> dict[str, PolyhedralNet]:
+    """Construct all 12 exact Platonic & Archimedean planar nets cataloged in Book IV (Figs. 29–41)."""
+    out = construct_durer_polyhedral_nets()
+    out.update(construct_durer_archimedean_nets())
+    return out
 
 
 def polyhedral_net_to_model(net: PolyhedralNet, model: Model | None = None) -> Model:

@@ -1,5 +1,6 @@
 :layout: book
 :title: Title & Dedication
+:subtitle: Title Page & Dedication to Willibald Pirckheimer
 :canonical_id: I.Ded
 :breadcrumb_title: I.Ded
 :order: 1
@@ -16,6 +17,8 @@
 
 Title & Dedication
 ==================
+
+.. rubric:: *Titelblatt & Widmung an Willibald Pirckheimer*
 
 .. figure:: 0005.g1.png
    :class: archival-plate

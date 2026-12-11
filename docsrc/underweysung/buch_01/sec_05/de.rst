@@ -1,5 +1,6 @@
 :layout: book
 :title: Figuren 43–51
+:subtitle: Vergleichung der Linien & Beschluß des ersten Büchleins
 :canonical_id: I.43–51
 :breadcrumb_title: I.43–51
 :order: 5

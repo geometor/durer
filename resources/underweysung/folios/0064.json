@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0064.g1",
       "file": "0064.g1.png",
-      "svg_file": "",
+      "svg_file": "0064.g1.svg",
       "bbox": [
         398,
         410,
@@ -26,7 +26,7 @@
       "label": "Fig. 21c",
       "caption": "Fig. 21c — Six-pointed compass star rosette inscribed in circle a with perimeter vertices b, c, d, e, f, g.",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     },
     {

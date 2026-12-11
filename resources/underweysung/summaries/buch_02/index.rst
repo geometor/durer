@@ -30,7 +30,7 @@ classical problem of squaring the circle.
    7th*), derives 12-fold, 6-fold, and 8-fold Gothic compass rosettes and 5-/7-pointed arc stars,
    and surveys periodic and locally fivefold planar tilings of triangles, squares, rhombi (including
    the isometric cube illusion), pentagons (four parquetries with golden rhombic voids and *fünf
-   rosen* rosettes anticipating :person:`Kepler <kepler>` :cite:`kepler:1619` and Penrose tilings),
+   rosen* rosettes anticipating :person:`Kepler <kepler>` :cite:`Harmonices Mundi, 1619 <kepler:1619>` and Penrose tilings),
    hexagons, and heptagons, noting the non-closure of edge-joined heptagon and pentagon rings.
 
 4. **Area Transformations, Squaring Polygons & Circle Quadrature** (*Folios 0069–0076 · Figs. 26–36*):

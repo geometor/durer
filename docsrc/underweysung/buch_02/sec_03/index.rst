@@ -1,5 +1,6 @@
 :layout: book
 :title: Figures 21–25
+:subtitle: Circle Packings, Gothic Rosettes & Planar Tilings
 :canonical_id: II.21–25
 :breadcrumb_title: II.21–25
 :order: 3
@@ -8,8 +9,8 @@
 :folios: 0062, 0063, 0064, 0065, 0066, 0067, 0068
 :folio: 0062–0068
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:card_image: 0063.g1.png
-:media_style: dark-plate
+:card_image: 0063.g1.svg
+:media_style: vector
 
 .. _buch_02-sec_03:
 .. _buch_02-sec_03-en:
@@ -17,14 +18,16 @@
 Figures 21–25
 =============
 
+.. rubric:: *Zirckelründung, Rosen & Ebne Pflasterung*
+
 Circle Packings and Gothic Compass Rosettes
 -------------------------------------------
 
 First, construct a right square (:term:`rechte Fierung <fierung>`) of equal sides and equal angles,
-and divide it with four parallel lines (:term:`Barlinien <barlini>`), upright and horizontal, into
+and divide it with four parallel lines (:g:`vertical <0063.g1:/v0/>` and :g:`horizontal <0063.g1:/h0/>` :term:`Barlinien <barlini>`) into
 nine small squares, and set a center point in each one. Take a compass, set one foot in those
 points one after another, and open the other foot just so wide that in each square it touches all
-four sides, and draw round circles within them; thus every circular line touches four others.
+four sides, and draw round circles (:g:`corner circle <0063.g1:(c00)>`, :g:`center circle <0063.g1:(c11)>`) within them; thus every circular line touches four others.
 Moreover, four-cornered concave cutout fields always remain between every four circular lines.
 
 Second, if one sets circular lines together in rhombic array (*rautens weyß*), concave
@@ -89,29 +92,25 @@ figures, and you will see what two stars these arcs form. All of these I have sk
 from them you will be led to draw many other things besides. Much curious Gothic tracery
 (*seltzams Maßwerch*) may also be drawn from segments of the circle.
 
-.. figure:: 0063.g1.png
-   :class: archival-plate
+.. picture:: 0063.g1.svg
    :alt: Fig. 21a — 3×3 square-lattice circle packing (nine tangent circles in nine squares)
-
-   Fig. 21a — Square-lattice circle packing: nine mutually tangent circles inscribed in a 3×3 square grid, each circle touching four neighbors.
-
-.. figure:: 0063.g2.png
+   :caption: Fig. 21a — Square-lattice circle packing: nine mutually tangent circles inscribed in a 3×3 square grid, each circle touching four neighbors.
    :class: archival-plate
+
+.. picture:: 0063.g2.svg
    :alt: Fig. 21b — Hexagonal/rhombic circle packing inside a 24-triangle rectangle 1.2.3.4 with centers a through r (7 whole and 10 half circles)
-
-   Fig. 21b — Hexagonal (rhombic) circle packing inside 24-triangle rectangle ``1.2.3.4`` with centers ``a`` through ``r`` (7 whole and 10 half circles), illustrating that six circles always touch the seventh.
-
-.. figure:: 0063.g3.png
+   :caption: Fig. 21b — Hexagonal (rhombic) circle packing inside 24-triangle rectangle ``1.2.3.4`` with centers ``a`` through ``r`` (7 whole and 10 half circles), illustrating that six circles always touch the seventh.
    :class: archival-plate
+
+.. picture:: 0063.g3.svg
    :alt: Fig. 21 — Twelve overlapping circles passing through center a (1–12) with four concentric inner circles a, b, c, d, e
-
-   Fig. 21 — Twelve congruent circles passing through common center ``a`` (numbered ``1``–``12``) intersected by four concentric inner circles ``a``, ``b``, ``c``, ``d``, ``e``.
-
-.. figure:: 0064.g1.png
+   :caption: Fig. 21 — Twelve congruent circles passing through common center ``a`` (numbered ``1``–``12``) intersected by four concentric inner circles ``a``, ``b``, ``c``, ``d``, ``e``.
    :class: archival-plate
-   :alt: Fig. 21c — Six-pointed compass star rosette inscribed in circle a with perimeter points b, c, d, e, f, g
 
-   Fig. 21c — Six-pointed compass star rosette constructed with an unchanged compass inside circle ``a`` with perimeter points ``b``–``g``.
+.. picture:: 0064.g1.svg
+   :alt: Fig. 21c — Six-pointed compass star rosette inscribed in circle a with perimeter points b, c, d, e, f, g
+   :caption: Fig. 21c — Six-pointed compass star rosette constructed with an unchanged compass inside circle ``a`` with perimeter points ``b``–``g``.
+   :class: archival-plate
 
 .. figure:: 0064.g2.png
    :class: archival-plate
@@ -218,11 +217,10 @@ space alongside with whatever you desire. All of these are sketched hereafter.
 
    Fig. 24b — Fivefold pentagonal rosette tiling with narrow rhombic interstices.
 
-.. figure:: 0067.g2.png
-   :class: archival-plate
+.. picture:: 0067.g2.svg
    :alt: Fig. 24c — Cluster of five six-pentagon rosettes (fünf rosen van den fünfecken) touching at their outer vertices
-
-   Fig. 24c — Cluster of five six-pentagon rosettes (*fünf Rosen von den Fünfecken*) meeting at their outer vertices.
+   :caption: Fig. 24c — Cluster of five six-pentagon rosettes (*fünf Rosen von den Fünfecken*) meeting at their outer vertices.
+   :class: archival-plate
 
 Likewise, I will assemble **hexagons** in three ways. First, I fit them into one another so that
 all sides, corners, and angles touch one another, and no empty field remains between them.

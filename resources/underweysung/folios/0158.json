@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0158.g1",
       "file": "0158.g1.png",
-      "svg_file": "",
+      "svg_file": "0158.g1.svg",
       "bbox": [
         1212,
         335,
@@ -26,7 +26,7 @@
       "label": "Fig. 53",
       "caption": "Fig. 53 — Marginal visual-ray diagram demonstrating viewing distance from eye a across segments b.c (too near), d.e (optimal distance), and f.g (too far).",
       "white_point": 248,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

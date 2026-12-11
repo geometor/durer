@@ -1,5 +1,6 @@
 :layout: book
 :title: Figuren 52–62
+:subtitle: Schattenwurff, Perspectiva & Durchsehung
 :canonical_id: IV.52–62
 :breadcrumb_title: IV.52–62
 :order: 3
@@ -38,11 +39,9 @@ Vnd merck sunderlich das dise zwey liecht ein liecht sein / des gleychen die lin
 
    Fig. 52 — Dual orthographic projection of a cube (Cubus aufrecht and Cubus Im grund) illuminated by point light o/p casting hatched shadow (schatten) l.m.n on plane e.f.g.h.
 
-.. figure:: 0158.g1.png
-   :class: archival-plate
+.. picture:: 0158.g1.svg
    :alt: Fig. 53 — Visual angle and distance from eye a to equal-sized lines b.c (too close, obscuring sight), d.e (optimal viewing distance), and f.g (too far, rays converging too closely to resolve)
-
-   Fig. 53 — Marginal visual-ray diagram demonstrating viewing distance from eye a across segments b.c (too near), d.e (optimal distance), and f.g (too far).
+   :caption: Fig. 53 — Marginal visual-ray diagram demonstrating viewing distance from eye a across segments b.c (too near), d.e (optimal distance), and f.g (too far).
 
 SO du nůn disen for beschribnen würffel auf seinem gefiertē feld mit liecht vnd schatten in ein abgestolen gemel wilt pringen / so thůt for not das du wist was darzů gehör / vnd durch was mittel das zůmachen sey.
 
@@ -58,21 +57,17 @@ Es muß auch ein zimliche weyten oder lenge sein zwischen dem aug vnd dem das da
 
 Aber das verste also / setz ein puncten.a. der sey dein fürgenumen aug / vnnd setz gantz nahent darfür / ein lini. b. c. vnnd laß auß dem puncten. a. genn streym lini an pede end.b.c. so finst du dein aug gantz verdeckt. Darnach thů dise lini.b.c. hinweg vnd setz ein andre lini. d.e. in einer zimlichenn weyten hinauß / vnnd zeuch streym linien auß dem. a. an pede ort.d.e. diß wirt das aug wol sehen / nůn werdt dise lini. d. e. aber dannen than vnnd werd gantz ferr ein lini.f.g.gesetzt / vnnd zeuch wider auß dem. a. streym linien an die ort.f.g. so schlahen sich hinden bey dem aug.a. die streym linien so nahent zůsamē das dʒ aug das feld dar zwischen nit wol merr erkennē kan. Darum̄ wenn man ein menschen so gar weyt von feren sicht / so erkent jn das gsicht von seiner schwacheyt wegen nit. Darumb muß in solichen dingen das so kentlich gesehen soll werden in einer erkentlichen weyten sten. Aber lantschafften zů sehen vnd machen da man etwan sechs oder siben meyl sicht / hat es aber sein sunder art.
 
-Nůn merck das zwischen der weyten des augs vnd des das gesehē wirt soll genumen werden ein ebne durchsichtige abschneydung aller der streym linien die auß dem aug fallen auf die ding die es sicht / diß eben durchsichtig feld mag im abschneiden nahent zů dem aug oder ferr darfon / vnd nahent zů dem ding das es sicht gestelt werden / wirt die ebne nahent zů dem gesicht gestelt / so gefelt das gemel das da werden soll klein darauf / ruckt man aber die abschneydent ebne weyt vom aug / vnnd nahent zů dem ding das man sicht / so felt das gemel grösser darauf / des nym ein solichē verstand / setz zwo lini mit jren beden ortten an einander / also das sie ein spitzigen winckel geben / der sey a.vñ die zwey anderen end der zweyen linien sein. b.c. darzwischen setz zwo aufrecht lini die weyter vom.a.sey.d.e. die neher bey dem.a.sey.f.g. wo dann dise zwo lini.d.e.vñ f.g. von den zweyenn gabletten linien.b.c. abgeschniten werden / auß den selben linien zeuch recht fierungen / so sichst du das die weyter firung.d.e.grösser / vnd die neher.f.g.kleiner wirt mit sambt allem dem das dareyn felt. Wie jch dann solichs hie neben hab aufgerissen.
+Nůn merck das zwischen der weyten des augs vnd des das gesehē wirt soll genumen werden ein ebne durchsichtige abschneydung aller der streym linien die auß dem aug fallen auf die ding die es sicht / diß eben durchsichtig feld mag im abschneiden nahent zů dem aug oder ferr darfon / vnd nahent zů dem ding das es sicht gestelt werden / wirt die ebne nahent zů dem gesicht gestelt / so gefelt das gemel das da werden soll klein darauf / ruckt man aber die abschneydent ebne weyt vom aug / vnnd nahent zů dem ding das man sicht / so felt das gemel grösser darauf / des nym ein solichē verstand / setz zwo lini mit jren beden ortten an einander / also das sie ein spitzigen winckel geben / der sey a.vñ die zwey anderen end der zweyen linien sein. b.c. darzwischen setz zwo aufrecht lini die weyter vom.a.sey.d.e. die neher bey dem.a.sey.f.g. wo dann dise zwo lini.d.e.vñ f.g. von den zweyenn gabletten linien.b.c. abgeschniten werden / auß den selben linien zeuch recht fierungen / so sichst du das die weyter firung.:g:`d.e <0159.g1:/s0_l/>`.grösser / vnd die neher.:g:`f.g <0159.g1:/s1_l/>`.kleiner wirt mit sambt allem dem das dareyn felt (:g:`a.b <0159.g1:/ray_ab/>`, :g:`a.c <0159.g1:/ray_ac/>`). Wie jch dann solichs hie neben hab aufgerissen.
 
-.. figure:: 0159.g1.png
-   :class: archival-plate
+.. picture:: 0159.g1.svg
    :alt: Fig. 54 — Perspective picture-plane intersection showing that a square d.e farther from eye a between rays a.b and a.c is larger than a nearer square f.g
+   :caption: Fig. 54 — Perspective picture-plane sections between visual rays a.b and a.c showing that the farther square d.e is larger than the nearer square f.g.
 
-   Fig. 54 — Perspective picture-plane sections between visual rays a.b and a.c showing that the farther square d.e is larger than the nearer square f.g.
+WAs im gesicht zwischen den zweyen gabel linien. :g:`a.b <0159.g2:/ray_ab/>` und :g:`a.c <0159.g2:/ray_ac/>` beschlossen wirt vnnd sie an růret / es sey nahent oder ferr / :g:`aufrecht <0159.g2:/vert/>` :g:`vber ort <0159.g2:/diag1/>` oder :g:`krum <0159.g2:curve>` / dʒ scheynt dem aug.a. alles in einer grösse. Wie jch solichs hernach hab aufgerissen.
 
-WAs im gesicht zwischen den zweyen gabel linien. a.b.c. beschlossen wirt vnnd sie an růret / es sey nahent oder ferr / aufrecht vber ort oder krum / dʒ scheynt dem aug.a. alles in einer grösse. Wie jch solichs hernach hab aufgerissen.
-
-.. figure:: 0159.g2.png
-   :class: archival-plate
+.. picture:: 0159.g2.svg
    :alt: Fig. 55 — Visual equivalence between rays a.b and a.c: vertical, slanted, and curved lines touching both visual rays subtend the exact same visual angle at eye a
-
-   Fig. 55 — Visual-angle equivalence between rays a.b and a.c: vertical, slanted, and curved lines spanning both rays appear equal in size to eye a.
+   :caption: Fig. 55 — Visual-angle equivalence between rays a.b and a.c: vertical, slanted, and curved lines spanning both rays appear equal in size to eye a.
 
 NVn wil jch zům werck greyffen / vnnd für mich nemen den for beschribnen würffel / wie der auf seiner gefierten ebne stet / mit sambt dem liecht vnd an zeygtem schatten den er würft in den nider gedruckten vnd auf gezognen grund / wie for aufgerissen ist / wie er auch so er angesehen wirt in dem gesicht scheynt / will jch imaufreyssen also zůuersteen geben / das jch das gesicht zů puncten machen vnd zerteylen will / gleych wie das eynig ding for in zwen / in einen nider gedruckten vnd aufgezognen grund zůrteylt ist / vnd dʒ gesicht zů mercken / will jch auf die nider gelegten puncten augē reyssen / dise punctē des gesichtz stell jch auf ein seyten im aufreyssen so weyt von den zweyē gründen als jch will / vnd reyß ein aufrechte lini dardurch / die parallel gegen der seyten des nider gedruckten grundes sey / vnd setz darauf einen puncten des gesichtz zů dem aufgezognen grund hoch oder nider / darnach jch dʒ ding ansehen will / darauß miß jch die höhe / nideren / vñ tieffe / oder ferren. Den anderen punctē des gesichtz setz jch vnder dʒ ober aug / auch auf die egedachtē aufrechtē lini / auf weliche seytē des nider gedrucktē grundes jch will od’ in die mitte / darauß miß jch alle preyte zů pedē seyten ferr vnd nahent / dañ zeuch jch auß dem punctē des oberen gesichtz streim linien auf alle ding die man sehē kan / oder jch will dʒ die mit pustabē od’ zifferē gemerckt sind. Die erst streym lini des gesichtz / das zů dem aufgezognē grūd gestelt ist / zeuch jch in den punctē des liechtz.o. die ander zeuch jch vndē zů ende des liechtz cirkel. Darnach zeuch jch zwo liniē oben in die vier eck des würffels / forē fallen zwey eck. 2. 3. vnd hinden zwey eck. a. d. zůsamē. Darnach zeuch jch zwo streym linien in die zwen punctē.k.i.
 
@@ -86,11 +81,9 @@ Erstlich far auß dem puncten des gesichtz mit streym linien auf die vier eck de
 
    Fig. 56 (left half of two-page spread) — Dual-projection cube (Cubus aufrecht and Cubus Im grund) with cast shadow and perspective rays intersecting the vertical picture plane (superficies) toward the viewpoints on the right half of the spread.
 
-.. figure:: 0162.g1.png
-   :class: archival-plate
+.. picture:: 0162.g1.svg
    :alt: Fig. 56 (right half of two-page spread) — Convergence of all perspective visual rays from the left half of the spread into the upper elevation eye and lower plan eye set along the vertical viewpoint axis
-
-   Fig. 56 (right half of two-page spread) — Perspective rays from the left half of the spread converging to the upper elevation eye and lower plan eye on the vertical viewpoint axis.
+   :caption: Fig. 56 (right half of two-page spread) — Perspective rays from the left half of the spread converging to the upper elevation eye and lower plan eye on the vertical viewpoint axis.
 
 SO du nůn die for beschribnen meynung vor augen sihest vnd verstest sie / so nym ein ander papir vnd reyß Darauf zwo kreutz linien zů rechten wincklen / vnd in der mitt da sie sich durch einander schliessen / da setz den puncten des augs / das stet hie an stat der forigen vier augen / zů disem puncten des augs můsen alle höhe / nideren / tieffen vnd preyten auf peden seyten gepracht vnd gisetzt werden / die dy forigen streym linien anzeygen.
 

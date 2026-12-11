@@ -39,8 +39,8 @@ Sources, Provenance & Methodology
 
 The Digital Scriptorium edition of *Underweysung der Messung* is established on primary archival witnesses and rigorous symbolic methods:
 
-- **German (1525) Copy-Text**: Diplomatic Early New High German transcription of the 1525 Nuremberg first edition held by the Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden (SLUB Dresden, `PPN 27778509X <https://kxp.k10plus.de/DB=1.65/PPNSET?PPN=27778509X>`_), preserving original folio pagination, orthographic superscripts (:math:`u^\circ`), and Dürer's own 1525 Errata list.
+- **German (1525) Copy-Text**: Diplomatic Early New High German transcription of all 176 scans of the 1525 Nuremberg *editio princeps* held by the Bayerische Staatsbibliothek München (`bsb00084858 <https://www.digitale-sammlungen.de/en/view/bsb00084858>`_), with the seven-leaf collation lacuna collated against Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden (`PPN 27778509X <https://kxp.k10plus.de/DB=1.65/PPNSET?PPN=27778509X>`_), preserving original folio pagination, Fraktur orthography, and Dürer's own 1525 Errata list.
 - **Latin Translation (1532)**: Joachim Camerarius, *Institutionum Geometricarum Libri Quatuor* (Paris: Christian Wechel, 1532), establishing humanistic Latin nomenclature for Dürer's vernacular terminology.
 - **Second German Edition (1538)**: *Underweysung der Messung* (Nuremberg: Hieronymus Andreae, 1538), incorporating Dürer's posthumous expansions and additional figures.
-- **English Translation**: Modern, independent scholarly translation prepared directly from the 1525 copy-text, collated with Camerarius (1532) and Walter L. Strauss's commentary (Abaris Books, 1977).
+- **English Translation**: Independent, original GEOMETOR translation prepared directly from the 1525 Nuremberg German *editio princeps* in Dürer's own voice, collated with Camerarius (1532) and the 1538 second edition.
 - **Exact Symbolic Engine**: Every geometric construction in ``geometor.durer`` preserves 100% exact algebraic coordinates in SymPy and :mod:`geometor.model` without floating-point error, compiled through the Photon Publisher framework.

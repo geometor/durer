@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0011.g1",
       "file": "0011.g1.png",
-      "svg_file": "",
+      "svg_file": "0011.g1.svg",
       "bbox": [
         425,
         954,
@@ -26,7 +26,7 @@
       "label": "Fig. 7",
       "caption": "Fig. 7 — Two-turn Archimedean spiral (Die Schnecken lini) constructed in a 12-division circle around center a with graduated radius a–b (1–23) and spiral points 1–23.",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     },
     {

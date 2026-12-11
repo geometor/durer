@@ -22,12 +22,12 @@
         1785,
         1233
       ],
-      "type": "diagram",
+      "type": "plate",
       "label": "Fig. 61",
       "caption": "Fig. 61 — Direct central-perspective shadow construction on the foreshortened cube (axis a.a–b.b, light o/p, shadow l.m.n) with the pasted-on fold-out extension depicting a standing observer sighting the eye ray.",
       "white_point": 255,
       "publish_png": true,
-      "invert_png": false
+      "invert_png": true
     }
   ]
 }

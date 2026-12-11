@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0143.g1",
       "file": "0143.g1.png",
-      "svg_file": "",
+      "svg_file": "0143.g1.svg",
       "bbox": [
         387,
         512,
@@ -26,7 +26,7 @@
       "label": "Fig. 40",
       "caption": "Fig. 40 — Fold-out planar net of the Archimedean snub cube ([3.3.3.3.4], 6 squares and 32 equilateral triangles), printed numeral 40 at top.",
       "white_point": 249,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

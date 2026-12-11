@@ -1,5 +1,6 @@
 :layout: book
 :title: Figuren 44–51
+:subtitle: Duplicatio Cubi & Büchsenkugeln
 :canonical_id: IV.44–51
 :breadcrumb_title: IV.44–51
 :order: 2
@@ -83,11 +84,9 @@ b2. des zwifachē. c3. des dryfachen. d4. des vierfachen cubi leng / vnd halten 
 die seyten der kleynen cuborum / diß alles ist zů vill dingen nutz / dann damit mag man alle ding recht
 vnd ordenlich vergrössen / das sie jr proportion behalten. Wie du solichs hernach sihest aufgerissen.
 
-.. figure:: 0150.g1.png
-   :class: archival-plate
+.. picture:: 0150.g1.svg
    :alt: Fig. 47 — Proportional cube-scaling chart: right angle f.e.I enclosing four nested cube-face squares along diagonal e.h with vertical lines 1, 2, 3, 4 cut by oblique scaling ray e.a.b.c.d.g
-
-   Fig. 47 — Proportional cube-scaling chart (right angle f.e.I, four nested squares along diagonal e.h with vertical lines 1, 2, 3, 4 cut by oblique ray e.a.b.c.d.g), printed numeral 47 at upper right.
+   :caption: Fig. 47 — :g:`e.f <0150.g1:/ef/>`, :g:`e.i <0150.g1:/eI/>`, :g:`e.h <0150.g1:/eh/>`, :g:`e.g <0150.g1:/eg/>`.
 
 ABer ein ander meynung durch die du die cubos albeg duppel grösser oder halb minder gegen
 einander machen magst / du must aber for zwen haben die duppel gegen einander gemacht
@@ -113,22 +112,18 @@ des vndersten cubi seyten .i.k. da setz ein .o. vñ zeuch darauß vndersich ein 
 helt diser cubus .i.o.q.p. halb so vill innen als der ober cubus / g.h.i.k. des magst du dich weyter geprauchen
 piß zů dem puncten. Solichs hab jch hernach aufgerissen.
 
-.. figure:: 0151.g1.png
-   :class: archival-plate
+.. picture:: 0151.g1.svg
    :alt: Fig. 48 — Iterative doubling and halving wedge for cubes: vertical axis a.b with converging rays z.x and z.r stepping cubes c.l.m.n, c.d.e.f, g.h.i.k, and i.o.q.p in 2:1 volume progression
-
-   Fig. 48 — Iterative doubling and halving geometric-progression wedge for cubes (axis a.b, rays z.x and z.r stepping cubes c.l.m.n, c.d.e.f, g.h.i.k, and i.o.q.p in 2:1 volume ratio), printed numeral 48 at top.
+   :caption: Fig. 48 — Iterative doubling and halving geometric-progression wedge for cubes (axis a.b, rays z.x and z.r stepping cubes c.l.m.n, c.d.e.f, g.h.i.k, and i.o.q.p in 2:1 volume ratio), printed numeral 48 at top.
 
 DV magst auch den cubum in anderen vngleychen zalen durch das grösser oder kleiner machen /
 als wenn du for zwen cubos hast die sich dryfaltig gegen einander halten / so thů jm wie
 for geschriben ist / es sey durch was zal es wöl / als wenn du zwen cubos hast / der erst helt eyns /
 der ander drey. Wie dann das hernach ist aufgerissen.
 
-.. figure:: 0152.g1.png
-   :class: archival-plate
+.. picture:: 0152.g1.svg
    :alt: Fig. 49 — Geometric-progression cube-scaling wedge for a 1:3 volume ratio, showing nested cube faces labeled 1/3, 1, 3, and 9
-
-   Fig. 49 — Geometric-progression cube-scaling wedge for a 1:3 volume ratio (squares labeled 1/3, 1, 3, and 9), printed numeral 49 at center right.
+   :caption: Fig. 49 — Geometric-progression cube-scaling wedge for a 1:3 volume ratio (squares labeled 1/3, 1, 3, and 9), printed numeral 49 at center right.
 
 NOch ist nutz zů wissen einem der ein cubum ergrösseren wil oder vilfeltigen / wie er zwischen
 zweyen vngleychen fürgebnen linien zwo ander linien die sich vergleychlich gegen den selben
@@ -157,11 +152,9 @@ ist / dann so wirt .p.r. wie .c.g. vnd .p.s. wie .c.d. vnd .s.t. wie .d.e. vnd a
 das die zwen dryangel .g.c.d. vnd .c.d.e. sind gemacht vnd beschriben wie sie an dem anfang sind für
 genumen. Wie du das in der folgetten figur sihest aufgerissen.
 
-.. figure:: 0153.g1.png
-   :class: archival-plate
+.. picture:: 0153.g1.svg
    :alt: Fig. 50 — Plato's mechanical cube-doubling apparatus: orthogonal right-triangle diagram e.b.c / d.b.g (left) beside the slotted carpenter's square q.p.r with sliding parallel crossbar s.t (right)
-
-   Fig. 50 — Plato's mechanical cube-doubling apparatus (Instrumentum Platonis): orthogonal right-triangle diagram e.b.c / d.b.g (left) and slotted carpenter's square q.p.r with sliding parallel straightedge s.t (right), printed numeral 50 at upper right.
+   :caption: Fig. 50 — Plato's mechanical cube-doubling apparatus (Instrumentum Platonis): orthogonal right-triangle diagram e.b.c / d.b.g (left) and slotted carpenter's square q.p.r with sliding parallel straightedge s.t (right), printed numeral 50 at upper right.
 
 NOch magst du die egedacht meynung anderst machen ausserhalb des forbeschribnen instrumentz
 oder winckelmeß / das also die zwo fürgegebne linien .a.b. vñ .b.g. sollen wider in einen
@@ -189,21 +182,19 @@ der quadrangel .d.z.g. das noch weyter zůbeweren mach dise quadrangel zů recht
 fornen im büchle in der planen in der .31. figur an zeygt ist.)
 
 Aber das das forder also sey / wirt durch die fünfzehetten proposition des sechsten buchs Euclidis angezeygt
-das sich die lini .d.z. halt zů der lini .d.h. wie sich die lini .h.a. zů der lini .g.z. helt / vnd wie sich die lini .d.z. hat zů der lini .d.h. also helt sich auch die lini .g.z. zů der lini .g.b. der geleychē auch die lini .a.b.
-zů der lini .a.h. dem nach durch die vierten proposition des sechsten buchs Euclidis die lini .a.b. helt sich
+das sich die lini .d.z. halt zů der lini .d.h. wie sich die lini .h.a. zů der lini .g.z. helt / vnd wie sich die lini .:g:`d.z <0154.g1:/dz/>`. hat zů der lini .:g:`d.h <0154.g1:/hd/>`. also helt sich auch die lini .g.z. zů der lini .g.b. der geleychē auch die lini .:g:`a.b <0154.g1:/ab/>`.
+zů der lini .a.h. dem nach durch die vierten proposition des sechsten buchs Euclidis :just:`[Euclid VI.4] <euclid:vi.4>` die lini .:g:`a.b <0154.g1:/ab/>`. helt sich
 zů der lini .a.h. wie die lini .a.h. zů der lini .g.z. vnd also auch die lini .g.z. zů der lini .g.b. vñ also ist offenwar
-gemacht / das zwischen den zweyen linien .a.b. vnnd .b.g. sind gefunden zwo medie proportionals
-da sind die zwo lini / a.h. vnd / g.z. Wie das hernach ist aufgerissen.
+gemacht / das zwischen den zweyen linien .:g:`a.b <0154.g1:/ab/>`. vnnd .:g:`b.g <0154.g1:/bg/>`. sind gefunden zwo medie proportionals
+da sind die zwo lini / a.h. vnd / g.z. Wie das hernach ist aufgerissen (:g:`a.g <0154.g1:/ag/>`, :eq:`e.h = e.z <0154.g1:/eh/ = 0154.g1:/ez/>`, :g:`h.b.z <0154.g1:/hbz/>`, :g:`Bogen <0154.g1:arc_hz>`).
 
 Item der vnderschid zwischen dem quadrangel vnd dem quadrat ist der / das das quadrat hat vier
 recht winckel. Aber der quadrangel hal zwo lang vnd zwo kurtz seyten / vnnd doch vier recht winckel /
 wie foren gemelt.
 
-.. figure:: 0154.g1.png
-   :class: archival-plate
+.. picture:: 0154.g1.svg
    :alt: Fig. 51 — Hero of Alexandria's neusis construction for two mean proportionals: rectangle a.b.g.d with center e, diagonal a.g, perpendicular e.t, and rotating straightedge h.b.z positioned so that e.h = e.z
-
-   Fig. 51 — Hero of Alexandria's neusis construction for two mean proportionals (rectangle a.b.g.d, center e, perpendicular e.t, and rotating secant h.b.z with e.h = e.z), printed numeral 51 at upper right.
+   :caption: Fig. 51 — Hero of Alexandria's neusis construction for two mean proportionals (rectangle a.b.g.d, center e, perpendicular e.t, and rotating secant h.b.z with e.h = e.z), printed numeral 51 at upper right.
 
 SO du nůn durch die for beschriben angezeygt bewisen ler den für gegebnen cubum wilt zwifalten /
 dann so solst du die seyten des fürgegebnen cubi zwifach erlengen / vnd zwischen dissem
@@ -226,11 +217,9 @@ ergrösserst / vnd dañ die kugelen wider in sie alle reysest / so helt sich auc
 gossen wirt / zwifach / dryfach / vierfach gegen einander. Wie jch das hernach hab aufgerissen / das
 magst du piß auf hundert pfunt füren.
 
-.. figure:: 0155.g1.png
-   :class: archival-plate
+.. picture:: 0155.g1.svg
    :alt: Fig. 51b (unnumbered) — Cannonball weight-scaling diagram: four stacked squares labeled 1, 2, 3, and 4 enclosing inscribed circles representing 1-, 2-, 3-, and 4-pound cast cannonballs inside scaled cubes
-
-   Fig. 51b (unnumbered) — Cannonball weight-scaling diagram: four squares with inscribed circles labeled 1, 2, 3, and 4 representing 1-, 2-, 3-, and 4-pound cast balls inside scaled cubes.
+   :caption: Fig. 51b (unnumbered) — Cannonball weight-scaling diagram: four squares with inscribed circles labeled 1, 2, 3, and 4 representing 1-, 2-, 3-, and 4-pound cast balls inside scaled cubes.
 
 SO jch daforen manicherley corpora wie man die mach anzeigt hab / wil jch auch leren so man
 soliche gemecht ansicht wie man die in ein gemel můg pringē / zů solichem wil jch das schlechtest

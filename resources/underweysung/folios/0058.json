@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0058.g1",
       "file": "0058.g1.png",
-      "svg_file": "",
+      "svg_file": "0058.g1.svg",
       "bbox": [
         875,
         518,
@@ -26,14 +26,14 @@
       "label": "Fig. 13",
       "caption": "Fig. 13 — Regular square b.d.c.e inscribed in circle a using perpendicular diameters b.c and d.e.",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     },
     {
       "id": "g2",
       "graphic_id": "0058.g2",
       "file": "0058.g2.png",
-      "svg_file": "",
+      "svg_file": "0058.g2.svg",
       "bbox": [
         488,
         1188,
@@ -50,7 +50,7 @@
       "label": "Fig. 14",
       "caption": "Fig. 14 — Three-part construction of regular 8-gon and 16-gon: quadrant bisection (left), inscribed octagon 1–8 (center), and inscribed hexadecagon 1–16 (right).",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

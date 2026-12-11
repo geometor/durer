@@ -22,12 +22,12 @@
         1725,
         1738
       ],
-      "type": "diagram",
+      "type": "plate",
       "label": "Fig. 36",
       "caption": "Fig. 36 — Optical reflection diagram (light c, mirror a.e.b, observer d, virtual image f), equilateral-cone parabolic section, and parabolic burning mirror (parabola / Brenspiegel).",
       "white_point": 235,
       "publish_png": true,
-      "invert_png": false
+      "invert_png": true
     }
   ]
 }

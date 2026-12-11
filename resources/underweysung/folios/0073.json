@@ -33,7 +33,7 @@
       "id": "g2",
       "graphic_id": "0073.g2",
       "file": "0073.g2.png",
-      "svg_file": "",
+      "svg_file": "0073.g2.svg",
       "bbox": [
         294,
         1533,
@@ -50,7 +50,7 @@
       "label": "Fig. 31",
       "caption": "Fig. 31 — Construction of a square seven times the area of unit square a.b.c.d via a mean-proportional semicircle on an 8-part baseline d.e (numbered 1–8) with midpoint f and ordinate c.b.g.",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

@@ -64,17 +64,17 @@ Now it is needful to know a little of how one may make plane figures equal to on
 (*an der Inhaltung*)—for instance, how to make a triangle and out of it a square that contains as
 much area as the triangle, and likewise with other regular figures.
 
-Do this as follows: construct a triangle ``a.b.c``, divide ``a.c`` in the middle with a point
-``d``, and draw a line ``b.d``; thus the triangle is split squarely down the middle. When the half
-``a.b.d`` is then inverted and laid across upon the other half ``b.c.d`` along the sides ``a.b``
-and ``b.c``, there arises an oblong rectangle with right angles ``a.b.c.d`` that contains as much
-area as the triangle ``a.b.c``. Next transform the oblong rectangle into a right square that
+Do this as follows: construct a triangle ``a.b.c``, divide :g:`a.c <0071.g1:/ac/>` in the middle with a point
+``d``, and draw a line :g:`b.d <0071.g1:/bd/>`; thus the triangle is split squarely down the middle. When the half
+``a.b.d`` is then inverted and laid across upon the other half ``b.c.d`` along the sides :g:`a.b <0071.g1:/ab/>`
+and :g:`b.c <0071.g1:/bc/>`, there arises an oblong rectangle with right angles :g:`a.b.c.d <0071.g1:/b_top/>` that contains as much
+area as the triangle ``a.b.c``. Next transform the oblong rectangle into a :g:`right square <0071.g1:/sq_t/>` :just:`[Euclid II.14] <euclid:ii.14>` that
 contains as much area as the triangle; how you are to make this exact, note hereafter. Take two
 sides—one long and one short—of the oblong rectangle ``a.b.c.d``, butt them end to end
-horizontally, and mark their three points ``e.f.g``. Afterward set a point ``h`` midway upon the
-line; take a compass, set one foot in ``h``, and with the other sweep a semicircle from ``e``
+horizontally (:g:`e.f.g <0071.g1:/eg/>`), and mark their three points ``e.f.g``. Afterward set a point ``h`` midway upon the
+line; take a compass, set one foot in ``h``, and with the other sweep a :g:`semicircle <0071.g1:semi>` from ``e``
 around to ``g``. Next draw a straight upright line from point ``f`` up to the circular line; where
-it touches it set an ``i``. When you then join four lines, each as long as ``i.f``, together at
+it touches it set an ``i`` (:g:`i.f <0071.g1:/cr/>` :just:`[Euclid VI.13] <euclid:vi.13>`). When you then join four lines, each as long as ``i.f``, together at
 right angles, a true square arises from it that contains as much area as the oblong ``a.c.d.b`` and
 contains just as much area as the triangle ``a.b.c``. For speed in practice one may also equate a
 triangle and a square thus: make a square, divide one of its sides into two parts, and afterward
@@ -193,9 +193,9 @@ hereafter.
 
    Fig. 32 — Two methods converting a scalene triangle ``a.b.c`` into an equal-area rectangle (``i.h.c.a`` via midpoints ``f.e.g``, and half-rectangle ``a.g.f.e`` inside circumscribing box ``a.b.d.e``) and equal-area squares below.
 
-Note here how one is to construct a square that contains as much area as a **hexagon**; do it thus.
-Construct a regular hexagon ``a.b.c.d.e.f`` inside a circular line. Next draw three diagonals
-``a.d``, ``b.e``, and ``c.f``; these three lines determine a center ``g`` and form six equilateral
+Note here how one is to construct a square that contains as much area as a :g:`hexagon <0075.g1:hex>`; do it thus.
+Construct a regular hexagon ``a.b.c.d.e.f`` inside a :g:`circular line <0075.g1:(c)>`. Next draw three diagonals
+:g:`a.d <0075.g1:/ad/>`, :g:`b.e <0075.g1:/be/>`, and :g:`c.f <0075.g1:/cf/>`; these three lines determine a center ``g`` and form six equilateral
 triangles. Next draw a straight horizontal line, set upon it three triangles from the hexagon
 touching one another at their corners, and connect their upper apexes with a straight line; thus
 five equilateral triangles arise fitted together. Next place one half-triangle on each end; out of
@@ -217,9 +217,9 @@ Quadrature of the Circle
 It would be needful to know *quadratura circuli*—that is, the equating of a circle and a square so
 that the one contains as much as the other—yet this has not yet been demonstrated by the learned.
 :term:`Mechanice <demonstrative>`, however—that is, approximately, so that in practical work it
-misses not at all or only by a very little—this equivalence may be made thus: draw a square and
-divide its diagonal (:term:`Ortstrich <ortstrich>`) into ten equal parts, and afterward draw a
-circular ring (around :g:`O_q`) whose diameter shall have eight parts, as the diagonal of the
+misses not at all or only by a very little—this equivalence may be made thus: draw a :g:`square <0075.g2:sq>` and
+divide its :g:`diagonal <0075.g2:/diag/>` (:term:`Ortstrich <ortstrich>`) into ten equal parts (:g:`1..9 <0075.g2:/tk_1/>`), and afterward draw a
+:g:`circular ring <0075.g2:(c)>` (around :g:`O_q`) whose diameter shall have eight parts, as the diagonal of the
 square has ten, as I have sketched below.
 
 .. figure:: 0075.g2.png
@@ -234,11 +234,11 @@ square has ten, as I have sketched below.
 Similar Figures on a Right Triangle and Subdivision of the Vesica
 -----------------------------------------------------------------
 
-When one constructs a triangle of unequal sides that nevertheless has a right angle, whatever
+When one constructs a triangle of unequal sides that nevertheless has a right angle :just:`[Euclid I.47] <euclid:i.47>`, whatever
 similar figure one erects upon each of those sides, the longest side—or the figure constructed upon
 it—always contains as much area as the other two together. Of this, two kinds of figures are
-sketched hereafter: first, the triangle ``a.b.c`` extended into equilateral triangles upon its
-sides; second, ``d.e.f`` extended into squares upon its sides.
+sketched hereafter: first, the triangle :g:`a.b.c <0076.g1:t_abc>` extended into equilateral triangles (:g:`a.b <0076.g1:t_ab>`, :g:`b.c <0076.g1:t_bc>`, :g:`a.c <0076.g1:t_ac>`) upon its
+sides; second, :g:`d.e.f <0076.g1:t_def>` extended into squares (:g:`d.e <0076.g1:sq_de>`, :g:`e.f <0076.g1:sq_ef>`, :g:`d.f <0076.g1:sq_df>`) upon its sides.
 
 .. figure:: 0076.g1.png
    :class: archival-plate

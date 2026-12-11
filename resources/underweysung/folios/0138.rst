@@ -3,7 +3,7 @@
 :book: buch_04
 :language: de
 
-DAs Erst corpus / das nit gantz mit seinen planen gleych an einander ist / dʒ hat vier sechs ecketter vnd drey dryangletter ebner felder / aber die scharpfen seyten sind all geleych lang an einander / vnd so diß corpus als es offen ist zamen geschlossen wirt / so gewint es zwelf eck / vnnd achtzehen scharpfer seyten.
+DAs Erst corpus / das nit gantz mit seinen planen gleych an einander ist / dʒ hat :g:`vier sechs ecketter <0138.g1:Hex_0>` vnd drey :g:`dryangletter <0138.g1:Tri_N>` ebner felder / aber die :g:`scharpfen seyten <0138.g1:fold0>` sind all geleych lang an einander / vnd so diß corpus als es offen ist zamen geschlossen wirt / so gewint es zwelf eck / vnnd achtzehen scharpfer seyten.
 
 .. picture:: 0138.g1.png
    :alt: Fig. 35 — Fold-out planar net of the Archimedean truncated tetrahedron [3.6.6] composed of four regular hexagons and four equilateral triangles

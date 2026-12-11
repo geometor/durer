@@ -3,11 +3,11 @@
 :book: buch_04
 :language: de
 
-lini .d.z. hat zů der lini .d.h. also helt sich auch die lini .g.z. zů der lini .g.b. der geleychē auch die lini .a.b.
-zů der lini .a.h. dem nach durch die vierten proposition des sechsten buchs Euclidis die lini .a.b. helt sich
+lini .:g:`d.z <0154.g1:/dz/>`. hat zů der lini .:g:`d.h <0154.g1:/hd/>`. also helt sich auch die lini .g.z. zů der lini .g.b. der geleychē auch die lini .:g:`a.b <0154.g1:/ab/>`.
+zů der lini .a.h. dem nach durch die vierten proposition des sechsten buchs Euclidis :just:`[Euclid VI.4] <euclid:vi.4>` die lini .:g:`a.b <0154.g1:/ab/>`. helt sich
 zů der lini .a.h. wie die lini .a.h. zů der lini .g.z. vnd also auch die lini .g.z. zů der lini .g.b. vñ also ist offenwar
-gemacht / das zwischen den zweyen linien .a.b. vnnd .b.g. sind gefunden zwo medie proportionals
-da sind die zwo lini / a.h. vnd / g.z. Wie das hernach ist aufgerissen.
+gemacht / das zwischen den zweyen linien .:g:`a.b <0154.g1:/ab/>`. vnnd .:g:`b.g <0154.g1:/bg/>`. sind gefunden zwo medie proportionals
+da sind die zwo lini / a.h. vnd / g.z. Wie das hernach ist aufgerissen (:g:`a.g <0154.g1:/ag/>`, :eq:`e.h = e.z <0154.g1:/eh/ = 0154.g1:/ez/>`, :g:`h.b.z <0154.g1:/hbz/>`, :g:`Bogen <0154.g1:arc_hz>`).
 
 Item der vnderschid zwischen dem quadrangel vnd dem quadrat ist der / das das quadrat hat vier
 recht winckel. Aber der quadrangel hal zwo lang vnd zwo kurtz seyten / vnnd doch vier recht winckel /

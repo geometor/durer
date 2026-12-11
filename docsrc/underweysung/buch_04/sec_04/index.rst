@@ -1,5 +1,6 @@
 :layout: book
 :title: Errata & Imperial Privilege
+:subtitle: Author's Thirteen Corrigenda & Imperial Printing Privilege Notice
 :canonical_id: IV.Errata
 :breadcrumb_title: IV.Errata
 :order: 4
@@ -14,6 +15,8 @@
 
 Errata & Imperial Privilege
 ===========================
+
+.. rubric:: *Errata & Keyserliche Freyheit (1525)*
 
 Although I have applied every possible diligence that these little books might go forth rightly and well corrected, nevertheless—through the pulling out and resetting of the types, as well as through haste—several errors in wording and sense have crept in. Of the most necessary among these I will here point out a part; the rest every discerning reader will well know how to correct himself.
 

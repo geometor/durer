@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0145.g1",
       "file": "0145.g1.png",
-      "svg_file": "",
+      "svg_file": "0145.g1.svg",
       "bbox": [
         420,
         440,
@@ -26,7 +26,7 @@
       "label": "Fig. 42",
       "caption": "Fig. 42 — Fold-out planar net of Dürer's eighth non-Platonic solid (6 regular dodecagons and 32 non-equilateral triangles), printed numeral 42 at top.",
       "white_point": 249,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0071.g1",
       "file": "0071.g1.png",
-      "svg_file": "",
+      "svg_file": "0071.g1.svg",
       "bbox": [
         222,
         1410,
@@ -26,7 +26,7 @@
       "label": "Fig. 28",
       "caption": "Fig. 28 — Quadrature of triangle a.b.c into rectangle a.b.c.d and equal-area square via mean-proportional semicircle e.h.f.g with altitude f.i, plus workshop square-to-triangle rule (1, 2, 3).",
       "white_point": 248,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

@@ -1,8 +1,8 @@
-.. rubric:: The Fourth Little Book
+*The Fourth Little Book*
 
-Within measurement there are three kinds of solid bodies (*Corpora*) that one can fashion with :term:`compass <zirckel>` and :term:`straightedge <richtscheyt>`. Some extend in uniform breadth and length; from these are made columns, towers, and other things. Others taper to a point, from which cones and pyramids arise—yet one may also fashion columns and other works from them if one sets the apex high enough, though such a point must be cut off at the proper measure; whence it follows that no column tapering inward toward the top should be given a greater height to bear than the apex of its triangle reaches. Thirdly, there are bodies equal everywhere in their faces, corners, and edges, which :person:`Euclid <euclid>` calls :term:`corpora regularia <corpora-regularia>`. He describes five of them (:ref:`Euclid Book XIII <euclid:book-xiii>`, :cite:`euclid:elements`), because there can be no more that may be enclosed within a sphere touching it at every point. Since these are useful for many things, I will set them forth here.
+Within measurement there are three kinds of solid bodies (*Corpora*) that one can fashion with :term:`compass <zirckel>` and :term:`straightedge <richtscheyt>`. Some extend in uniform breadth and length; from these are made columns, towers, and other things. Others taper to a point, from which cones and pyramids arise—yet one may also fashion columns and other works from them if one sets the apex high enough, though such a point must be cut off at the proper measure; whence it follows that no column tapering inward toward the top should be given a greater height to bear than the apex of its triangle reaches. Thirdly, there are bodies equal everywhere in their faces, corners, and edges, which :person:`Euclid <euclid>` calls :term:`corpora regularia <corpora-regularia>`. He describes five of them (:ref:`Euclid Book XIII <euclid:book-xiii>`, :cite:`Elements <euclid:elements>`), because there can be no more that may be enclosed within a sphere touching it at every point. Since these are useful for many things, I will set them forth here.
 
-First is a triangular body that has four plane triangular faces of equal angles, four equal three-sided corners, and six equal sharp edges—all of which I have drawn hereafter opened flat, then closed and laid in :term:`ground plan <nidergedruckter-grund>`, and afterward raised into :term:`elevation <aufgezogner-grund>`.
+First is a triangular body that has :g:`four plane triangular faces <0133.g1:Tri_0>` of equal angles, four equal three-sided corners, and :g:`six equal sharp edges <0133.g1:fold0>`—all of which I have drawn hereafter opened flat, then closed and laid in :g:`ground plan <0133.g1:(plan)>` (:term:`ground plan <nidergedruckter-grund>`), and afterward raised into :g:`elevation <0133.g1:(elev)>` (:term:`elevation <aufgezogner-grund>`).
 
 .. figure:: 0133.g1.png
    :align: center
@@ -72,7 +72,7 @@ Every wholly spherical body has no corner, whether it be oblong or round.
 
 There are also still many handsome bodies to be made that likewise touch a hollow sphere with all their corners, yet have unequal faces. A part of these I will draw hereafter, and laid completely open, so that anyone may fold them together himself. Whoever wishes to make them should draw them larger upon two sheets of paper pasted together (*zwifach gepabt papier*), and with a sharp knife score along all the drawn lines on one side through the single top sheet of paper; and once the whole figure is cut free from the remaining paper, one folds the body together, for it bends willingly along the scored lines. Therefore pay heed to the drawings that follow, for such things are useful for many purposes.
 
-The first body that is not wholly equal in its faces to one another has four hexagonal and three [four] triangular plane faces, yet all its sharp edges are of equal length; and when this body is closed together from its open state, it gains twelve corners and eighteen sharp edges.
+The first body that is not wholly equal in its faces to one another has :g:`four hexagonal <0138.g1:Hex_0>` and three [four] :g:`triangular <0138.g1:Tri_N>` plane faces, yet all its :g:`sharp edges <0138.g1:fold0>` are of equal length; and when this body is closed together from its open state, it gains twelve corners and eighteen sharp edges.
 
 .. figure:: 0138.g1.png
    :align: center
@@ -81,7 +81,7 @@ The first body that is not wholly equal in its faces to one another has four hex
 
    Fig. 35 — Planar fold-out net of the first semi-regular body (Truncated Tetrahedron, ``[3.6.6]``): four hexagons and four equilateral triangles.
 
-The second irregular body has six octagonal and eight triangular faces; when this body, as drawn open, is folded together, it gains twenty-four corners and thirty-six sharp edges.
+The second irregular body has :g:`six octagonal <0139.g1:Oct_0>` and :g:`eight triangular <0139.g1:Tri_0NE>` faces; when this body, as drawn open, is folded together along its :g:`fold hinges <0139.g1:fold0>`, it gains twenty-four corners and thirty-six sharp edges.
 
 .. figure:: 0139.g1.png
    :align: center
@@ -90,7 +90,7 @@ The second irregular body has six octagonal and eight triangular faces; when thi
 
    Fig. 36 — Planar fold-out net of the second semi-regular body (Truncated Cube, ``[3.8.8]``): six octagons and eight triangles.
 
-The third irregular body has six square and eight triangular faces; when this body is folded together from its open state, it gains twelve corners and twenty-four sharp edges.
+The third irregular body has :g:`six square <0140.g1:Sq_top>` and :g:`eight triangular <0140.g1:Tri_top_S>` faces; when this body is folded together along its :g:`hinges <0140.g1:fold0>` from its open state, it gains twelve corners and twenty-four sharp edges.
 
 .. figure:: 0140.g1.png
    :align: center
@@ -102,7 +102,7 @@ The third irregular body has six square and eight triangular faces; when this bo
 .. picture:: /_static/figures/book4_cuboctahedron_icosahedron_nets.svg
    :caption: Exact unit-quadrance planar nets over :math:`\mathbb{Q}(\sqrt{3})` for the Platonic Icosahedron (Fig. 31, left, :math:`20` triangles) and the Archimedean Cuboctahedron (Fig. 37, right, :math:`6` squares + :math:`8` triangles).
 
-The fourth body, when open, has eight hexagonal and six square faces; when one folds it together, the body gains twenty-four corners and thirty-six sharp edges.
+The fourth body, when open, has :g:`eight hexagonal <0141.g1:Hex_0>` and :g:`six square <0141.g1:Sq_S>` faces; when one folds it together along its :g:`hinges <0141.g1:fold0>`, the body gains twenty-four corners and thirty-six sharp edges.
 
 .. figure:: 0141.g1.png
    :align: center
@@ -111,7 +111,7 @@ The fourth body, when open, has eight hexagonal and six square faces; when one f
 
    Fig. 38 — Planar fold-out net of the fourth semi-regular body (Truncated Octahedron, ``[4.6.6]``): eight hexagons and six squares.
 
-The fifth body, when it lies open, has eighteen square and eight triangular faces; when one closes it into a body, it gains twenty-four corners and forty-eight sharp edges.
+The fifth body, when it lies open, has :g:`eighteen square <0142.g1:Sq_0>` and :g:`eight triangular <0142.g1:Tri_0E>` faces; when one closes it into a body along its :g:`fold lines <0142.g1:fold0>`, it gains twenty-four corners and forty-eight sharp edges.
 
 .. figure:: 0142.g1.png
    :align: center
@@ -120,7 +120,7 @@ The fifth body, when it lies open, has eighteen square and eight triangular face
 
    Fig. 39 — Full-page planar fold-out net of the fifth semi-regular body (Rhombicuboctahedron, ``[3.4.4.4]``): eighteen squares and eight equilateral triangles.
 
-The sixth body, when opened out, has six square and thirty-two triangular faces; when one folds it together, it gains twenty-four corners and sixty sharp edges.
+The sixth body, when opened out, has :g:`six square <0143.g1:Sq_top>` and :g:`thirty-two triangular <0143.g1:Tri_S0>` faces; when one folds it together along its :g:`hinges <0143.g1:fold0>`, it gains twenty-four corners and sixty sharp edges.
 
 .. figure:: 0143.g1.png
    :align: center

@@ -1,5 +1,6 @@
 :layout: book
 :title: Figuren 20–27
+:subtitle: Sonnenuhren auff Nürnberger Polushöhe & Thurnschrifft
 :canonical_id: III.20–27
 :breadcrumb_title: III.20–27
 :order: 2

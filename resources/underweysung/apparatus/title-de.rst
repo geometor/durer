@@ -42,25 +42,8 @@ Underweysung der Messung
 Inhaltsverzeichnis
 ------------------
 
-Das erst büchlein
-~~~~~~~~~~~~~~~~~
-
-:doc:`buch_01/index`
-
-Das ander büchlein von den ebnen felderen
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-:doc:`buch_02/index`
-
-Das dryt büchlein, von den Corperlichen dingen
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-:doc:`buch_03/index`
-
-Das Viert büchlein
-~~~~~~~~~~~~~~~~~~
-
-:doc:`buch_04/index`
+.. collection::
+   :docs: buch_01/de, buch_02/de, buch_03/de, buch_04/de
 
 ----
 

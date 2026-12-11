@@ -1,5 +1,5 @@
 *Underweysung der Messung, mit dem Zirckel und Richtscheyt, in Linien Ebnen unnd gantzen Corporen*
-(Nuremberg, 1525; :cite:`durer:1525`) is :person:`Albrecht Dürer's <durer>` foundational treatise
+(Nuremberg, 1525; :cite:`Nuremberg 1525 <durer:1525>`) is :person:`Albrecht Dürer's <durer>` foundational treatise
 on constructive geometry, descriptive projection, gnomonics, geometric typography, polyhedral nets,
 and optical perspective. Dedicated to Nuremberg humanist :person:`Willibald Pirckheimer
 <pirckheimer>` and printed by :person:`Hieronymus Andreae <andreae>`, it created the first printed
@@ -8,8 +8,8 @@ scientific German mathematical prose, bridging classical Greek deductive geometr
 :person:`Ptolemy <ptolemy>`, :person:`Vitruvius <vitruvius>`, :person:`Hero <hero>`) with the
 practical craft traditions of German stonemasons, goldsmiths, painters, and carpenters. It achieved
 pan-European influence through :person:`Joachim Camerarius's <camerarius>` 1532 Paris Latin
-translation (*Institutionum Geometricarum Libri Quatuor*, :cite:`durer:1532:camerarius`) and the
-posthumous enlarged 1538 second edition (:cite:`durer:1538`).
+translation (*Institutionum Geometricarum Libri Quatuor*, :cite:`Camerarius 1532 <durer:1532:camerarius>`) and the
+posthumous enlarged 1538 second edition (:cite:`Nuremberg 1538 <durer:1538>`).
 
 Primary Archival Witness & Codex Architecture
 ---------------------------------------------
@@ -54,7 +54,7 @@ workshop approximations (the single-aperture :term:`rusty-compass <zirckel>` pen
 heptagon, three-:term:`vesica <fischblosen>` nonagon, 11-gon, 13-gon, and mechanical arc trisection).
 Explores square and hexagonal circle packings (kissing number 6), Gothic compass rosettes, and
 regular, rhombic, pentagonal (*fünf rosen*), hexagonal, heptagonal, and octagonal planar tilings
-that inspired :person:`Johannes Kepler's <kepler>` *Harmonices Mundi* (:cite:`kepler:1619`). Concludes
+that inspired :person:`Johannes Kepler's <kepler>` *Harmonices Mundi* (:cite:`Harmonices Mundi, 1619 <kepler:1619>`). Concludes
 with exact Euclidean area transformations (:ref:`Euclid II.14 <euclid:ii.14>`, :ref:`Euclid VI.13
 <euclid:vi.13>`, :ref:`Euclid VI.24 <euclid:vi.24>`, :ref:`Euclid VI.31 <euclid:vi.31>`), the
 explicitly *mechanice* :math:`8:10`-diagonal circle quadrature (:math:`\pi_{\text{Dürer}} =
@@ -76,7 +76,7 @@ minuscules and specimen plates.
 Presents the **first printed planar fold-out paper nets in history** for the five Platonic
 :term:`regular solids <corpora-regularia>`, the 16-gore sphere, and seven Archimedean semi-regular
 polyhedra, translating :person:`Luca Pacioli <pacioli>` and :person:`Leonardo da Vinci's <leonardo>`
-spatial drawings (:cite:`pacioli:1509`) into constructible 2D workshop templates. Solves the Delian
+spatial drawings (:cite:`Divina Proportione, 1509 <pacioli:1509>`) into constructible 2D workshop templates. Solves the Delian
 cube-duplication problem (two mean proportionals) by three classical methods—:person:`Sporus
 <sporus>`, :person:`Plato's <plato>` mechanical :term:`Winckelmeß <winckelmess>`, and
 :person:`Hero of Alexandria <hero>`—and applies cube-root scaling to a 1-to-100-pound cannonball
@@ -84,4 +84,4 @@ gauge. Culminates in two-view orthographic cube sciagraphy, mathematical central
 (:term:`durchsichtige Abschneydung <durchsichtige-abschneydung>` and :term:`Aug / Gesichtspunct
 <augpunct>`), the celebrated glass-pane portrait frame and 1525 three-thread lute drawing apparatus,
 the colophon announcing the forthcoming *Vier Bücher von menschlicher Proportion*
-(:cite:`durer:1528`), and Dürer's own thirteen-item Author's Errata leaf (``0169``).
+(:cite:`Nuremberg 1528 <durer:1528>`), and Dürer's own thirteen-item Author's Errata leaf (``0169``).

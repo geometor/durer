@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0072.g1",
       "file": "0072.g1.png",
-      "svg_file": "",
+      "svg_file": "0072.g1.svg",
       "bbox": [
         683,
         368,
@@ -26,7 +26,7 @@
       "label": "Fig. 29",
       "caption": "Fig. 29 — Similar rectangles a.b.c.d and g.f.c.e (plus enlarged exterior similar rectangle) constructed via the common diagonal c.b.",
       "white_point": 248,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

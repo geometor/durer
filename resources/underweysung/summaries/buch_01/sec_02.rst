@@ -1,7 +1,7 @@
 - **Euclidean Tribute & Dimensional Ontology (Folio 0007, Figs. 1–2)**:
 
   - Opens by praising *"the most acute-minded Euclid"* (:person:`Euclid <euclid>`,
-    :cite:`euclid:elements`) and classifying measurable magnitudes into 1D lengths (*Linien*),
+    :cite:`Elements <euclid:elements>`) and classifying measurable magnitudes into 1D lengths (*Linien*),
     2D surfaces (*Ebnen* / *Planum*), and 3D solids (*Corpora*).
   - Distinguishes the indivisible mental :term:`point <punct>` and invisible mathematical line
     from their visible pen marks (Fig. 1), and defines three primary generative curves: the

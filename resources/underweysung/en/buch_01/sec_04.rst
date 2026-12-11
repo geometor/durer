@@ -1,4 +1,4 @@
-The ancients (:person:`Apollonius <apollonius>`, :cite:`apollonius:conics`) have shown that one
+The ancients (:person:`Apollonius <apollonius>`, :cite:`Conics <apollonius:conics>`) have shown that one
 may make **three kinds of sections through a cone** which differ from one another and do not
 share the same circular line as the base of the cone. Otherwise one may also cut the cone right
 through the middle, which takes the triangular form of the cone itself; of that one takes no

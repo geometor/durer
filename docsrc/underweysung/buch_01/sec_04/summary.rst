@@ -20,7 +20,7 @@ Summary — Figures 34–42
   Figs. 34–37)**:
 
   - Coins vernacular German names for :person:`Apollonius's <apollonius>` three non-circular cone
-    sections (:cite:`apollonius:conics`): :term:`Eierlini <eierlini>` (*Elipsis*),
+    sections (:cite:`Apollonius, Conics <apollonius:conics>`): :term:`Eierlini <eierlini>` (*Elipsis*),
     :term:`Brennspiegellini <brennspiegellini>` (*Parabola*), and :term:`Gabellini <gabellini>`
     (*Hiperbole*).
   - Couples vertical cone elevation (:term:`aufgezogner Grund <aufgezogner-grund>`) and circular

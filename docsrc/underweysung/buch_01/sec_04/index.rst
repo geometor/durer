@@ -1,5 +1,6 @@
 :layout: book
 :title: Figures 34–42
+:subtitle: Conic Sections by Descriptive Projection, Conchoid & Kinematic Curves
 :canonical_id: I.34–42
 :breadcrumb_title: I.34–42
 :order: 4
@@ -8,7 +9,7 @@
 :folios: 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045
 :folio: 0035–0045
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:card_image: /_static/figures/book1_cone_ellipse_projection.svg
+:card_image: 0036.g1.svg
 :media_style: vector
 
 .. _buch_01-sec_04:
@@ -17,7 +18,9 @@
 Figures 34–42
 =============
 
-The ancients (:person:`Apollonius <apollonius>`, :cite:`apollonius:conics`) have shown that one
+.. rubric:: *Elipsis, Parabola, Hiperbole & Muschellini*
+
+The ancients (:person:`Apollonius <apollonius>`, :cite:`Conics <apollonius:conics>`) have shown that one
 may make **three kinds of sections through a cone** which differ from one another and do not
 share the same circular line as the base of the cone. Otherwise one may also cut the cone right
 through the middle, which takes the triangular form of the cone itself; of that one takes no
@@ -119,11 +122,10 @@ all the straight lines cut off by the circular arcs over to the upright ``f``, a
 both sides so that the upright ``f`` always remains in the middle. Thereupon I trace the
 burning-line *Parabola* from point to point, as I have sketched nearby.
 
-.. figure:: 0036.g1.png
-   :class: archival-plate
+.. picture:: 0036.g1.svg
    :alt: Fig. 35 — Conic section construction of the parabola (brennlini parabola) via orthographic projection of cone a.b.c.d.e (kegell), section line f.g.h parallel to cone side a.b (Der schnitt parabola), circular base plan (Der grund zum kegell), and plotted parabolic curve (Die lini parabola)
-
-   Fig. 35 — Two-view orthographic construction of the parabola (*Brennspiegellini* / *Parabola*).
+   :caption: Fig. 35 — Two-view orthographic construction of the parabola (*Brennspiegellini* / *Parabola*).
+   :class: archival-plate
 
 The Parabolic Burning Mirror and the Law of Reflection
 ------------------------------------------------------

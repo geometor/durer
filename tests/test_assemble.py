@@ -118,11 +118,13 @@ def test_compile_unit_de_rst_depagination_and_figures() -> None:
 
         assert ".. folio::" not in rst
         assert ".. py_file::" not in rst
-        assert ".. picture::" not in rst
         assert f":folios: {', '.join(unit['folios'])}" in rst
         for gfile in graphics:
-            assert f".. figure:: {gfile}" in rst
-            assert "   :class: archival-plate" in rst
+            if gfile.endswith(".svg"):
+                assert f".. picture:: {gfile}" in rst
+            else:
+                assert f".. figure:: {gfile}" in rst
+                assert "   :class: archival-plate" in rst
         for line in rst.splitlines():
             assert len(line) < 10_000, f"Line exceeds docutils limit in {unit['path']}"
 
@@ -149,7 +151,7 @@ def test_assemble_check_mode_reports_zero_diffs() -> None:
     assert res["content_folios_total"] == 165
     assert res["units_total"] == 17
     assert res["graphics_total"] == 196
-    assert res["collections_total"] == 5
+    assert res["collections_total"] == 9
 
     res_check = assemble_edition(REPO_ROOT, check=True)
     assert res_check["audit_ok"] is True
@@ -171,7 +173,7 @@ def test_cold_rebuild_from_resources_matches_committed_docsrc_byte_for_byte(
     assert res["folios_total"] == 176
     assert res["units_total"] == 17
     assert res["graphics_total"] == 196
-    assert res["collections_total"] == 5
+    assert res["collections_total"] == 9
 
     rebuilt_codex = tmp_path / "docsrc" / EDITION_SLUG
     assert rebuilt_codex.is_dir()
@@ -220,11 +222,13 @@ def test_compiled_codex_forbids_py_file_and_inline_folio_directives() -> None:
     assert (DOCSRC_CODEX / "people" / "index.rst").is_file()
     for b_idx in range(1, 5):
         assert (DOCSRC_CODEX / f"buch_0{b_idx}" / "index.rst").is_file()
+        assert (DOCSRC_CODEX / f"buch_0{b_idx}" / "de.rst").is_file()
         assert (DOCSRC_CODEX / f"buch_0{b_idx}" / "summary.rst").is_file()
 
-    # Verify every unit's 4 tracks, frontmatter folios, provenance table, and inverted woodcuts
+    # Verify every unit's 4 tracks, frontmatter folios, provenance table, and published graphics
     compiled_pngs = sorted(DOCSRC_CODEX.rglob("*.g*.png"))
-    assert len(compiled_pngs) == 196
+    compiled_svgs = sorted(p for p in DOCSRC_CODEX.rglob("*.g*.svg") if p.parent != DOCSRC_CODEX)
+    assert len(compiled_pngs) + len(compiled_svgs) == 196
 
     for unit in smap["units"]:
         u_dir = DOCSRC_CODEX / unit["path"]
@@ -296,13 +300,18 @@ def test_primary_source_title_and_track_language_parity() -> None:
     assert tde_h1 == "Underweysung der Messung"
     assert tde_meta.get("language") == "de"
     assert tde_meta.get("title") == "Underweysung der Messung"
-    for authentic_book_hdr in (
-        "Das erst büchlein",
-        "Das ander büchlein von den ebnen felderen",
-        "Das dryt büchlein, von den Corperlichen dingen",
-        "Das Viert büchlein",
+    assert ".. collection::" in title_de_txt
+    for b_idx, authentic_book_hdr in enumerate(
+        (
+            "Das erst büchlein",
+            "Das ander büchlein von den ebnen felderen",
+            "Das dryt büchlein, von den Corperlichen dingen",
+            "Das Viert büchlein",
+        ),
+        start=1,
     ):
-        assert authentic_book_hdr in title_de_txt
+        _, de_book_h1 = _extract_meta_and_h1(DOCSRC_CODEX / f"buch_0{b_idx}" / "de.rst")
+        assert de_book_h1 == authentic_book_hdr
 
     root_sum_meta, root_sum_h1 = _extract_meta_and_h1(DOCSRC_CODEX / "summary.rst")
     assert root_sum_h1 == "Summary — Instruction in Measurement"
@@ -384,10 +393,12 @@ def test_primary_source_title_and_track_language_parity() -> None:
 
         assert en_h1 == unit["title_en"]
         assert en_meta.get("title") == unit["title_en"]
+        assert en_meta.get("subtitle") == unit["subtitle"]
         assert en_meta.get("excerpt"), f"Missing :excerpt: in {unit['path']}/index.rst"
 
         assert de_h1 == unit["title_de"]
         assert de_meta.get("title") == unit["title_de"]
+        assert de_meta.get("subtitle") == unit["subtitle_de"]
         assert de_meta.get("language") == "de"
         assert "excerpt" not in de_meta, f"English :excerpt: leaked onto {unit['path']}/de.rst"
 

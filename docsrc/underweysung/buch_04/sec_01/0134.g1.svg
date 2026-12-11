@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1489 1176" width="1489" height="1176" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0134.g1" data-folio="0134" data-graphic="g1">
+  <style type="text/css">
+:root {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #000000;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-font-sans: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-bg: #1e1e20;
+        --geom-point-stroke: #1e1e20;
+        --geom-poly-fill: #d6cfc5;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+      }
+    }
+    [data-theme="dark"] .euclid-graphic,
+    [data-geom-theme="dark"] .euclid-graphic {
+      --geom-fg: #d6cfc5;
+      --geom-bg: #1e1e20;
+      --geom-point-stroke: #1e1e20;
+      --geom-poly-fill: #d6cfc5;
+      --geom-accent: #e8b85a;
+      --geom-assert: #5ec27e;
+    }
+    .euclid-graphic {
+      font-family: var(--geom-font-sans);
+      font-style: normal;
+      font-weight: 700;
+    }
+    .geom-line {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-bold {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+    .geom-circle, .geom-curve, .geom-ellipse {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-arc {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.1;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-dashed, .geom-aux, .geom-construction {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 1.6;
+      stroke-dasharray: 5, 3.5;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert, #16a34a);
+      stroke-width: 2;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill, #000000);
+      fill-opacity: 0.03;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .geom-polygon-stroked {
+      fill: var(--geom-poly-fill, #000000);
+      fill-opacity: 0.04;
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linejoin: round;
+    }
+    .geom-point {
+      fill: var(--geom-fg, #18181b);
+      stroke: var(--geom-point-stroke, #ffffff);
+      stroke-width: 1;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: var(--geom-font-sans);
+      font-size: 16px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-label-lg {
+      font-family: var(--geom-font-sans);
+      font-size: 22px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-label-sm {
+      font-family: var(--geom-font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    [data-ref]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent, #c88a1e) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text.highlight, text.geom-highlight-active, text.geom-highlight-active * {
+      opacity: 1 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: none !important;
+    }
+    .geom-polygon:hover, .geom-polygon.highlight, polygon.geom-highlight-active, path.geom-polygon.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.22 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: var(--geom-accent, #c88a1e) !important;
+    }
+    .geom-point:hover, .geom-point.highlight, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: none !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert, #16a34a) !important;
+    }
+    path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+    path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+    path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark"/>
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark"/>
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <polygon data-ref="Tri_0" data-type="polygon" points="350.87,648.6 569.06,298.27 147.79,296.47" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_1" data-type="polygon" points="350.87,648.6 772.13,656.4 569.06,298.27" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_2" data-type="polygon" points="569.06,298.27 772.13,656.4 984.33,298.07" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_3" data-type="polygon" points="772.13,656.4 350.87,648.6 559.94,1014.73" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_4" data-type="polygon" points="559.94,1014.73 350.87,648.6 148.67,1010.93" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_6" data-type="polygon" points="350.87,648.6 772.13,656.4 569.06,298.27" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_5" data-type="polygon" points="350.87,648.6 559.94,1014.73 772.13,656.4" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_7" data-type="polygon" points="772.13,656.4 559.94,1014.73 977.21,1014.53" class="geom-polygon-stroked"/>
+    <path data-ref="/elev_tb/" data-type="segment" class="geom-line" d="M 1218.27 57.04 L 1218.27 303.47 L 1218.27 549.89"/>
+    <path data-ref="/elev_lr/" data-type="segment" class="geom-line" d="M 971.85 309.47 L 1218.27 303.47 L 1464.7 297.47"/>
+    <path data-ref="/elev_tl/" data-type="segment" class="geom-line" d="M 1218.27 57.04 L 1095.06 183.25 L 971.85 309.47"/>
+    <path data-ref="/elev_tr/" data-type="segment" class="geom-line" d="M 1218.27 57.04 L 1341.48 177.25 L 1464.7 297.47"/>
+    <path data-ref="/elev_bl/" data-type="segment" class="geom-line" d="M 1218.27 549.89 L 1095.06 429.68 L 971.85 309.47"/>
+    <path data-ref="/elev_br/" data-type="segment" class="geom-line" d="M 1218.27 549.89 L 1341.48 423.68 L 1464.7 297.47"/>
+    <path data-ref="/plan_tb/" data-type="segment" class="geom-line" d="M 1214.95 631.44 L 1216.95 879.23 L 1218.95 1127.02"/>
+    <path data-ref="/plan_lr/" data-type="segment" class="geom-line" d="M 967.16 881.23 L 1214.95 878.23 L 1462.74 875.23"/>
+    <path data-ref="/plan_tl/" data-type="segment" class="geom-line" d="M 1214.95 631.44 L 1091.05 756.34 L 967.16 881.23"/>
+    <path data-ref="/plan_tr/" data-type="segment" class="geom-line" d="M 1214.95 631.44 L 1338.85 753.34 L 1462.74 875.23"/>
+    <path data-ref="/plan_bl/" data-type="segment" class="geom-line" d="M 1218.95 1127.02 L 1093.05 1004.13 L 967.16 881.23"/>
+    <path data-ref="/plan_br/" data-type="segment" class="geom-line" d="M 1218.95 1127.02 L 1340.85 1001.13 L 1462.74 875.23"/>
+    <path data-ref="cut0" data-type="segment" class="geom-bold" d="M 569.06 298.27 L 358.43 297.37 L 147.79 296.47"/>
+    <path data-ref="cut1" data-type="segment" class="geom-bold" d="M 147.79 296.47 L 249.33 472.53 L 350.87 648.6"/>
+    <path data-ref="cut2" data-type="segment" class="geom-bold" d="M 772.13 656.4 L 878.23 477.23 L 984.33 298.07"/>
+    <path data-ref="cut3" data-type="segment" class="geom-bold" d="M 984.33 298.07 L 776.7 298.17 L 569.06 298.27"/>
+    <path data-ref="cut4" data-type="segment" class="geom-bold" d="M 350.87 648.6 L 249.77 829.77 L 148.67 1010.93"/>
+    <path data-ref="cut5" data-type="segment" class="geom-bold" d="M 148.67 1010.93 L 354.3 1012.83 L 559.94 1014.73"/>
+    <path data-ref="cut6" data-type="segment" class="geom-bold" d="M 559.94 1014.73 L 768.57 1014.63 L 977.21 1014.53"/>
+    <path data-ref="cut7" data-type="segment" class="geom-bold" d="M 977.21 1014.53 L 874.67 835.47 L 772.13 656.4"/>
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <polygon data-ref="Tri_0" points="350.87,648.6 569.06,298.27 147.79,296.47" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_1" points="350.87,648.6 772.13,656.4 569.06,298.27" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_2" points="569.06,298.27 772.13,656.4 984.33,298.07" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_3" points="772.13,656.4 350.87,648.6 559.94,1014.73" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_4" points="559.94,1014.73 350.87,648.6 148.67,1010.93" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_6" points="350.87,648.6 772.13,656.4 569.06,298.27" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_5" points="350.87,648.6 559.94,1014.73 772.13,656.4" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_7" points="772.13,656.4 559.94,1014.73 977.21,1014.53" class="geom-polygon geom-overlay"/>
+    <path data-ref="/elev_tb/" class="geom-line geom-overlay" d="M 1218.27 57.04 L 1218.27 303.47 L 1218.27 549.89"/>
+    <path data-ref="/elev_lr/" class="geom-line geom-overlay" d="M 971.85 309.47 L 1218.27 303.47 L 1464.7 297.47"/>
+    <path data-ref="/elev_tl/" class="geom-line geom-overlay" d="M 1218.27 57.04 L 1095.06 183.25 L 971.85 309.47"/>
+    <path data-ref="/elev_tr/" class="geom-line geom-overlay" d="M 1218.27 57.04 L 1341.48 177.25 L 1464.7 297.47"/>
+    <path data-ref="/elev_bl/" class="geom-line geom-overlay" d="M 1218.27 549.89 L 1095.06 429.68 L 971.85 309.47"/>
+    <path data-ref="/elev_br/" class="geom-line geom-overlay" d="M 1218.27 549.89 L 1341.48 423.68 L 1464.7 297.47"/>
+    <path data-ref="/plan_tb/" class="geom-line geom-overlay" d="M 1214.95 631.44 L 1216.95 879.23 L 1218.95 1127.02"/>
+    <path data-ref="/plan_lr/" class="geom-line geom-overlay" d="M 967.16 881.23 L 1214.95 878.23 L 1462.74 875.23"/>
+    <path data-ref="/plan_tl/" class="geom-line geom-overlay" d="M 1214.95 631.44 L 1091.05 756.34 L 967.16 881.23"/>
+    <path data-ref="/plan_tr/" class="geom-line geom-overlay" d="M 1214.95 631.44 L 1338.85 753.34 L 1462.74 875.23"/>
+    <path data-ref="/plan_bl/" class="geom-line geom-overlay" d="M 1218.95 1127.02 L 1093.05 1004.13 L 967.16 881.23"/>
+    <path data-ref="/plan_br/" class="geom-line geom-overlay" d="M 1218.95 1127.02 L 1340.85 1001.13 L 1462.74 875.23"/>
+    <path data-ref="cut0" class="geom-bold geom-overlay" d="M 569.06 298.27 L 358.43 297.37 L 147.79 296.47"/>
+    <path data-ref="cut1" class="geom-bold geom-overlay" d="M 147.79 296.47 L 249.33 472.53 L 350.87 648.6"/>
+    <path data-ref="cut2" class="geom-bold geom-overlay" d="M 772.13 656.4 L 878.23 477.23 L 984.33 298.07"/>
+    <path data-ref="cut3" class="geom-bold geom-overlay" d="M 984.33 298.07 L 776.7 298.17 L 569.06 298.27"/>
+    <path data-ref="cut4" class="geom-bold geom-overlay" d="M 350.87 648.6 L 249.77 829.77 L 148.67 1010.93"/>
+    <path data-ref="cut5" class="geom-bold geom-overlay" d="M 148.67 1010.93 L 354.3 1012.83 L 559.94 1014.73"/>
+    <path data-ref="cut6" class="geom-bold geom-overlay" d="M 559.94 1014.73 L 768.57 1014.63 L 977.21 1014.53"/>
+    <path data-ref="cut7" class="geom-bold geom-overlay" d="M 977.21 1014.53 L 874.67 835.47 L 772.13 656.4"/>
+    <circle data-ref="(elev)" cx="1218.27" cy="303.47" r="246.42" class="geom-circle geom-overlay"/>
+    <circle data-ref="(plan)" cx="1214.95" cy="879.23" r="247.79" class="geom-circle geom-overlay"/>
+  </g>
+  <g data-layer="elements" id="elements">
+    <circle data-ref="(elev)" data-type="circle" cx="1218.27" cy="303.47" r="246.42" class="geom-circle"/>
+    <circle data-ref="(plan)" data-type="circle" cx="1214.95" cy="879.23" r="247.79" class="geom-circle"/>
+  </g>
+  <g data-layer="points" id="points">
+  </g>
+  <g data-layer="labels" id="labels">
+    <text x="802.35" y="479.87" text-anchor="middle" class="geom-label" font-size="32px">30</text>
+    <text x="1214.1" y="49.29" text-anchor="middle" class="geom-label" font-size="26px">a</text>
+    <text x="1216.37" y="546.32" text-anchor="middle" class="geom-label" font-size="26px">f</text>
+    <text x="988.44" y="301.82" text-anchor="middle" class="geom-label" font-size="26px">e</text>
+    <text x="1448.5" y="299.65" text-anchor="middle" class="geom-label" font-size="26px">c</text>
+    <text x="1199.93" y="294.48" text-anchor="middle" class="geom-label" font-size="26px">b</text>
+    <text x="1230.64" y="295.29" text-anchor="middle" class="geom-label" font-size="26px">d</text>
+    <text x="1211.03" y="656.52" text-anchor="middle" class="geom-label" font-size="26px">d</text>
+    <text x="1213.43" y="1113.94" text-anchor="middle" class="geom-label" font-size="26px">b</text>
+    <text x="992.3" y="876.9" text-anchor="middle" class="geom-label" font-size="26px">e</text>
+    <text x="1446.88" y="876.05" text-anchor="middle" class="geom-label" font-size="26px">c</text>
+    <text x="1208.62" y="872.28" text-anchor="middle" class="geom-label" font-size="26px">a</text>
+    <text x="1208.66" y="912.54" text-anchor="middle" class="geom-label" font-size="26px">f</text>
+  </g>
+</svg>

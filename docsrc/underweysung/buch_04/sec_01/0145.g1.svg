@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1174 1680" width="1174" height="1680" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0145.g1" data-folio="0145" data-graphic="g1">
+  <style type="text/css">
+:root {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #000000;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-font-sans: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-bg: #1e1e20;
+        --geom-point-stroke: #1e1e20;
+        --geom-poly-fill: #d6cfc5;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+      }
+    }
+    [data-theme="dark"] .euclid-graphic,
+    [data-geom-theme="dark"] .euclid-graphic {
+      --geom-fg: #d6cfc5;
+      --geom-bg: #1e1e20;
+      --geom-point-stroke: #1e1e20;
+      --geom-poly-fill: #d6cfc5;
+      --geom-accent: #e8b85a;
+      --geom-assert: #5ec27e;
+    }
+    .euclid-graphic {
+      font-family: var(--geom-font-sans);
+      font-style: normal;
+      font-weight: 700;
+    }
+    .geom-line {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-bold {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+    .geom-circle, .geom-curve, .geom-ellipse {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-arc {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.1;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-dashed, .geom-aux, .geom-construction {
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 1.6;
+      stroke-dasharray: 5, 3.5;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert, #16a34a);
+      stroke-width: 2;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill, #000000);
+      fill-opacity: 0.03;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .geom-polygon-stroked {
+      fill: var(--geom-poly-fill, #000000);
+      fill-opacity: 0.04;
+      stroke: var(--geom-fg, #18181b);
+      stroke-width: 2.2;
+      stroke-linejoin: round;
+    }
+    .geom-point {
+      fill: var(--geom-fg, #18181b);
+      stroke: var(--geom-point-stroke, #ffffff);
+      stroke-width: 1;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: var(--geom-font-sans);
+      font-size: 16px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-label-lg {
+      font-family: var(--geom-font-sans);
+      font-size: 22px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-label-sm {
+      font-family: var(--geom-font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg, #18181b);
+      user-select: none;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    [data-ref]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent, #c88a1e) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text.highlight, text.geom-highlight-active, text.geom-highlight-active * {
+      opacity: 1 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: none !important;
+    }
+    .geom-polygon:hover, .geom-polygon.highlight, polygon.geom-highlight-active, path.geom-polygon.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.22 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: var(--geom-accent, #c88a1e) !important;
+    }
+    .geom-point:hover, .geom-point.highlight, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent, #c88a1e) !important;
+      stroke: none !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert, #16a34a) !important;
+    }
+    path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+    path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+    path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark"/>
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark"/>
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/>
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark"/>
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <polygon data-ref="Dodec_0" data-type="polygon" points="649.5,1637.33 737.31,1584.76 787.29,1494.97 788.04,1392.02 737.9,1303.49 644.84,1253.1 542.73,1254.36 454.92,1306.92 404.94,1396.71 406.19,1499.67 458.33,1588.2 545.38,1638.59" class="geom-polygon-stroked"/>
+    <polygon data-ref="Dodec_1" data-type="polygon" points="644.84,1253.1 732.66,1200.53 784.63,1110.74 783.39,1007.79 729.25,919.26 640.19,870.87 538.07,870.13 450.26,922.7 400.28,1012.48 401.53,1115.44 453.67,1203.97 542.73,1254.36" class="geom-polygon-stroked"/>
+    <polygon data-ref="Dodec_2" data-type="polygon" points="640.19,870.87 728,816.3 779.98,726.52 776.73,623.56 724.59,535.03 635.53,484.64 533.42,487.9 445.6,538.47 395.63,628.26 396.87,731.21 449.01,819.74 538.07,870.13" class="geom-polygon-stroked"/>
+    <polygon data-ref="Dodec_3" data-type="polygon" points="635.53,484.64 723.34,432.08 773.32,342.29 770.07,239.33 719.93,150.8 630.88,100.41 528.76,101.67 440.95,154.24 390.97,244.03 392.22,346.98 444.36,439.51 533.42,487.9" class="geom-polygon-stroked"/>
+    <polygon data-ref="Dodec_4" data-type="polygon" points="259.09,869.57 346.9,821 396.87,731.21 395.63,628.26 343.49,539.72 254.43,489.34 152.31,492.59 72.5,545.16 24.53,632.95 27.77,735.9 69.91,816.44 158.97,868.82" class="geom-polygon-stroked"/>
+    <polygon data-ref="Dodec_5" data-type="polygon" points="1021.29,864.18 1099.1,801.61 1147.08,717.82 1143.83,628.87 1095.69,538.33 1014.63,479.95 914.52,481.21 824.71,531.77 776.73,623.56 779.98,726.52 832.11,815.05 923.17,857.43" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_0" data-type="polygon" points="644.84,1253.1 737.9,1303.49 747.79,1254.87" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_1" data-type="polygon" points="747.79,1254.87 737.9,1303.49 794.93,1289.18" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_2" data-type="polygon" points="747.79,1254.87 794.93,1289.18 768.94,1238.17" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_3" data-type="polygon" points="768.94,1238.17 794.93,1289.18 843.73,1191.84" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_4" data-type="polygon" points="542.73,1254.36 454.92,1306.92 448.96,1248.26" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_5" data-type="polygon" points="448.96,1248.26 454.92,1306.92 401.7,1281.59" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_6" data-type="polygon" points="448.96,1248.26 401.7,1281.59 419.1,1235.98" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_7" data-type="polygon" points="419.1,1235.98 401.7,1281.59 348.57,1207.05" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_8" data-type="polygon" points="640.19,870.87 729.25,919.26 737.22,864.82" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_9" data-type="polygon" points="737.22,864.82 729.25,919.26 787.95,904.04" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_10" data-type="polygon" points="737.22,864.82 787.95,904.04 766.72,854.65" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_11" data-type="polygon" points="766.72,854.65 787.95,904.04 830.6,812.11" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_12" data-type="polygon" points="538.07,870.13 450.26,922.7 444.31,860.04" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_13" data-type="polygon" points="444.31,860.04 450.26,922.7 389.04,893.37" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_14" data-type="polygon" points="444.31,860.04 389.04,893.37 416.44,857.75" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_15" data-type="polygon" points="416.44,857.75 389.04,893.37 343.92,816.82" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_16" data-type="polygon" points="635.53,484.64 724.59,535.03 728.54,482.55" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_17" data-type="polygon" points="728.54,482.55 724.59,535.03 777.8,502.79" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_18" data-type="polygon" points="728.54,482.55 777.8,502.79 752.4,466.27" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_19" data-type="polygon" points="752.4,466.27 777.8,502.79 826.92,425.34" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_20" data-type="polygon" points="533.42,487.9 445.6,538.47 439.63,479.85" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_21" data-type="polygon" points="439.63,479.85 445.6,538.47 386.91,511.16" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_22" data-type="polygon" points="439.63,479.85 386.91,511.16 416.14,471.69" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_23" data-type="polygon" points="416.14,471.69 386.91,511.16 344.27,431.16" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_24" data-type="polygon" points="630.88,100.41 719.93,150.8 721.89,94.32" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_25" data-type="polygon" points="721.89,94.32 719.93,150.8 779.14,122.56" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_26" data-type="polygon" points="721.89,94.32 779.14,122.56 751.75,78.04" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_27" data-type="polygon" points="751.75,78.04 779.14,122.56 820.26,41.11" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_28" data-type="polygon" points="528.76,101.67 440.95,154.24 443,91.58" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_29" data-type="polygon" points="443,91.58 440.95,154.24 391.73,122.91" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_30" data-type="polygon" points="443,91.58 391.73,122.91 405.13,85.3" class="geom-polygon-stroked"/>
+    <polygon data-ref="Tri_31" data-type="polygon" points="405.13,85.3 391.73,122.91 334.61,52.36" class="geom-polygon-stroked"/>
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <polygon data-ref="Dodec_0" points="649.5,1637.33 737.31,1584.76 787.29,1494.97 788.04,1392.02 737.9,1303.49 644.84,1253.1 542.73,1254.36 454.92,1306.92 404.94,1396.71 406.19,1499.67 458.33,1588.2 545.38,1638.59" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Dodec_1" points="644.84,1253.1 732.66,1200.53 784.63,1110.74 783.39,1007.79 729.25,919.26 640.19,870.87 538.07,870.13 450.26,922.7 400.28,1012.48 401.53,1115.44 453.67,1203.97 542.73,1254.36" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Dodec_2" points="640.19,870.87 728,816.3 779.98,726.52 776.73,623.56 724.59,535.03 635.53,484.64 533.42,487.9 445.6,538.47 395.63,628.26 396.87,731.21 449.01,819.74 538.07,870.13" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Dodec_3" points="635.53,484.64 723.34,432.08 773.32,342.29 770.07,239.33 719.93,150.8 630.88,100.41 528.76,101.67 440.95,154.24 390.97,244.03 392.22,346.98 444.36,439.51 533.42,487.9" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Dodec_4" points="259.09,869.57 346.9,821 396.87,731.21 395.63,628.26 343.49,539.72 254.43,489.34 152.31,492.59 72.5,545.16 24.53,632.95 27.77,735.9 69.91,816.44 158.97,868.82" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Dodec_5" points="1021.29,864.18 1099.1,801.61 1147.08,717.82 1143.83,628.87 1095.69,538.33 1014.63,479.95 914.52,481.21 824.71,531.77 776.73,623.56 779.98,726.52 832.11,815.05 923.17,857.43" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_0" points="644.84,1253.1 737.9,1303.49 747.79,1254.87" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_1" points="747.79,1254.87 737.9,1303.49 794.93,1289.18" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_2" points="747.79,1254.87 794.93,1289.18 768.94,1238.17" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_3" points="768.94,1238.17 794.93,1289.18 843.73,1191.84" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_4" points="542.73,1254.36 454.92,1306.92 448.96,1248.26" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_5" points="448.96,1248.26 454.92,1306.92 401.7,1281.59" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_6" points="448.96,1248.26 401.7,1281.59 419.1,1235.98" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_7" points="419.1,1235.98 401.7,1281.59 348.57,1207.05" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_8" points="640.19,870.87 729.25,919.26 737.22,864.82" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_9" points="737.22,864.82 729.25,919.26 787.95,904.04" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_10" points="737.22,864.82 787.95,904.04 766.72,854.65" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_11" points="766.72,854.65 787.95,904.04 830.6,812.11" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_12" points="538.07,870.13 450.26,922.7 444.31,860.04" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_13" points="444.31,860.04 450.26,922.7 389.04,893.37" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_14" points="444.31,860.04 389.04,893.37 416.44,857.75" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_15" points="416.44,857.75 389.04,893.37 343.92,816.82" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_16" points="635.53,484.64 724.59,535.03 728.54,482.55" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_17" points="728.54,482.55 724.59,535.03 777.8,502.79" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_18" points="728.54,482.55 777.8,502.79 752.4,466.27" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_19" points="752.4,466.27 777.8,502.79 826.92,425.34" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_20" points="533.42,487.9 445.6,538.47 439.63,479.85" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_21" points="439.63,479.85 445.6,538.47 386.91,511.16" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_22" points="439.63,479.85 386.91,511.16 416.14,471.69" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_23" points="416.14,471.69 386.91,511.16 344.27,431.16" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_24" points="630.88,100.41 719.93,150.8 721.89,94.32" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_25" points="721.89,94.32 719.93,150.8 779.14,122.56" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_26" points="721.89,94.32 779.14,122.56 751.75,78.04" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_27" points="751.75,78.04 779.14,122.56 820.26,41.11" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_28" points="528.76,101.67 440.95,154.24 443,91.58" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_29" points="443,91.58 440.95,154.24 391.73,122.91" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_30" points="443,91.58 391.73,122.91 405.13,85.3" class="geom-polygon geom-overlay"/>
+    <polygon data-ref="Tri_31" points="405.13,85.3 391.73,122.91 334.61,52.36" class="geom-polygon geom-overlay"/>
+  </g>
+  <g data-layer="elements" id="elements">
+  </g>
+  <g data-layer="points" id="points">
+  </g>
+  <g data-layer="labels" id="labels">
+    <text x="566.15" y="44.69" text-anchor="middle" class="geom-label" font-size="34px">42</text>
+  </g>
+</svg>

@@ -1,5 +1,6 @@
 :layout: book
 :title: Figures 1–8
+:subtitle: Plane Enclosure, Angles, Triangles & Quadrilaterals
 :canonical_id: II.1–8
 :breadcrumb_title: II.1–8
 :order: 1
@@ -8,14 +9,16 @@
 :folios: 0053, 0054, 0055, 0056
 :folio: 0053–0056
 :tracks: English: index | German: de | Summary: summary | Notes: notes
-:card_image: 0053.g1.png
-:media_style: dark-plate
+:card_image: 0053.g1.svg
+:media_style: vector
 
 .. _buch_02-sec_01:
 .. _buch_02-sec_01-en:
 
 Figures 1–8
 ===========
+
+.. rubric:: *Von den Ebnen Felderen, Winckeln, Dryangeln & Vierungen*
 
 *Hereafter follows the second little book concerning plane figures.*
 
@@ -29,17 +32,16 @@ figure is: it is a thing bounded and set apart by lines that does not yet enclos
 (*Corpus*). Such figures are drawn partly with straight lines, partly with curved lines, and some
 with straight and curved lines joined together; and in the very same manner as lines enclose a
 plane, so planes enclose solid bodies (*Corpora*). Now it is known through :person:`Euclid <euclid>`
-(:cite:`euclid:elements`) that two straight lines do not enclose a plane; therefore they make no
+(:cite:`Elements <euclid:elements>`) that two straight lines do not enclose a plane; therefore they make no
 figure, for they make no whole enclosure. If one draws them parallel (:term:`Barlinien <barlini>`),
 there is an opening on both sides; if one draws them so that they run together at one end, they
 remain open behind—as I have sketched here below by two parallel lines ``a.b`` and ``c.d``, and
 likewise two others ``e.f`` and ``g.h`` that make a point.
 
-.. figure:: 0053.g1.png
-   :class: archival-plate
+.. picture:: 0053.g1.svg
    :alt: Fig. 1 — Two parallel straight lines a.b and c.d and two converging straight lines e.f and g.h illustrating that two straight lines cannot enclose a plane figure
-
-   Fig. 1 — Two parallel straight lines (``a.b``, ``c.d``) and two converging straight lines (``e.f``, ``g.h``), showing that two straight lines cannot enclose a plane.
+   :caption: Fig. 1 — Two parallel straight lines (``a.b``, ``c.d``) and two converging straight lines (``e.f``, ``g.h``), showing that two straight lines cannot enclose a plane.
+   :class: archival-plate
 
 When, however, two curved lines—let the one be ``a`` and the other ``b``—are turned with their
 concavities facing one another in drawing, they enclose a figure. They likewise enclose a figure
@@ -65,11 +67,10 @@ the sharp point, it is called a **corner** (*Eck*); when you look inward into th
 it is called an **angle** (*Winckel*). This I have sketched below, setting an ``a`` on the outside
 at the corner and a ``b`` inside the angle.
 
-.. figure:: 0054.g1.png
-   :class: archival-plate
+.. picture:: 0054.g1.svg
    :alt: Fig. 3 — Right angle distinguishing exterior corner (a eck) from interior angle (b winckell)
-
-   Fig. 3 — Distinction between the salient exterior corner (``a``, *Eck*) and the recessed interior angle (``b``, *Winckel*).
+   :caption: Fig. 3 — Distinction between the salient exterior corner (``a``, *Eck*) and the recessed interior angle (``b``, *Winckel*).
+   :class: archival-plate
 
 One should also note that there are three kinds of angles and corners: a **right** one, an
 **obtuse** (wide) one, and an **acute** (narrow) one. These are easily made as follows. First, for

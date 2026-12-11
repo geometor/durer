@@ -1,5 +1,6 @@
 :layout: book
 :title: Figuren 1–19
+:subtitle: Seulen, Possament, Gedechtnusmal & Thurnmessung
 :canonical_id: III.1–19
 :breadcrumb_title: III.1–19
 :order: 1

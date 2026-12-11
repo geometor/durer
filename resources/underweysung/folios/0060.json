@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0060.g1",
       "file": "0060.g1.png",
-      "svg_file": "",
+      "svg_file": "0060.g1.svg",
       "bbox": [
         533,
         429,
@@ -26,14 +26,14 @@
       "label": "Fig. 17",
       "caption": "Fig. 17 — Two-part construction of the regular 15-gon from inscribed triangle (3) and pentagon (5) chords on the left and completed 15-gon (1–15) on the right.",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     },
     {
       "id": "g2",
       "graphic_id": "0060.g2",
       "file": "0060.g2.png",
-      "svg_file": "",
+      "svg_file": "0060.g2.svg",
       "bbox": [
         444,
         1247,
@@ -50,7 +50,7 @@
       "label": "Fig. 18",
       "caption": "Fig. 18 — Dürer's three-vesica (fischblosen) construction of the regular nonagon (left) and completed inscribed 9-gon 1–9 (right).",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

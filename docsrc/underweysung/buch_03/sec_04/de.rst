@@ -1,5 +1,6 @@
 :layout: book
 :title: Die Textur
+:subtitle: Die Textur Buchstaben & Beschluß des drytten Büchleins
 :canonical_id: III.Textura
 :breadcrumb_title: III.Textura
 :order: 4

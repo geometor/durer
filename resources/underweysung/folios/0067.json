@@ -33,7 +33,7 @@
       "id": "g2",
       "graphic_id": "0067.g2",
       "file": "0067.g2.png",
-      "svg_file": "",
+      "svg_file": "0067.g2.svg",
       "bbox": [
         221,
         1332,
@@ -50,7 +50,7 @@
       "label": "Fig. 24c",
       "caption": "Fig. 24c — Cluster of five six-pentagon rosettes (fünf rosen van den fünfecken) linked vertex-to-vertex.",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

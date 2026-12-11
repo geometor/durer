@@ -32,12 +32,12 @@ backward from the two points ``a`` and ``c`` away from the spiral line.
    :class: archival-plate
    :alt: Fig. 6 — Compass-constructed semicircle spiral (Schnecken lini) on vertical axis a–b with centers d, f, and midpoint of d–f, lateral markers g and h, horizontal tangents extended from a and c to a 4-part vertical scale 1–4, and numeral 6
 
-   Fig. 6 — Compass-built semicircle spiral (*Schneckenlini*) on vertical axis ``a–b`` with horizontal tangents extending from ``a`` and ``c``.
+   Fig. 6 — Compass-built semicircle spiral (*Schneckenlini*, arcs :g:`a–b <0010.g1:s1>`, :g:`c–b <0010.g1:s2>`, :g:`c–e <0010.g1:s3>`, :g:`d–e <0010.g1:s4>`) on vertical axis :g:`a–b <0010.g1:/axis/>` with horizontal tangents :g:`a–1 <0010.g1:/tan1/>` and :g:`c–1 <0010.g1:/tan2/>` meeting scale :g:`1–4 <0010.g1:/scale/>`.
 
 Uniform Twelve-Sector Archimedean Spiral
 ----------------------------------------
 
-Now I will draw another :term:`spiral line <schneckenlini>` (:cite:`archimedes:spirals`), and in
+Now I will draw another :term:`spiral line <schneckenlini>` (:cite:`Archimedes, On Spirals <archimedes:spirals>`), and in
 another manner, which is very useful and serviceable in many things, and from which much is
 learned; it may also be used in place of the preceding line. I take its beginning from the center
 point, whence its length runs outward into the breadth as far as one wills, yet the space
@@ -81,7 +81,7 @@ of the spiral line—so that one may see what difference it has compared with th
    :class: archival-plate
    :alt: Fig. 7 — Two-turn Archimedean spiral (Die Schnecken lini) constructed in a 12-division circle around center a with graduated vertical radius a–b (1–23) and spiral vertices numbered 1–23
 
-   Fig. 7 — Full construction of the two-turn twelve-sector Archimedean *Schneckenlini* around center ``a``.
+   Fig. 7 — Full construction of the two-turn twelve-sector Archimedean :g:`Schneckenlini <0011.g1:spiral>` inside circle :g:`12 <0011.g1:(outer)>` with graduated ray :g:`a–b <0011.g1:/d_0/>`.
 
 *The bare spiral line*
 

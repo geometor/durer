@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0137.g1",
       "file": "0137.g1.png",
-      "svg_file": "",
+      "svg_file": "0137.g1.svg",
       "bbox": [
         718,
         265,
@@ -26,14 +26,14 @@
       "label": "Fig. 34 (upper)",
       "caption": "Fig. 34 (upper, elevation) — Orthographic side elevation of the circumscribing sphere divided into 12 meridians and 6 latitude bands, labeled a, b, c, d.",
       "white_point": 247,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     },
     {
       "id": "g2",
       "graphic_id": "0137.g2",
       "file": "0137.g2.png",
-      "svg_file": "",
+      "svg_file": "0137.g2.svg",
       "bbox": [
         731,
         912,
@@ -50,7 +50,7 @@
       "label": "Fig. 34 (lower)",
       "caption": "Fig. 34 (lower, polar plan) — Orthographic polar projection of the circumscribing sphere with 12 radial meridians and concentric parallels, labeled d, b, and 3.",
       "white_point": 247,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

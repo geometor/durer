@@ -1,5 +1,6 @@
 :layout: book
 :title: Berichtigungen & Keyserliche Freyheit
+:subtitle: Errata & Keyserliche Freyheit (1525)
 :canonical_id: IV.Errata
 :breadcrumb_title: IV.Errata
 :order: 4

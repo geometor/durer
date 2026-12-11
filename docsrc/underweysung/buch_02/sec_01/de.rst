@@ -1,5 +1,6 @@
 :layout: book
 :title: Figuren 1–8
+:subtitle: Von den Ebnen Felderen, Winckeln, Dryangeln & Vierungen
 :canonical_id: II.1–8
 :breadcrumb_title: II.1–8
 :order: 1
@@ -18,11 +19,9 @@ Hernach folget das ander büchlein von den ebnen felderen.
 
 NAch dem ich hie forē angezeigt hab / wie man etlich linien ziehen soll / will ich nun wie ich im anfang gemelt / an die planos oder ebnen komen / vnd etlich auß den selben figuren der vil sind leren machen / Damit man aber verstee / was ein planus oder ebne figur sey / ist das ein ding das durch die linien geendert vnd abgesöndert wirdt / vnnd noch kein Corpus schleüst / solch figuren zeücht man eins teyls mit gestrackten eins teyls mit krumen / vnd etlich mit geradē vnd krumen zůsamen gesetzen linien / vnd zů gleicher weiß / wie die linien ein ebne schlyssen / also schlissen die ebnen die Corpora / Nun ist wißlich durch den Euclidem / das zwo gerad linien kein ebne schlissen / darumb machen sie kein figur / dann sie machen kein gentze / zeücht man sie paralel / so ist ein ofne zů beden seyten / zeücht man sie dann das sie an einem teyl zůsamen laufen / so bleiben sie hynden ofen / wie ich das hie vnden hab aufgeryssen / durch zwo barlini .a.b. vnd .c.d. Des gleichen zwo ander .e.f. vñ g.h. die ein spitz machen.
 
-.. figure:: 0053.g1.png
-   :class: archival-plate
+.. picture:: 0053.g1.svg
    :alt: Fig. 1 — Two parallel straight lines a.b and c.d and two converging straight lines e.f and g.h illustrating that two straight lines cannot enclose a plane figure
-
-   Fig. 1 — Two parallel straight lines (barlini) a.b and c.d, and two converging straight lines e.f and g.h forming a point without enclosing a plane.
+   :caption: Fig. 1 — Two parallel straight lines (barlini) a.b and c.d, and two converging straight lines e.f and g.h forming a point without enclosing a plane.
 
 ABer so zwů krum linien / die ein sey .a. die ander .b. mit jren hölenn / im ziehenn gegenn ein ander gekert werden / so schlyssen sie ein figur / Auch schlyssen sie ein figur / wenn das außgebogen gegenn dem eynbogen geryssen wirdet / dise figur gewint die gestalt des newen Monscheins. Des gleichen so ein krume .d. vber ein gerade lini .c. gezogen wirdet. schlyssen sie auch ein figur Auch gewint ein krume lini die ein feldt schleüst kein eck / vñ ob der zug gleich ablang wer hynwiderum kein ebne die mit geraden linien vmbzogen wirdet / kan an eck oder winckel gemacht werden / also ist es auch gestalt in den gantzen Corporibus / wie ich das vnden hab aufgerissen.
 
@@ -34,11 +33,9 @@ ABer so zwů krum linien / die ein sey .a. die ander .b. mit jren hölenn / im z
 
 ABer ee das ich die figuren an heb zůmachen / will ich vor ein wenig von den wincklen reden / Erstlich soll man mercken / das ein winckel vnd ein eck glech linien haben / Aber die vnderschid des winckels vnd eckes / im werck ist diser / Wenn du aussen auf die scherpf sichst / so heist es eyn eck / sichstu aber jnnen in die tyfe / so heist es ein winckel / das hab ich vnden aufgeryssen / zum eck außwēdig gesetzt ein .a. vnd in winckel ein .b.
 
-.. figure:: 0054.g1.png
-   :class: archival-plate
+.. picture:: 0054.g1.svg
    :alt: Fig. 3 — Right angle distinguishing exterior corner (a eck) from interior angle (b winckell)
-
-   Fig. 3 — Right angle illustrating the workshop distinction between the exterior vertex (a eck) and the interior angle (b winckell).
+   :caption: Fig. 3 — Right angle illustrating the workshop distinction between the exterior vertex (a eck) and the interior angle (b winckell).
 
 MAn soll auch mercken das dreyerley winckel vñ eck sind / ein rechter ein weyter vnd ein enger / die werden leichtlich also gemacht / Erstlich zů dem rechten winckel / reiß zwů gerad lini / ongeferlich creutzweiß vber eynander / vnnd in dem puncktenn da sie an eynander abschneidenn / setz ein .a. vnnd nym ein zirckel / setz jn mit dem ein fuß in das .a. vnd mit dem andern reiß durch drey örter der gestrackten liniē / Vnd wo sie abgeschnyden werden / da setz .b.c.d. vnd zeüch .b.c. vnd .c.d. mit geraden linien zůsamen / so ist .b.c.d. ein rechter winckelhacken / Darnach zeüch die lini .c.d. lenger hynauß / biß an das end .e. vnd neig die aufrecht lini mit dem end .b. gegē dem .d. so begeben sich zweyerley winckel / ein enger zwischen .b.d. vnnd ein weytter zwischen .b.e. dann was eim teyl genūmen / wirdet dem andern zůgelegt / diß hab ich vnden aufgeryssen.
 

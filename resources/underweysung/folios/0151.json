@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0151.g1",
       "file": "0151.g1.png",
-      "svg_file": "",
+      "svg_file": "0151.g1.svg",
       "bbox": [
         813,
         615,
@@ -26,7 +26,7 @@
       "label": "Fig. 48",
       "caption": "Fig. 48 — Iterative doubling and halving geometric-progression wedge for cubes (axis a.b, rays z.x and z.r stepping cubes c.l.m.n, c.d.e.f, g.h.i.k, and i.o.q.p in 2:1 volume ratio), printed numeral 48 at top.",
       "white_point": 249,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

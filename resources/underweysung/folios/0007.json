@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0007.g1",
       "file": "0007.g1.png",
-      "svg_file": "",
+      "svg_file": "0007.g1.svg",
       "bbox": [
         365,
         1276,
@@ -26,14 +26,14 @@
       "label": "Fig. 1",
       "caption": "Fig. 1 — Straight line segment (Lini) with endpoint ticks and numeral 1.",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     },
     {
       "id": "g2",
       "graphic_id": "0007.g2",
       "file": "0007.g2.png",
-      "svg_file": "",
+      "svg_file": "0007.g2.svg",
       "bbox": [
         430,
         1795,
@@ -50,7 +50,7 @@
       "label": "Fig. 2",
       "caption": "Fig. 2 — Three fundamental line types: straight line (Eyn gerade Lini), circular line (Eyn zirckel Lini), and serpentine line (Eyn schlangen Lini).",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

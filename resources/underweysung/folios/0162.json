@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0162.g1",
       "file": "0162.g1.png",
-      "svg_file": "",
+      "svg_file": "0162.g1.svg",
       "bbox": [
         68,
         130,
@@ -26,7 +26,7 @@
       "label": "Fig. 56 (right)",
       "caption": "Fig. 56 (right half of two-page spread) — Perspective rays from the left half of the spread converging to the upper elevation eye and lower plan eye on the vertical viewpoint axis.",
       "white_point": 249,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

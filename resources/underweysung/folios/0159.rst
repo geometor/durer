@@ -3,12 +3,12 @@
 :book: buch_04
 :language: de
 
-zeuch recht fierungen / so sichst du das die weyter firung.d.e.grösser / vnd die neher.f.g.kleiner wirt mit sambt allem dem das dareyn felt. Wie jch dann solichs hie neben hab aufgerissen.
+zeuch recht fierungen / so sichst du das die weyter firung.:g:`d.e <0159.g1:/s0_l/>`.grösser / vnd die neher.:g:`f.g <0159.g1:/s1_l/>`.kleiner wirt mit sambt allem dem das dareyn felt (:g:`a.b <0159.g1:/ray_ab/>`, :g:`a.c <0159.g1:/ray_ac/>`). Wie jch dann solichs hie neben hab aufgerissen.
 
 .. picture:: 0159.g1.png
    :alt: Fig. 54 — Perspective picture-plane intersection showing that a square d.e farther from eye a between rays a.b and a.c is larger than a nearer square f.g
 
-WAs im gesicht zwischen den zweyen gabel linien. a.b.c. beschlossen wirt vnnd sie an růret / es sey nahent oder ferr / aufrecht vber ort oder krum / dʒ scheynt dem aug.a. alles in einer grösse. Wie jch solichs hernach hab aufgerissen.
+WAs im gesicht zwischen den zweyen gabel linien. :g:`a.b <0159.g2:/ray_ab/>` und :g:`a.c <0159.g2:/ray_ac/>` beschlossen wirt vnnd sie an růret / es sey nahent oder ferr / :g:`aufrecht <0159.g2:/vert/>` :g:`vber ort <0159.g2:/diag1/>` oder :g:`krum <0159.g2:curve>` / dʒ scheynt dem aug.a. alles in einer grösse. Wie jch solichs hernach hab aufgerissen.
 
 .. picture:: 0159.g2.png
    :alt: Fig. 55 — Visual equivalence between rays a.b and a.c: vertical, slanted, and curved lines touching both visual rays subtend the exact same visual angle at eye a

@@ -9,7 +9,7 @@
       "id": "g1",
       "graphic_id": "0075.g1",
       "file": "0075.g1.png",
-      "svg_file": "",
+      "svg_file": "0075.g1.svg",
       "bbox": [
         24,
         591,
@@ -26,14 +26,14 @@
       "label": "Fig. 33",
       "caption": "Fig. 33 — Area quadrature of a regular hexagon a.b.c.d.e.f (center g) decomposed into six equilateral triangles, rearranged into an equal-area rectangle (five whole plus two half triangles) and an equal-area square.",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     },
     {
       "id": "g2",
       "graphic_id": "0075.g2",
       "file": "0075.g2.png",
-      "svg_file": "",
+      "svg_file": "0075.g2.svg",
       "bbox": [
         482,
         1356,
@@ -50,7 +50,7 @@
       "label": "Fig. 34",
       "caption": "Fig. 34 — Approximate quadrature of the circle (Quadratura circuli): rotated square with diagonal divided into 10 parts compared with concentric circle of diameter 8 parts (yielding pi ≈ 25/8 = 3.125).",
       "white_point": 235,
-      "publish_png": true,
+      "publish_png": false,
       "invert_png": false
     }
   ]

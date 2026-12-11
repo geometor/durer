@@ -11,6 +11,8 @@ vnd ordenlich vergrössen / das sie jr proportion behalten. Wie du solichs herna
 .. picture:: 0150.g1.png
    :alt: Fig. 47 — Proportional cube-scaling chart: right angle f.e.I enclosing four nested cube-face squares along diagonal e.h with vertical lines 1, 2, 3, 4 cut by oblique scaling ray e.a.b.c.d.g
 
+   Fig. 47 — :g:`e.f <0150.g1:/ef/>`, :g:`e.i <0150.g1:/eI/>`, :g:`e.h <0150.g1:/eh/>`, :g:`e.g <0150.g1:/eg/>`.
+
 ABer ein ander meynung durch die du die cubos albeg duppel grösser oder halb minder gegen
 einander machen magst / du must aber for zwen haben die duppel gegen einander gemacht
 sind.

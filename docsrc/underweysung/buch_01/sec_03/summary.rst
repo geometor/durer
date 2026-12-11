@@ -19,7 +19,7 @@ Summary — Figures 6–33
 - **Planar Spirals, Projective Graduation & Gothic Ornament (Folios 0010–0016, Figs. 6–14)**:
 
   - Constructs a compass-built semicircle volute (*hornaffen*, Fig. 6), the uniform twelve-sector
-    Archimedean :term:`spiral <schneckenlini>` (:cite:`archimedes:spirals`, Figs. 7 & 7b) with
+    Archimedean :term:`spiral <schneckenlini>` (:cite:`Archimedes, On Spirals <archimedes:spirals>`, Figs. 7 & 7b) with
     exact :math:`\mathbb{Q}(\sqrt{3})` stations, and a tangent-graduated variable-pitch spiral
     projected from a 24-part circular arc (Figs. 8–9).
   - Adds outward radial armatures (Fig. 10), compass vesica leaves truncating radial lengths
