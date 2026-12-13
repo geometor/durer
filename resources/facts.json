@@ -1,0 +1,902 @@
+{
+  "schema_version": "geometor.facts.v1",
+  "repo": "durer",
+  "author": "Albrecht Dürer",
+  "works": [
+    {
+      "slug": "underweysung",
+      "title": "Underweysung der Messung, mit dem Zirckel un[d] Richtscheyt, in Linien Ebnen unnd gantzen Corporen",
+      "year": "1525"
+    }
+  ],
+  "facts": [
+    {
+      "id": "DUR-UM-I.01",
+      "work": "underweysung",
+      "locus": "Book I, folios 0007–0009, Figs. 1–2, 4–5",
+      "kind": "definition",
+      "title": "Foundational Geometric Primitives: Point, Three Line Species, Surfaces, and Kinematic Solids",
+      "enunciation": "Defines the indivisible mental point (Punct), the straight line (gerade Lini), the circular line (Cirkellini), and the inflected serpentine curve (Schlangenlini), then generates planar and curved surfaces (Ebnen) and canonical solids (cube by square extrusion; sphere by circle revolution about a fixed diameter).",
+      "field_or_domain": "Q (foundational geometric ontology)",
+      "invariants": [
+        "Dimensional hierarchy: 0D Punct -> 1D Lini -> 2D Planum/Ebne -> 3D Corpus",
+        "Three generative 1D primitives: straight, circular, serpentine",
+        "Sphere boundary equidistant from fixed revolution center a along axis c.a.b"
+      ],
+      "uses": [],
+      "concordant_with": [
+        "euclid:I.Def.1-8",
+        "euclid:XI.Def.14",
+        "proclus:InEuclidem"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-i",
+        "definitions",
+        "schlangenlini",
+        "kinematic-generation"
+      ]
+    },
+    {
+      "id": "DUR-UM-I.02",
+      "work": "underweysung",
+      "locus": "Book I, folio 0008, Fig. 3",
+      "kind": "observation",
+      "title": "Equidistant Parallelism (Barlini) and Radial Convergence of Physical Plumb Lines",
+      "enunciation": "Defines parallel lines (Barlinien) across straight lines, concentric circular arcs, and parallel serpentine curves as everywhere equidistant, while proving that two adjacent hanging plumb lines (bleyschnür) are not true parallels because both converge toward the center point of the Earth.",
+      "field_or_domain": "Euclidean vs. spherical terrestrial geometry",
+      "invariants": [
+        "Parallelism holds across equidistant straight, circular, and serpentine offsets",
+        "Adjacent plumb verticals meet at an imperceptibly small acute angle at Earth's center"
+      ],
+      "uses": [
+        "DUR-UM-I.01"
+      ],
+      "concordant_with": [
+        "euclid:I.Def.23",
+        "hilbert:ParallelAxiom"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-i",
+        "barlini",
+        "parallelism",
+        "plumb-lines"
+      ]
+    },
+    {
+      "id": "DUR-UM-I.03",
+      "work": "underweysung",
+      "locus": "Book I, folio 0010, Fig. 6",
+      "kind": "construction",
+      "title": "Compass-Built Semicircle Volute (Schneckenlini / Hornaffen)",
+      "enunciation": "Constructs an architectural capital volute by alternating five compass semicircular arcs along a four-part vertical axis a.b with sub-midpoint f, bounded by horizontal tangents from a and c.",
+      "field_or_domain": "Q (rational semicircle sequence)",
+      "invariants": [
+        "Exact G1 tangent continuity at every axis crossing along vertical segment a.b",
+        "Five piecewise semicircular radii stepping inward from |da| = 2 to |mf| = 1/4"
+      ],
+      "uses": [
+        "DUR-UM-I.01"
+      ],
+      "concordant_with": [
+        "vitruvius:III.5.volute"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-i",
+        "spiral",
+        "volute",
+        "compass-construction"
+      ]
+    },
+    {
+      "id": "DUR-UM-I.04",
+      "work": "underweysung",
+      "locus": "Book I, folios 0010–0011, Figs. 7–7b, 17",
+      "kind": "construction",
+      "title": "Twelve-Sector Uniform Archimedean Spiral (Schneckenlini) over Q(sqrt(3))",
+      "enunciation": "Constructs two full turns of an Archimedean spiral r(k) = R*(k/24) across 12 equal 30-degree angular divisions by pricking 24 equal divisions on a revolving straightedge anchored at center a.",
+      "field_or_domain": "Q(sqrt(3))",
+      "invariants": [
+        "Constant radial pitch step R/24 per 30-degree sector",
+        "Station coordinates lie strictly in Q(sqrt(3)) for every k = 0..24",
+        "Uniform radial spacing between successive coils: r(k+12) - r(k) = R/2"
+      ],
+      "uses": [
+        "DUR-UM-I.01"
+      ],
+      "concordant_with": [
+        "archimedes:spirals",
+        "thompson:OnGrowthAndForm",
+        "phyllotaxis:spiral-lattices"
+      ],
+      "verifier": "geometor.durer.conics_perspective:construct_durer_spiral_volute",
+      "tags": [
+        "book-i",
+        "archimedean-spiral",
+        "q-sqrt-3",
+        "schneckenlini"
+      ]
+    },
+    {
+      "id": "DUR-UM-I.05",
+      "work": "underweysung",
+      "locus": "Book I, folios 0018–0022, Figs. 15–18",
+      "kind": "construction",
+      "title": "Conical and Cylindrical Helices (Schrauffenlini) via Coupled Plan-and-Elevation Projection",
+      "enunciation": "Projects 12-division circular ground plans across a ground line into uniformly or harmonically divided vertical elevations to plot both rising conical spirals and cylindrical screw helices.",
+      "field_or_domain": "Q(sqrt(3)) x Q (coupled 2D orthographic projections)",
+      "invariants": [
+        "Horizontal x-abscissa shared identically between circular ground plan and upright elevation",
+        "Uniform vertical pitch increment dz = const produces cylindrical helix sine-wave projection"
+      ],
+      "uses": [
+        "DUR-UM-I.04"
+      ],
+      "concordant_with": [
+        "pappus:synagoge",
+        "euclid:XI.cylinders"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-i",
+        "helix",
+        "descriptive-geometry",
+        "schrauffenlini"
+      ]
+    },
+    {
+      "id": "DUR-UM-I.06",
+      "work": "underweysung",
+      "locus": "Book I, folios 0031–0033, Figs. 31–33",
+      "kind": "construction",
+      "title": "Conchoid of Nicomedes (Muschellini) and Mechanical Pin-and-Slot Trammel",
+      "enunciation": "Generates Nicomedes's conchoid (r = b + a*sec(theta)) both pointwise along 16 rays radiating from pole a across baseline c.d and continuously via a hinged slotted ruler linkage.",
+      "field_or_domain": "Quartic algebraic locus",
+      "invariants": [
+        "Constant chord offset |P - Q_baseline| = a along every ray through pole a",
+        "Baseline c.d is horizontal asymptote of the upper branch"
+      ],
+      "uses": [
+        "DUR-UM-I.01"
+      ],
+      "concordant_with": [
+        "pappus:IV.conchoid",
+        "klein:FamousProblems"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-i",
+        "conchoid",
+        "muschellini",
+        "linkage",
+        "quartic"
+      ]
+    },
+    {
+      "id": "DUR-UM-I.07",
+      "work": "underweysung",
+      "locus": "Book I, folios 0034–0039, Figs. 34–37",
+      "kind": "theorem",
+      "title": "Two-View Orthographic Descriptive Geometry of Conic Sections & Symmetry of the Ellipse",
+      "enunciation": "Constructs true metric curves of the Ellipse (Eierlini), Parabola (Brennspiegellini), and Hyperbola (Gabellini) by intersecting vertical elevation slices of a cone with concentric circular ground-plan rings. Symbolic audit proves w_k^2 = (2/9)*k*(12 - k), confirming exact bilateral symmetry w_{12-k} = w_k rather than Dürer's egg-line visual hypothesis.",
+      "field_or_domain": "Q(sqrt(2), sqrt(13), sqrt(5))",
+      "invariants": [
+        "Section chord half-widths satisfy w_k^2 = (2/9)*k*(12 - k) for k = 0..12",
+        "Exact bilateral symmetry: w_{12-k} = w_k",
+        "Ellipse semi-axes a = sqrt(13), b = 2*sqrt(2), focal distance c = sqrt(5)",
+        "Parabola optical focus lies at z = f_p and reflects parallel axis rays through F"
+      ],
+      "uses": [
+        "DUR-UM-I.05"
+      ],
+      "concordant_with": [
+        "apollonius:Conics.I",
+        "kepler:AdVitellionem",
+        "model:conics"
+      ],
+      "verifier": "geometor.durer.conics_perspective:construct_durer_conic_sections",
+      "tags": [
+        "book-i",
+        "conics",
+        "ellipse",
+        "parabola",
+        "hyperbola",
+        "descriptive-geometry"
+      ]
+    },
+    {
+      "id": "DUR-UM-II.01",
+      "work": "underweysung",
+      "locus": "Book II, folios 0053–0056, Figs. 1–8",
+      "kind": "axiom",
+      "title": "Plane Boundary Closure, Corner vs. Angle, and Thales Semicircle Right Angle",
+      "enunciation": "Establishes that two straight lines cannot enclose a plane, contrasts convex exterior corners (Eck) with concave interior angles (Winckel), constructs a true carpenter's right angle via Thales's semicircle (Fig. 4), proves vertical angles equal (Fig. 5), and catalogs 12 triangles and 20 quadrilaterals.",
+      "field_or_domain": "Q (planar Euclidean incidence & circles)",
+      "invariants": [
+        "Minimum rectilinear enclosure requires 3 straight lines",
+        "Angle inscribed in semicircle equals right angle (spread s = 1)",
+        "Opposite vertical angles formed by intersecting straight lines are equal"
+      ],
+      "uses": [
+        "DUR-UM-I.01"
+      ],
+      "concordant_with": [
+        "euclid:I.Def.19",
+        "euclid:I.15",
+        "euclid:III.31"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-ii",
+        "angles",
+        "thales",
+        "triangles",
+        "quadrilaterals"
+      ]
+    },
+    {
+      "id": "DUR-UM-II.02",
+      "work": "underweysung",
+      "locus": "Book II, folios 0057–0060, Figs. 9–10, 13–15, 17",
+      "kind": "construction",
+      "title": "Exact Euclidean Regular Polygons: 6-, 3-, 4-, 8-, 16-gons and Ptolemy's 5-, 10-, 15-gons",
+      "enunciation": "Constructs exact regular hexagons, equilateral triangles, squares, octagons, and 16-gons by compass stepping and quadrant arc bisection, then executes Ptolemy's quadratic-field construction for the regular pentagon (s_5 = f.d) and decagon (s_10 = f.a) over Q(phi) and derives the 15-gon from the arc difference of triangle and pentagon.",
+      "field_or_domain": "Q(sqrt(3)), Q(sqrt(2)), Q(phi)",
+      "invariants": [
+        "Pentagon diagonal-to-side ratio equals golden section phi = (1 + sqrt(5))/2",
+        "Exact interior angle 108 deg (spread (5 + sqrt(5))/8)",
+        "Pentadecagon central arc 24 deg = (120 deg - 72 deg)/2"
+      ],
+      "uses": [
+        "DUR-UM-II.01"
+      ],
+      "concordant_with": [
+        "euclid:IV.6",
+        "euclid:IV.11",
+        "euclid:IV.15",
+        "euclid:IV.16",
+        "elements:book-iv"
+      ],
+      "verifier": "geometor.durer.polygons:construct_durer_vs_euclid_pentagon",
+      "tags": [
+        "book-ii",
+        "regular-polygons",
+        "demonstrative",
+        "golden-ratio",
+        "ptolemy"
+      ]
+    },
+    {
+      "id": "DUR-UM-II.03",
+      "work": "underweysung",
+      "locus": "Book II, folio 0059, Fig. 16",
+      "kind": "construction",
+      "title": "Single-Aperture ('Rusty Compass') Equilateral Pentagon (Fünfeck auß unverrucktem Zirckel)",
+      "enunciation": "Constructs an equilateral pentagon on base a.b using three equal unit circles (plus symmetric vertex closing circles) without ever altering the compass opening. Symbolic verification proves all five edges have exact unit quadrance Q = 1 and bilateral symmetry, while base interior angles equal ~108.3661 deg (+21.97' arcminutes above exact 108 deg).",
+      "field_or_domain": "Q(sqrt(3), sqrt(6*sqrt(3) - 4))",
+      "invariants": [
+        "Strictly equilateral: Q(AB) = Q(BH) = Q(HK) = Q(KI) = Q(IA) = 1",
+        "Bilateral symmetry across perpendicular bisector of AB",
+        "Equiangularity fails: base angle ~108.3661 deg (+0.3661 deg error), top angle K ~107.448 deg"
+      ],
+      "uses": [
+        "DUR-UM-II.02"
+      ],
+      "concordant_with": [
+        "pacioli:DivinaProportione",
+        "lemoine:Geometrography"
+      ],
+      "verifier": "geometor.durer.polygons:construct_durer_vs_euclid_pentagon",
+      "tags": [
+        "book-ii",
+        "rusty-compass",
+        "pentagon",
+        "mechanice",
+        "symmetric-approximation"
+      ]
+    },
+    {
+      "id": "DUR-UM-II.04",
+      "work": "underweysung",
+      "locus": "Book II, folios 0057, 0059, Figs. 11, 15",
+      "kind": "invariant",
+      "title": "Half-Equilateral Workshop Heptagon (s_7 = sqrt(3)/2 * R) and Cubic Residual Audit",
+      "enunciation": "Takes half the side of the inscribed equilateral triangle (Q_Durer = 3/4 * R^2) as the workshop chord of the regular heptagon. Audited against the Eisenstein-irreducible cubic minimal polynomial P_7(q) = q^3 - 7*q^2 + 14*q - 7 = 0, Dürer's chord yields exact non-zero rational residual P_7(3/4) = -1/64 (-0.2008% chord error).",
+      "field_or_domain": "Q(sqrt(3)) step on circle vs. cubic cyclotomic extension [Q(cos 2pi/7):Q] = 3",
+      "invariants": [
+        "Dürer chord quadrance ratio Q_Durer / R^2 = 3/4",
+        "Compass step rotation lies in Q(sqrt(39)): cos(alpha) = 5/8, sin(alpha) = sqrt(39)/8",
+        "Exact cubic residual P_7(3/4) = -1/64 proves non-constructibility by ruler and compass"
+      ],
+      "uses": [
+        "DUR-UM-II.02"
+      ],
+      "concordant_with": [
+        "klein:FamousProblems",
+        "elements:cyclotomic-impossibility"
+      ],
+      "verifier": "geometor.durer.polygons:construct_durer_heptagon_workshop",
+      "tags": [
+        "book-ii",
+        "heptagon",
+        "mechanice",
+        "eisenstein-cubic",
+        "impossibility"
+      ]
+    },
+    {
+      "id": "DUR-UM-II.05",
+      "work": "underweysung",
+      "locus": "Book II, folios 0060–0061, Figs. 18–20",
+      "kind": "construction",
+      "title": "Three-Vesica Nonagon and Mechanice Rules for 11-gon, 13-gon, and Arc Trisection",
+      "enunciation": "Constructs an approximate nonagon from the 1/3-radius chord across a three-vesica (Fischblosen) rosette (Fig. 18), specifies s_11 = (9/16)*R and s_13 = (1/2)*R explicitly as mechanice rules (Fig. 19), and gives an iterative chord-projection trisection of an arbitrary circular arc (Fig. 20).",
+      "field_or_domain": "Q / Q(sqrt(3)) workshop approximations vs. cubic extensions",
+      "invariants": [
+        "11-gon rule: chord s_11 = (9/16)*R (-0.1713% error vs. 2*sin(pi/11))",
+        "13-gon rule: chord s_13 = (1/2)*R (+3.50% error vs. 2*sin(pi/13))",
+        "Explicit authorial classification: mechanice, not demonstrative"
+      ],
+      "uses": [
+        "DUR-UM-II.04"
+      ],
+      "concordant_with": [
+        "klein:FamousProblems",
+        "pappus:IV.trisection"
+      ],
+      "verifier": "geometor.durer.polygons:construct_durer_heptagon_workshop",
+      "tags": [
+        "book-ii",
+        "nonagon",
+        "hendecagon",
+        "tridecagon",
+        "trisection",
+        "mechanice"
+      ]
+    },
+    {
+      "id": "DUR-UM-II.06",
+      "work": "underweysung",
+      "locus": "Book II, folios 0062–0064, Figs. 21a–21f",
+      "kind": "observation",
+      "title": "Square vs. Rhombic (Hexagonal) Circle Packing & Gothic Compass Rosettes",
+      "enunciation": "Compares 3x3 orthogonal circle packing (kissing number 4, four-cusped concave voids) against rhombic/triangular-lattice packing (kissing number 6, three-cusped voids), proving that in hexagonal packing six circles always touch the seventh, then constructs 12-fold, 6-fold, 8-fold, and 5-/7-star compass rosettes.",
+      "field_or_domain": "Q and Q(sqrt(3)) Euclidean disk packings",
+      "invariants": [
+        "Square lattice kissing number = 4 (packing density pi/4)",
+        "Hexagonal lattice kissing number = 6 (packing density pi/(2*sqrt(3)))",
+        "Seven whole plus ten half circles in 24-triangle rectangle form 12 circle areas"
+      ],
+      "uses": [
+        "DUR-UM-II.02"
+      ],
+      "concordant_with": [
+        "kepler:Strena1611",
+        "divine:packings"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-ii",
+        "circle-packing",
+        "kissing-number",
+        "rosettes"
+      ]
+    },
+    {
+      "id": "DUR-UM-II.07",
+      "work": "underweysung",
+      "locus": "Book II, folios 0065–0070, Figs. 22–27",
+      "kind": "taxonomy",
+      "title": "Planar Tilings, Pentagonal Parquetries (Fünf Rosen), and Non-Closure of Heptagon Rings",
+      "enunciation": "Catalogs monohedral, Archimidean (4.8.8, 3.6.3.6), and polyhedral-illusion rhombic tilings for floors (Estrichen), introduces four regular-pentagon assemblies with golden 36-deg/72-deg rhombic interstices (including five-fold pentagon rosettes, Fig. 24b–c), and demonstrates that edge-joined 13-heptagon and 7-pentagon rings fail to close.",
+      "field_or_domain": "Q(sqrt(3)), Q(sqrt(2)), Q(phi) planar tessellations",
+      "invariants": [
+        "Edge-to-edge regular tilings occur only for n in {3, 4, 6}",
+        "Pentagon rosette interstices form 36-deg and 72-deg golden rhombi",
+        "13-heptagon ring leaves an unclosed angular gap bridged by a square"
+      ],
+      "uses": [
+        "DUR-UM-II.02",
+        "DUR-UM-II.03"
+      ],
+      "concordant_with": [
+        "kepler:HarmonicesMundi.II",
+        "divine:tilings"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-ii",
+        "tilings",
+        "pentagonal-parquetry",
+        "proto-penrose",
+        "kepler"
+      ]
+    },
+    {
+      "id": "DUR-UM-II.08",
+      "work": "underweysung",
+      "locus": "Book II, folios 0071–0076, Figs. 28–36",
+      "kind": "theorem",
+      "title": "Exact Polygon Quadrature, Generalized Pythagorean Theorem & 8:10 Circle Quadrature",
+      "enunciation": "Converts arbitrary triangles, scalene triangles, and regular polygons into equal-area squares via semicircle mean proportionals (Euclid II.14, VI.13), scales areas by 2x, 3x, and 7x at fixed aspect ratio, extends Pythagoras to arbitrary similar figures on right-triangle sides (Euclid I.47, VI.31), and states the mechanice 8:10-diagonal circle quadrature implying pi_Durer = 25/8 = 3.125.",
+      "field_or_domain": "Q(sqrt(2)) and quadratic field towers vs. Q(pi)",
+      "invariants": [
+        "Mean proportional semicircle: |f.i|^2 = |e.f| * |f.g|",
+        "Generalized Pythagoras: Area(hyp) = Area(leg_1) + Area(leg_2) for any similar polygon family",
+        "Workshop circle quadrature diameter d = (4/5)*sqrt(2)*a implies pi_Durer = 25/8 = 3.125 (-0.528% error)"
+      ],
+      "uses": [
+        "DUR-UM-II.01",
+        "DUR-UM-II.02"
+      ],
+      "concordant_with": [
+        "euclid:I.47",
+        "euclid:II.14",
+        "euclid:VI.13",
+        "euclid:VI.24",
+        "euclid:VI.31",
+        "klein:FamousProblems"
+      ],
+      "verifier": "geometor.durer.polygons:construct_durer_heptagon_workshop",
+      "tags": [
+        "book-ii",
+        "quadrature",
+        "pythagoras",
+        "pi-approximation",
+        "mean-proportional"
+      ]
+    },
+    {
+      "id": "DUR-UM-III.01",
+      "work": "underweysung",
+      "locus": "Book III, folios 0077–0092, Figs. 1–14",
+      "kind": "construction",
+      "title": "Vitruvian Columns, Entasis Profiles, and Canal-Surface Helical Shafts",
+      "enunciation": "Extrudes prisms, pyramids, and Gothic vault ribs from ground plans, adapts Vitruvius's triad (firmitas, utilitas, venustas) to 7.5-diameter tapered columns with double-helical grids, constructs swelling (entasis) profiles, and envelopes curved serpentine shafts (gewundene Seulen) by centered spheres along a 60-station curved axis.",
+      "field_or_domain": "Applied 3D stereometry & envelope canal surfaces",
+      "invariants": [
+        "Canonical column height = 7.5 lower diameters; upper diameter = 7/8 lower diameter",
+        "Canal surface tangent envelope of spheres centered along curved column axis"
+      ],
+      "uses": [
+        "DUR-UM-I.05"
+      ],
+      "concordant_with": [
+        "vitruvius:DeArchitectura.III-IV",
+        "pappus:stereometry"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-iii",
+        "architecture",
+        "vitruvius",
+        "entasis",
+        "canal-surface"
+      ]
+    },
+    {
+      "id": "DUR-UM-III.02",
+      "work": "underweysung",
+      "locus": "Book III, folios 0099–0105, Figs. 20–26",
+      "kind": "construction",
+      "title": "Nuremberg 49-Degree Equinoctial, Horizontal, Mural, and Polyhedral Sundials",
+      "enunciation": "Derives gnomonic hour-line diagrams for flat, concave, vertical mural, and chamfered block sundials calibrated to Nuremberg's polar elevation of 49 degrees via right-triangle orthographic projection (analemma) on the meridian circle.",
+      "field_or_domain": "Spherical trigonometry / gnomonic projection at phi = 49 deg",
+      "invariants": [
+        "Polar elevation angle phi = 49 deg (Nuremberg latitude)",
+        "Right triangle |ad| = R (axis mundi), |de| = R*sin(phi), |ae| = R*cos(phi), |ef| = R*sin(phi)*cos(phi)"
+      ],
+      "uses": [
+        "DUR-UM-II.01"
+      ],
+      "concordant_with": [
+        "vitruvius:IX.analemma",
+        "ptolemy:Analemma"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-iii",
+        "gnomonics",
+        "sundials",
+        "nuremberg",
+        "analemma"
+      ]
+    },
+    {
+      "id": "DUR-UM-III.03",
+      "work": "underweysung",
+      "locus": "Book III, folio 0106, Fig. 27",
+      "kind": "law",
+      "title": "Optical Tower Inscription Scaling (Thurnschrift) by Equal Visual Angles",
+      "enunciation": "Projects equal angular arcs centered at ground-level eye c upward onto a vertical wall (or parallel proportional staff f.g), proving geometrically that higher inscription bands must increase super-linearly so every tier subtends the exact same visual angle at eye c—valid even for incommensurable parts.",
+      "field_or_domain": "Projective ray pencil & circular-arc collineation",
+      "invariants": [
+        "Equal subtended angles at observer eye c project to strictly increasing vertical wall intervals",
+        "Auxiliary staff f.g yields exact proportional transfer by Euclid VI.2 / VI.10"
+      ],
+      "uses": [
+        "DUR-UM-II.08"
+      ],
+      "concordant_with": [
+        "euclid:VI.2",
+        "euclid:VI.10",
+        "thompson:OnGrowthAndForm"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-iii",
+        "optical-scaling",
+        "thurnschrift",
+        "projective-pencil"
+      ]
+    },
+    {
+      "id": "DUR-UM-III.04",
+      "work": "underweysung",
+      "locus": "Book III, folio 0108, plate A",
+      "kind": "construction",
+      "title": "Roman Antiqua Capital 'A' in the 10x10 Square with Circular Ausschweiffung Fillets",
+      "enunciation": "Constructs capital A inside a 10x10 square (thick stroke w = 1, thin stroke t = 1/3, crossbar height at midline g.h) with a 1:3 stroke contrast, inner triangular counter V, flared corner serifs of outer radius 10/7 and inner radius 1/2.",
+      "field_or_domain": "Q (exact rational lines and circular fillets in [0, 10]^2)",
+      "invariants": [
+        "Square side S = 10, thick stroke = S/10 = 1, thin stroke = w/3 = 1/3",
+        "Outer serif fillet radius r_out = 10/7; inner serif fillet radius r_in = 1/2"
+      ],
+      "uses": [
+        "DUR-UM-II.01"
+      ],
+      "concordant_with": [
+        "pacioli:DivinaProportione.Alphabet"
+      ],
+      "verifier": "geometor.durer.typography:construct_durer_roman_letter_A",
+      "tags": [
+        "book-iii",
+        "typography",
+        "roman-antiqua",
+        "letter-a",
+        "serifs"
+      ]
+    },
+    {
+      "id": "DUR-UM-III.05",
+      "work": "underweysung",
+      "locus": "Book III, folios 0117–0118, plates O",
+      "kind": "construction",
+      "title": "Roman Antiqua Capital 'O' by Diagonal-Shift Congruent Circles",
+      "enunciation": "Constructs the oblique-stressed Roman capital O inside the 10x10 square by shifting two congruent circles of exact radius r = 5 - sqrt(2)/4 along main diagonal y = x by unit stroke separation |FG| = 1, creating symmetric thick bowls at 45 degrees and thin hairline joins at crossover.",
+      "field_or_domain": "Q(sqrt(2), sqrt(449))",
+      "invariants": [
+        "Exact congruent outer/inner arc radius r = 5 - sqrt(2)/4",
+        "Center shift separation |FG| = 1 along diagonal y = x yields stress axis perpendicular to y = x"
+      ],
+      "uses": [
+        "DUR-UM-III.04"
+      ],
+      "concordant_with": [
+        "pacioli:DivinaProportione.Alphabet"
+      ],
+      "verifier": "geometor.durer.typography:construct_durer_roman_letter_O",
+      "tags": [
+        "book-iii",
+        "typography",
+        "roman-antiqua",
+        "letter-o",
+        "diagonal-shift"
+      ]
+    },
+    {
+      "id": "DUR-UM-III.06",
+      "work": "underweysung",
+      "locus": "Book III, folio 0119, plate Q",
+      "kind": "construction",
+      "title": "Roman Antiqua Capital 'Q' with Anti-Diagonal Sweeping Tail",
+      "enunciation": "Extends the diagonal-shift Roman O inside the 10x10 square along anti-diagonal AD (x + y = 10) with compass-swept tail variants descending past lower right corner D = (10, 0).",
+      "field_or_domain": "Q(sqrt(2), sqrt(449))",
+      "invariants": [
+        "Inherits exact bowl geometry r = 5 - sqrt(2)/4 from O",
+        "Tail spine tracks anti-diagonal symmetry axis x + y = 10 through D = (10, 0)"
+      ],
+      "uses": [
+        "DUR-UM-III.05"
+      ],
+      "concordant_with": [
+        "pacioli:DivinaProportione.Alphabet"
+      ],
+      "verifier": "geometor.durer.typography:construct_durer_roman_letter_Q",
+      "tags": [
+        "book-iii",
+        "typography",
+        "roman-antiqua",
+        "letter-q"
+      ]
+    },
+    {
+      "id": "DUR-UM-III.07",
+      "work": "underweysung",
+      "locus": "Book III, folios 0129–0132",
+      "kind": "construction",
+      "title": "Modular Unit-Square Gothic Textura Minuscules (Alte Textur: i, n, m)",
+      "enunciation": "Constructs Gothic Textura minuscules strictly from stacked unit squares (rechte fierungen) capped and footed with 45-degree rotated diamond squares (ort fierungen) placed at exact 1/3 stem-width horizontal offsets.",
+      "field_or_domain": "Q(sqrt(2)) modular square-and-diamond lattice",
+      "invariants": [
+        "Unit stem module w = 1, vertical body = 3 stacked unit squares",
+        "Diagonal diamond cap has exact side 1/sqrt(2) or 1 rotated 45 deg at 1/3 grid step"
+      ],
+      "uses": [
+        "DUR-UM-III.04"
+      ],
+      "concordant_with": [
+        "roritzer:Fialenbuchlein"
+      ],
+      "verifier": "geometor.durer.typography:construct_durer_textura_minuscules",
+      "tags": [
+        "book-iii",
+        "typography",
+        "textura",
+        "modular-grid"
+      ]
+    },
+    {
+      "id": "DUR-UM-IV.01",
+      "work": "underweysung",
+      "locus": "Book IV, folios 0133–0135, Figs. 29–33",
+      "kind": "construction",
+      "title": "First Printed Planar Fold-Out Nets for the Five Platonic Regular Solids",
+      "enunciation": "Publishes unfolded 2D planar nets (paired with circumscribed orthographic plan and elevation views) for Euclid's five corpora regularia: Tetrahedron (4 triangles), Octahedron (8 triangles), Icosahedron (20 triangles), Cube (6 squares), and Dodecahedron double six-pentagon rosette (12 pentagons).",
+      "field_or_domain": "Q, Q(sqrt(3)), Q(sqrt(5), sin 36 deg)",
+      "invariants": [
+        "Uniform edge quadrance Q = 1 across every fold seam and outer cut edge",
+        "Euler characteristic V - E + F = 2 satisfied across all five solids",
+        "Zero polygon self-overlap in the unfolded planar embedding"
+      ],
+      "uses": [
+        "DUR-UM-II.02"
+      ],
+      "concordant_with": [
+        "euclid:XIII.13-18",
+        "plato:Timaeus",
+        "pacioli:DivinaProportione",
+        "polyhedra:platonic-nets"
+      ],
+      "verifier": "geometor.durer.polyhedra:construct_durer_polyhedral_nets",
+      "tags": [
+        "book-iv",
+        "platonic-solids",
+        "polyhedral-nets",
+        "unfolding"
+      ]
+    },
+    {
+      "id": "DUR-UM-IV.02",
+      "work": "underweysung",
+      "locus": "Book IV, folios 0136–0137, Fig. 34",
+      "kind": "construction",
+      "title": "Sixteen-Gore Meridian Sphere Net (Kugel), Kleetopes & Zwifach Gepabt Papier Protocol",
+      "enunciation": "Unfolds the sphere into 16 meridian gores subdivided by parallels alongside 12-meridian orthographic elevation and polar plan, introduces dual-polyhedron interpenetration and pyramidal face augmentation (Kleetopes), and specifies the laminated double-paper scoring and folding protocol (zwifach gepabt papier).",
+      "field_or_domain": "Discrete spherical gore approximation & polyhedral operators",
+      "invariants": [
+        "16 equal longitudinal lunes meeting at poles a and c",
+        "Laminated top-ply scoring preserves hinge strength along every interior fold seam"
+      ],
+      "uses": [
+        "DUR-UM-IV.01"
+      ],
+      "concordant_with": [
+        "pacioli:DivinaProportione.elevati",
+        "polyhedra:kleetopes"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-iv",
+        "sphere-gores",
+        "paper-folding",
+        "kleetope"
+      ]
+    },
+    {
+      "id": "DUR-UM-IV.03",
+      "work": "underweysung",
+      "locus": "Book IV, folios 0138–0139, Figs. 35–36",
+      "kind": "construction",
+      "title": "Planar Fold-Out Nets for Truncated Tetrahedron [3.6.6] and Truncated Cube [3.8.8]",
+      "enunciation": "Constructs planar fold-out nets for the first two semi-regular Archimedean solids: Truncated Tetrahedron (V=12, E=18, F=8: 4 hexagons + 4 triangles, silently correcting the 1525 misprint 'three triangles') and Truncated Cube (V=24, E=36, F=14: 6 octagons + 8 triangles).",
+      "field_or_domain": "Q(sqrt(3)) and Q(sqrt(2), sqrt(3))",
+      "invariants": [
+        "Unit edge quadrance Q = 1 across 7 interior folds + 22 cuts ([3.6.6]) and 13 folds + 46 cuts ([3.8.8])",
+        "Exact Euler characteristic V - E + F = 2 and non-overlapping planar face layout"
+      ],
+      "uses": [
+        "DUR-UM-IV.01"
+      ],
+      "concordant_with": [
+        "pappus:V.19",
+        "kepler:HarmonicesMundi.II",
+        "polyhedra:archimedean-nets"
+      ],
+      "verifier": "geometor.durer.polyhedra:construct_durer_archimedean_nets",
+      "tags": [
+        "book-iv",
+        "archimedean-solids",
+        "truncated-tetrahedron",
+        "truncated-cube",
+        "polyhedral-nets"
+      ]
+    },
+    {
+      "id": "DUR-UM-IV.04",
+      "work": "underweysung",
+      "locus": "Book IV, folios 0140–0141, Figs. 37–38",
+      "kind": "construction",
+      "title": "Planar Fold-Out Nets for Cuboctahedron [3.4.3.4] and Truncated Octahedron [4.6.6]",
+      "enunciation": "Constructs the four-armed pinwheel net of the Cuboctahedron (V=12, E=24, F=14: 6 squares + 8 triangles) and the six-branched planar net of the Truncated Octahedron (V=24, E=36, F=14: 8 regular hexagons + 6 squares).",
+      "field_or_domain": "Q(sqrt(3))",
+      "invariants": [
+        "Cuboctahedron: 13 fold seams, 22 perimeter cuts, V - E + F = 12 - 24 + 14 = 2",
+        "Truncated Octahedron: 13 fold seams, 46 perimeter cuts, space-filling Voronoi permutohedron cell"
+      ],
+      "uses": [
+        "DUR-UM-IV.03"
+      ],
+      "concordant_with": [
+        "pappus:V.19",
+        "kepler:HarmonicesMundi.II",
+        "polyhedra:archimedean-nets"
+      ],
+      "verifier": "geometor.durer.polyhedra:construct_all_durer_polyhedral_nets",
+      "tags": [
+        "book-iv",
+        "archimedean-solids",
+        "cuboctahedron",
+        "truncated-octahedron",
+        "polyhedral-nets"
+      ]
+    },
+    {
+      "id": "DUR-UM-IV.05",
+      "work": "underweysung",
+      "locus": "Book IV, folios 0142–0144, Figs. 39–41",
+      "kind": "construction",
+      "title": "Planar Fold-Out Nets for Rhombicuboctahedron [3.4.4.4], Snub Cube [3.3.3.3.4], and Truncated Cuboctahedron [4.6.8]",
+      "enunciation": "Constructs full-page fold-out nets for the three highest-face-count Archimedean solids in the 1525 edition: Rhombicuboctahedron (F=26), Snub Cube (F=38, 8-armed chiral pinwheel), and Truncated Cuboctahedron (F=26, 48 vertices, 72 edges).",
+      "field_or_domain": "Q(sqrt(3)) and Q(sqrt(2), sqrt(3))",
+      "invariants": [
+        "Snub Cube net: 37 fold seams + 40 outer cuts across 6 squares + 32 triangles (V=24, E=60, F=38)",
+        "Truncated Cuboctahedron net: 25 fold seams + 96 outer cuts across 12 squares + 8 hexagons + 6 octagons (V=48, E=72, F=26)"
+      ],
+      "uses": [
+        "DUR-UM-IV.04"
+      ],
+      "concordant_with": [
+        "pappus:V.19",
+        "kepler:HarmonicesMundi.II",
+        "polyhedra:archimedean-nets"
+      ],
+      "verifier": "geometor.durer.polyhedra:construct_durer_archimedean_nets",
+      "tags": [
+        "book-iv",
+        "archimedean-solids",
+        "rhombicuboctahedron",
+        "snub-cube",
+        "truncated-cuboctahedron"
+      ]
+    },
+    {
+      "id": "DUR-UM-IV.06",
+      "work": "underweysung",
+      "locus": "Book IV, folios 0146–0155, Figs. 44–51b",
+      "kind": "identity",
+      "title": "Delian Cube Multiplication (c^3 = g^2 * e) via Two Mean Proportionals and Neusis",
+      "enunciation": "Brings the classical Delian problem of doubling, tripling, and quadrupling the cube into German print via three equivalent mechanical/neusis constructions (Sporus's sliding graduated straightedge, Plato's slotted carpenter's square, and Hero's rectangular neusis verified via Euclid VI.2, VI.4, VI.8, VI.15), alongside iterative 2:1/3:1 scaling wedges and a 1-to-100-lb cannonball weight gauge.",
+      "field_or_domain": "Q(2^(1/3)) (cubic neusis extension)",
+      "invariants": [
+        "Continued proportion g : c = c : d = d : e implies c^2 = g*d, d^2 = c*e, and c^3 = g^2*e",
+        "For g = 1, e = 2: c = 2^(1/3), d = 2^(2/3), and volume ratio c^3 / g^3 = 2",
+        "Irreducible cubic x^3 - 2 = 0 requires extra-Euclidean neusis or mechanical linkage"
+      ],
+      "uses": [
+        "DUR-UM-II.08"
+      ],
+      "concordant_with": [
+        "plato:Republic.528b",
+        "pappus:III.mean-proportionals",
+        "euclid:VI.2",
+        "euclid:VI.4",
+        "euclid:VI.8",
+        "euclid:VI.15",
+        "klein:FamousProblems"
+      ],
+      "verifier": "geometor.durer.conics_perspective:construct_durer_perspective_apparatus",
+      "tags": [
+        "book-iv",
+        "delian-problem",
+        "mean-proportionals",
+        "neusis",
+        "cubic-scaling"
+      ]
+    },
+    {
+      "id": "DUR-UM-IV.07",
+      "work": "underweysung",
+      "locus": "Book IV, folios 0155–0157, Fig. 52",
+      "kind": "construction",
+      "title": "Two-View Orthographic Cube Sciagraphy (Split Ground Plan & Elevation Lights)",
+      "enunciation": "Projects exact cast shadow perimeter b2.l.m.n.d4 of a cube onto its ground plane e.f.g.h by coupling upright elevation light o and plan light p as two orthogonal projections of one single 3D point light source.",
+      "field_or_domain": "Q^3 -> Q^2 x Q^2 coupled descriptive projection",
+      "invariants": [
+        "Vertical elevation projectors from ground shadow intercepts i, k intersect plan rays from p",
+        "Both light views o, p and both plans represent a single spatial configuration split for ease in practice"
+      ],
+      "uses": [
+        "DUR-UM-I.07"
+      ],
+      "concordant_with": [
+        "monge:GeometrieDescriptive"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-iv",
+        "sciagraphy",
+        "shadows",
+        "descriptive-geometry"
+      ]
+    },
+    {
+      "id": "DUR-UM-IV.08",
+      "work": "underweysung",
+      "locus": "Book IV, folios 0158–0165, Figs. 53–62",
+      "kind": "invariant",
+      "title": "Transparent Picture-Plane Perspective, Vanishing Point Convergence & Harmonic Cross-Ratio",
+      "enunciation": "Defines central perspective as a planar transparent section (durchsichtige Abschneydung / superficies) cutting visual rays from split eye elevations onto a vertical cross-hair reticle (kreutz lini). Symbolic homogeneous projection of cube [4,8]x[-2,2]x[0,4] onto x = 0 from eye E(-12, 3, 5) proves exact convergence at vanishing point V_x = (3, 5) and exact harmonic cross-ratio invariance CR(P_4', P_8'; P_6', V_x) = -1.",
+      "field_or_domain": "Projective P^3(Q) -> P^2(Q)",
+      "invariants": [
+        "All receding depth edges meet identically at principal vanishing point V_x = (3, 5)",
+        "Projective harmonic cross-ratio CR(F_BL, B_BL; M_depth, V_x) = -1 preserved identically",
+        "Equal apparent visual angles scale linearly with distance along visual cone a.b.c"
+      ],
+      "uses": [
+        "DUR-UM-IV.07"
+      ],
+      "concordant_with": [
+        "alberti:DePictura.1435",
+        "pappus:VII.cross-ratio",
+        "model:cross_ratio"
+      ],
+      "verifier": "geometor.durer.conics_perspective:construct_durer_perspective_apparatus",
+      "tags": [
+        "book-iv",
+        "perspective",
+        "cross-ratio",
+        "vanishing-point",
+        "projective-geometry"
+      ]
+    },
+    {
+      "id": "DUR-UM-IV.09",
+      "work": "underweysung",
+      "locus": "Book IV, folios 0165–0168, Atelier Plates",
+      "kind": "construction",
+      "title": "Hinged Glass-Frame Sighting Machine and 1525 Three-Thread Lute Ray Tracer",
+      "enunciation": "Specifies two physical optical perspective machines: (1) a collapsible hinged glass frame with lead-screw horizontal traverse and notched vertical peephole sight-rod for portrait tracing, and (2) a weighted wall-pulley thread fixed at eye-pin (nadel ör) intersected by two orthogonal coordinate threads (kreutzweyß) on a hinged painting door (thürlein) to plot 3D lute vertices onto 2D panel coordinates.",
+      "field_or_domain": "Mechanical P^3 -> P^2 ray-plane intersection hardware",
+      "invariants": [
+        "Each taut thread realizes a physical projective ray from fixed eye-pin to 3D object point",
+        "Orthogonal coordinate threads capture exact (u, v) intercepts on picture plane door"
+      ],
+      "uses": [
+        "DUR-UM-IV.08"
+      ],
+      "concordant_with": [
+        "alberti:DePictura.velum"
+      ],
+      "verifier": null,
+      "tags": [
+        "book-iv",
+        "perspective-machine",
+        "ray-tracing",
+        "atelier-woodcuts"
+      ]
+    }
+  ]
+}
